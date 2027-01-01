@@ -1,0 +1,151 @@
+{
+ "chapters": [
+  {
+   "chapter": 45,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 48,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 49,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 50,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 51,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 52,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New wording: 'the rest of it' follows a line where nothing has been told yet, so the reader looks for a missing first part.",
+     "quote": "Then she told him the rest of it, without being asked"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 54,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 56,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 58,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 60,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 61,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Conditional doesn't agree: 'were to leave' needs 'would see', or 'had left' with 'would have seen'.",
+     "quote": "If the packs were to leave the wall then Lord Harrow would have seen the fires go out."
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 63,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 64,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New wording: Rusk's eyes are on Lord Harrow, yet he sees their reflection in the planks; 'them' takes a second read.",
+     "quote": "He could see them in the wet on the planks, going in front of him, like two lamps."
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Una Birk has one stick here and two in the next scene, Chapter 66.",
+     "quote": "Una Birk had been from one fire to the other on her stick."
+    }
+   ]
+  },
+  {
+   "chapter": 66,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Una Birk has two sticks here and one in Chapter 65, the same night.",
+     "quote": "Una Birk leaned over on her two sticks to see."
+    }
+   ]
+  },
+  {
+   "chapter": 69,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Narration states Benno's thought outright, a small slip from Rusk's view.",
+     "quote": "he thought that it was the finest thing he'd ever seen in his life"
+    }
+   ]
+  },
+  {
+   "chapter": 70,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 72,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New wording: 'the noise' is the yard's cry from Chapter 71, but the chapter has only named street sounds so far, and 'And there was the noise.' later uses the same words for the city.",
+     "quote": "He had the noise on a rope, more or less."
+    },
+    {
+     "severity": "minor",
+     "what": "The King says it is Oath Day, though the chapter puts it a month off.",
+     "quote": "It's Oath Day!"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "reader": "reader-13",
+ "chapters": [
+  {
+   "chapter": 1,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 2,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 3,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 4,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 5,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 6,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 7,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Benno announces the names to the whole town and Berrand never asks whose",
+     "quote": "he did all their names, and Mam cried"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Named feeling in narration",
+     "quote": "He sounded really injured."
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Noon happens twice in one day",
+     "quote": "They ate at noon in the lee of a wall."
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 11,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The country is called Stennet here and Carrow in 1, 2 and 15",
+     "quote": "No one in Stennet had shaken Rusk's hand for eight years."
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Named feeling in narration",
+     "quote": "His whole face shone with tiredness and content."
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 14,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 15,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Holds the costliest shape for almost three hours when he is already empty, against the rule in 9",
+     "quote": "The shape was hanging from him by a thread."
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The refusal is argued here and then argued again in 21",
+     "quote": "It was nothing to do with him."
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "verdict": "hold",
+   "open": [
+    {
+     "severity": "major",
+     "what": "His jaw stops him asking about the harbour book, yet minutes later he speaks a full sentence about the same line and doesn't ask",
+     "quote": "It's got a stick with a hook on it, at the end."
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Teck's burnt foot is never mentioned again",
+     "quote": "It was against the sole of Teck's boot, and then it was through the boot."
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Teck walks and stands with no sign of the burn from the night before",
+     "quote": "Teck was the ninth, and the only one who was looking about."
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "verdict": "hold",
+   "open": [
+    {
+     "severity": "major",
+     "what": "Mason, who burnt through Teck's boot with a torch, searches the strays' boots and never notices the hole",
+     "quote": "Rusk knew the voice. He'd last heard it at the end of a drain."
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Repeats the refusal from 16",
+     "quote": "There isn't anything I could do about it"
+    },
+    {
+     "severity": "minor",
+     "what": "Line doesn't parse: a missing roof is seen from the wagon",
+     "quote": "the roof that the chapel hadn't got"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 23,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The soldiers know what is on the page, but their captain doesn't in 28",
+     "quote": "They were full of it at the crossroads."
+    },
+    {
+     "severity": "minor",
+     "what": "One of a long run of people who look the other way (arc-level major)",
+     "quote": "There's nobody been through but the cat"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Leaves Rusk's point of view",
+     "quote": "She didn't know that she was doing it."
+    },
+    {
+     "severity": "minor",
+     "what": "The foreman lets them off too; discovery has stopped being dangerous (arc-level major)",
+     "quote": "I'd get those boots in"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Comparisons are the thickest in the arc",
+     "quote": "as another man might shift a cup of tea"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 27,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The bridge Teck must cross lies upriver, where Rusk leads the hunters in 28",
+     "quote": "There's a sheep bridge, up where the river's narrow."
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Broken quotation marks inside one speech",
+     "quote": "It was well done.\" \"He'll have to come down off that hill, sooner or later."
+    },
+    {
+     "severity": "minor",
+     "what": "Sorrel closed every road to Fellside because of this page, yet speaks as if she knew nothing about it",
+     "quote": "It's a page of accounts."
+    },
+    {
+     "severity": "minor",
+     "what": "He has never been to Fellside (16) but knows this stretch of its river from deliveries",
+     "quote": "Rusk had delivered to every mill on this river."
+    },
+    {
+     "severity": "minor",
+     "what": "Named feeling in narration",
+     "quote": "He was enjoying himself."
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "verdict": "hold",
+   "open": [
+    {
+     "severity": "major",
+     "what": "He already sees that his own eye light is orange, so the last line's surprise is false",
+     "quote": "each one had a small orange edge to it, and when he turned his head the light went with it"
+    },
+    {
+     "severity": "major",
+     "what": "The text says outright that he is no longer a Red, before he fails to recognise his own eyes",
+     "quote": "it would be saying whatever time it had been when he was a Red."
+    },
+    {
+     "severity": "minor",
+     "what": "The clock was laid face down in 28",
+     "quote": "broken, face up"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Line doesn't parse",
+     "quote": "They did it to them properly this time."
+    },
+    {
+     "severity": "minor",
+     "what": "The price of the rise is told in summary, not played",
+     "quote": "It had come to collect on the second night."
+    }
+   ]
+  }
+ ]
+}

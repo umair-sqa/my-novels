@@ -1,0 +1,156 @@
+{
+ "chapters": [
+  {
+   "chapter": 73,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 74,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 76,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The bandage isn't mentioned on the ledge, though he wore it there in 73, and here he sees bitten nails and a ship; say he pushed it up.",
+     "quote": "The nails had been bitten down until they bled."
+    }
+   ]
+  },
+  {
+   "chapter": 78,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 80,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New line: the folding had already slowed and nobody was moving, so there is no flapping left to stop.",
+     "quote": "He heard it stop flapping."
+    },
+    {
+     "severity": "minor",
+     "what": "Rusk is blindfolded and Edith is sworn, so he can't sense this pose; make it a sound.",
+     "quote": "The big woman had put her hands on her hips."
+    }
+   ]
+  },
+  {
+   "chapter": 81,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New line leaves 'It' with nothing to point to; 'She sounded troubled' used to supply it.",
+     "quote": "She had stopped peeling. It wasn't put on."
+    }
+   ]
+  },
+  {
+   "chapter": 83,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 84,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 85,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 86,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 87,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 88,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New wording gives the King the exact phrase that brings Wendel back in 94.",
+     "quote": "in a deep, slow voice"
+    }
+   ]
+  },
+  {
+   "chapter": 90,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 91,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Fifteen nights of work ends today, but Wendel says the pins were out by Thursday, six days ago.",
+     "quote": "I've had those out since Thursday"
+    }
+   ]
+  },
+  {
+   "chapter": 92,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 93,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 95,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 97,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 98,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 99,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New order stumbles: naming the guest by the fire supplies his reason, and the next sentence says he had none.",
+     "quote": "So it was the same man. He'd had no reason to spare anybody."
+    }
+   ]
+  },
+  {
+   "chapter": 100,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "They are on the roof, so the fire has no window to look in at.",
+     "quote": "looked straight in at the window"
+    }
+   ]
+  }
+ ]
+}

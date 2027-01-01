@@ -1,0 +1,131 @@
+{
+ "reader": "reader-18",
+ "chapters": [
+  {
+   "chapter": 7,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 11,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 12,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 17,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 21,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 24,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Sorrel has Berrand's maps, yet nobody watches the lower gate (old, needs a line in 27)",
+     "quote": "She's had old Berrand out of bed to look at his maps."
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New slip: Dunn is underground beneath the pump house, so there is no lane to look up",
+     "quote": "He looked up the lane."
+    },
+    {
+     "severity": "minor",
+     "what": "Rusk reports a plan that the chapter never has Ketta state",
+     "quote": "She's going back to talk to them."
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 39,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "One 'It wasn't X, but Y' turn is left",
+     "quote": "It wasn't one of them. But it was big"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Names a feeling in narration, and it belongs to the enemy soldiers",
+     "quote": "they were glad to go"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 62,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "60 and 61 say thirteen ropes; the drop to twelve isn't explained until 64",
+     "quote": "There had been a dozen ropes, when it began."
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 73,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 90,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 95,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "'Forty years' is used twice within three sentences",
+     "quote": "for he'd used that voice on a deaf clerk for forty years"
+    }
+   ]
+  },
+  {
+   "chapter": 98,
+   "verdict": "pass",
+   "open": []
+  }
+ ]
+}

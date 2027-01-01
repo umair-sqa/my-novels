@@ -1,0 +1,215 @@
+{
+ "chapters": [
+  {
+   "chapter": 1,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 11,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 13,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The new line and one ten lines below both say he lay awake over it",
+     "quote": "Rusk had been awake on that for most of the night."
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 15,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The book hasn't been moved for years, but the new lines in 16 say Pym takes it down every autumn, and wrote in it this winter",
+     "quote": "Its neighbours had closed in on it over the years"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Clashes with the stuck book in 15; also Rusk's guess about Pym's habit is told as fact, with a fresh \"He'd got\"",
+     "quote": "He'd got the old book down every autumn, and turned to the back of this leaf"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Pym still isn't named for two lines after \"He's\"",
+     "quote": "He's told them that it went in the river"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Chatty \"he'd got\" left in narration",
+     "quote": "So he'd got himself out, and up the bank"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 22,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The last line of the chapter still has the reader's example of drift",
+     "quote": "He'd got fourteen days."
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The escape is skipped: a soldier is a spear's length behind, riders are close, and the next scene is a lit fire at a fold every carrier knows",
+     "quote": "It took a strip out of the back of Rusk's coat as long as his arm."
+    },
+    {
+     "severity": "minor",
+     "what": "The last \"him\" was Ansel, so \"swear to him\" has no King to point to",
+     "quote": "They won't swear to him, so he gets no tax off them."
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Day count: by the book's own count this night ends on day 19, which the new line in 27 can't fit",
+     "quote": "It was the eighteenth night, without a breath of wind"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "\"had got\" left in narration, twice in this scene",
+     "quote": "A drop had got loose from his hair"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 27,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Out of the mine on day 19, supper that night, then two dawns, makes day 21; the text says the twentieth, ten days to midwinter",
+     "quote": "It got light, and it got dark, and it was light again."
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 29,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "\"had got\" left in narration",
+     "quote": "he had got used to leaning on it"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "In 25 Dunn has ducked out under the gate and stands on their side when Rusk tells him who he is, so no gate was between them",
+     "quote": "with a gate between them"
+    }
+   ]
+  }
+ ],
+ "rulings": [
+  {
+   "what": "13: the heist isn't needed",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "why": "\"Then say yes to the bed! You'd have a key!\" / \"He's got to send to Highmark for leave. It'd be a month.\" Bed and second supper are both raised and shut, and both answers fit 12."
+  },
+  {
+   "what": "16: the lucky page",
+   "verdict": "GONE",
+   "severity_now": "minor",
+   "why": "\"It was the first one that had ever come out right, so he had gone on using it.\" The plan is there because Pym reuses this leaf. What is left is the clash with the stuck book in 15."
+  },
+  {
+   "what": "23 to 25: everybody helps",
+   "verdict": "GONE",
+   "severity_now": "minor",
+   "why": "\"There's two! There's a *big* one!\" / \"I'd sooner it had been somebody else\". The farm sells them, in the middle of the run. The skipped escape is what remains."
+  },
+  {
+   "what": "28: \"He was in the air\" and the stamping",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "why": "\"Then Rusk was in the air.\" / \"The big black foot came down on Rusk's ribs\""
+  },
+  {
+   "what": "28: \"He got one more in\"",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "why": "\"Mason got one more in.\" ... \"Rusk went over on his side.\""
+  },
+  {
+   "what": "Narration drifting into \"he'd got\"",
+   "verdict": "PARTLY",
+   "severity_now": "minor",
+   "why": "In these eighteen chapters \"had got\" in narration fell from about 54 to 24, and the fights are clean. The clipped he'd/she'd barely moved (about 277 to 258). Left: \"He'd got fourteen days.\""
+  },
+  {
+   "what": "Arc: too many people look the other way",
+   "verdict": "PARTLY",
+   "severity_now": "minor",
+   "why": "The boy is paid a pan, the foreman reports them after a quarter of an hour, and the woman sells them for a price. Only Dunn is a free gift. Pym and Sorrel still let them go earlier, but both pay for it or have a reason."
+  }
+ ]
+}

@@ -35,7 +35,7 @@ A chapter-level PASS does not automatically satisfy the other stages. Archived o
 | Project | Current manuscript evidence | Release boundary |
 |---|---|---|
 | Uchiha Sovereign (Rewrite) | 598 draft chapters on main; PR #70 publication pass through 210, separate Claude branch named for 211–310 | No blanket approval inferred from branch or PR titles. |
-| New Wolf World | 100 draft chapter numbers on PR #69, 30 locked copies; register reports 100 AI PASS rows | HOLD FOR PUBLICATION; no author publication approval or outside acceptance recorded. |
+| New Wolf World | 100 draft chapter numbers merged via PR #69, 30 locked copies; register reports 100 AI PASS rows | HOLD FOR PUBLICATION; no author publication approval or outside acceptance recorded. |
 | The Last Winter of Wyrm | 80 rewrite chapters on main, distinct from legacy 34 | Rewrite not promoted or published; legacy scoped approvals unchanged. |
 | Ember of Konoha | 56 v0.10 drafts on PR #63; same project as Ember of the Fallen Leaf | All 56 unapproved, legacy records below preserved but not transferred. |
 | Naruto: The Infinite Dream | 12 v4 draft chapters merged via PR #73 | Independent review and prose approval pending. |

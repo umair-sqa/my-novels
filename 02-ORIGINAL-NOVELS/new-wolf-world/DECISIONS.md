@@ -1,0 +1,141 @@
+# Decisions for Umair
+
+**Last updated by Claude, 2026-12-30.**
+
+## Settled
+
+| Date | Decision | Umair's words |
+|---|---|---|
+| 2026-12-30 | **Lead:** Rusk, 21, lowest rank, no pack. A King split up his village when he was 13, and he is looking for the 204 people who were taken | "Ok sure" |
+| 2026-12-30 | **No white wolf in this novel.** It ends with the first World Wolf | "No, it's only first world wolf" |
+| 2026-12-30 | **World Wolf eyes:** violet first, then sky blue for good | "Ok" |
+| 2026-12-30 | **Title:** *New Wolf World: The Packless Wolf*, if WebNovel allows it | "Good but need to chk web novel guidelines" |
+| 2026-12-30 | **Style guide:** his chapter writing contract is the rule for every chapter. See [01-STYLE-GUIDE.md](01-STYLE-GUIDE.md) | He sent the contract itself |
+| 2026-12-30 | **Chapter 1:** v2, made with his Novel Writing Studio | "Version 2, with the studio" |
+| 2026-12-30 | **The Arc 1 outline** is accepted, and Arc 1 is written from it | "It's a full AI novel so leaving it to you guys." |
+| 2026-12-30 | **Story decisions** are left to the writers. This was his answer when Claude said it would still ask before a death, a new power or a big twist | "No need I want to read a good novel rather than write that what you guys are for." |
+| 2026-12-30 | **Arc 2** goes ahead. He was asked whether to write it with Rusk able to feel people who have no pack | "Write Arc 2" |
+| 2026-12-30 | **Arc 3** goes ahead, to the end of Book 1 | "Write Arc 3" |
+
+## Decided by Claude under "that what you guys are for"
+
+| Date | Decision | Why |
+|---|---|---|
+| 2026-12-30 | **Rusk's gift** is rule 8 in [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md): he feels people without an oath, and he can carry strength that is freely offered. It comes from the cut that stopped at twelve | It was in the plan, Arc 2 ends on it, and Chapters 5 and 29 already lead to it |
+| 2026-12-30 | **The One Howl** stays at the end of Book 2, as planned | Nothing before then depends on it |
+| 2026-12-30 | **The three notes in Chapter 29 were real** | It pays off Ketta, and it is the first sign of the gift |
+| 2026-12-30 | **Deaths in Arc 2:** Old Wat and Grandmother Pell, both new in this arc | A raid and a battle that nobody dies in wouldn't be believed |
+
+## Decided by Claude while writing Arc 2
+
+Umair said "Write Arc 2" and has left story choices to the writers. Tell Claude to change any of these.
+
+- Tolly saw the soldiers waiting at the turn on the morning before the howl. Rusk hears it in Chapter 48. Arc 3 still holds the written proof.
+- Berrand finds the thinning in his own ledgers in Chapter 55 and tries to hold his people more loosely.
+- A stray can be the joint between two packs, as long as Rusk has hold of the stray.
+- After Chapter 64 Rusk can't shut people out. It is the price of catching Pell's 230.
+- Lord Harrow lives. Nobody on the hill side dies in the second battle but Pell.
+
+## Decided by Claude while writing Arc 3
+
+Umair said "Write Arc 3". Tell Claude to change any of these.
+
+- Brannoc dies in Chapter 96. Lord Harrow kills him, after Rusk has taken the King's hand. Nobody Rusk loves dies in this arc.
+- Brannoc knew all of it. He did it to keep an empire's fleet away, and he counted.
+- An oath can be given back. You open your hand. Berrand does it for Ketta in Chapter 69, and it needs no knife.
+- Every year at noon on Oath Day the King gives all the oaths back for one breath. It is an old courtesy, and it is how he loses.
+- Marl's name is Marlene Agnes. Her daughter Edith is alive, runs the big laundry, and has left the door unlocked every Friday for 38 years.
+- Lord Harrow isn't hanged. The people he sold decide it. He has to walk to every village he emptied, knock, and read the book aloud.
+- Hessa's line: *Sworn to me of her own will, and no trouble, in exchange for the life of one son.* She had two. Rusk reads it as a choice between him and Ivo.
+- Oldroot: 45 of the 204 are accounted for. 159 are over the water.
+- The howl is cleared from Rusk's name, and he still can't howl. That waits for Arc 6.
+
+## Decided by Claude while building the studio files
+
+Umair asked "Can we get this for this novel?" about a review of the studio integration. The files are in [12-STUDIO](12-STUDIO/README.md). These choices came with them. Tell Claude to change any of these.
+
+- **Hessa's bargain.** She asked for one life because only one son was going to be killed. Ivo had been cut and had a number in the list. Ansel had none, so he could be left out of it. She gave her word to the officer that night and said the oath to the King's face a day or two later. The backstory that Umair approved stays as it is.
+- **Ferris.** The King's messenger who ate at their table and the officer who let Ansel go are one man. He had shaved off his beard. It is in Chapters 5 and 99.
+- **Strength adds, and an oath held tight gives very little.** A person who offers freely gives nearly all they have. That is why Pell can stop a Lord with 230 people, and why a King with 400,000 is only a King. It is also how the first World Wolf is made in Arc 9.
+- **A rank is a proven ceiling.** Food, sleep and wounds decide what somebody can do tonight.
+- **Violet is a children's joke.** Everyone knows a skipping rhyme that ends on it. It is in Chapters 10 and 81.
+- **The size of the world.** Umair's 48,000 cities stands. Most of them are small. The guess of 935 million people is dropped.
+- **The weavers have a daughter, Rose,** who went over the water at twelve. Bettany remembers her loom, and not her. It is in Chapter 78.
+- **The contract has no exceptions.** The review suggested a way to allow a few. It is written down in 12-STUDIO/README.md, section 6, and it isn't in force unless Umair says so.
+
+## Decided by Claude in the third run
+
+Umair sent a second review and has left deaths and twists to the writers. Tell Claude to change any of these.
+
+- **Three more deaths.** Abel Crook of Scarth, under Lord Harrow, in Chapter 60. Pol, who kept the bees at Oldroot, in the yard in 76, while Rusk stands outside with the key and doesn't go in. An old man whom a girl called Kit names "Grandad", on the Floor in 94, found in 97.
+- **Rusk doesn't get to save Pol.** He tells the yard so himself in 78. It is the price of the plan.
+- **Ivo has news.** Madam Tell says in 98 that he was called Seven, and asked for his brother for two years and a month. Then he stopped. That is why Rusk goes.
+- **Lennart is asked to stay and won't.** Somebody has to be with the forty cutters who minds.
+- **Lord Harrow was let out by Harris** in 97, who used to be his guard.
+- **People who have been cut can be sworn again in the first days, and not after that.** It is why Ketta has a pack and Alder hasn't.
+- **Cuddy is cut in the battle**, in 62.
+- **Chapters 1 to 30 are locked** in 07-CHAPTERS, on the day all thirty had a pass from a reader who didn't write them. To change one, write why here first.
+
+## The fourth run: what was decided, and what is only proposed
+
+Umair sent a third review on 2026-12-30, and then posted a handoff on the pull request: keep `11-REVISION/` byte for byte, change no approved canon, bring any change to the prose as a proposal, and mend the review system first.
+
+**Decided by Claude** (how the work is done, and nothing in the story)
+
+- [findings.json](12-STUDIO/findings.json) is the authority on what is wrong. A serious problem that is unsettled anywhere stops every chapter it touches.
+- Nothing that an AI passes is called accepted or approved. Those are two other steps, and both are empty.
+- No script writes in `11-REVISION/` or over a locked chapter. `protected.sha256` holds the hash of every file in both, from commit 8a829c87.
+- **Book 1 is on hold.** Chapters 1 to 30 are still locked, and the locks are on hold too: they were made without a character review or a development report that anybody can open.
+- The calendar's year is the twenty-sixth year of King Brannoc, with day 1 on Wednesday, November 23. The chapters settle the weekday. The date is chosen to fit, because no chapter gives one.
+
+**Proposed, and waiting for Umair**
+
+| Proposal | Where | Needed before |
+|---|---|---|
+| What to do about each old editorial finding | [15-EDITORIAL-REMEDIES.md](12-STUDIO/15-EDITORIAL-REMEDIES.md) | Book 1 can be accepted |
+| How the One Howl works | [01](12-STUDIO/01-WORLD-MECHANICS.md), section 13 | Arc 6 |
+| Vigil and Concord | [04B](12-STUDIO/04B-THE-OTHER-EMPIRES.md) | Arc 7 |
+| Harder tests for Rusk, Una Birk and Sorrel | [10](12-STUDIO/10-DEVELOPMENT-AND-POWER.md), sections 4 to 6 | Arc 4 |
+| What Odran believes, what it costs him and what he wins | [04](12-STUDIO/04-ANTAGONISTS-AND-FACTIONS.md) | Arc 4 |
+
+### 2026-12-31: the 90 corrected chapters
+
+Asked "Should I put the 90 corrected chapters into the book?", Umair wrote **"Put them in"**. They are the current versions now, in `11-REVISION/`. The older versions are still there. This settles only the 90: the proposals for the One Howl, the other empires, Odran and the harder tests still wait.
+
+### 2026-12-31: the first rise in rank
+
+Asked "Should I keep Rusk's first rise in rank in Chapter 29?", Umair wrote **"Keep it in Chapter 29"**. NWW-PAC-005 is accepted.
+
+After that, new versions of 41 chapters took out the 28 named feelings that Reader 38 had listed, because his contract says never, and mended small slips. Nothing in the plot changed. What changed is in [CHANGES-2.md](PROPOSED-REVISION/CHANGES-2.md).
+
+## Title check (2026-12-30)
+
+- **Rules:** nothing found in WebNovel's public author pages forbids it. An editor says the title is the first thing they look at and that it "needs to be engaging". WebNovel's own publishing guide says the title can't be changed once a contract has been offered, so it has to be right before applying.
+- **Taken?** No book with "Packless" or "New Wolf World" in its title came up in WebNovel's search.
+- **Risk:** most wolf books there are romances with a female lead, and "packless" can sound like one. The synopsis, the cover and the male-lead category have to say what this is.
+- **Not checked:** the length limit in the form where a book is created, because that page needs his login. The title has 33 characters.
+- **Option, if he wants more pull:** *New Wolf World: Rise of the Packless Wolf*. It is the same title with the climb in it.
+
+## Open
+
+| Question | When it is needed |
+|---|---|
+| **Exceptions to the writing contract.** Three rules could bend now and then, each time with a written reason. See [12-STUDIO, section 6](12-STUDIO/README.md) | Any time. Until then the contract holds as it is |
+| **The reworked last arc.** With the white wolf gone, Odran is the last enemy. See Arcs 8 and 9 in [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md) | Before Book 3. It can change until then |
+| **Deaths** after the backstory: Marl, Lennart, Odran | Before each arc is outlined |
+
+## Defaults used in the plan
+
+These hold unless Umair changes them.
+
+| Topic | Default |
+|---|---|
+| Videos and novel | One world and one canon. The videos are the novel's hidden past, as ORIGIN-STORY.md says |
+| Length | 3 books, 9 arcs, about 350 chapters of about 2,000 words |
+| Point of view | Close third person on Rusk, past tense |
+| Age of the world | About 10,000 years since the humans were brought, on all seven continents |
+| Power rules | Rules 1 to 7 in [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md) |
+| King and Emperor strength | About 2,000 to 3,000 and 10,000 to 12,000 times a normal human |
+| Romance | None planned |
+| Names used so far | People: Rusk (Ansel), Hessa, Ivo, Marl, Ketta, Dunn, Benno, Teck, Pym, Berrand, Sorrel, Lennart, Coll, Brannoc, Tamsin Roe, Ulla, Odran, Soot. Places: Oldroot, Carrow, Stennet, Meridian, the Rime, Grayle, Tolbridge, Fellside, Highmark, Saltgate, Auster, Lodd. More small names came with the Arc 1 drafts and are listed in [ARC-01-STATE.md](08-CONTINUITY/ARC-01-STATE.md) |
+| Still unnamed | The other two empires and their Emperors (names are proposed), five continents and the languages. They get names when an arc needs them |

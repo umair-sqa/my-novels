@@ -1,0 +1,334 @@
+{
+ "reader": "Reader 38",
+ "session_id": null,
+ "chapters": [
+  {
+   "chapter": 31,
+   "sha256": "652807a355c7230574252dcf185ce3eb225c81f0732b15d0e35d27097ab46310",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Names a feeling, though of a presence sensed at a distance",
+     "quote": "It was thin, and very tired, and not cross in the least."
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "sha256": "54e234a6238fd39fb768592456d0f71602c0e33fefd9f799bf39023027205aa7",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Names a feeling in narration",
+     "quote": "they were beside themselves"
+    },
+    {
+     "severity": "minor",
+     "what": "Leaves Rusk's viewpoint to report Teck's mind, then excuses it with 'you could tell'",
+     "quote": "He hadn't known that he was going to say it. You could tell."
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "sha256": "611a65082a111feda03985bcfaa3eb1653ba6dd6f364e9111bfdc8735a6821d0",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Narrator's joke from inside Wat's head, in the middle of the fight",
+     "quote": "He hadn't had such a time since his second wife died."
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "sha256": "8dbbabf58ff0116351386eb265650fb63268860ba8e01a5d535708faf2f67d25",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Narrator vouches for Magnus's motive, which Rusk can only guess",
+     "quote": "He didn't mean any harm by it, you could see that."
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "sha256": "c5d7a8657e0a19747d06be5bea870859f8d942c2009b7116984c6fdee2d6cc56",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Names a feeling in narration",
+     "quote": "Nobody was even cross about it now."
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "sha256": "63ab603a0c3456cb265f00b2354227c1d0d4cdd00774a7178f3edc009092e2cd",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The recognition by a childhood detail is set up here and returns in 46, 48 and 50",
+     "quote": "You threw a jug at me,"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "sha256": "92c81096228055d7fac2a135ac2e19e33b38017f129c55814332e1c9dc7ad4d7",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Second visit running where a remembered detail unlocks a silent person",
+     "quote": "*Would not let go of sleeve*, it said."
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "sha256": "b9d1a09f071978d36ca8705fc6b4d0a2b598888619da1e867dcff99fd6854076",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Narration explains Teck's reaction",
+     "quote": "he'd been so struck by it that he'd set off the same afternoon"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "sha256": "a619e69c7cc6c52633ce9d8e1cdbfde94ab9296db748b323933c30d137e10a0c",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "The book's stock silence beat",
+     "quote": "You could hear the goats breathe."
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "sha256": "1a80eb7428f84017ed7b1d29557feddaa8c958b8a5d382263aa1292672f7d822",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Names a feeling in narration",
+     "quote": "They'd have been glad to."
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "sha256": "0e7c8b37dc0a5d16ce789bb2145cb6e7050adbd423646c2fd2fb80998776b150",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Same key as 45 and 46: Rusk says the childhood phrase, the person thaws",
+     "quote": "Is anybody coming?"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "sha256": "b94788318ac98e0b5371288d0f84899f3ddda2043e3f94d680a6c53b3a30def3",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Reports Marl's private wish; excused only partly by the bond",
+     "quote": "it was so exactly what she'd wanted"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "sha256": "b26d6bd68149e5c229be5d3b8e3b343f0dbf57a60bcee5e327370f04d2d38d3e",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Leaves Rusk's viewpoint for Sorrel's life history; the chapter has just said he can feel nothing from her",
+     "quote": "She had never in her life taken something without knowing what it was, and who it was for, and signing for it."
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "sha256": "551967e7e8d65c320713e2079d7105c3c00fec0df9e6c02b212b24362084a32e",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Two men and one 'He' in a row; the reader has to stop and sort out the counter from the earlier visitor",
+     "quote": "He'd given him a good many different faces. He used to sit at your table"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "sha256": "b7a937403ed4c6691294b0461fd6909ec5707c66c375d375f574c98362b77526",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Thickest use of 'you could' and 'there was' among the chapters read",
+     "quote": "There isn't another word that you could use."
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "sha256": "9bf2bc8a363e559c268893cb2f1030788999a28dcff88986f52fce549284844a",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Names a feeling in narration",
+     "quote": "he had felt so hollow that he'd thought he would blow away"
+    },
+    {
+     "severity": "opportunity",
+     "what": "Announces the emotion of the scene in advance instead of letting it arrive",
+     "quote": "He'd remember it as the best night of his life."
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "sha256": "a51cedb17b5f6470e047ce95b84e99a8871cf0855f7c3caafdd6ac0491e8b6d4",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Opens on an 'It' that isn't named for several paragraphs",
+     "quote": "It took the table, and the chair, and about four hundred tents."
+    }
+   ]
+  },
+  {
+   "chapter": 67,
+   "sha256": "9b830b241baec49f27eb232253fc0f27e749ab30d6b2888ae1ee82e5a65e848b",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Narration sums up what fourteen people privately did; the beggar image has already said it",
+     "quote": "each of them had looked at it, and thought of a name"
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "sha256": "0729ce956d23b7bb0f8f288e5c7627b8529137125841303b6c24fa5cce5604e0",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "States the reaction instead of showing it",
+     "quote": "He could have wept."
+    }
+   ]
+  },
+  {
+   "chapter": 78,
+   "sha256": "36d84c86ba96702ab3189aa11741f0a95af168b9c7dad232c6f990fcc4bde888",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Ends on a spoken question, as 77 and 79 do",
+     "quote": "Is it yours?"
+    }
+   ]
+  },
+  {
+   "chapter": 84,
+   "sha256": "2c2f247bb8dd879a67ad118f543c74fcb7cf5f48251495b9ef031f957587dd10",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Feeling carried by an adverb on the speech tag",
+     "quote": "quite tenderly"
+    }
+   ]
+  },
+  {
+   "chapter": 89,
+   "sha256": "a8491b9e786639847bda47be6f48c4486fadb011d2753334f9c9744bcc93b4cc",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Ends on a spoken question for the second chapter running",
+     "quote": "How many eggs is that?"
+    }
+   ]
+  },
+  {
+   "chapter": 95,
+   "sha256": "791f6b465bcc8e4e0a0bdfec01e315bb4dfbbec05015d86e6bb699a7956b0ded",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Goes inside the guard's oath and memory at the climax",
+     "quote": "He had been sworn to hold that place. It was a rope as thick as his arm"
+    }
+   ]
+  },
+  {
+   "chapter": 98,
+   "sha256": "831bfc7f8c3a09fad0440ba00eccf910d5102537b713ea380e367339f1d1b39d",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Explains the table's dilemma and names the feeling",
+     "quote": "That was what was so awful."
+    },
+    {
+     "severity": "opportunity",
+     "what": "Names a feeling in narration",
+     "quote": "He'd been hoping to be overlooked."
+    }
+   ]
+  },
+  {
+   "chapter": 99,
+   "sha256": "7554cafcd126586cd0a5659e6cff26ea2f5e6ff8a3aa59f3959e1541fc4a7e18",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Names a feeling in narration",
+     "quote": "It had gone on puzzling Rusk for years, that."
+    }
+   ]
+  },
+  {
+   "chapter": 100,
+   "sha256": "3c35abd25ab99ffbcb8fb4f5c1c7846a33386098964f03d6986c05522793009b",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Steps out of the scene to warn the reader that trouble is coming, just before the beacon does it better",
+     "quote": "He'd think that they had been able to have that one."
+    }
+   ]
+  }
+ ],
+ "rulings": []
+}

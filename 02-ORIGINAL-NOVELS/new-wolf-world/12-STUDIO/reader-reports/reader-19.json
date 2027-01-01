@@ -1,0 +1,136 @@
+{
+ "reader": "reader-19",
+ "chapters": [
+  {
+   "chapter": 25,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Stray closing and opening quote marks left side by side inside one man's speech; it reads as two speakers",
+     "quote": "shelves down.\" \"I'd something off her in the night."
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New lines ran into the old paragraph, so 'there' points back at the gate",
+     "quote": "and then only the drips. There was a shelf cut in the rock there."
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 39,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 44,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "One or two parcels can't have a rule",
+     "quote": "he had carried one or two across the yard, from the one shelf to the other. It was a cheese, as a rule."
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "They left in the third winter, in January, which is two years and two months",
+     "quote": "We'd left it for three years"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 49,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 50,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Tolly's gran has no name either, and 8 and 99 say he had all 204 names",
+     "quote": "It was the only one he hadn't got a name for."
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 62,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 69,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 77,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 79,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Rusk has had the mitten since the winter, and Teck has worn it all winter",
+     "quote": "He's worn it all winter."
+    }
+   ]
+  },
+  {
+   "chapter": 90,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 95,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 97,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 98,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 99,
+   "verdict": "pass",
+   "open": []
+  }
+ ]
+}

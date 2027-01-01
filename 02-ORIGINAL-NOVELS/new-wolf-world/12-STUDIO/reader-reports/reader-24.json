@@ -1,0 +1,282 @@
+{
+ "score": 8.5,
+ "stopped_at": null,
+ "problems": [
+  {
+   "chapter": 1,
+   "severity": "MINOR",
+   "what": "'Since two' can mean age or o'clock",
+   "quote": "He had been a wolf since two."
+  },
+  {
+   "chapter": 1,
+   "severity": "MINOR",
+   "what": "Colour ranks arrive unexplained",
+   "quote": "My boy's a Red. Strong. He's finished in a quarter of an hour."
+  },
+  {
+   "chapter": 2,
+   "severity": "MINOR",
+   "what": "Unclear what 'that' is",
+   "quote": "It had been a long time since he had thought about what came after that."
+  },
+  {
+   "chapter": 3,
+   "severity": "MINOR",
+   "what": "Unclear which choice and what 'there' means",
+   "quote": "He could have told her which was worse, but she was already there."
+  },
+  {
+   "chapter": 5,
+   "severity": "MINOR",
+   "what": "'the boy' with three boys present",
+   "quote": "Ivo was so short that the boy had to go down on one knee."
+  },
+  {
+   "chapter": 6,
+   "severity": "MINOR",
+   "what": "Opens on the answer to a question asked two flashback chapters earlier",
+   "quote": "\"Yes,\" Ketta had said to the boy. \"That's him.\""
+  },
+  {
+   "chapter": 6,
+   "severity": "MINOR",
+   "what": "Ending question is dissolved in one line by Chapter 7",
+   "quote": "Who were you visiting in Tin Lane?"
+  },
+  {
+   "chapter": 7,
+   "severity": "MINOR",
+   "what": "'He' is Rusk, reads as Benno",
+   "quote": "He was in the book as lost"
+  },
+  {
+   "chapter": 10,
+   "severity": "MINOR",
+   "what": "Pym called an old woman, then 'him'",
+   "quote": "You're for that old woman with the pens."
+  },
+  {
+   "chapter": 10,
+   "severity": "MINOR",
+   "what": "Josper speaks for the author to plant a mystery",
+   "quote": "And there's us, and we had to get it from somewhere."
+  },
+  {
+   "chapter": 11,
+   "severity": "MINOR",
+   "what": "Reads as eleventh market day",
+   "quote": "It was market day, the eleventh since the snow"
+  },
+  {
+   "chapter": 13,
+   "severity": "MINOR",
+   "what": "Good at what? Lying or stopping",
+   "quote": "He had never been any good at it."
+  },
+  {
+   "chapter": 13,
+   "severity": "MINOR",
+   "what": "Plan explained by question and answer, then performed in 14",
+   "quote": "You'd have to be right there, underneath, when they came."
+  },
+  {
+   "chapter": 14,
+   "severity": "MINOR",
+   "what": "Count of hours confusing",
+   "quote": "It had only been the half, and that was the half with the light on."
+  },
+  {
+   "chapter": 14,
+   "severity": "MINOR",
+   "what": "Trick cliffhanger: it is only the guard and the cat",
+   "quote": "In the dark, the handle began to turn."
+  },
+  {
+   "chapter": 15,
+   "severity": "MINOR",
+   "what": "'them' has no clear owner",
+   "quote": "Hollin Ford had only been ages. Pym had asked them."
+  },
+  {
+   "chapter": 16,
+   "severity": "MINOR",
+   "what": "The self-persuasion runs long; the reader is ahead",
+   "quote": "You didn't need the paper to go and knock at a door in Lodd."
+  },
+  {
+   "chapter": 18,
+   "severity": "MINOR",
+   "what": "'He' is Pym, and 'put' means 'claimed'",
+   "quote": "He's put it in the river"
+  },
+  {
+   "chapter": 18,
+   "severity": "MINOR",
+   "what": "'It' has no referent",
+   "quote": "It went on for as long as it takes to walk up a hill."
+  },
+  {
+   "chapter": 18,
+   "severity": "MINOR",
+   "what": "Forensics recap chapters 13 to 17",
+   "quote": "It was wettest at the hatch."
+  },
+  {
+   "chapter": 19,
+   "severity": "MINOR",
+   "what": "No bald man introduced yet",
+   "quote": "burst on the bald man's shoulder"
+  },
+  {
+   "chapter": 20,
+   "severity": "MINOR",
+   "what": "Reasoning too compressed; 'them' are imaginary fingers",
+   "quote": "He shut them again."
+  },
+  {
+   "chapter": 22,
+   "severity": "MINOR",
+   "what": "Which bridge? They have just crossed one",
+   "quote": "began on the long slope up to the bridge"
+  },
+  {
+   "chapter": 22,
+   "severity": "MINOR",
+   "what": "'it' (the hissing) never named here",
+   "quote": "He could still hear it. He couldn't have, from there."
+  },
+  {
+   "chapter": 22,
+   "severity": "MAJOR",
+   "what": "Narration drifts to he'd/she'd and 'had got' in the second half (32 uses in 1-6, 133 in 19-24), blurring past and present",
+   "quote": "He'd got fourteen days."
+  },
+  {
+   "chapter": 23,
+   "severity": "MINOR",
+   "what": "'his' is Berrand, unnamed",
+   "quote": "They were at it in his grandfather's day"
+  },
+  {
+   "chapter": 23,
+   "severity": "MINOR",
+   "what": "Reveal the reader already has",
+   "quote": "You won't like who has the key."
+  },
+  {
+   "chapter": 24,
+   "severity": "MINOR",
+   "what": "'She' switches to Rusk's mother",
+   "quote": "She did that. When they took her."
+  },
+  {
+   "chapter": 24,
+   "severity": "MINOR",
+   "what": "Decoy boot trick told late and in passing",
+   "quote": "She had stood a pair of Dunn's old boots by the sacks, and put a hot iron through the toe of one."
+  },
+  {
+   "chapter": 25,
+   "severity": "MINOR",
+   "what": "Tense breaks the flashback",
+   "quote": "She put her hand against his chest, flat, and gave him a sort of push."
+  },
+  {
+   "chapter": 25,
+   "severity": "MINOR",
+   "what": "'He' is Berrand, unnamed",
+   "quote": "He'd ask me, and I'd tell him."
+  },
+  {
+   "chapter": 25,
+   "severity": "MINOR",
+   "what": "Shared feeling hard to decode",
+   "quote": "I had to put down my end of a prop."
+  },
+  {
+   "chapter": 26,
+   "severity": "MINOR",
+   "what": "'He' is Dunn, after an unnamed somebody",
+   "quote": "He's got the key"
+  },
+  {
+   "chapter": 26,
+   "severity": "MINOR",
+   "what": "'He', 'it' and 'one' all unclear",
+   "quote": "He's drawn it on every one since"
+  },
+  {
+   "chapter": 26,
+   "severity": "MINOR",
+   "what": "The 'as you'd' comparison is a tic (over 20 in the book)",
+   "quote": "as you'd hold a kettle"
+  },
+  {
+   "chapter": 27,
+   "severity": "MINOR",
+   "what": "Gap of a day and a half signalled four paragraphs late",
+   "quote": "She doesn't know we're in here"
+  },
+  {
+   "chapter": 28,
+   "severity": "MINOR",
+   "what": "'He' is Rusk after a break that left the black wolf in mind",
+   "quote": "He had gone round it himself without seeming to."
+  },
+  {
+   "chapter": 28,
+   "severity": "MAJOR",
+   "what": "'He' jumps from the black wolf to Rusk mid-fight",
+   "quote": "He was in the air."
+  },
+  {
+   "chapter": 28,
+   "severity": "MAJOR",
+   "what": "'He' is Mason, reads as Rusk hitting back",
+   "quote": "He got one more in. He did it with his shoulder, and he took a run at it."
+  },
+  {
+   "chapter": 29,
+   "severity": "MINOR",
+   "what": "Reads as blinding himself",
+   "quote": "He tried to put his eyes out, then."
+  },
+  {
+   "chapter": 29,
+   "severity": "MINOR",
+   "what": "Compressed action",
+   "quote": "he was always just gone. He'd hit gravel."
+  },
+  {
+   "chapter": 29,
+   "severity": "MINOR",
+   "what": "Continuity: in Chapter 4 he told no one this",
+   "quote": "he had told somebody once"
+  },
+  {
+   "chapter": 30,
+   "severity": "MINOR",
+   "what": "Antecedent (the gate) is five paragraphs up",
+   "quote": "It turned out to be a gap in a wall"
+  },
+  {
+   "chapter": 30,
+   "severity": "MINOR",
+   "what": "'You' means the sledges",
+   "quote": "You've four places over."
+  },
+  {
+   "chapter": 30,
+   "severity": "MINOR",
+   "what": "Continuity: he told Dunn who he was in 25",
+   "quote": "He hadn't said it aloud to a stranger for eight years."
+  },
+  {
+   "chapter": 30,
+   "severity": "MINOR",
+   "what": "Villagers share one dry voice",
+   "quote": "You see how it is"
+  }
+ ]
+}
