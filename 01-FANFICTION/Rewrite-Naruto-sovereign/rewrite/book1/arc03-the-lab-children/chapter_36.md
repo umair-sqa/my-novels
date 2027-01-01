@@ -94,23 +94,13 @@ Sasuke said nothing. His palms stayed flat.
 
 Okabe watched him a long moment. Then he wet the brush, put a few words on the page, blotted them, and tucked the sheet away. He rose, collected his inkstone, and nodded once to Mori. The two Iron men climbed the creaking wooden stairs without another word.
 
-Snow kept tapping the shutters. Outside in the lane, boots crunched once toward the well and went quiet.
-
 Naruto picked his bowl back up, still standing, and scraped the last barley out with his chopsticks. He put the bowl down hard on the wood.
 
-"Eleven days," Naruto said. "I walked beside that box from the south gate, round the village and west through the hills. Four ANBU at the corners. Half the road she kept asking how deep the snow sits here, and how many men work the fences."
+"Eleven days," Naruto said. "I walked beside that box eleven days. Half the road she kept asking how many men work the fences."
 
-He scrubbed a hand over his neck, eyes fixed on a crack running across the table. "Dad wrote his line right into the village record. Said the Leaf keeps what it signed. I watched him stamp it with his own hand, Sasuke. Thought that settled it."
+"The elders voted round him," he said. "Dad stamped his objection into the record and nobody even slowed her bearers down."
 
-"And she's asleep two doors down," Sasuke said.
-
-Naruto's mouth pulled tight. His fingers closed round the rim of the empty bowl.
-
-"She pulled the elders' vote," he said. "Said the Hokage speaks for living shinobi, and the council speaks for the village's rules. Nobody moved to stop her bearers."
-
-Sasuke leaned forward an inch. "Your dad signed. The elders filed anyway. That's the Leaf."
-
-Naruto planted both palms on the table edge across from him. "Fine. Then answer me straight. Tomorrow they read all three claims. Day after, they vote. What happens if Okabe and Tane and the rest rule against you?"
+He planted both palms on the table edge. "So answer me straight. Tomorrow they read all three claims. Day after, they vote. What happens if Okabe and Tane and the rest rule against you?"
 
 Sasuke didn't blink. "Against me how?"
 
@@ -122,31 +112,25 @@ Only the snow answered, brushing dry across the wood outside, and the kettle tic
 
 Naruto blew a sharp breath through his nose. "You just told Okabe you're keeping that bench standing."
 
-"I'm sitting on that plank so blades stay off those kids," Sasuke said. His voice climbed short and hot. "If five judges decide a stamp sends one of them back into a cellar, or puts them under Koharu's lock, the bench is wrong."
+"I'm sitting on that plank so blades stay off those kids," Sasuke said. His voice climbed short and hot. "If five judges decide a stamp sends one of them back into a cellar, the bench is wrong."
 
 His left hand rose and pressed two fingers flat against his coat front, right over the tin bottle caps tucked in his pocket.
 
-"I told Akane in that hole in Rice," Sasuke said. "I told Suzu with frost cracking the glass. I told Natsu by the well."
-
-"All nine stay under my roof on this ground," he said. "I'm raising them here, Naruto. Every one of them learns where they came from, good or bad, and nobody feeds them one lie off a dead-letter sheet."
+"I gave them my word," he said. "All nine. They stay on this ground."
 
 Naruto didn't blink. "You hear yourself?" he said, low. "Walk off that court with nine kids, and Koharu rides straight back telling five villages you tore up the mandate. Dad gets crushed between them. Bring them to Konoha instead."
 
 "No."
 
-"Mom's been asking every morning," Naruto said, his voice catching rough. "Dad put his own objection on the record. He's fighting them for you inside that tower."
+"Mom's been asking every morning," Naruto said, his voice catching rough. "There's healers and timber roofs and nobody standing in the snow with spears."
 
-"Bring them through the main gate," he said, "where there's healers and timber roofs and nobody standing in the snow with spears. We fix the inside together."
-
-Sasuke's jaw locked. He reached for the cold tin pitcher, poured the last inch of barley water into Naruto's cup, and set the pitcher down hard.
+Sasuke poured the last inch of barley water into Naruto's cup, and set the pitcher down hard.
 
 "Shinjirō was stamped dead inside that tower," Sasuke said. "Yuzu nearly died of bone crowding her own joints because Mist kept her under seawater. You brought Koharu up my road yourself."
 
 Naruto's shoulders jerked back half an inch. "I didn't have a choice! Dad ordered an envoy!"
 
 "That's my point," Sasuke said.
-
-Naruto opened his mouth to shout back, stopped halfway, and shut it. His fingers slid off the plank and knotted into his coat. He stared into the empty bowl, then back at Sasuke's tight mouth and the fingers still resting against his chest pocket.
 
 "If they vote against you," Naruto said, quieter now, "what happens to us?"
 

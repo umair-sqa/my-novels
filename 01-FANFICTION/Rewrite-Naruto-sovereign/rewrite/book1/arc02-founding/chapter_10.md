@@ -146,7 +146,7 @@ Naruto blinked wet eyes at him. "What?"
 
 "I'm going to be Hokage! I can't carry mail!"
 
-"Then be Hokage. I'll come for a day." Sasuke's eyes dropped to the foot of the sheet, then climbed again, and stopped halfway. His thumb moved up one line. "Nine's his. They can't change it. Eight is theirs."
+"Then be Hokage. Tell me when. I'll come for a day." Sasuke's eyes dropped to the foot of the sheet, then climbed again, and stopped halfway. His thumb moved up one line. "Nine's his. They can't change it. Eight is theirs."
 
 He turned on his heel and walked straight back toward the command tent.
 

@@ -130,8 +130,6 @@ Cloud's party clung to the starboard rail. Temari stood in the deckhouse door wi
 
 The deck beneath Sasuke was turning into two decks, bowing apart in the middle, the bow climbing and the stern settling. Everything loose began to slide. A man shrieked. A salt hand lost his grip and dropped into the sea. A line went after him. He caught it with both hands.
 
-Past Mist's line, the treaty didn't hold this deck. His word still did. He'd written that to Naruto and meant it.
-
 He climbed onto the rail, stood there in the wind, and opened his eyes all the way.
 
 ---
@@ -147,8 +145,6 @@ He felt the eyes of every person on that deck. Few of them had ever seen the who
 He bent, and the giant bent with him, and he drove the giant's two vast palms down through the water beneath the broken hull and lifted.
 
 The barge rose. He felt it in his own arms, both halves, the climbing bow and the sinking stern, cradled together in two cupped palms. White water spilled from every breach and crashed back into the dark. The deck that had been breaking apart came slowly level and stayed there. Lanterns swung back to rest. Nothing slid.
-
-The whole ship hung above the swell, streaming water, in a light the color of an old bruise.
 
 The weight went straight into his left eye.
 
@@ -168,9 +164,7 @@ Bow. Middle. Stern.
 
 Under the cracked spine, between the patches, he felt earth and broken rock rammed across the break into a rough brace. The lime would keep the sea out. The brace would stop her folding when he set her down. It might get her to the shingle, on slack water, with no wind worth naming.
 
-He held the hands still. That was the work now, the slow minutes of keeping a broken ship level while two women mended it from inside.
-
-Above, one hard gust snuffed the deckhouse blaze in a single breath. Temari, back on deck, fan wide.
+He held the hands still. That was the work now.
 
 At the stern hatch that led down to Kanoe's cabin, Funayama was going below, fast and sure, a man who'd made up his mind. Chōjūrō came after him and caught his sleeve.
 
@@ -180,9 +174,7 @@ Then Funayama gave a single nod. The two of them went down together and reappear
 
 Funayama set his end on the deck and left the lid shut. He kept both hands on it for a long time.
 
-Sasuke counted the deck from inside the giant's chest, because counting was what he did.
-
-Darui at the starboard rail, one hand braced on a stay. The rest of Cloud's party beside him, and a gap at their end where a narrow figure with a notebook should have stood. Funayama and Chōjūrō on the chest. Funayama's hooded man at the stern rail, bone dry, the bundle still tied across his back. Kanoe. Temari at the hatch. Kurotsuchi below. The salt hands along the high rail.
+Darui was at the starboard rail, one hand braced on a stay, and there was a gap at the end of his line where a narrow figure with a notebook should have stood. Funayama's hooded man stood at the stern rail, bone dry, the bundle still tied across his back.
 
 Sakura was gone. So was the house physician.
 

@@ -6,25 +6,15 @@
 
 The court had to sit somewhere five villages could see it, so Sasuke built it on the threshing floor.
 
-It was the flattest ground on the strip, a ring of beaten clay east of the second well where the Grass families had flailed millet every autumn since the first one.
+It was the flattest ground on the strip, a ring of beaten clay east of the second well. He swept it himself. Jūgo hauled the old sail up between two poles, and Kaji built nineteen benches out of planks from the flood wrack and swore at every knot.
 
-On the third of April he swept it with a broom of bound sorghum until the clay showed pale. On the fourth Jūgo came with the old sail from the first court, patched in three colors now, and hauled it up between two poles while sparrows argued along the ridge rope.
-
-Kaji built the benches. He built them long and low, out of planks from the flood wrack, and swore at every knot.
-
-"How many?" he asked on the fifth, with a nail between his teeth.
+"How many?" the carpenter had asked him, with a nail between his teeth.
 
 "Everyone."
 
-Kaji took the nail out. "That's a number, is it?"
+"That's a number, is it?" said Kaji, and went on hammering.
 
-"Four hundred sitting. The rest can stand."
-
-The carpenter spat into the clay, put the nail back, and went on hammering. By dusk on the sixth there were nineteen benches in a half ring facing the bench-house table, which Okabe had made them carry out into the open and set square under the sail.
-
-Four chairs stood behind it. Three were the court's own, worn shiny at the arms. The fourth was a plain chair Mori had bought off a Rivers family for two measures of salt, and Hibiki had painted a blue wave on a strip of canvas and tied it over the back.
-
-Sasuke lingered by the empty chair a good while, thumb running along the painted edge of the canvas.
+Four chairs stood behind the bench-house table. Three were the court's own, worn shiny at the arms. Hibiki had painted a blue wave on a strip of canvas and tied it over the back of the fourth.
 
 That evening he went to see the prisoner.
 
@@ -138,11 +128,9 @@ He found Sasuke on the bench-house roof. He climbed up without asking and sat do
 
 "He keeps saying that. Then he goes back and stares at the road some more."
 
-Sasuke had noticed. He'd noticed something else too: the four guards Chōjūrō had brought were coastal Mist, gray coats and shaved temples, and the hooded swordsman wasn't among them.
+Sasuke had noticed. He'd noticed something else too. "Funayama's man. The one with the long bundle."
 
-"Funayama's man," he said. "The one with the long bundle."
-
-"Slipped away up the cliff road. Chōjūrō saw him go." Naruto's mouth tightened a fraction. "He hated that too. Said the guy never once took that thing off his back. Even sleeping."
+"Slipped away up the cliff road. Chōjūrō saw him go." Naruto's mouth tightened a fraction. "He said the guy never once took that thing off his back. Even sleeping."
 
 Below them, someone lit the lamps along the bench-house wall one by one. Kenzō's voice came up through the boards, reading something aloud to the loft, slow and careful. A ledger total. Kanoe's voice answered him, correcting a figure.
 
@@ -158,7 +146,7 @@ Naruto listened to it with his head tilted.
 
 By the middle of the morning on the fifteenth there were more people on the threshing floor than Sasuke had seen in one place since Founding Day.
 
-The benches filled by the second bell. Then the ground behind them filled, families from every row, the four hundred Sand walkers in a body at the eastern end, the Rain fishermen at the west with their hats in their hands.
+The benches filled by the second bell. Then the ground behind them filled, families from every row, the Rain fishermen at the west with their hats in their hands.
 
 Children sat along the sorghum stubble at the edge with Hibiki prowling behind them like a dog with too many sheep. The envoys had the front bench on the right. Akane had the front bench on the left, dead center, alone, in a clean coat with her hands folded on her knees, and nobody had tried to sit beside her.
 

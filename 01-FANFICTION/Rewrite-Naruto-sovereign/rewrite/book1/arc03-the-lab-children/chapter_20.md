@@ -182,19 +182,15 @@ Damp seeped through Sasuke's sandals off the flagstones. Cold stove ash hung ben
 
 He folded Shinjirō's certificate once and slid it inside his coat beside Sayo's file and Obito's page. Konoha's stiff records stamp pressed against his thumb.
 
-*Died on duty.* Ink from a dry desk above ground, stamped while the man stayed alive under a dripping hill for years. Another lie folded over a dead Uchiha's name. Sasuke's jaw ground until his back molars ached.
+*Died on duty.* Ink from a dry desk above ground, stamped while the man stayed alive under a dripping hill for years.
 
 Stepping past Karin, he walked down the aisle beside the cots.
 
-He counted them under his breath. One. Two. Three. Four long enough for older kids. Five, six, seven, iron sagged in the center. Eight. Nine, right against the door, *Akane* dug deep along the rail.
-
-He stepped back three paces and stopped by the smallest cot near the stove.
+He stopped by the smallest cot, near the stove.
 
 Barely waist-high, narrow enough his forearm nearly spanned the slats. One gray blanket at its foot, edges squared.
 
 He laid his left palm on the cold pine footboard. Splinters snagged the skin above his knuckles. His thumb brushed over the wool fold, flattening a crooked corner some small hand had missed.
-
-Empty veranda boards flashed behind his eyes: gray tatami bare under his heels, sliding doors shut down a dark hall, nobody left to tell him the truth or fold another blanket. He dragged his gaze back up to the stone wall.
 
 He crossed to the chart board. One whole sheet hung by two iron pins.
 
@@ -210,27 +206,19 @@ His voice came out louder than he meant, bouncing off the drained tanks. Karin s
 
 "Konoha doesn't," Sasuke said, stepping back toward them with the folded chart pressed against his ribs. "Mist doesn't, and nobody waving a red stamp does. All nine come to Kōgetsu with me, and they stay with me. Nobody feeds them one word of a lie."
 
-His free palm slapped down onto the desk corner. His feet already wanted the rungs, and the mud road to *Shiohama* before dark.
-
 Suigetsu glanced once at the drained tank behind his elbow, then at Sasuke's ringed eyes. No grin touched his mouth. He blew a short breath through his nose.
 
 "Konoha keeps bigger stamps than that one," Suigetsu said, jerking his chin toward Sasuke's coat pocket. "They'll send men in clean vests inside a week."
 
 "Let them come," Sasuke said. "I'll meet them at the fence."
 
-Karin stepped two paces closer, curving around the floor drain without looking down. Lamplight hit white across her glasses. She stared at the chart clamped in Sasuke's fist, then straight up into his ringed eyes.
-
 "I'll pack extra coats at the next market," she said. Her mouth set square. "Small sizes."
 
 Suigetsu glanced at her, eyebrows jumping once, then shrugged one shoulder. "Guess I'm carrying firewood too."
 
-Karin kept her eyes on Sasuke. Her fingers knotted into the cuff of her cloak.
-
 "And Naruto?" she said. "That's his father's village stamping those files now."
 
-Something pulled tight beneath Sasuke's collarbone, cutting his next breath short. Hiruzen had worn the hat the night Shinjirō vanished. Today Minato sat in that office, with Naruto down the hall yelling for Sasuke to come back inside the gates and build the village side by side.
-
-Sasuke looked down at the creased edge of the eye chart.
+Something pulled tight beneath Sasuke's collarbone. Hiruzen had worn the hat the night Shinjirō vanished. Today it was Minato's.
 
 "I'll tell him myself," he said.
 
@@ -246,17 +234,15 @@ Suigetsu perched on a low stool in the corner, tossing a walnut between his palm
 
 "Could've let me swim it downriver," he said. "Saved an hour of wet sleeves."
 
-"Keep tossing that and I'll break your wrist," Karin said.
-
 His grin flashed crooked toward the writing table. "You promised the iron samurai he reads first. Didn't even haggle. Going soft on benches, Sasuke."
 
 Before leaving Kōgetsu, the elder magistrate from Iron had asked one thing: whatever they found, the bench read it first. Sasuke had said yes without arguing, which Suigetsu dragged out whenever he wanted a rise out of him.
 
 Sasuke wrote for an hour beside the tallow lamp. Brush scratching rough stock, sandal heel tapping twice under the desk.
 
-He kept every guess off the sheet. Seal, room, tanks, nine cots, doorframe marks, Shinjirō's certificate with the living chart, Sayo's red *Shiohama* stamp, nine numbers and *Akane*, nine eyes drawn on the chart, two with commas, the cold five-week trail, two strangers five days back.
+He kept every guess off the sheet. The bench got what he saw and what Karin felt, one line for each.
 
-Each line noted either what he saw or what Karin sensed. His final line asked the bench to pass a copy to the team from the five villages, since the certificate carried a Leaf stamp and the Leaf had to answer for it.
+His final line asked for a copy to go to the team from the five villages, since the certificate carried a Leaf stamp and the Leaf had to answer for it.
 
 "To the bench first," Karin said.
 

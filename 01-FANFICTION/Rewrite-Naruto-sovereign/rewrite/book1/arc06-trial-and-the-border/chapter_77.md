@@ -58,17 +58,7 @@ He laughed and picked the cup up and drank it himself.
 
 ---
 
-At dusk the loud one came.
-
-Suzu saw it from the log, with the woman's arm round her. He walked down alone and asked for both of them. The quiet one landed by the fire. Then there were twenty of the loud one, all shouting, and the road men swung arms wrapped in gray cloth and the shouting ones burst into smoke wherever it touched. The quiet one went in with a spear.
-
-"Wait," the woman whispered in her ear. "Wait. Stay down."
-
-Suzu stayed down. She watched the tall man cut the quiet one's spear in half. A cage of purple ribs sprang up round the quiet one. She watched the long blade go into the ribs, and the ribs go gray and crumble away to nothing in the smoke.
-
-She watched the loud one and the quiet one stop shouting and come in small and fast, side by side, and she thought, *they're winning*, right up until the tall man ran behind the log and laid his blade against the woman's throat.
-
----
+At dusk the loud one came, and the quiet one with him, and after that it was mostly noise and smoke. She watched the long blade go into a cage of purple ribs, and the ribs go gray. She thought, *they're winning*, right up until the tall man ran behind the log and laid his blade against the woman's throat.
 
 Now the loud one was standing in the embers with his sleeve cut off, breathing hard, and the quiet one was beside him with blood on his face, and nobody was moving.
 

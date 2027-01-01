@@ -86,7 +86,7 @@ The woman stopped at the split and looked down the southern road a while. Her kn
 
 The man leaned against a tree with his eyes closed and one arm wrapped round his side. He grunted, which seemed to mean yes.
 
-Sasuke looked at the pair of them. No village, no names, one bad knee and a cage of cracked ribs between them, and three months behind him on the road.
+Sasuke looked at the pair of them. No village, no names, one bad knee and a cage of cracked ribs between them.
 
 "Your names," he said. "I never asked. In the Cold House."
 
@@ -178,8 +178,6 @@ Suna's was first, in Gaara's plain brush, one line. *Suna is in. Say where.*
 
 Stone's came in Kurotsuchi's handwriting. *The old man won't risk Cloud outbidding him, and he can't stand the thought of the Leaf doing it either, so we're in. He also says if the Uchiha is behind this he'll climb down off the mountain on his own two feet. I'm fairly sure that's a joke.*
 
-The Leaf's took a day. Homura put his objection on file in writing, and Minato signed the answer next to it and sent it anyway.
-
 Cloud's came by envoy on the eighth day, polite as a funeral, and refused. Cloud would see to Cloud's safety. It would send its own people to the barge and bid with its own money, and it hoped the joint envoy's plan went well.
 
 Mist's came last, under the council's seal. A majority had voted to send a bidder of Mist's own. The bloodlines of the Mist were Mist's, the letter said, and had been taken from it, and Mist would buy back what was Mist's. The council was grateful for the offer and turned it down.
@@ -187,8 +185,6 @@ Mist's came last, under the council's seal. A majority had voted to send a bidde
 Naruto laid the two refusals next to each other on the desk.
 
 "Three," he said. "Out of five."
-
-"More than I'd have bet on."
 
 "Three won't do it. If two bid alone, one of them can still win. Then one village walks off that barge holding every page, and we watch it happen from the rail."
 
@@ -222,9 +218,7 @@ Close to the end of the last page, one paragraph had a gap above it.
 
 *The barge. I'll be on it. Nobody from the land bids, I've told Tane so. I'm going because she's anchored where no country's law runs. No oath binds out there, no bench sits. Whatever I did on that deck, nobody could stop me.*
 
-*That's why this goes to you before I leave. If I went quietly, anything I did out there would be mine alone, and nobody would ever know what I'd meant by it. So it's on paper first, in my hand, and you're holding it.*
-
-*I'll keep my oath anyway, and the terms with it. Right now I can't see how those books get read aloud unless somebody buys them or takes them. I'll work it out.*
+*So it's on paper first, in my hand, and you're holding it. I'll keep my oath anyway, and the terms with it. Right now I can't see how those books get read aloud unless somebody buys them or takes them. I'll work it out.*
 
 Under that, in fresher ink, squeezed into the margin: *Hers came while I was finishing. Tell Akane I know it's my turn.*
 

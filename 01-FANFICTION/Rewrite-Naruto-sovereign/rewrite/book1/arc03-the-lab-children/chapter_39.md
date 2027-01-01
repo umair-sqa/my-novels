@@ -204,24 +204,6 @@ Naruto kicked his heel against the stone. "You know, I came here to get you home
 
 "Then it should be easy to remember."
 
-Naruto pulled a face at him. "I could've stayed another week. Dad would've complained, but he'd have let me."
-
-"Your father needs you in Konoha."
-
-"My father needs a lot of things. He has a whole village full of people to help him."
-
-"He asked you to sit the jōnin exam."
-
-Naruto's heel stopped against the stone. "You heard that?"
-
-"You said it yesterday."
-
-"I said Dad wants me to. I didn't say I agreed."
-
-"Are you going to?"
-
-Naruto rubbed his thumb over a chip in the well's rim. "Maybe. If I stay here, I'm the Leaf's envoy. If I go home, I'm his son. Both jobs keep tripping over each other."
-
 Sasuke watched the land below them. Fires banked. The stable lamp turned down. The lockhouse, a black square beyond the stable.
 
 "Three things, before Iron's year is up," he said. "Every village says, on paper, that this land is what the treaty calls it. Every claim on the nine gets dropped, on paper, for good. And this place stands up without me holding it."
@@ -246,43 +228,27 @@ Naruto stared at him. "You make it sound easy."
 
 "It isn't."
 
-The well rope shifted in the wind, and neither of them spoke. Naruto dropped his eyes to his pack, then lifted them to the roofs below.
+The well rope shifted in the wind. Naruto dropped his eyes to his pack, then lifted them to the roofs below.
 
-"Come home with me," he said. "To stay, I mean. Come back to Konoha. We can still build something there. You and me. Side by side."
+"Last time," he said. "I'll only do this one more time, and then I'll shut up about it. Come home with me. To stay."
 
 Sasuke's fingers stopped moving over the stone.
 
-"You have a place here," Naruto said. "You have people who listen when you speak. You don't have to keep standing in front of every village that wants a piece of those kids."
-
-"They'll keep coming."
-
-"Then let me help."
-
-"You already are."
-
-Naruto pressed his lips flat. "You could say yes once. Just to see what happens."
-
-"You're leaving in an hour."
-
-"That's not an answer."
+"That's not an answer," said Naruto, after a while.
 
 "Best you'll get."
 
-Naruto dropped his chin onto his fists again. "You're a pain in the ass."
+Naruto dropped his chin onto his fists. He breathed out a long white cloud and watched it go to pieces.
 
-"So I've heard."
+"Okay," he said. "Then I'll stop asking you to come home. I'll ask you what you need."
 
-"From me. Mostly."
+Sasuke's head came round. He'd had an answer ready for the other question for eight months. He had nothing at all for this one.
 
-"Often."
+"Nails," he said finally.
 
 Naruto laughed, a short burst that fogged in the cold. Then he tapped the Leaf credentials through the front of his coat.
 
-"I'll tell Dad what happened here," he said. "I'll tell him about the terms, the court, the children. I'll tell him what you said about the claims."
-
-"Tell him the truth."
-
-"I always do."
+"I'll tell Dad what happened here," he said. "The terms, the court, the kids. And nails."
 
 "Leave out the part where you made twenty clones and turned the stable orange."
 
@@ -294,13 +260,7 @@ Naruto grinned. "That was the best part."
 
 Sasuke pushed himself up from the well. Naruto stood with him, lifting his pack onto one shoulder. For a moment they faced each other on opposite sides of the rope, the frost bright between their boots.
 
-"Don't let them make you choose between being his son and being the Leaf's envoy," Sasuke said.
-
-Naruto's eyebrows rose. "That's a terrible way to put it."
-
-"Then find a better one."
-
-"Maybe I will." He adjusted the pack strap. "And you. Don't make this place so safe nobody gets to tell you when you're being an idiot."
+"And you," Naruto said, adjusting the pack strap. "Don't make this place so safe nobody gets to tell you when you're being an idiot."
 
 "That would leave you out of a job."
 

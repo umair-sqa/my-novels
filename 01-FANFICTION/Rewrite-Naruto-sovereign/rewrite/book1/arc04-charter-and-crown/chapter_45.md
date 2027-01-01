@@ -96,17 +96,11 @@ It came in Cloud's courier bag and went through the joint envoy's channel, which
 
 Naruto read it once. Then he read it again, slower.
 
-His thumb pressed into the fold until the paper bent. He set it down, picked it up, and checked the seal. Hōjō's name sat at the bottom in a hard, slanted hand.
-
-Naruto leaned back. The chair creaked beneath him.
-
-He could see the border stone. Sasuke stopping short of it. The boy on the other side. The Cloud captain's men waiting with their hands near their weapons. He could see Sasuke closing his eyes and holding out his wrist where the captain could take it.
+He could see the border stone. Sasuke stopping short of it with his eyes shut, holding out his wrist where the captain could take it.
 
 Naruto dragged a hand over his face.
 
 "Idiot," he said to the empty room.
-
-He went through the report again, checking every line for something Hōjō might have left out. Hōjō wrote of no threat. He left the Grass men on their own side of the stone, and Sasuke's eyes black the whole time.
 
 He carried the report downstairs to the council records room and asked the clerk for the border file.
 
@@ -124,8 +118,6 @@ He laid the two sheets side by side on the records table and sat staring down at
 
 One quarter of an hour. Two men who had watched it. One of them was lying, or someone was lying for him.
 
-Naruto's fingers closed over the false report. He lifted it by one corner, then laid it down carefully, as if the paper might cut him.
-
 He carried both upstairs.
 
 Minato read them in his chair by the window, one after the other, while Naruto paced. Then he set them on his knee, squared their edges, and was silent.
@@ -142,31 +134,13 @@ Minato worked at it from the edges in, as he did with seals.
 
 "We ask Sai," he said. "And we stop guessing whose clerk it is until somebody shows us."
 
-Naruto stood by the window. His fingers had found the edge of the sill and were digging into the wood.
-
-"That report says Sasuke threatened them."
-
-"It does."
-
-"He offered himself as a hostage."
-
-"I can read."
-
-Naruto turned. "Then why does everybody keep writing him as the danger?"
-
-Minato's eyes dropped to the papers again.
-
-"Because it's useful to them."
-
-Naruto's hand came off the sill. He picked up Hōjō's report and folded it along its old crease.
-
-"Tell Sai I want the real road found, Dad."
+Naruto folded Hōjō's report along its old crease. "Tell Sai I want the real road found, Dad."
 
 "I will." Minato pulled a message slip toward him. "A hawk should catch him on the Rivers road."
 
 "And don't send another report through the same hands."
 
-Minato nodded. Naruto tucked the two sheets inside his coat and left the room.
+Minato nodded, already writing.
 
 ---
 
@@ -188,37 +162,9 @@ She brought the idea to Sasuke while he was fixing the clinic's new door latch. 
 
 He stopped turning the metal strip.
 
-Akane sat on the edge of the table, her heels swinging above the floor. "They want to know about the eyes. We'll give them nine sets."
-
-"You're going to make up medical records?"
-
-"Karin is."
-
-"She'll refuse."
-
-"She already said she'd rather swallow the ink."
-
-"That's not a yes."
-
-"It means she's thinking about it."
-
 Sasuke set the metal down. "No."
 
-Akane's feet stopped swinging.
-
-"You haven't heard the rest."
-
-"I heard enough."
-
-"They sent someone into the clinic chest. They paid a teacher to look for eye records. Hatoji has been taking reports out for months. If we keep waiting for them to try again, they'll pick another way in."
-
-"And you think they'll come for a box?"
-
-"They came for the real one."
-
-"That was different."
-
-"How?"
+"You haven't heard the rest." She hopped up on the edge of the table and swung her heels. "They want to know about eyes. Karin makes up nine sets. She's already said she'd rather swallow the ink, so she's nearly finished."
 
 Sasuke's mouth flattened. His eyes went to the door, where the clinic corridor ran past the sleeping rooms.
 
@@ -238,14 +184,6 @@ Sasuke picked up the metal strip again, then put it down harder than he needed t
 
 "You're not going down there."
 
-Akane's eyebrows rose. "I hadn't asked."
-
-"You were about to."
-
-"Maybe I was."
-
-"No."
-
 "Then who do you think is going to watch the road? You?"
 
 He held her gaze.
@@ -259,18 +197,6 @@ Akane folded her arms. "You stand at the river and everyone knows you're there. 
 "That doesn't make you bait."
 
 "I'm not asking to be bait." She pointed at the table. "I'm asking you to let me watch the road."
-
-Sasuke breathed out through his nose.
-
-"You'll have Karin with you. Suigetsu under the riverbed. Shun stays at the clinic."
-
-"Shun hears things."
-
-"Shun stays with Ren."
-
-"He'll hear us anyway."
-
-"Akane."
 
 She lifted her chin. "You can say no. Then they'll keep using the usual road, and we won't know who's taking the reports. Or you can let me set the box out and see who comes."
 
@@ -290,29 +216,11 @@ Akane nodded.
 
 "And you stay behind the bank with Karin. You don't move until I tell you."
 
-She made a face. "You can't tell me from the inn."
-
-"I can send someone."
-
-"That's not the same."
-
-"It's what you're getting."
-
-She glanced at the metal strip on the table. "You always make a list when you're losing an argument?"
-
-"I'm making sure you understand it."
-
-"I understand. I get the box. I get Karin. I get to watch. You get to stay here and break that latch."
-
 Sasuke picked up the strip and bent it between his fingers.
 
 "Fine," he said. "You run the watch."
 
 Akane's mouth twitched. "That was easier than I thought."
-
-"Don't make me change my mind."
-
-"I won't."
 
 He reached for the door. Akane called after him.
 

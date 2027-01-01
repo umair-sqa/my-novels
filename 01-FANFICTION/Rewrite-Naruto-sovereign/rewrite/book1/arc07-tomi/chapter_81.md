@@ -38,12 +38,6 @@ Naruto's fists opened and closed at his sides. "Fine. Keep it. But you read it o
 
 Sasuke started walking again. Naruto fell in beside him, boots finding the same wet ruts. Water dripped off the pines onto their packs. A jay yelled once and went quiet.
 
-Inside him Kurama rumbled once, dry and amused. *Small paper. Big claim.*
-
-"Yeah," Naruto muttered. "I noticed."
-
-Sasuke did not ask who he was talking to.
-
 ---
 
 By noon the road had climbed enough that their breath showed.
@@ -64,8 +58,6 @@ Naruto chewed. The letter's one line sat behind his teeth and would not leave: t
 
 "They knew before we left." Sasuke wiped his fingers on his trousers. "We're late to our own invitation."
 
-Naruto grinned, cold biting his ears. "Good. I hate waiting rooms."
-
 A cart passed them going south, driven by a man with a wool cap pulled low. He stared at their packs, at Sasuke's face, at the Leaf mark on Naruto's jacket, and flicked the reins harder. The cart's boards rattled. On the side panel someone had chalked three short marks and rubbed them half away.
 
 "See that?" Naruto said.
@@ -79,8 +71,6 @@ A cart passed them going south, driven by a man with a wool cap pulled low. He s
 "Interrupted how."
 
 "Ask the chalk."
-
-Naruto snorted and saved the rest of his rice ball for later.
 
 They walked until the light went thin and blue. That night they took a charcoal burner's lean-to half fallen into ferns. Naruto got a fire going with more noise than skill. Sasuke sat with his back to a post and the letter flat on his knee, reading the one line over, waiting for a second sentence that never arrived.
 
@@ -100,23 +90,9 @@ Naruto lay awake longer. An owl called. Kurama settled warm behind his thoughts,
 
 ---
 
-On the fourth they crossed into country that had never heard of a Leaf vest.
+On the fourth they crossed into country that had never heard of a Leaf vest. Shutters stayed latched past midmorning. Dogs barked once and quit. When Naruto asked a woman selling dried fish how far to the Frost coast, she pointed up the road with two fingers and went back into her stall.
 
-The villages were small and shut. Shutters stayed latched past midmorning. Dogs barked once and quit. A woman selling dried fish took Naruto's coin and would not meet his eyes when he asked how far to the Frost coast. She pointed up the road with two fingers and went back into her stall without a word.
-
-"Friendly," Naruto said.
-
-"They're scared," Sasuke said. He had the left eye half open again, scanning the eaves, the doorframes, the posts where notices hung. "Something's been through here counting."
-
-"You see marks?"
-
-"Scratch tallies. Fresh. Same hand as the wax circle, or close enough." Sasuke's thumb rubbed once at the dried blood by his eye. "North. Always north."
-
-They bought hard bread and a strip of smoked eel from a boy who stared at Sasuke's face and then at the ground. Naruto tried a joke about the eel. The boy did not smile. He took the coin and ran.
-
-"Cheerful country," Naruto said.
-
-"Quiet country," Sasuke said. "Quiet means somebody already did the talking."
+"Something's been through here counting," said Sasuke. He had the left eye half open again, on a doorpost. Fresh scratches, five and a sixth.
 
 That afternoon Naruto sat on a milestone and pulled a scrap of paper from his pack. He licked the brush, scowled at the blank, and wrote to Minato in the big crooked hand he used when he wanted his father to actually read it.
 
@@ -124,41 +100,19 @@ That afternoon Naruto sat on a milestone and pulled a scrap of paper from his pa
 
 He whistled. The toad that answered was small and damp and deeply unimpressed. It took the scroll in both hands, bowed once with the gravity of a tax clerk, and vanished in a puff that smelled of pond water.
 
-Sasuke watched the empty air where it had been. "He'll send three letters back."
+They slept under a rock shelf that smelled of goat. Naruto woke twice to find Sasuke sitting up, left eye open on the black north, the letter a pale square against his chest. The third time, he threw a pine cone at him.
 
-"Four," Naruto said. "And a lecture about boots."
-
-One corner of Sasuke's mouth lifted before his hand went back to his brow.
-
-They made another mile before dark and slept under a rock shelf that smelled of goat. Naruto woke twice to find Sasuke sitting up, left eye open on the black north, the letter a pale square against his chest. The third time Naruto woke, he threw a pine cone at him.
-
-"Lie down before I glue your eyelids shut."
-
-"It won't stop."
-
-"Neither will I. Lie down."
-
-Sasuke lay down. His eyes stayed open. Naruto listened to his breathing settle and told himself that counted as a win.
+Sasuke lay down. His eyes stayed open.
 
 ---
 
 Rain found them on the afternoon of the fifth.
 
-It came sideways off the ridges, thin and needling, and turned the track to soup. Naruto pulled his hood up and kept talking anyway, because silence made the lines around Sasuke's mouth louder.
+It came sideways off the ridges, thin and needling, and turned the track to soup.
 
-"When we get there," he said, "we find Kirie first. Then the counting house. Then whoever wrote that cute little note."
-
-"The note was a warning."
-
-"Warnings are cute when they're short."
-
-"You're an idiot."
-
-"Joint envoy idiot." Naruto hopped a flooded rut and nearly went in to the knee. "Clause nine. You're back by the first of September or the land slips. Clock's running."
+"Clause nine," said Naruto, hopping a flooded rut. "You're back by the first of September or the land slips. Clock's running."
 
 Sasuke didn't answer. He walked faster, which was an answer.
-
-They pushed on through a stand of dead spruce. The wind already carried a salt edge, faint, a calling card from a sea they had not reached. Sasuke's pace picked up without him seeming to notice. Naruto matched it, lungs burning in the cold, and did not ask him to slow down.
 
 Near a washed-out bridge they passed a cart with a broken axle. Nobody was with it. The load was covered with oilcloth, and under a loose corner Naruto saw the edge of a ledger board stamped with a pale circle and nothing inside it.
 
@@ -178,7 +132,7 @@ Sasuke pulled free. Rain ran off his chin. "If it gets worse, you'll hear me swe
 
 "I'll take it."
 
-They ran the next stretch. Mud flew. Naruto's lungs burned and he laughed once into the rain because the alternative was thinking too hard about bare feet on a cold road, and about Kirie walking with a burn in her palm toward a harbor that stamped its books with empty circles.
+They ran the next stretch. Mud flew.
 
 ---
 
@@ -194,7 +148,7 @@ Naruto crouched beside him. Up close the scratches looked hurried, done by someo
 
 "Days. Maybe less." Sasuke wiped rain from the cuts with his sleeve. Fresh blood welled at his eye's outer corner and ran with the rain into his collar. "Damn it."
 
-Naruto's hand found the empty toad pouch at his belt and squeezed it once. "They're marking the road."
+"They're marking the road," said Naruto.
 
 "Or marking whoever follows."
 

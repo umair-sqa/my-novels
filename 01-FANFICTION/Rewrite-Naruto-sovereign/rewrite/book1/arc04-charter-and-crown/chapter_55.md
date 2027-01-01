@@ -44,19 +44,7 @@ Somebody shushed her. Several people laughed. Akane's ears went red, and the lig
 
 Naruto turned toward Sasuke. The pot had shifted against his hip. He had caught it with his free hand before a single grain spilled.
 
-"You're staring," Naruto said when Sasuke reached him.
-
-"You're in the way."
-
-"Some thanks for coming out in the cold."
-
-"I didn't ask you to come."
-
-"Good thing I live here."
-
-Sasuke moved on. Naruto watched him make the next row, stopping for a child whose hands were shaking too badly to hold the grain. Sasuke waited until the child's fingers steadied, then tipped the pot.
-
-Naruto shoved his hands under his arms. He knew the road was waiting. He'd known since Sasuke told him he was going, and he'd known Sasuke wouldn't change his mind because somebody stood in the yard staring at him.
+Naruto shoved his hands under his arms. He knew the road was waiting, and he knew Sasuke wouldn't change his mind because somebody stood in a yard and watched him.
 
 That didn't mean he had to like watching him leave.
 
@@ -74,23 +62,11 @@ Then he took it.
 
 His voice came out level. His knuckles had gone white on the handles.
 
-Sasuke kept his hand out a moment after Kenzō had taken the weight. Then he closed his fingers and let his arm fall.
+"I know the order," he said. "Go."
 
-Kenzō met his eyes.
+Sasuke let his arm fall. It took him a moment.
 
-"I know the order," he said.
-
-"Then keep it."
-
-"I have."
-
-"Keep doing it."
-
-Kenzō's grip tightened around the handles. "Go."
-
-Sasuke turned away before the answer could become something else.
-
-Naruto fell into step beside him as they crossed the yard. Behind them, Kenzō called the rows into order again. The children answered him, some too loudly, and Hibiki's voice rose above the rest.
+Naruto fell into step beside Sasuke as they crossed the yard. Behind them, Kenzō called the rows into order again.
 
 "Again!"
 
@@ -114,71 +90,25 @@ Tane read the letter through twice. Then she put it down and laughed out loud.
 
 Sasuke leaned on the doorframe and heard all of it. He kept his arms folded and his mouth shut. When the goat had been settled, he slipped out, and nobody at the table asked where he was going.
 
-Naruto had stayed near the door. Tane glanced at him when Sasuke left.
+Tane put the Cloud letter beneath the book of minutes. Karin lifted the wooden box out from under her chair and carried it back to the clinic herself.
 
-"You're not going after him?"
-
-"He knows where I'm going."
-
-"That wasn't what I asked."
-
-Naruto rubbed his thumb over the edge of his sleeve. "He's got things to do."
-
-"So do you."
-
-"Yeah."
-
-He stayed where he was until the meeting broke up. Tane put the Cloud letter beneath the book of minutes. Namie checked the tallies. Karin lifted the wooden box out from under her chair and carried it back to the clinic herself.
-
-Naruto watched her go.
-
-The nine's names were written inside that box. Their ages, the places they'd been taken from, the marks left on their bodies. Sasuke had insisted on every name being kept. He'd made the villages give up their claims, and he'd told the children the truth as soon as they could bear to hear it. Leaving the land didn't undo any of that. Still, the box would stay here.
-
-So would the children.
+Naruto watched her go. The nine's names were written inside that box, every one of them, and it would stay here. So would they.
 
 Naruto found Sasuke outside, standing beside the well with his hands braced on the stone rim.
 
-"You're checking the water?" Naruto asked.
-
-"No."
-
-"Then you're doing a terrible job of looking busy."
-
-Sasuke glanced at him. "The regency can run the place."
+"The regency can run the place," Sasuke said.
 
 "They've been running it."
 
 "Now they'll do it without me."
 
-Naruto put his elbows on the rim. The water below held the thin strip of sky between the roofs.
+Naruto put his elbows on the rim beside him. "And the kids?"
 
-"And the children?"
+"They stay." Sasuke pushed away from the well.
 
-Sasuke's jaw shifted.
-
-"They stay."
-
-"I know."
-
-"They know where they came from. They know what was done to them. They know who signed the papers."
-
-"I know that too."
-
-Sasuke pushed away from the well. "Then stop asking."
-
-Naruto didn't move. "I wasn't asking if they'd be safe. I was asking if you were ready to leave them."
+"Are you ready to leave them?"
 
 Sasuke's hand closed around the strap of his travel bag. His eyes went to the clinic, where Karin had disappeared with the records.
-
-"They don't need me standing over them."
-
-"That's not what I said."
-
-"They have Kenzō. Tane. Akane. People who'll tell them when they're wrong and let them tell the adults when we're wrong."
-
-Naruto watched his fingers tighten on the strap.
-
-"And you?"
 
 "I'll come back."
 
@@ -186,15 +116,7 @@ Naruto watched his fingers tighten on the strap.
 
 "When I can."
 
-Naruto blew air out through his teeth. "That's a lousy answer."
-
-"Best I can do."
-
-For a moment Sasuke seemed ready to walk away. Then he turned back toward the yard.
-
-"I'll tell them myself."
-
-Naruto nodded. He didn't reach for him. Sasuke had never been good at being held in place.
+Naruto nodded. He didn't reach for him.
 
 ---
 
@@ -202,33 +124,11 @@ By early afternoon a thin sun had come out over the yard, and the frost had gone
 
 Jūgo put a heavy hand on his shoulder and kept it there a while. One of Jūgo's sparrows crossed over onto Sasuke's coat, changed its mind, and went home.
 
-"Keep the roof patched," Sasuke said.
-
-"I will."
-
-"The west wall still leaks."
-
-"I know."
-
-"Fix it before the snow."
-
-Jūgo's hand shifted on his shoulder. "I know."
-
-Sasuke tipped his head back to meet Jūgo's face. It held steady, but his thumb moved once against the seam of Sasuke's coat.
-
-"Don't save it for me," Sasuke said.
-
-"I won't."
-
 Suigetsu said, "Try not to die. It'd be a real nuisance." Then, from somewhere under his fringe: "I mean that." Then he went and sat in the rain barrel.
 
 Sasuke frowned down at him. "Get out of the barrel."
 
 "No."
-
-"Fine."
-
-Suigetsu leaned back until the water reached his shoulders. His grin slipped for a second, then came back.
 
 Karin stayed in the clinic. Shun came across the yard in her place with a packet of herbs and three pages in her small, cross handwriting. Every herb was named. Every use was listed. The last line sat alone at the foot of the third page: *eat something.*
 
@@ -247,8 +147,6 @@ A month without a title had done him no harm that Sasuke could see. He looked re
 "The land's heir."
 
 "The land's," Kurogane said. He weighed Sasuke a while. "When you get back, I'll be here. Arguing. Winning some of it." He bowed, short and correct. "Go carefully. The roads out there aren't Iron. Nobody stops to take notes."
-
-Sasuke's eyes followed Kurogane as he walked away. Then they went to Kenzō, who had set the pot upside down on the post to dry.
 
 Mori found him on the inn step.
 
@@ -276,23 +174,13 @@ Hibiki informed him, loud enough for the barns, that she'd be Yellow before he c
 
 "I am!"
 
-She ran off before he could say anything else. Sasuke watched her until she disappeared behind the stable.
-
 The nine were waiting at the stable door, all of them in a line. Ren had counted the paces to the border stone and gave him the number. Hotaru kept her eyes squeezed shut and felt along the air until she found his sleeve. Natsu dug in his pouch and came up with a bottle cap, yellow, bent nearly in half.
 
 "For the road," Natsu said. "Now you've got three. Red and blue and yellow. You can make anything out of those."
 
 Sasuke took it. The cap pressed into his palm.
 
-"Anything?"
-
-"Anything."
-
-"That's a big promise."
-
-Natsu's chin came up. "You said you could."
-
-Sasuke studied the boy's face. Then he closed his fingers around the cap and slid it into the pocket beside the other two.
+Sasuke closed his fingers around the cap and slid it into the pocket beside the other two.
 
 Akane stood at the end of the line with her arms folded. She'd said what she had to say in the frost, the day before. Her hands were plain again, and her eyes were on his face, and her mouth stayed shut.
 
@@ -301,18 +189,6 @@ Sasuke stopped in front of her.
 "You'll keep the names," he said.
 
 "Yes."
-
-"All of them."
-
-"I know how many there are."
-
-"Tell them when they ask."
-
-"I have."
-
-"Tell them when they don't."
-
-Akane's mouth tightened. "I know."
 
 His eyes dropped to her hands. She had no fork in them. Her fingers were curled against her sleeves.
 
@@ -325,10 +201,6 @@ His eyes dropped to her hands. She had no fork in them. Her fingers were curled 
 She held his gaze. "Then you have to come back and hear it."
 
 Sasuke nodded once.
-
-Naruto stood behind the children. His hands were at his sides, his shoulders drawn up against the cold. He hadn't said anything while Sasuke spoke to them. Now Natsu reached for his hand, and Naruto took it.
-
-Sasuke's eyes went down the line, one face at a time. He had learned their names in a room where every one of them had been treated as a number. He'd promised they would never have to live that way again. The promise stayed here, in the hands reaching for his sleeve, in the people waiting for him to tell them the truth.
 
 He put a hand on Ren's head, then on Hotaru's shoulder. The children crowded close enough to touch his coat.
 
@@ -361,24 +233,6 @@ He got up and fell in beside him without asking. They walked west together throu
 Sasuke's step hitched, very slightly. Naruto grinned at the road ahead and pretended he hadn't seen.
 
 They walked a while.
-
-The wind came across the fields and pushed at the backs of their coats. Sasuke's travel bag knocked against his hip. Naruto eyed it once, then Sasuke's hands.
-
-"You're carrying too much."
-
-"It's fine."
-
-"Shun gave you enough herbs to treat an entire hospital."
-
-"Then I won't run out."
-
-"You're going to eat them?"
-
-Sasuke shot him a glare.
-
-Naruto laughed. "There he is."
-
-They walked a little farther. The old road narrowed where the mud had swallowed one side of it. Naruto stepped around a rut and waited for Sasuke to catch up.
 
 "So," Naruto said. "Back at the start. Behind the cook tents. You said a thing."
 

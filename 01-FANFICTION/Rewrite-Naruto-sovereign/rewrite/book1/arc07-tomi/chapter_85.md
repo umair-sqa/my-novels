@@ -76,11 +76,7 @@ A woman walked with her eyes open and a baby bound to her chest; the baby slept,
 
 "You can't save every one in a single night," Sasuke said.
 
-"I can try every one I can reach."
-
-"Then reach smart."
-
-They reached. A girl humming at a pier edge; Naruto turned her shoulders inland until Saeko took her hand. An old man walking toward a drop between piles; Sasuke hooked his belt and hauled him onto honest boards. Each time Sasuke's eye opened long enough to read the brand, and each time he said the same word under his breath: leash.
+Naruto was already reaching for the next coat.
 
 At the last pile a boy of fourteen stepped off the edge before either of them could reach him.
 
@@ -100,16 +96,6 @@ It was a long time before the hum came down again. When it did, the sleepers got
 
 "No." Sasuke turned away and wiped his cheek. "Steer them. Let them walk it on their own feet, slowly, so the knots can give. Anything faster tears the rest."
 
-Between rescues they caught breath in a doorway that smelled of smoked eel. Naruto wiped sweat and fog from his face. Sasuke pressed a cloth to his lid and glared at the Stair House hard enough to will the door open.
-
-"Kirie's still up there," Naruto said.
-
-"She is."
-
-"Toma will try the stair if we take too long."
-
-"Then we refuse to take too long."
-
 A counting house runner passed them with a slate, chalking marks on doorframes where sleepers had gone out. Empty circles. Fresh. Naruto stepped into his path.
 
 "You write those while they walk?"
@@ -120,49 +106,7 @@ Sasuke's voice came quiet. "Step aside yourself."
 
 The runner looked at Sasuke's eye, then at the blood, then found another lane. The chalk in his hand squeaked once against his slate and went still.
 
-They went back to the line.
-
-Near the salt houses the hum thickened. More children. More thin wrists. Naruto's gold kept rising and he kept pushing it down, in case a flare woke the wrong thing. Kurama grumbled, low and patient. *Collars,* the fox said. *Ugly work. Hold the small one. Break the hand later.*
-
-"Working on it," Naruto muttered.
-
-Sasuke glanced over. "Fox?"
-
-"Fox."
-
-"Tell him the cellar plan is mine when dawn comes."
-
-"He already hates your plans."
-
-Saeko's lantern swung at the pier end. She had three sleepers sat on her honest boards with blankets over their shoulders, humming softer now, their feet clear of the planks. Toma watched the Stair House windows until his eyes watered, then watched again.
-
-"Any sign," Naruto called.
-
-"A curtain moved," Toma called back. "Could've been wind. Could've been her."
-
-Naruto lifted a hand and kept moving.
-
-They split for a stretch. Sasuke took the upper lane where the brands ran denser toward the Stair House. Naruto took the waterline where the pull tried to walk people off the edge.
-
-Twice he had to put his body between a sleeper and the black gap between piles. Twice Saeko's boat hook flashed from the other end and hooked a coat, a belt, a sleeve. They did not speak. They worked.
-
-In an alley Naruto found a girl of about ten standing with her forehead against a wall, humming into the wood. He knelt.
-
-"Hey. Wall's not going north. Come on."
-
-She turned without seeing him and walked into his chest. He held her gently until the hum softened, then guided her toward Saeko's light. When he handed her off, Saeko's mouth shook once and set again.
-
-"You're going to make me owe you," Saeko said.
-
-"Good. I'll collect later."
-
-Sasuke rejoined him at the corner with fresh blood on his collar and a look that said he had read something he disliked. "Threads tighten near the Stair House. Kirie's brand is in there. Brighter than the sleepers. Awake."
-
-"Awake and trapped."
-
-"Awake and held," Sasuke said. "Different and worse."
-
-The night stretched. Fog thickened until the brass bell was only a darker lump under the counting house eaves. Sasuke read two more brands from a distance and spat red into the gutter. Naruto caught a humming woman before she walked into a mooring rope and laughed once, shaky, when she stayed upright.
+They went back to the line, and worked it, until the fog had thickened round the lamps and Naruto could hardly lift his hands. He caught a humming woman a step before she walked into a mooring rope, and laughed once, shaky, when she stayed upright.
 
 "You're good at this," Sasuke said.
 
@@ -170,19 +114,15 @@ The night stretched. Fog thickened until the brass bell was only a darker lump u
 
 "Same thing tonight."
 
+In an alley Naruto found a girl of about ten standing with her forehead against a wall, humming into the wood. He knelt.
+
+"Hey. Wall's not going north. Come on."
+
+She turned without seeing him and walked into his chest. He held her gently until the hum softened, then guided her toward Saeko's light. When he handed her off, Saeko's mouth shook once and set again.
+
 A late runner from the counting house tried to chalk Saeko's crane post again. Saeko met him with the boat hook and a smile with no kindness in it. "Write me from the lane. You set one mark on my wood and I feed you to the tide."
 
 The runner wrote her from the lane. Saeko kept her eyes on his hand the whole time and never blinked.
-
-Naruto rubbed his burning eyes. "How long until they turn back."
-
-"Until the bell's done with them," Sasuke said. "Or until whatever holds the standing end gets bored."
-
-"Comforting."
-
-"I wasn't comforting you."
-
-On Saeko's dock the first three sleepers had gone quiet enough that Toma risked standing. He made it two steps before Saeko pushed him back down. Naruto saw it happen across the fog and felt something ease in his chest. Stubborn people lived longer when other stubborn people sat on them.
 
 He found the first boy again in the shed doorway, awake now, clutching the dried fish. "Mama went north," the boy said.
 
@@ -194,23 +134,15 @@ He found the first boy again in the shed doorway, awake now, clutching the dried
 
 The boy nodded. In Tōmi that counted as sense.
 
-Naruto went out again. Sasuke was waiting at the corner with his hood up and his left eye shut. Together they turned two more sleepers inland, then a third who fought them without waking, lean and strong. Naruto talked the whole time. Sasuke said nothing until the third one walked toward Saeko's light on his own.
-
-"Your mouth works," Sasuke said.
-
-"Best tool I've got."
-
-"Second best. You still have fists."
-
-"Fists don't help humming people."
-
-"Tonight they don't," Sasuke agreed, and for a breath he sounded almost tired enough to be kind.
-
 Saeko met them at the corner with a bucket of cold water and a ladle. She held the ladle to each sleeper's lips as they passed. Some drank without waking, throats working. Some let it run down their chins and onto the brand. "My grandmother did this," she said. "It never woke anyone. She said it made the walk shorter."
 
 Naruto took the second ladle off the bucket's rim and started on the other side of the lane.
 
-They had turned another sleeper inland when Naruto saw the man who had stopped.
+"You're going to make me owe you," she said, without looking at him.
+
+"Good. I'll collect later."
+
+They had turned a dozen more inland when Naruto saw the man who had stopped.
 
 He stood facing north near the salt house wall, humming, feet planted, thread snagged on something Naruto could not see. The line parted around him, water around a stone. Naruto slowed. Something about the stillness was wrong even among the wrong.
 

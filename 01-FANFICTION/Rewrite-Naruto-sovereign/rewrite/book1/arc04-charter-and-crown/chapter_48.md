@@ -178,9 +178,9 @@ Naruto tossed it across the slate. Sasuke snagged it clean with one hand, peeled
 
 "Just no," Sasuke said, his fingers twisting inside his sleeve. "Start laying out reasons, and they spend two hours carving pieces off every reason. Every cellar we cracked open had a neat lock bolted to the door, and some clerk swearing he cared about safety."
 
-Naruto frowned down at his boots, tracing one crack across the frosted tile with a fingernail. Down in the lower town a dog barked twice and went dead quiet.
+Down in the lower town a dog barked twice and went dead quiet.
 
-"They're mine to raise," Sasuke said, voice sharpening against the wind. "Akane, Ren, Hotaru, Natsu, Suzu, Kaito, Shun, Daichi, Yuzu. All nine stay on my dirt, under one roof. Nobody puts a key on their files, and nobody sells them one crooked line about where they came from."
+"They stay on my dirt, under one roof," Sasuke said. "Nobody puts a key on their files."
 
 Naruto sat upright, letting his coat hang open to the cold. "Even if the old lady sits across from you and asks nice?"
 
@@ -214,45 +214,33 @@ Sasuke pressed his mouth against his sleeve, fighting back a twitch at the corne
 
 Eventually Naruto stopped gasping, resting both hands on his stomach, eyes tracking the thick white stars overhead. Cold crept steadily up through the wool across his shoulder blades.
 
-"You know you're stuck doing this every year," Naruto said, voice dropping low against the slate. "Five old heads in a freezing room, everybody grabbing for a slice of your fence."
-
-Sasuke kept silent, wrapping his free thumb tightly against the wool over the pocket that held Natsu's two tin caps against his ribs.
-
-"I used to think putting a Kage's stamp on something fixed it," Naruto said. He stared up into the dark sky, brow pulled down. "Dad slammed his seal right across that mandate sheet. Wrote his own objection down in Konoha's book. Didn't stop Koharu from bringing four ANBU up your road. Didn't stop Tsuneo from twisting Hatoji's sheets for four months right under Dad's ceiling."
+"I used to think putting a Kage's stamp on something fixed it," Naruto said. He stared up into the dark sky, brow pulled down. "Dad stamped his own objection. It didn't stop Koharu bringing four ANBU up your road."
 
 His hand curled into a stiff fist resting on his ribs. "Sometimes I look at that green vest sitting in Dad's drawer and wonder what one man's word actually holds back."
 
 Sasuke turned his head sharply toward him, brow dark. "Nothing," he said. "Ink only holds when somebody with muscle stands behind it and refuses to blink. That's why I keep my hands on Kōgetsu."
 
-Naruto rolled upright onto one elbow, facing Sasuke dead on across the cold ridge. His knuckles dug into the tile edge between them.
+Naruto rolled upright onto one elbow, facing Sasuke dead on across the cold ridge.
 
-"Then stop holding one ditch all by yourself," Naruto said. "Cloud parks sixty soldiers just off your grass. Mist drops one of the Seven inside your inn. Come back through our gates once this week ends, Sasuke."
+"Mom sets two extra bowls by the stove every night," he said.
 
-"I've got a roof," Sasuke said, jaw setting hard.
+Sasuke's head came round. His mouth had already started to set.
 
-"Mom sets two extra bowls by the stove every night," Naruto pressed, leaning closer until their breath mixed white between them. "Dad needs someone at that table who won't bow when the elders yell. Bring the land's fight inside Konoha's gate with me, where we don't freeze out on a roof."
+"I'm not asking," said Naruto. "I said I'd stop. I'm just telling you there's bowls."
 
-Wind scraped dry grit across the slate ridge. Down in the yard below, timber shifted inside the stable stalls.
+Wind scraped dry grit across the slate ridge. Sasuke looked at him for longer than the cold allowed.
 
-Sasuke shoved his shoulders upright off his knees, eyes blazing straight back at Naruto.
+"What's in them?" he said.
 
-"Don't ask me to haul nine kids behind Koharu's wall," Sasuke said, voice clipped and hot. "Every paper that tower stamped turned them into dead entries or locked tools. I swore to Akane in a wet hole in Rice. I swore to Suzu while frost split the window. I swore to Natsu kneeling in dirt."
+"Hers? Whatever burned. Dad eats it with a straight face. It's the bravest thing I've ever seen him do."
 
-He jammed one palm against his chest right over the metal caps. "I'm raising them where they sleep tonight. Nobody buys them off me, and nobody puts Konoha's stamp on their names."
-
-Naruto's mouth stayed open an inch. His gaze dropped from Sasuke's eyes down to the flat palm jammed against the wool, then lifted back across the pinched line between Sasuke's brows.
+Something that was nearly a laugh got out of Sasuke's nose and turned white in the air.
 
 "You're really never coming back," Naruto said, barely carrying two feet along the wind.
 
 Sasuke gave no answer. His head turned south away from Naruto, eyes fixing past the dark curve of the pass, down two countries of winter road toward a flat gray marker stone standing in a field with a goat chewing thistles beside it.
 
-Naruto waited. Cold ate through the knees of his trousers off the clay.
-
-"Sasuke," Naruto said.
-
-"I heard you."
-
-Naruto stared at the hard line of his friend's jaw. His mouth opened for one more push, stopped halfway, and pressed closed. Slowly he slumped back flat onto the icy tiles beside Sasuke's boot, letting out a long white breath into the black sky.
+Naruto let that be the end of it. He slumped back flat onto the icy tiles beside Sasuke's boot and let out a long white breath into the black sky.
 
 "Idiot," Naruto said at the stars.
 

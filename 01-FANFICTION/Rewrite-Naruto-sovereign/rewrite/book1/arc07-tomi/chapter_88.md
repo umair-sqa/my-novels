@@ -12,11 +12,7 @@ Timber walls on both sides. Tar pots. Rope coils. One spark and the whole harbor
 
 "Fire's out," Naruto said.
 
-Sasuke's palms were already cooling. Smoke curled off his fingers and died. His jaw worked once. "I know."
-
-"Say it like you mean it."
-
-"I mean it."
+Sasuke's palms were already cooling. Smoke curled off his fingers and died.
 
 A club whistled past Naruto's ear and split the crate. Salt spilled white over Toma's boots. Toma swung the boat hook and caught a man's wrist; bone cracked; the man screamed awake enough to drop.
 
@@ -64,16 +60,6 @@ A second roof. A third. A laundry line of salted nets snagged Sasuke's sleeve; h
 
 Two more runners came along the gutter with sticks of fresh chalk. Naruto met the first with a shoulder and rolled him into a rain barrel. Sasuke took the second at the knee and left him sitting, slate cracked, mouth open on a count that never finished.
 
-Sasuke's hand flexed at his side, heat wanting out. He kept it shut. Naruto watched the fist and the timber gutters and the tar pots along the next eave, each one ready to take a spark.
-
-"I've got you," Naruto said, quieter. "Keep it in."
-
-"I'm keeping it."
-
-"Good. A burned harbor costs more than a cold fist."
-
-Sasuke's mouth flattened. He jumped the next gap without answering.
-
 ---
 
 They dropped into Saeko's side alley just as she kicked a counting-house man off her crane post with a boot to the chest.
@@ -103,14 +89,6 @@ Naruto heard her voice rise into a dockmaster's roar, accusing runners of scratc
 They drifted under the last stone steps of the quay, short of the breakwater with the oar muffled in Naruto's jacket. Cold seeped through the thwarts into his bones.
 
 Toma sat bent over his wound, eyes locked on the Stair House rise whenever the fog thinned. Sasuke held the papers flat against his chest with one hand and the gunwale with the other. His left eye stayed shut. Heat still leaked from his knuckles in little curls of steam that died on the cold water.
-
-"You almost lit it," Naruto said.
-
-"Hands stayed cold."
-
-"Almost counts when the town is made of matchsticks."
-
-Sasuke's teeth showed. "I said I kept it in."
 
 Ice knocked the bow once, soft. Naruto steadied the muffled oar and watched the harbor lamps smear in the fog. He listened for Saeko. Her voice carried once more, accusing, counting lease lines out loud for anyone with ears. Then it cut off. Running boots on stone. Then Saeko came down the steps two at a time and dropped into the skiff, knife in her teeth.
 
@@ -142,11 +120,7 @@ Sasuke nodded once. The papers crackled. "Dawn finish. We still have time if the
 
 Water slapped the hull. Toma pressed his bandage and stared at the black stair until the fog took it, lips moving on a whistle he did not risk aloud.
 
----
-
-They tied up in a black notch between ice plates and the outer wall, out of lamp reach.
-
-Naruto climbed the wet stone far enough to see the town. Timber roofs. Tar seams. Counting-house bell. Stair House windows still lit in a rising line, as if the building were counting itself.
+They tied up in a black notch between ice plates and the outer wall. Naruto climbed the wet stone far enough to see the town. The Stair House windows were still lit in a rising line, as if the building were counting itself.
 
 Sasuke climbed beside him, silent. Toma tried and Saeko shoved him back into the skiff with two fingers on his bandage.
 
@@ -164,37 +138,9 @@ Naruto scanned the upper windows. "She has to show. She has to."
 
 "She will. Kirie's stubborn. Stubborn people look out windows."
 
-A chalk runner moved along Saeko's dock with a lantern, writing empty circles on posts she had just defended. Saeko made a sound in her throat, short and sharp. Naruto put a hand on her shoulder without thinking. She shook it off and kept watching.
+"One hour," Saeko said. "Then the street thins, and you go back up. My dock stays open until chalk owns it."
 
-"Clones on the east roofs," Naruto murmured. "Draw them off the stair. Sasuke and I go up the back when the lamps turn."
-
-"Fire stays dead," Sasuke said, before Naruto could.
-
-"Fire stays dead," Naruto agreed. "Wood town. I heard you the first time. And the second. And the third when your hands smoked."
-
-Sasuke's knuckles whitened on the stone. "Say it again and I throw you in."
-
-"Joint envoy. You need permission."
-
-"I don't."
-
-Naruto almost laughed and swallowed it. He shifted on the wet stone and counted lamps along the Stair House rise: one, two, three, a fourth higher where the Matron kept her desk. Pitch still stuck under his nails. He scraped it with a thumbnail and watched black flakes fall into the notch.
-
-Toma spoke from the skiff, voice scraped raw. "If she shows, I go up."
-
-"You stay down," Saeko said. "You climb that rise bleeding and you give the Matron a second body to finish."
-
-"She's my problem."
-
-"She's our problem now," Naruto said. "You keep the boat. You keep breathing. When she hits the planks she needs a face she trusts. Stay alive for that."
-
-Toma's hands flexed on the boat hook. Salt water dripped off his chin. He nodded once, ugly and hard.
-
-Sasuke touched the papers through his shirt. Land names. Haruka's unfinished cut. Naruto's priced line crossed out by charcoal. "We go before dawn. Cold hands. Roofs again."
-
-"One hour," Saeko said. "Street thins. My dock stays open until chalk owns it."
-
-Naruto wiped pitch off his palms onto his jacket. Fog beaded on his lashes. "She has to show. Stubborn people look out windows."
+Naruto wiped pitch off his palms onto his jacket.
 
 The fog thinned on a cold gust. The Stair House cleared for a breath, black timber, pale stair, upper windows yellow.
 

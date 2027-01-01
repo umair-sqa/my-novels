@@ -74,8 +74,6 @@ His breath shortened. Blood ran warm over his cheek.
 
 "I can see them."
 
-"I know. You're also leaking. Ease off."
-
 Sasuke shut the eye. The threads vanished. The ache stayed, a hooked wire behind the lid. "Every brand in this town is a leash. They all run to the same hand."
 
 "The Tallyman?"
@@ -88,9 +86,7 @@ Naruto's jaw set. He watched the stair. "Kirie's in there with that."
 
 They watched. An hour. Another. Men came and went at the counting house with ledgers under their arms. A woman carried a covered basket up the Stair House steps and came down empty. On Saeko's dock Toma refused to sleep; Saeko threatened to nail his coat to the pier, and he laughed until it hurt him.
 
-Sasuke counted windows. He counted lamps. He counted the times his eye tried to open on its own and made himself stop it. Clause nine sat at the back of his mind, a second brand of a different kind: first of September, border stone, or the land slipped. He had days enough if he refused to waste them on roofs. He stayed on the roof anyway.
-
-Naruto talked in low bursts when the silence got too long. About ramen. About the face Minato must have made reading the toad letter. About how Kurama thought the Stair House smelled of old seals and cold ink. Sasuke let the words wash past and kept his attention on the door.
+Sasuke counted windows. He counted the times his eye tried to open on its own and made himself stop it. Naruto talked in low bursts when the silence got too long, about ramen, and about how Kurama thought the Stair House smelled of old seals.
 
 "When we go in," Naruto said, "we go together."
 
@@ -108,43 +104,7 @@ Sasuke's mouth almost moved. Then a child with a branded wrist walked past below
 
 "You told me."
 
----
-
 Fog thickened until the Stair House was a darker shape in dark.
-
-Sasuke risked the eye once more, shorter. The threads were still there, denser now, as evening took the unmarked people indoors and left the branded ones restless in their rooms. He saw a knot of lines gather at the upper door of the Stair House, brighter than the rest. Kirie, or the Matron, or both. He could not separate them without pushing harder, and harder meant more blood.
-
-He shut it. Naruto held out a cloth without comment. Sasuke took it.
-
-"Tea tomorrow," Naruto said. "That wool coat. You thinking we go."
-
-"I'm thinking we break into his cellar after we see what midnight does."
-
-Naruto grinned in the dark. "There he is. I missed him."
-
-"Shut up."
-
-"Make me."
-
-Sasuke ignored that. Below, Saeko's lantern moved along her dock as she checked lines. Toma's shape stayed propped where she had left him, stubborn as a post. The counting house windows glowed. Someone inside laughed, short and false.
-
-A cart rattled past with empty crates stamped pale. Two men walked behind it talking soft about prices and a girl who had gone up the stair last spring and come down with a brand and a smile that was not hers. Sasuke filed the words. Naruto's fists curled on the shingles.
-
-The harbor bells of ordinary evening rang and faded. Lamps went out in the lower lanes. Sasuke's eye pulled and pulled. He kept it shut and listened to Naruto breathe beside him, loud on purpose, a reminder that someone warm was still on the roof.
-
-A runner went up the Stair House stair with a sealed packet and did not come down. Sasuke marked the time by the tide slap on the piles. Naruto shifted, then forced himself still.
-
-"She's tough," Naruto said.
-
-"I know."
-
-"Toma's tougher than he looks."
-
-"I know that too."
-
-"Just checking you still know things."
-
-Sasuke exhaled through his nose. The fog beaded on his lashes.
 
 Across the lane a window was lit in one of the row houses, and they could see straight down into it. A woman was putting two boys to bed. She did it like anyone. She washed their necks. She got one of them into his shirt and had to go after the other.
 
@@ -166,13 +126,21 @@ Sasuke didn't answer. He was thinking of the long house, and of Suzu, who kicked
 
 From the Stair House came a faint sound of chalk on a slate. It was going very fast.
 
-"After the walkers," Naruto said. "We go for the books."
+"When we go in, we go for the books," Naruto said. "And her."
 
-"After the walkers," Sasuke agreed. "And if Kirie shows at a window, we go sooner."
+"After the walkers. And if Kirie shows at a window, we go sooner."
 
 "Deal."
 
 They spit on their palms and shook once, quick and stupid, a children's oath that still worked when the night got too large. Then they put their eyes back on the street.
+
+A runner had gone up the black stair an hour ago with a sealed packet under his arm. He hadn't come down. Naruto lay with his chin on his fists and watched the door he'd gone in by.
+
+"She's tough," he said.
+
+"I know."
+
+"I'm just checking you still know things."
 
 ---
 
@@ -206,8 +174,8 @@ A woman near the back of the line carried a child on her hip. The child was awak
 
 The bell's echo died over the harbor. The doors stayed open. The branded kept walking, barefoot, north, and the Stair House kept its lamp burning while midnight wrote itself into the town's open street.
 
-Sasuke rose to a crouch on the wet shingles. Naruto rose with him. Below them the slow river of bodies filled the lanes, humming, and the upper curtain of the Stair House stayed drawn aside for anyone bold enough to notice who watched.
+Naruto's mouth was a hard flat line. "So that's what the bell buys," he said.
 
-"Now we know what the bell buys," Sasuke said.
+The upper curtain of the Stair House stayed drawn aside, for anyone bold enough to notice who watched.
 
-Naruto's mouth was a hard flat line. "Now we take it back."
+"Now we take it back," said Sasuke.
