@@ -1,6 +1,6 @@
 # Chapter 57: The Fort
 
-*Late November. A ruined border fort in the Land of Rain.*
+*November. A ruined border fort in the Land of Rain.*
 
 Full dark had settled over the ruined fort, and the gate tower room smelled of cedar smoke and wet wool.
 
@@ -44,7 +44,7 @@ Sasuke weighed that. "How many of you are left?"
 
 She shot him a look. He looked back at her without blinking, and for a second they were two people having an old fight in a ruined tower while a stranger listened. Then she rubbed her knee and let it go.
 
-Sasuke reached into his pack and set a small clay pot on the boards. Karin had pressed six of them on him at the gate, with a lecture. He pushed this one across.
+Sasuke reached into his pack and set a small clay pot on the boards. Karin had sent six of them with Shun, with instructions for each. He pushed this one across.
 
 "For the knee. Rub it in warm. It stinks."
 
@@ -76,9 +76,9 @@ Place names ran down it, in an old, careful hand Sasuke had never seen. Some nam
 
 *Kōzu*, struck out. *The Hanare ford*, struck out. *Sixth Well*, with the closed eye.
 
-He'd stood at the Sixth Well with Karin a year ago and watched her taste a Root seal and spit.
+He'd stood at the Sixth Well with Karin a year ago and watched her press two fingertips to the rim and close her eyes.
 
-He took Obito's page out of his own coat, the one he'd carried folded small since the month the land was founded, and set it down next to her strip. They ran in different orders. They'd been written by different hands for different reasons. Four names sat on both.
+He took Obito's page out of his own coat, the one he'd carried folded small since the first harvest, and set it down next to her strip. They ran in different orders. They'd been written by different hands for different reasons. Four names sat on both.
 
 "Who gave you yours?"
 
@@ -92,7 +92,7 @@ Her nail came down on the little eye beside the Sixth Well. "Shut. That mark mea
 
 Sasuke went very still.
 
-He knew that row. He'd sat up past midnight at the back of the inn with Sai, a month and a half ago, over three pages from the Leaf. The list of what was missing from Danzō's archive. One code near the bottom that matched nothing in any book Konoha had.
+He knew that row. He'd sat up past midnight at the back of the inn with Sai, less than two weeks ago, over three pages from the Leaf. The list of what was missing from Danzō's archive. One code near the bottom that matched nothing in any book Konoha had.
 
 He pulled the copy out of his coat and smoothed it flat next to her strip. Same strokes, same order, the same odd hook on the third character.
 

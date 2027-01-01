@@ -22,7 +22,7 @@ For a time the lantern chain overhead did all the talking. Then something in her
 
 "So you've brought a better price," she said. "Go on. I've never once refused to hear one."
 
-"Withdraw the lot. Sell nothing. Put nothing in a market street either." He held her eyes. "Follow the Leaf's gray book. Sealed copies, tonight, through the joint envoy, to all five villages at the same hour, wax matched to your chest. A sixth for our bench. Those pages hold the mothers of the nine, and the nine are that court's to keep."
+"Withdraw the lot. Sell nothing. Put nothing in a market street either." He held her eyes. "Follow the Leaf's gray book. Sealed copies, at dawn, through the joint envoy, to all five villages at the same hour, wax matched to your chest. A sixth for our bench. Those pages hold the mothers of the nine, and the nine are that court's to keep."
 
 "And afterward?"
 
@@ -52,7 +52,7 @@ The wick spat. Under the floor the sea leaned against the hull and leaned away.
 
 Kanoe turned from him, knelt at the sea chest by the bunk, and threw back its lid. It was packed with oilcloth bundles, each one tied and sealed with white wax.
 
-"Copies," she said, without turning round. "My mother's rule: copy a thing before you sell it." She touched the bundles one by one. "Five, as always. This winter my hands made one more, and I had no reason ready for it." She shut the lid. "Done. Five villages and your court, tonight, through your envoy with the dreadful handwriting. The wax matches mine, or the house calls every packet back."
+"Copies," she said, without turning round. "My mother's rule: copy a thing before you sell it." She touched the bundles one by one. "Five, as always. This winter my hands made one more, and I had no reason ready for it." She shut the lid. "Done. Five villages and your court, at dawn, through your envoy with the dreadful handwriting. The wax matches mine, or the house calls every packet back."
 
 "It'll match," Sasuke said.
 
@@ -64,7 +64,7 @@ Kanoe went back through the narrow door first. She took her place beside the che
 
 Every person in the room drew breath at once.
 
-"There won't be a third round. There won't be a sale. Tonight the joint envoy carries sealed copies to all five great villages, to be opened at the same hour, under wax that matches this lid. One more copy goes to the treaty land's bench."
+"There won't be a third round. There won't be a sale. At dawn the joint envoy carries sealed copies to all five great villages, to be opened at the same hour, under wax that matches this lid. One more copy goes to the treaty land's bench."
 
 She let that settle. "Each council gets every page. Nobody owns any of it." The corner of her mouth moved. "Thank you all for bidding. I learned a great deal about each of you."
 
@@ -72,7 +72,7 @@ Naruto was on his feet before he'd decided to stand. Temari had a hand over her 
 
 The man in wool got up.
 
-He took his time. He drew on his gloves a finger at a time, inclined his head to Kanoe and then to the room, a guest leaving a dinner that had run long.
+He took his time. He smoothed his gloves a finger at a time, inclined his head to Kanoe and then to the room, a guest leaving a dinner that had run long.
 
 "Then my principals have nothing further to buy," he said pleasantly, "and I'll wish you all a calm sea."
 
@@ -128,7 +128,7 @@ Salt hands were sprinting for the boats. The lurch had already torn two of them 
 
 Cloud's party clung to the starboard rail. Temari stood in the deckhouse door with her fan half open, shouting something the noise took. Kurotsuchi was down on the high side, hands spread wide on the boards, reading through her fingers how the ship's bones were shifting.
 
-The deck beneath Sasuke was turning into two decks, bowing apart in the middle, the bow climbing and the stern settling. Everything loose began to slide. A man shrieked. A salt hand lost his grip and dropped into the sea.
+The deck beneath Sasuke was turning into two decks, bowing apart in the middle, the bow climbing and the stern settling. Everything loose began to slide. A man shrieked. A salt hand lost his grip and dropped into the sea. A line went after him. He caught it with both hands.
 
 Past Mist's line, the treaty didn't hold this deck. His word still did. He'd written that to Naruto and meant it.
 

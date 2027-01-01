@@ -8,7 +8,7 @@ The glass said three degrees down at dawn, two at noon, and one and a half by th
 
 Karin wrote each number in the book in her smallest hand and drew a line under the last one. Then she sat back on the stool and took her glasses off and rubbed her eyes hard with her knuckles until she saw sparks.
 
-A day and a half. Suzu had slept a day and a half under four blankets and Sasuke's coat, with warm stones packed round her like eggs in straw.
+Nearly two days. Suzu had slept nearly two days under four blankets and Sasuke's coat, with warm stones packed round her like eggs in straw.
 
 Karin had changed the stones every hour and checked the glass every two, and Naruto had sat on the end of the cot most of the first night with one hand on the girl's ankle, pouring heat into her until his own lips went pale.
 
@@ -124,13 +124,13 @@ Karin leaned over and wiped the girl's face with the corner of the sheet, once, 
 
 "She told me they took you away to Rice the same week," Hisame said. "After that I lost you. The books that said where you went were kept in a house in Rain. The Cold House. So I went there." A small shrug. "They needed someone to keep the jar rooms cold. I'm good at cold."
 
-"Six years," Karin said. She'd heard the keepers' count from Sasuke's letter.
+"Six years," Karin said. Sasuke had told her on the way home.
 
 "Six years. Every winter I asked to see the old books on the top shelves. Every winter he said no." Hisame looked at her hands. "Then your keeper came through the door and took the house, and I was tied on a rope with the others, and I thought, well. That's that. I'll never see those shelves now."
 
 "And then the swordsman," Karin said.
 
-"And then the swordsman." Hisame let out a slow breath. "He came to the old man's hut in the rain. He had a page. Your page. He held it up by the lamp so I could read it, and it said the girl was living, and it said where."
+"And then the swordsman." Hisame let out a slow breath. "He came to the old man's hut in the rain. He had a page. Your page. He held it up by the lamp so I could read it, and it had your mother's name. He told me you were alive and where to find you."
 
 "You went with him."
 
@@ -170,7 +170,7 @@ Sasuke's eyes went from her to Suzu's hand in hers and back.
 
 "You were the Cold House's," Sasuke said. "You'll go before the bench for the girl's arm."
 
-"Then I'll go before the bench." She didn't let go of Suzu's hand. "Count me first."
+"Then I'll go before the bench." She didn't let go of Suzu's hand. "Then put my request down first."
 
 Sasuke stood there a moment longer. Karin saw the muscle move in his jaw.
 

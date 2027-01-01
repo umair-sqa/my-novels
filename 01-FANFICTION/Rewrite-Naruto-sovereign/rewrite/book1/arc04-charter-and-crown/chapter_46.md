@@ -48,7 +48,7 @@ Naruto stood at the foot of the polished table, one palm resting over the neat s
 
 Minato sat at the head of the wood. Homura sat to his right with both hands tucked inside wide sleeves; Koharu sat across from him, palms folded still in her lap.
 
-Beneath the tall window sat a broad woman in Stone's brown traveling cloak. She had refused the low bench twice before lowering onto it. Two weeks ago she had balanced a notebook across her knee under the canvas by Jūgo's table on Founding Day; now she had ridden four hundred miles through mud to hear this table speak.
+Beneath the tall window sat a broad woman in Stone's brown traveling cloak. She had refused the low bench twice before lowering onto it. Nearly two weeks ago she had balanced a notebook across her knee under the canvas by Jūgo's table on Founding Day; now she had ridden four hundred miles through mud to hear this table speak.
 
 At the far end sat Tsuneo on a plain stool, two masked ANBU standing at his elbows. His gray coat lay neat across his knees, hands folded cleanly together, the exact posture he kept behind his desk every morning.
 
@@ -78,7 +78,7 @@ The Stone watcher's mouth pulled thin across her teeth. She offered no answer.
 
 Tsuneo shifted one thumb over the other, weighing the question like a ledger sum.
 
-"I have copied reports off that border since autumn," he said. "A crown. Men bound by oath. A wall no village can match, raised by a ronin and a Grass captain. Eyes that bend steel and sky together. I have copied enough Konoha history to see where that road ends. I wrote it down early."
+"I have copied reports off that border since autumn," he said. "A crown. Men bound by oath. A wall no village can match, raised by two ronin, a Rain speaker and a Grass captain. Eyes that bend steel and sky together. I have copied enough Konoha history to see where that road ends. I wrote it down early."
 
 "You wrote down lies," Naruto said, knuckles pressing hard on the wood.
 
@@ -130,7 +130,7 @@ Minato seemed narrower across the shoulders than he had at noon. A streak of gra
 
 One single sheet waited beside the dry inkstone. Naruto crossed over, picked it up by the corners, and bent close to catch the fading light.
 
-Square, careful lettering filled the sheet. Whoever wrote it had drilled neat strokes inside a Police barracks long ago, then spent eleven winters without holding a brush. Konoha's own rolls listed him killed in action; four months back, Sasuke had hauled him out of a cellar below seawater alongside four children.
+Square, careful lettering filled the sheet. Whoever wrote it had drilled neat strokes inside a Police barracks long ago, then spent eleven winters without holding a brush. Konoha's own rolls listed him killed in action; in late January, Sasuke had hauled him out of a cellar below seawater with two children.
 
 *I ask that my name be struck from the active rolls of the Leaf, with my thanks for the years it kept me. I would like to ask to be counted somewhere else. I would like to ask in my own name, and not as anyone's piece on a board.*
 
@@ -196,7 +196,7 @@ Her thumb brushed across the bridge of his nose, right where winter road wind ha
 
 "Good for him." Kushina swung round, plucked a fat salted rice ball wrapped in bamboo leaf out of the cloth corner, and shoved it squarely into Naruto's open fist. "Chew. You missed lunch listening to old men cough."
 
-She pulled a second wrapped leaf clear and dropped it directly beside Minato's ink-stained wrist. "And you too. You didn't leave this desk from dawn to dusk."
+She pulled a second wrapped leaf clear and dropped it directly beside Minato's ink-stained wrist. "And you too. You went straight from this desk to the hearing and straight back."
 
 Minato raised his eyes to her, brow loosening across his forehead. "Yes, ma'am."
 
@@ -238,7 +238,7 @@ Naruto's gaze drifted down past his father's wrists to the bottom desk drawer. T
 
 His knee tapped once against the desk leg. He kept his eyes on the brass pull.
 
-"I tried asking Sasuke again last week," Naruto said, quieter than his voice usually ran. "Before I left. Told him he could bring those nine back through our gates where nobody sits on snow holding spears. Thought maybe once he heard about Koharu coming up..."
+"I tried asking Sasuke again on Founding Day," Naruto said, quieter than his voice usually ran. "Before I left. Told him he could bring those nine back through our gates where nobody sits on snow holding spears. Thought maybe if I asked him myself..."
 
 He stopped, pressing his lips tight together while his thumb traced a shallow scratch across the cedar wood. "He just lifted the water bucket off the well rim and walked off toward the stable. Wouldn't even turn round."
 
@@ -270,7 +270,7 @@ His eyes slid smoothly from Minato's desk to Naruto's strapped pack, stopping on
 
 Minato straightened slowly against his chair back, fingertips dropping onto the wood.
 
-"My sparrow stayed on the eaves above him," Sai said. "He bought a fresh horse by the north gate and rode straight for Iron. Four days ahead of your road."
+"My sparrow stayed on the eaves above him," Sai said. "He bought a fresh horse by the north gate and rode straight for Iron. He'll have a day's start."
 
 His gaze moved cleanly from father to son.
 

@@ -24,7 +24,7 @@ Hayato lifted his stick.
 
 Kenzō's mouth was dry. He nodded once.
 
-He had drilled the hold for weeks in private: chakra drawn up from the belly, spread thin under the skin, locked so it stayed when a blow landed. White was stance. Yellow was light in the palm. Black was the coat you wore inside your own body.
+He had drilled the hold for weeks in private: chakra drawn up from the belly, spread thin under the skin, locked so it stayed when a blow landed. White was stance. Yellow was light in the palm. At Purple he could throw a wall with three others. Black was the coat you wore inside your own body.
 
 Hayato said it hurt the first time on purpose. Hayato said if it failed to hurt you were only painting yourself with wish.
 
@@ -108,7 +108,7 @@ Kenzō turned.
 
 Hinata stood where she had stood, sleeves still quiet, Byakugan open. The veins around her pale eyes stood out faint against the heat flush on her cheeks. She had watched the coat form and the stick land and the coat hold, and she had never looked away.
 
-Once, while the Black held, a thread so faint she nearly lost it rose from the patch of yard where he stood and went straight up. Then the coat dropped, and she could not find it again.
+He saw her trace a line in the air with her finger, from the chalk at his feet straight up. Then she shook her head and let her hand fall.
 
 Their eyes met. She bowed, small and precise. Kenzō tipped the spear in answer because his mouth had gone busy with leftover pain and leftover air.
 
@@ -124,9 +124,9 @@ He sat on the rail and drank. Water ran down his chin. He scrubbed it off on his
 
 It had happened. The land had a skin now, and it was his.
 
-Akane stood at the long-house end of the lane with her arms folded, nine heads bobbing behind her in various states of forbidden curiosity. Frost filmed the rail under Suzu's palms. Shun's eyes were half shut, listening. Natsu held a bottle cap up for luck. Akane's stare pinned them all in place and still let Kenzō see she had watched the test.
+Akane stood at the long-house end of the lane with her arms folded, eight heads bobbing behind her in various states of forbidden curiosity. Frost filmed the rail under Suzu's palms. Shun's eyes were half shut, listening. Natsu held a bottle cap up for luck. Akane's stare pinned them all in place and still let Kenzō see she had watched the test.
 
-He nodded to her. She nodded back, sharp. Then she herded the nine inside before Hayato could shout at them.
+He nodded to her. She nodded back, sharp. Then she herded the other eight inside before Hayato could shout at them.
 
 Jūgo smiled from the shade with a bird on his finger. Shinjirō leaned on a post and gave the short tired nod of a man who had seen harder tests in worse years. Mori's face, if Mori had come, would not have moved; Okabe would have noted the hour; Ukai would have grunted. The bench could wait. The yard had spoken.
 
@@ -136,7 +136,7 @@ Kakashi took the waterskin after him and drank without hurry. "Clause nine," he 
 
 "Then keep the skin. Stones like heirs who can take a stick."
 
-Kenzō's mouth twitched. He finished the water. Karin snatched the empty skin back and pointed at the shade. "Ten minutes. You don't touch a spear, and nobody walks to the border until I say your pulse is bored again."
+Kenzō's mouth twitched. He took the skin back and finished the water. Karin snatched the empty skin back and pointed at the shade. "Ten minutes. You don't touch a spear, and nobody walks to the border until I say your pulse is bored again."
 
 "I have the evening stone," Kenzō said.
 

@@ -12,7 +12,7 @@ Sasuke stood on the rock with his sandals in the groove Kenzō had worn deeper e
 
 "I'm on time. The land is slow."
 
-Hayato's stick tapped packed dirt. "Bench wants you after the noon count. Iron papers."
+Hayato's stick tapped packed dirt. "Bench wants you after the dawn count. Iron papers."
 
 Sasuke's jaw set. "Kenzō can carry paper."
 
@@ -20,7 +20,7 @@ Sasuke's jaw set. "Kenzō can carry paper."
 
 Sasuke's eyes went past him toward the clinic roof, where Hotaru's shape sat with her lids shut, same as every morning. He kept his hand down. She would hear feet better than a wave.
 
-He set his palm on warm rock and counted breaths until the sun cleared the alder. Clause nine lived in September. April still belonged to ordinary work, and ordinary work still found him first.
+He set his palm on warm rock and counted breaths until the sun cleared the alder. He counted the days he'd spent off the land this spring against the thirteen clause nine allowed. April still belonged to ordinary work, and ordinary work still found him first.
 
 A goat complained in the bean row. Somewhere a school bell gave a short crack and fell still. Sasuke stepped off the stone and left the groove empty for the next Black on watch.
 
@@ -42,7 +42,7 @@ Kenzō stood with the spear grounded beside his chair. Black cloth at his collar
 
 "Talk first."
 
-Kenzō shifted his feet. "Iron wants the land's seat filled by a man who stays for the whole session. Last autumn you left before the Frost vote. The spring calendar has three days of border talk. They asked if the keeper means to attend or send a proxy."
+Kenzō shifted his feet. "Iron wants the keeper there beside me for the whole session. Last autumn you left before the Frost vote. The spring calendar has three days of border talk. They asked if the keeper means to attend in person."
 
 "Send you."
 
@@ -52,9 +52,9 @@ Sasuke's lip peeled back. "Then tell them the keeper has a border and a child an
 
 Ren's brush paused. Okabe wrote anyway.
 
-Ukai said, "A seat that empties mid-session makes the land look loose."
+Ukai said, "A keeper who leaves mid-session makes the land look loose."
 
-"I hold the stone at noon every first of September. That is holding."
+"I come back to the stone before every deadline. That is holding."
 
 "That is one hour," Kenzō said. "Iron runs on hours stacked into days. You leave rooms when the talk turns soft."
 
@@ -90,7 +90,7 @@ By midmorning the cold store smelled of milk ice and clean wood.
 
 Hisame worked a trough lid with scarred hands. Suzu set a frost sheet and pulled it back when Hisame's knuckles tapped the rim. Kaito stacked ice blocks with his sleeves tugged down. Natsu counted crates aloud and corrected himself twice.
 
-His daughter rode Sasuke's shoulders with both fists in his hair.
+Sasuke had collected his daughter from the clinic on the way. She rode his shoulders with both fists in his hair.
 
 "Higher," she said.
 
@@ -132,7 +132,7 @@ Akane crossed the lane with a drill list and passed him without slowing. Her eye
 
 "Same thing."
 
-Her mouth stayed flat. She went on toward the yard. Sasuke took his daughter to the clinic porch and set her down. She clung to his sleeve until Sakura's voice called from inside, then ran toward the call with both arms out.
+Her mouth stayed flat. She went on toward the yard. Sasuke took his daughter to the clinic porch and set her down. She clung to his sleeve until Sakura's voice called from inside, then made it two steps toward the call before Karin blocked the door.
 
 Karin leaned in the annex doorway with a tray and a face that had lost an argument with sleep.
 
@@ -164,11 +164,11 @@ She stopped in the light and studied his face hard, fracture-set focus, green st
 
 His upper lip curled. "I own a border."
 
-"And a daughter who asked why Papa left the loud room." Sakura's mouth pressed flat, then eased. "Eat. Then come inside. I need a keeper who can hear two sentences without kicking a chair."
+"And a daughter who asked why Papa was shouting." Sakura's mouth pressed flat, then eased. "Eat. Then come inside. I need a keeper who can hear two sentences without kicking a chair."
 
 He ate because the bowl was there and because she stood until he finished the last grain. Rice, salt, a strip of pickled radish. She tracked each swallow for the sign that meant he would keep going.
 
-Inside, the annex held boiled-cloth steam and green chakra waiting to be spent. Hotaru's empty stool sat by the window. A chart of eye pathways lay open under a clean weight, lines Sakura had redrawn three times in a winter hand.
+Inside, the annex held boiled-cloth steam and green chakra waiting to be spent. Hotaru's empty stool sat by the window. A chart of eye pathways lay under a clean cloth and a paperweight, lines Sakura had redrawn three times in a winter hand.
 
 Sasuke's gaze snagged on the chart and left it. "Clinic work."
 
@@ -200,6 +200,6 @@ Outside, April held. The stone waited empty. Kenzō's spear would still be groun
 
 Sakura lowered her hand.
 
-"She said no," she said again, quieter, and left the chart under its weight where he could see the covered edge and the word Root in her neat letters beside a pathway that ended nowhere.
+"She said no," she said again, quieter. She drew back a corner of the cloth. The word Root sat in her neat letters beside a pathway that ended nowhere.
 
 Sasuke turned on his heel and walked out, his cuff still damp where the full-moon thread had been wiped away.

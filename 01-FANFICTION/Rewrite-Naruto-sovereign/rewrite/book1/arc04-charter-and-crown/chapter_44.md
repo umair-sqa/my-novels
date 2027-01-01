@@ -90,7 +90,7 @@ Ahead, the west field opened flat beneath gray spring cloud. Up the brown Rivers
 
 Sasuke pulled up dead at the border stone.
 
-Dirt sprayed over the mossy edge under his skidding sandals. Chest pumping white breath, he took in the whole slope in one sweep: Genta's chalky face, pale sparks stuttering between the boy's shaking fingers, Kenzō's goat chewing thistles behind his heel, and the flat scrape of the captain's boots turning squarely toward Kōgetsu.
+Dirt sprayed over the mossy edge under his skidding boots. Chest pumping white breath, he took in the whole slope in one sweep: Genta's chalky face, pale sparks stuttering between the boy's shaking fingers, Kenzō's goat chewing thistles behind his heel, and the flat scrape of the captain's boots turning squarely toward Kōgetsu.
 
 "Founder," the captain said, tipping his chin in a short, neat bow. "Hōjō. I lead the escort for Cloud's delegates heading to Iron. This boy carried a technique across our border. We're within our rights to hold him until the talks settle what that technique is."
 
@@ -118,7 +118,7 @@ Hōjō caught the tightness pulling across Sasuke's brow. The captain had spent 
 
 "Go on," Hōjō said, loud enough for every tent guard behind him to hear. "My whole camp's got a wager running on it. Use them."
 
-Behind Sasuke's boots, wooden spear butts hit hard earth in uneven thuds. His thumb twitched against the wrap of Kusanagi at his belt. A stranger's meaty hand gripped a kid from his yard by the collar, and every muscle in Sasuke's body leaned toward it.
+Behind Sasuke's boots, wooden spear butts hit hard earth in uneven thuds. His thumb went looking for Kusanagi and found his bare belt. A stranger's meaty hand gripped a kid from his yard by the collar, and every muscle in Sasuke's body leaned toward it.
 
 He crammed both eyes shut.
 

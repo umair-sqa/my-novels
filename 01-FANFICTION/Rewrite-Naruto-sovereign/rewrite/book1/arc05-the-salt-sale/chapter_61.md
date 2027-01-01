@@ -94,7 +94,7 @@ Okabe wrote it. Ukai signed. Okabe signed. Mori signed last and pressed the seal
 
 ---
 
-Out in the dark by the roaring river, the four were already on the bank.
+Out in the dark by the roaring river, two of the four were already on the bank.
 
 Kenzō must have woken at the first grinding. He was standing on the gravel with his arms loose, waiting for an order he already knew was coming. Hayato stood beside him, half-dressed, his scarred forearms bare.
 
@@ -148,7 +148,7 @@ Tane turned to the stable. Mori stood in its doorway with the seal still in his 
 
 "The court says down!"
 
-Four pairs of hands dropped.
+The four broke their grip.
 
 In a heartbeat the glow died, a shutter slammed on a lamp. The river roared through the gap it left, a noise like a wall falling, and rolled across the strip in one brown sheet. It took the seed rows, the tent poles, the hen's basket, the pine.
 

@@ -14,7 +14,7 @@ Sasuke bared his teeth. "I am holding still. You are the one talking."
 
 "Talking is free. Gold is not."
 
-Naruto pressed heat into the sockets through the bandage and watched Sasuke's jaw lock against the pull. The tissue under the cloth took the glow and did not open. Sight stayed gone. Ordinary light stayed a rumor on the far side of linen.
+Naruto pressed heat into the sockets through the bandage and watched Sasuke's jaw lock against the pull. The heat eased the knot under his fingers. The instant he lifted them, the lids began to twitch again.
 
 Karin leaned in the doorway with a bowl of thin porridge and a face that had argued with sleep and lost.
 
@@ -30,7 +30,7 @@ Sasuke did not answer. His fingers found the cot rail and stayed there, white at
 
 By midday the gold had done what it could.
 
-Swelling went down. The bleeding slowed to a seep. Sasuke still saw nothing through the cloth but heat and pressure and the scrape of sandals on the annex boards. Naruto sat back with his wrists tingling and a joke stuck half formed on his tongue.
+Swelling went down. The bleeding slowed to a seep. Sasuke kept his eyes shut under the linen. Naruto sat back with his wrists tingling and a joke stuck half formed on his tongue.
 
 He flexed his fingers until the glow faded to skin. Healing work always left him hungry and loud. Today it left him hungry, loud, and short on miracles.
 
@@ -80,7 +80,9 @@ She filled the annex doorway and owned it before she spoke. Kakashi tipped his h
 
 "Sit," she said. "Show me."
 
-He sat. She peeled the linen with clean fingers and went still when the sockets showed: raw, swollen, ordinary sight gone to smear. Chakra flickered green under her palms. She worked in silence while Naruto watched her mouth go thin and her brows draw in, the face she wore when a bone would not set how she wanted.
+He sat. She peeled the linen with clean fingers and went still when the sockets showed: raw and swollen. "How many stitches in my cuff?"
+
+"Seven. You missed one at the seam." Chakra flickered green under her palms. She worked in silence while Naruto watched her mouth go thin and her brows draw in, the face she wore when a bone would not set how she wanted.
 
 Sasuke endured it with his teeth shut. When she finished she wrapped him again, tighter, edges neat.
 
@@ -88,7 +90,7 @@ Sasuke endured it with his teeth shut. When she finished she wrapped him again, 
 
 She kept her palms above the wrap a moment longer, green fading.
 
-"The pathways that feed the field are burned raw. Gold bought you tissue that will live. It did not buy you daylight. Force the eyes open now and you lose more than weeks."
+"Your sight's fine. The pathways you use to read those threads are raw. Naruto got the swelling down. Try cutting again now and it'll take longer than weeks."
 
 Naruto's grin slipped and came back crooked. "Weeks is a number. Numbers we can bully."
 
@@ -120,7 +122,7 @@ Kakashi drifted as far as the threshold, gaze loose on sandals and door frames.
 
 "Noted," Sakura said. "Now go watch a lane before I assign you bandage duty."
 
-She was supposed to go back up the road at sundown. She sat down on the stool instead, to finish a note, and when the lamp was lit she was still there, with her sandals hooked over the rung. Sasuke lay with his face turned to the scratch of her pen. When it stopped, his head came up an inch. It started again, and he put his head back.
+She was supposed to go back up the road at sundown. She sat down on the stool instead, to finish a note, and when the lamp was lit she was still there, with her boots hooked over the rung. Sasuke lay with his face turned to the scratch of her pen. When it stopped, his head came up an inch. It started again, and he put his head back.
 
 Naruto saw that. He ate his rice ball very loudly and said nothing at all.
 
@@ -160,7 +162,7 @@ Kenzō sat on the yard's far bench with the practice spear laid over both thighs
 
 The fist stayed shut. Pale ring light leaked between the fingers in a thin seam Naruto could almost hear. Kenzō watched the wall walk with heir stillness, Black quiet under both forearms, duties rearranged into a colder list he had not spoken aloud since the stone.
 
-Naruto left Sasuke at the trough for a breath and carried a second rice ball across the yard. He held it out until Kenzō's free hand took it.
+Naruto left Sasuke at the trough for a breath and carried a rice ball across the yard. He held it out until Kenzō's free hand took it.
 
 "Eat," Naruto said. "Closed palms still need mouths."
 
@@ -178,7 +180,7 @@ Sasuke's fingers found a knot in the fence and rested there. Sweat stood on his 
 
 "Once more and Sakura sits on both of us. I am pretty, but I am not that pretty under a medic."
 
-Sasuke walked once more anyway. At the corner post his boot caught a root and Naruto caught his wrist. Sasuke's mouth opened on a snap and closed again when Naruto said nothing funny for once.
+Sasuke walked once more anyway. At the corner post his bare foot caught a root and Naruto caught his wrist. Sasuke's mouth opened on a snap and closed again when Naruto said nothing funny for once.
 
 They stood in the alder shade with the strip noise going on beyond the fence: ferry talk, a White's cough, Ukai shouting a tally that somehow involved onions. Ordinary land. Expensive ordinary.
 

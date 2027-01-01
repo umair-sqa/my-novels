@@ -1,6 +1,6 @@
 # Chapter 96: The Thread
 
-*Kōgetsu. 2 to 4 July, year three.*
+*Kōgetsu. 2 to 5 July, year three.*
 
 ---
 
@@ -20,7 +20,7 @@ He tipped his chin north, toward the old road and the stone and everything beyon
 
 Karin set her own fingers on either side of the mark and threw her sensing into it.
 
-The land came first, the usual map of warm sparks: sleepers in the east row, Kenzō still bright and hard at the bench-house, Suzu a cool knot in the cold store under the hill. Then, under the fisherman's skin, something else.
+The land came first, the usual map of warm sparks: sleepers in the east row, Kenzō bright and hard just outside the clinic, Suzu a cool knot in the cold store under the hill. Then, under the fisherman's skin, something else.
 
 A thread.
 
@@ -48,7 +48,7 @@ Okabe had come in without asking and was already writing. "One mark," he said, a
 
 The fisherman nodded too fast. Karin wrapped his palm in clean cloth she knew would do nothing and sent him out with his wife before the questions in the lane could thicken into a crowd.
 
-When the door shut, she stood alone a moment with her sensing still half open. That thin north line stayed under everything else, a wire humming beneath floorboards.
+When the others followed them out and the door shut, she stood alone a moment with her sensing still half open. That thin north line stayed under everything else, a wire humming beneath floorboards.
 
 She scrubbed the table twice. The smell of boiled cloth rose off the basin. Outside, children ran past toward the wells, bare feet slapping, and for a breath the room was only boiled cloth and sunlight. Then the thread tugged, faint and patient, and the ordinary day thinned.
 
@@ -120,7 +120,7 @@ Akane's jaw worked. The mother stared at Karin hard enough to drill a hole.
 
 Silence held. Then Asa said, very small, "Can Suzu come?"
 
-"Suzu has cold-store duty," Akane said. Softened, barely. "Mina can sit with you until the lamp."
+"Suzu has cold-store duty," Akane said. Her voice softened a little. "Mina can sit with you until the lamp."
 
 The mother closed her eyes. Opened them. "Long house. Both of us. And if anybody chalks my door I want it washed before she sees it."
 
@@ -180,7 +180,7 @@ Three.
 
 The fourth arrived quieter.
 
-A hitch in the net. A new fine line pulling out of a palm somewhere near the common store, so soft she almost filed it under ordinary night noise. She followed it. Found a yard hand asleep on a grain sack with his fingers curled open and the pale ring already cooling in the skin.
+A hitch in the net. A new fine line pulling out of a palm somewhere near the common store, so soft she almost filed it under ordinary night noise. She followed it. Found the ferry boy asleep on a grain sack with his fingers curled open and the pale ring already cooling in the skin.
 
 He woke when she touched his wrist. Stared at his own hand. Said nothing for a long time.
 

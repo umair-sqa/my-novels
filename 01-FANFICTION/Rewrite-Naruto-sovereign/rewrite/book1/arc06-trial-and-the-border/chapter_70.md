@@ -1,6 +1,6 @@
 # Chapter 70: Old Enough
 
-*Kōgetsu, the clinic and the bench-house. 24 to 27 April.*
+*Kōgetsu, the clinic and the bench-house. 24 to 28 April.*
 
 ---
 
@@ -18,13 +18,13 @@ Eight days since the trial, and the hunt for the swordsman had come to nothing. 
 
 Shikamaru had gone home with the Leaf minute in his jacket, and word had come back four days later that Homura was confined to his house while the Hokage read it.
 
-Karin put two fingers on the inside of Suzu's wrist. The pulse was steady and slow, slower than it ought to be in a child of eleven who had just run up the clinic steps. Her nail beds were pale. There was frost in the creases of her sleeves, the thin dry kind that came off on your fingers like flour.
+Karin put two fingers on the inside of Suzu's wrist. The pulse was steady and slow, slower than it ought to be in a child of eleven who had run up the clinic steps. Her nail beds were pale. There was frost in the creases of her sleeves, the thin dry kind that came off on your fingers like flour.
 
 "You haven't eaten breakfast for three days," Karin said.
 
 "I ate."
 
-"Hibiki ate. You sat next to him and moved the bowl." Karin let go of the wrist. "She told me. She thinks you're dying. She's started being nice to you."
+"Hibiki ate. You sat next to her and moved the bowl." Karin let go of the wrist. "She told me. She thinks you're dying. She's started being nice to you."
 
 Suzu's mouth twitched. She smoothed it away before it could get anywhere.
 
@@ -62,7 +62,7 @@ Akane's hands stopped in the water.
 
 Karin regretted it as soon as it was out. She kept her face still and waited anyway, because it was also true.
 
-"The man who took the judge's case," Karin said more quietly, "cut two guards to get her page. He's walking around somewhere with her mother's name in his pocket. She's sitting on my cot not eating." She pushed her glasses back. "That's the worst way round I can think of."
+"The man who took the judge's case," Karin said more quietly, "cut two guards to get that case. He's walking around somewhere with her mother's name in his pocket. She's sitting on my cot not eating." She pushed her glasses back. "That's the worst way round I can think of."
 
 Akane rinsed the basin and set it upside down on the trough's edge. Then another. She lined them up straight, all six, before she said anything.
 
@@ -150,7 +150,7 @@ Kanoe turned to her. Something passed across her face and was gone.
 
 "I don't know where she went that winter," she said. "The next spring, the Cold House took on a woman from that coast to keep the jars cold. She made ice out of the air, with no water to hand. She asked for the work."
 
-She paused. "She never asked for more wages either. I remember that, because everyone asks for more wages. I never set eyes on her. Fuyu's people paid her by the hand."
+She paused. "She never asked for more wages either. I remember that, because everyone asks for more wages. I never saw her at the Cold House. The house paid her by the hand."
 
 The room had gone very quiet.
 
@@ -178,7 +178,7 @@ He went out. Kenzō scrambled up off the step to get out of his way.
 
 ---
 
-Karin caught him at the south gate with his pack already on, in the last of the light.
+Karin caught him at the west gate with his pack already on, in the last of the light.
 
 "You'll take the Rain road?"
 
@@ -196,7 +196,7 @@ He eyed the jar for a second, then took it and tucked it in his coat.
 
 "What do you think I've been doing?"
 
-That got the very corner of his mouth. Then he turned and went up the south road at a walk that became a run before the first bend, and she lost him in the dusk.
+That got the very corner of his mouth. Then he turned and went up the north fork of the Rivers road at a walk that became a run before the first bend, and she lost him in the dusk.
 
 Karin went back to the clinic and checked the glass on Suzu before bed. A degree down. Only one now. Suzu had eaten half a bowl of millet and gone to sleep with both stones in her fists and the word *Tsurara* written in Kanoe's hand on the sheet under her pillow, where Karin pretended not to see it.
 
@@ -224,13 +224,13 @@ Two nights later, Karin woke in the dark and knew at once that something had wok
 
 She lay still on the clinic floor and listened. The cots breathing. A dog down by the wells. Wind in the thatch. Nothing else.
 
-Then she reached out with the other sense, the one she'd had since before she could talk, and felt the land as she always felt it at night: four hundred small warm sparks asleep in their rows, the bright hard knot of Kenzō on watch at the bench-house, the slower glow of Kurogane by the Grass fire.
+Then she reached out with the other sense, the one she'd had since before she could talk, and felt the land as she always felt it at night: hundreds of small warm sparks asleep in their rows, the bright hard knot of Kenzō on watch at the bench-house, the slower glow of Kurogane by the Grass fire.
 
-And beyond the east fields, out where the old road crossed the boundary ditch, two chakras that were new since sundown.
+And beyond the west fields, out where the old road crossed the boundary ditch, two chakras that were new since sundown.
 
 She sat up.
 
-They were at the border stone. She knew them. She'd felt them twice before, across the river at Hanare and on the shingle at the coast, and she'd have known them anywhere.
+They were at the border stone. She knew them. She'd felt them before, across the river at Hanare, and she'd have known them anywhere.
 
 One was cold. Deep and very cold, cold through and through, like reaching into a well in winter and finding no bottom.
 

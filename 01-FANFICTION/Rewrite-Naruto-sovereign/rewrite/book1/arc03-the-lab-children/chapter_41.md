@@ -2,9 +2,9 @@
 
 *March. The western riverbed, the inn, the dawn yard.*
 
-The thaw came early that March, and the roads east of Kōgetsu ran with brown water from morning to night. Gaara had meant to turn back at the Grass border. He was still walking.
+The thaw came early that March, and the roads west of Kōgetsu ran with brown water from morning to night. Gaara had meant to turn back at the Grass border. He was still walking.
 
-Sand was useless in mud. It clotted on his sandals and wouldn't answer. The column crawled at the speed of its worst axle and its slowest grandmother, through villages that had seen too many armies pass. Every one of them watched the carts go by with the same arithmetic in its eyes. How many mouths. How many blades.
+The sand underfoot had turned to mud. It clotted on his sandals and wouldn't answer. The column crawled at the speed of its worst axle and its slowest grandmother, through villages that had seen too many armies pass. Every one of them watched the carts go by with the same arithmetic in its eyes. How many mouths. How many blades.
 
 A girl of about seven had attached herself to his left side outside Suna and stayed there. Mio. She carried a cloth bag against her chest with both arms and never set it down. On the third day she'd asked him whether this was the place where you got counted if you asked.
 
@@ -30,7 +30,7 @@ Then he spread his fingers, and the sand rose.
 
 ---
 
-The light was going gray over the western riverbed, and rain spat on the flood. The sand poured from the gourd, lifted off the bank, shook loose from the hems and hoods of four hundred travelers, and ran out across the flood in a flat gray band that stiffened as it went. A cart's width. Two hundred paces long. Brown water slapped at its edges and found no gap.
+The light was going gray over the western riverbed, and rain spat on the flood. The sand poured from the gourd, lifted from under the dry lip of the bank, shook loose from the hems and hoods of four hundred travelers, and ran out across the flood in a flat gray band that stiffened as it went. A cart's width. Two hundred paces long. Brown water slapped at its edges and found no gap.
 
 "Walk," Gaara said. "Keep moving. Eyes on the far side."
 

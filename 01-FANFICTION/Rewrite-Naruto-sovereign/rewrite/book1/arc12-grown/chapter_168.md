@@ -4,7 +4,7 @@
 
 ---
 
-Before the school bell rang, early June haze warmed the awning yard in Kōgetsu. Dust lifted under the canvas, carrying the smell of crushed barley and overnight well water.
+Before the school bell rang, a June haze warmed the awning yard in Kōgetsu. Dust lifted under the canvas, carrying the smell of crushed barley and overnight well water.
 
 Natsu set his census ledger flat across Okabe's ink table and pinned its curled corners with two river stones. Ink darkened the pad of his left thumb before sunrise.
 
@@ -24,7 +24,7 @@ Across the dawn yard, Akane's whistle cut the morning hush. Poles cracked wood. 
 
 Above the clinic eaves, Hotaru sat beside the chimney with both lids closed and hands folded on her shins. She stayed still while the yard noise woke.
 
-Natsu lifted the watched guests column, started back in March after Cloud's extra hooded rider stepped off the road. His April entry sat near the top: the Leaf grain trader fined thirteen measures after Ren caught the lie in his hands.
+Natsu lifted the watched guests column, started back in March after Cloud's extra hooded rider stepped off the road. His April entry sat near the top: the Leaf grain trader ordered to return thirteen measures after Ren caught the lie in his hands.
 
 Beside that entry ran a dry red note he had inked at Okabe's elbow. *Right palm. Pale ring cut away by knife. Crossing stamp: Cloud south post.*
 
@@ -60,7 +60,7 @@ Natsu stopped at the cooper's yard where wet cedar shavings curled around wooden
 
 "Census mark," Natsu said, offering the chalk slate. "Name, birth road, crossing date. Bench wants every line checked."
 
-Nobu took the slate with stiff fingers. His right hand gripped the rim hard enough that tendons jumped behind his knuckles. When he lifted his left wrist to wipe sweat, the cuff slid back two inches across his open palm.
+Nobu took the slate and the chalk with stiff fingers. His right hand gripped the rim hard enough that tendons jumped behind his knuckles. When he lifted his left wrist to wipe sweat, the long cuff slipped off his palm.
 
 Pale skin rose there in a tight circle, smooth and shiny inside an old knife track. He yanked the cloth down at once and wrote *Nobu* in thick strokes.
 
@@ -76,13 +76,13 @@ The mill yard smelled of crushed wheat and hemp twine. Two newcomers hauled flou
 
 He held up his chalk slate and asked for their marks. The nearer man wiped dusty hands on his apron and signed *Tōji*, fingers hooked tight. White flour lingered inside a round pale seam along his palm.
 
-His partner signed beside him with clean creases and thick plow calluses. Tōji passed the slate back first and stepped behind the sacks.
+His partner signed below him, showing clean creases and thick plow calluses. Tōji took the slate and passed it back and stepped behind the sacks.
 
 "Cloud south?" Natsu asked, checking his folded guest strip.
 
 "Came through at thaw," Tōji said. "My cousin digs the long ditch now."
 
-Natsu recorded both lines and left the cousin unasked. Farther down the east lane he caught a third pale seam on a stonemason's hand as he passed back his stylus. Each time a newcomer snapped his fist closed early, his count slowed.
+Natsu recorded both lines and left the cousin unasked. Farther down the east lane he caught a third pale seam on a stonemason's hand as he passed back the chalk. Each time a newcomer snapped his fist closed early, his count slowed.
 
 Four other east row newcomers showed bare callused palms with clean creases. By the time the school bell rang once for midday rest, three fresh names held tiny dots beside the April grain trader.
 
@@ -118,21 +118,21 @@ Smooth white rings sat across both open hands. One pointed toward the mill with 
 
 Ren dipped his chin once and walked beside Natsu toward the bakehouse lane.
 
-He marked two fresh dots beneath the ditch heading outside the charcoal shed. A lean man named Saburō crouched bagging dark sticks from a split basket, forearms blackened to the elbows.
+Natsu marked two fresh dots beneath the ditch heading outside the charcoal shed. A lean man named Saburō crouched bagging dark sticks from a split basket, forearms blackened to the elbows.
 
 Ren stopped to ask for tinder twigs. When Saburō counted brass change across his open palm, fine black dust stayed wedged inside a tight round scar where healed skin ran smooth against the grime.
 
-Ren paid in plain copper, waited until the shed cleared, and tapped one finger against Natsu's sleeve. "Seven," he said. "Even soot keeps that shape."
+Ren pocketed the change, waited until the shed cleared, and tapped one finger against Natsu's sleeve. "Seven," he said. "Even soot keeps that shape."
 
 They walked Kōgetsu in quiet turns through the thick afternoon. Ren never tugged a sleeve or asked for a palm. He bought salted plums, handed rope to an inn hostler sweeping stalls, and passed dry shingles up to a roof thatcher.
 
-One dropped coin made the hostler bend and open both hands flat over grit. A tilted cedar plank above the eaves forced the thatcher to brace a scarred grip hard against the ridgepole.
+One dropped coin made the hostler bend, baring the ridge on his palm as he brushed grit from the copper. A tilted cedar plank above the eaves forced the thatcher to brace a scarred grip hard against the ridgepole.
 
 Past the toll stall, a harness patcher pulled waxed thread with the pale circle beneath his thumb turned skyward. Behind the bean shed, a salt porter caught a slipping tub edge on his ringed right palm.
 
 Last came a reed weaver named Fusa beside Kōgetsu's west gate. She parted dry river stalks with wide open fingers, and sunlight struck the pale cut ring across her left palm.
 
-Two tannery hands and nine traders along the side lanes held clean skin, callused straight by honest work. Natsu marked the final slate line and counted his margin dots twice.
+Two tannery hands and nine traders along the side lanes held clean skin, callused and unmarked. Natsu marked the final slate line and counted his margin dots twice.
 
 "Twelve," Natsu said, lips pressed thin. "Every one working a plain trade. Every brand cut away."
 
@@ -140,15 +140,15 @@ Ren glanced back toward the west gate where Fusa bent over her dry reeds. "Wait 
 
 ---
 
-The school bell rang dismissal down the lane as amber dusk settled over the awning yard at the close of a hot June day. Cookfire smoke drifted past the sealed wells, carrying garlic, cedar ash, and boiled rice.
+The school bell rang dismissal down the lane as amber dusk settled over the awning yard at the close of the last day of June. Cookfire smoke drifted past the sealed wells, carrying garlic, cedar ash, and boiled rice.
 
-Natsu struck a match for Okabe's small brass lamp and spread his finished crossing ledger flat. Eleven hundred and forty-two living souls stood logged, house by house and jar by jar, with one blotted line dry in its corner.
+Natsu struck a match for Okabe's small brass lamp and spread his finished crossing ledger flat. Eleven hundred and forty-two living souls stood logged, house by house. The blot stayed on the loose slate.
 
 Ren drew two narrow columns on a fresh scrap board. "Clean palms first," he said. "Read where they crossed the border."
 
 Natsu dragged his ink-stained forefinger down the sixteen clean entries, reading the marks pressed onto their arrival slips. "Four Leaf west road. Three Grass. Three Sand. Two Iron pass. Two Rain. One from Cloud north, one from Cloud east."
 
-Sixteen plain hands scattered across six ordinary borders. Nothing clustered behind a single fence.
+Sixteen plain hands scattered across seven crossing posts. Nothing clustered behind a single fence.
 
 Ren moved the brass lamp closer. Yellow oil light pooled across April's dry red note and the eleven fresh lines stacked beneath it.
 
@@ -166,7 +166,7 @@ Ren pushed back his stool, lifted Mori's cedar document chest from behind the be
 
 Inside sat Toki's envoy papers, written in gray ink and stamped with Cloud's border mark beside his traveling roster.
 
-Ren laid Toki's crossing sheet flat beside the twelfth line of Natsu's ledger. Lamplight glinted across two dry black stamps resting side by side on the scarred oak table. Same chipped corner. Same clerk's slanted stroke.
+Ren laid Toki's crossing sheet flat beside the twelfth line of Natsu's ledger. Lamplight glinted across two dry black stamps resting side by side on the scarred oak table. Same chipped corner. Same square hand.
 
 Natsu stared down at the matching marks. Ink had cooled dark across his thumbnail.
 

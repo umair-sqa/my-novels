@@ -60,7 +60,7 @@ Naruto's face opened wide at the mention of the houses. When the man named four 
 
 Sasuke crossed three paces of ash before the cord settled.
 
-The man flinched back half a step, boots skidding in loose grit. Sasuke's hand slammed shut over the wooden rod at the top of the open scroll and jerked the clerk forward an inch, while hot pressure flared behind Sasuke's lids. Pale rings flickered once across both dark eyes before he blinked them black again.
+The man flinched back half a step, boots skidding in loose grit. Sasuke's hand slammed shut over the wooden rod at the top of the open scroll and jerked the clerk forward an inch, while hot pressure flared behind Sasuke's left eye. Pale rings flickered there once before he blinked them away.
 
 The four chūnin froze under the empty poles. Nobody moved a finger toward a pouch.
 
@@ -214,6 +214,8 @@ Naruto's gaze traveled down the glinting rows of red, stopped on a jar marked wi
 
 Sasuke stood by the desk and waited while Naruto put it together. It took several breaths. When Naruto finally did, the color drained out around his mouth. He set the scroll case down flat on the edge of the desk, pulled his fingers off the leather fast, and wiped his palm hard across his thigh.
 
+Kakashi slid the case under his arm. "I'll put this with Sakura's copies."
+
 Neither of them spoke on the climb back up into the daylight.
 
 ---
@@ -232,7 +234,7 @@ Sasuke opened his left hand. The crescent still sat there, dimmed along both hor
 
 "Karin says months," Naruto said. "Maybe a year if we stay out of trouble. Less if we don't." A crooked grin tugged at one side of his mouth, quieter than at noon. "So we'll get less."
 
-He scratched one ankle through his sock, eyes dropping to Sasuke's clenched hand. "Those jars back there," Naruto said. "Shouldn't have pushed the main gate on you before we saw inside."
+He scratched one ankle through his sock, eyes dropping to the crescent in Sasuke's palm. "Those jars back there," Naruto said. "Shouldn't have pushed the main gate on you before we saw inside."
 
 Sasuke closed his fingers over the fading mark. "Konoha's not the only place with cellars," he said. "And I'm still not letting anyone hang my name on their fence."
 

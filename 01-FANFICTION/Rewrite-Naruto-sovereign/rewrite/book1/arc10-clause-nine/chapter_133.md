@@ -1,6 +1,6 @@
 # Chapter 133: Second Walk
 
-*Border stone and yard, Kōgetsu. 21 August, year three.*
+*Border stone and yard, Kōgetsu. 21 to 22 August, year three.*
 
 ---
 
@@ -14,7 +14,7 @@ They made a line. It ran from the clinic step to the wells. It was humming.
 
 "Oh, that's clever," said Karin's voice, very thin, from the dark. "That's horrible. It's learned."
 
-Hayato's Whites had their orders. The first pair ran in, got the ferry boy by the belt and hoisted him clear of the ground, gently, just as they'd drilled. The whole line went with him. The wool-carder on his left was jerked down on her knees, and the man beyond her fell across her back. Somebody's arm cracked.
+Hayato's Whites had their orders. The first pair ran in, got the ferry boy by the belt and hoisted him clear of the ground, gently, just as they'd drilled. The whole line went with him. A woman on his left was jerked down on her knees, and the man beyond her fell across her back. Somebody's arm cracked.
 
 Asa was the seventh along, and she was so small that she swung.
 
@@ -34,11 +34,11 @@ They put him down. The line straightened itself. All forty faces turned north, a
 
 "On their feet? They'd go on walking. They'd leave their feet behind."
 
-Kenzō had the spear in his left hand. His right was shut, as it had been shut for nine days, on the thing that hummed a different tune. He was a slow thinker. He knew it, and he'd been told so by experts.
+Kenzō had the spear in his left hand. His right was shut, as it had been for most of the nine days since the first walk, on the thing that hummed a different tune. He was a slow thinker. He knew it, and he'd been told so by experts.
 
 He watched that long line sway up the lane, hand in hand, like children being taken somewhere by a schoolmaster, and he tried to think who the schoolmaster was.
 
-There wasn't one. The front of the line was the big yard hand, Sōta. He held his brother's empty sleeve in one fist; the boy had tried to hang on to him, and had been left standing in his shirt. And Sōta's other hand, the leading one, was stretched out in front of him, open, with nobody in it.
+There wasn't one. The front of the line was the big yard hand, Sōta. His brother's empty sleeve trailed from the fist that held the next walker's hand. The boy had tried to hang on to him and been left standing in his shirt. And Sōta's other hand, the leading one, was stretched out in front of him, open, with nobody in it.
 
 It was groping about a little, as he came.
 
@@ -50,7 +50,7 @@ He put the spear into Kakashi's arms and got down off the stone.
 
 ---
 
-He had never left it in the dark before. Forty-odd nights he had stood on that rock. It was the only order he'd ever been given that he had liked. *Somebody holds the stone, and that's me.* His back felt bare.
+He had never left it in the dark before. All summer he had stood watch on that rock. It was the only order he'd ever been given that he had liked. *Somebody holds the stone, and that's me.* His back felt bare.
 
 He walked down the lane toward them, faster and faster, with his sandals slapping, and at the last hut he turned round and put himself in front of Sōta, with his back to him.
 
@@ -76,7 +76,7 @@ He took them round the stone.
 
 He couldn't think of anywhere else. He led them back up the lane in a long shining string, and round by the ditch, and past the alder, and when he came to the rock again he kept it on his left hand and went on. 
 
-By the third time round, the head of the line had caught up with the tail. The wool-carder's old fingers opened and shut on the air, and found his spare hand, and took it.
+He drew the circle tighter on each turn. By the third time round, the head of the line had caught up with the tail. The wool-carder's old fingers opened and shut on the air, and found his spare hand, and took it.
 
 Then they were a ring. There wasn't any north in it. There was only the next person's back.
 
@@ -88,7 +88,7 @@ An hour is a long time to walk in a circle. Nobody had told him that. After an h
 
 The families had come out. They'd been ordered to stay in, and they had come out anyway, and stood along the lane with lanterns, and as the ring came round each would wait for the one that was theirs, and say something. *There you are, Father. Still going. Mind that stone, now.* The next time round, they'd say it again.
 
-Eiji walked beside his brother the whole night, inside the ring, half naked, holding the empty sleeve. He was singing to him. It was a very bad song.
+Eiji walked beside his brother the whole night, inside the ring, half naked, holding the loose end of the sleeve. He was singing to him. It was a very bad song.
 
 "One more," Kenzō said, whenever they passed the alder. "Good. One more."
 
@@ -106,7 +106,7 @@ On the next round somebody had laid straw where the ditch path was wet. On the r
 
 ---
 
-He never saw the knife.
+He never saw the knife come out.
 
 He couldn't have done much about it. He had a hand in each hand. He saw a White at the ditch open her mouth, and he saw a man come out from behind the granary, a tidy man, with a Leaf plate worn dead straight across his brow.
 
@@ -120,6 +120,8 @@ If Kenzō let go, he could stop him. It would be easy. If he let go, the ring wo
 
 He brought the Black up over his wrist, as much as he had left, and he held on.
 
+A marked kunai struck the mud beside Sōta's foot.
+
 There was a bang.
 
 It was a flat, hard noise, like a plank dropped on a stone floor, and Kakashi was there. He was standing in the ring where there'd been only trampled mud. He was side on, with one sandal missing.
@@ -128,7 +130,7 @@ He had the clerk's knife hand by the wrist, at the end of a very long night, wit
 
 It lit up the yard. For an instant every face in the ring had a shadow, all pointing outward. The knife spun away and stuck in the alder. The clerk folded up at the knees, and Kakashi let him down quite tenderly, and stepped over him, because the ring was coming round.
 
-"That was the right place," he said, sounding rather surprised. "That's the first time I've come out in the right place."
+"That was the right place," he said, sounding rather surprised. "That's the first time I've come out in the right place with a knife coming at somebody."
 
 "Mind your foot," said Kenzō.
 
@@ -142,7 +144,7 @@ It let them go a little before dawn.
 
 He felt it. It drew off, slowly, like a big animal getting up from where it has been lying. The hum went ragged. Up and down the ring people started to stumble, and yawn, and blink at their own hands.
 
-"What's all this?" said the old wool-carder crossly, a pace behind him. "Whose is this? Let go, young man. I'm seventy-one."
+"What's all this?" said the old wool-carder crossly, a pace ahead of him. "Whose is this? Let go, young man. I'm seventy-one."
 
 Kenzō tried. He couldn't make his fingers open. In the end Hinata did it for him, one at a time, kneeling in the mud, with blood dried in two lines under her eyes. When the last came loose he sat down on the ground where he was.
 

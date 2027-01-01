@@ -6,15 +6,15 @@
 
 Akane heard the bench bell before she finished counting heads.
 
-Nine under the long-house eaves. Shun listening. Ren and Natsu arguing over a bottle cap. Kaito with his hands in his pockets. Mina showing a smaller gray patch to anyone who would look.
+Eight of her own under the long-house eaves, and Mina with them. Shun listening. Ren and Natsu arguing over a bottle cap. Kaito with his hands in his pockets. Mina showing a smaller gray patch to anyone who would look.
 
-Hotaru kept her lids closed. Daichi and Yuzu shared a melon heel. Suzu sat with frost still ghosting her knuckles from the morning trough, fingers flexing, testing whether the ice coat from four nights back might climb them again.
+Hotaru kept her lids closed. Daichi and Yuzu shared a melon heel. Suzu sat with frost still ghosting her knuckles from the morning trough, fingers flexing, testing whether the ice coat from five nights back might climb them again.
 
 "Stay," Akane said. "If the bell rings twice more, you go inside and you latch."
 
 She did not wait for argument. She walked.
 
-The lane held August heat and the smell of wet grain. Hayato's Whites were already forming a loose line near the bench-house door. Kakashi stood in the shade watching the visitor's feet. Kenzō held the stone end of the yard with the spear upright, Black still new under his skin from yesterday's test.
+The lane held August heat and the smell of wet grain. Hayato's Whites were already forming a loose line near the bench-house door. Kakashi stood in the shade watching the visitor's feet. Kenzō stood just inside the door facing the stone with the spear upright, Black still new under his skin from yesterday's test.
 
 The woman from the stone stood in front of the bench table.
 
@@ -54,7 +54,7 @@ Akane's jaw locked.
 
 "And the children," the woman went on, mild. "All of them. Clear of any claim the circle might write. Night walks end. Humming ends. The tug north in the dark ends with them."
 
-Suzu would hear that word clear and run it against Hisame's scar. Akane kept her face flat for the nine even though the nine were not in the room.
+Suzu would hear that word clear and run it against Hisame's scar. Akane kept her face flat for the others even though they were not in the room.
 
 "In exchange," Mori said.
 
@@ -78,7 +78,7 @@ The woman stepped forward into the Whites' reach without being told. She laid he
 
 Pulse steady at her throat. Eyes level. Weight even on both feet while the Whites boxed her in. Akane filed the composure without blessing it.
 
-Hinata stood behind Karin now, Byakugan shut for the moment, hands quiet. She would open them later. Akane already knew what she would see: lines running north, and one faint line running up.
+Hinata stood behind Karin now, Byakugan shut for the moment, hands quiet. She would use her eyes later. Akane already knew what she would see: lines running north, and one faint line running up.
 
 "A day," the woman said. "You answer at this time tomorrow. At the stone or at this table. If you refuse, we count you as the letter promised. If you accept, the lifts begin before the next night walk."
 
@@ -112,7 +112,7 @@ She left them to their ink and their spears.
 
 Outside, Hayato had the Whites walking the lane in pairs. Jūgo stood near the clinic with a bird on his wrist, gentle eyes on the road the woman had taken. Shinjirō carried a sack past and did not ask. The land made ordinary afternoon noise around a new kind of quiet.
 
-Akane went to the long house. The nine were where she had left them, mostly. Shun's head came up first.
+Akane went to the long house. The children were where she had left them, mostly. Shun's head came up first.
 
 "What," he said.
 
@@ -148,7 +148,7 @@ Night came thick and warm over the whole lane.
 
 Akane sat on the long-house threshold with her back to the latch and the fork across her knees. Crickets. A goat bell. The well guards' soft shift change. Far off, someone in the east row coughed and settled.
 
-Inside, the nine slept or pretended. Suzu's breathing had the uneven catch of a child who had learned a new kind of stuck. Shun murmured once in a dream and went quiet.
+Inside, the other eight slept or pretended. Suzu's breathing had the uneven catch of a child who had learned a new kind of stuck. Shun murmured once in a dream and went quiet.
 
 Akane watched the lane.
 
@@ -172,7 +172,7 @@ Akane kept the fork across her knees. "The heir answers tomorrow."
 
 "I don't care what book she holds." The mother's voice broke, then came back hard. "I care that Asa stays in her bed. You have a mother's name in the north. You understand wanting. So hear me."
 
-Akane's jaw ached from holding still. Heat crawled up her neck. She thought of the fork at Kenzō's face and of waiting while Sasuke walked ice. She thought of free and collar in the same soft sentence.
+Akane's jaw ached from holding still. Heat crawled up her neck. She thought of her fist at Kenzō's face and of waiting while Sasuke walked ice. She thought of free and collar in the same soft sentence.
 
 The mother climbed one step. Close enough for Akane to see the wet on her lashes and the set of her mouth.
 

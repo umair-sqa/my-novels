@@ -10,7 +10,7 @@ Gray light sat on the old road. Frogs still argued in the ditch. His spear tip l
 
 A month of mornings. Nobody had crossed who should not have crossed. The clear-wax letter had gone north in a pocket. The stone under his palm was only stone again, cold and clean.
 
-The chalk from June had washed off in the last rain. He checked the flat top anyway. Empty.
+The last rain had washed the road grit off the stone. He checked the flat top anyway. Empty.
 
 Kenzō breathed out through his nose and turned for home.
 
@@ -38,15 +38,15 @@ Kenzō fixed it. Sweat ran into his eyes. He dragged a forearm across his face a
 
 When the sun cleared the clinic roof, the yard master clapped once. Spears grounded. The line broke for water at the trough. Someone laughed. Someone cursed a blister. The yard smelled of dust and wet wood.
 
-Kenzō drank from the ladle and watched Hayato correct a White's grip with two fingers and a short word. A month ago that had been Kenzō's whole work. Now the spear on the fence was the real one. Eighteen years after Iron took his post away, a country had handed him its border, and some mornings the weight of it still caught him in the back.
+Kenzō drank from the ladle and watched Hayato correct a White's grip with two fingers and a short word. A month ago that had been Kenzō's whole work. Now the spear on the fence was the real one. Nineteen years after Iron took his post away, a country had handed him its border, and some mornings the weight of it still caught him in the back.
 
 Genta came jogging up with a brown nanny on a short lead and a face already set for trouble.
 
-"She got into Okabe's beans," he said. "Again. He wants the bench."
+"She got into the bean patch by Okabe's place," he said. "Again. The woman who planted it wants the bench."
 
 Kenzō closed his eyes for half a breath. Then he took his spear from the fence and set it on his shoulder.
 
-"Of course he does."
+"Of course she does."
 
 ---
 

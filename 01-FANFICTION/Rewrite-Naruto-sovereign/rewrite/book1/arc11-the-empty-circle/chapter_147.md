@@ -10,13 +10,13 @@ He had left Suna under a sealed order and a short list of salt miles.
 
 He had crossed the last salt flats in the dark with the gourd heavy and the stars clean. The jonin had asked for a speech at the gate. Gaara had given them a nod and the road.
 
-Hinata had matched his pace without filling the quiet. That suited him. Sand worked better when mouths stayed shut.
+Hinata had joined him at the last relay on the salt road and matched his pace without filling the quiet. That suited him. Sand worked better when mouths stayed shut.
 
 Twice on the ride he had stopped to let her confirm threads in the distance. Twice she had found only ordinary desert sleep. The house ahead kept its loud work for wrists and wells.
 
 Salt crust whitened the road for the last three miles. The yard smelled of camel and old tar. A lamp still burned under the gate arch where two men in dust coats stood with spears that had never seen a real line.
 
-Hinata walked at his left shoulder with her pack light and her eyes dark. Three Sand jonin kept to the scrub fifty paces back, waiting on his hand. Kankurō had stayed in Suna with the council and a warning against inventing speeches in Gaara's absence.
+Hinata walked at his left shoulder with her pack light and her pale eyes quiet. Three Sand jonin kept to the scrub fifty paces back, waiting on his hand. Kankurō had stayed in Suna with the council and a warning against inventing speeches in Gaara's absence.
 
 Gaara stopped where the salt met packed clay. The gourd on his back shifted once, listening.
 
@@ -60,13 +60,13 @@ They cleared the guest rooms next. Four clerks in clean travel coats. Four wrist
 
 "Buyer marks," she said after a glance. "Salt miles. Night rates. Child counts in the margin."
 
-Gaara tasted the buyer sheet for ink age and found it recent. He put it in his vest. He left the clerks unspoken to. Sand walked them into the yard in a neat line and sat them in the salt where the jonin could count heads.
+Gaara ran a thumb along the margin. The ink still came off. He put it in his vest. He left the clerks unspoken to. Sand walked them into the yard in a neat line and sat them in the salt where the jonin could count heads.
 
 The kitchen pair came last, flour on their sleeves and rings under the flour. One wept without sound. Gaara left the tears alone and sealed the wrists.
 
 Eleven marked. One clean gate. The clay stayed free of blood.
 
-Gaara had the jonin bind the clean gate man with ordinary rope and set him on water duty. Kindness was a tool here, same as grit. A man who still had a clean wrist could carry cups without teaching the house a new song. Hinata checked the bound man's pathways once and nodded. Clean stayed clean.
+Gaara had the jonin bind the clean gate man's hands in front with a span of rope between them and set him on water duty. Kindness was a tool here, same as grit. A man who still had a clean wrist could carry cups without teaching the house a new song. Hinata checked the bound man's pathways once and nodded. Clean stayed clean.
 
 Camel bells knocked once in the outer pens and went still. The caravanserai's upper shutters stayed shut. Whoever had owned the morning count had already spent it on flight.
 
@@ -98,13 +98,13 @@ She paused, listening inward.
 
 Gaara considered that. Brands that pointed away from their own well. A house that kept its quiet nights upstairs and its mouth somewhere else.
 
-He sent a thin ribbon of sand down the ladder first. It tasted tar on the rungs. It tasted fresh pitch on the rock face where fingers had pressed hard within a day. It found no water and no soft thing waiting.
+He sent a thin ribbon of sand down the ladder first. It tasted tar on the rungs. It tasted fresh pitch on the rock face where fingers had pressed hard in the last two days. It found no water and no soft thing waiting.
 
 "I go," Gaara said.
 
 Hinata shook her head. "I go with you. Pathways first."
 
-He left the argument alone. Sand made a platform under both of them and lowered them past the first bend at a pace that let her eyes work. The black rock drank the courtyard light. Gaara fed a pale sheet of sand along the wall for a glow that owed nothing to fire.
+He left the argument alone. A jōnin brought the gate lamp and nestled it in a bed of sand at his feet. Sand made a platform under both of them and lowered them past the first bend at a pace that let her eyes work. The black rock drank the courtyard light. Gaara lifted the gate lamp from its bed of sand and held it high.
 
 Tar prints showed on the handholds. Fresh. A man's weight, then a lighter one, then another man. The prints went down. The prints left no climb back.
 
@@ -134,9 +134,9 @@ Gaara set the eleven branded in a second row facing the well. He had the clean g
 
 Silence held. A camel complained. One clerk's throat worked.
 
-Hinata stepped closer to the clerk with the swallowed paper's twin still in his coat. Her Byakugan stayed lit.
+Hinata stepped closer to the clerk with a second folded sheet still in his coat. Her Byakugan stayed lit.
 
-"His pulse climbed when you asked," she said. "Left path. He knows."
+"His pulse climbed when you asked," she said. "Left path. Ask him first."
 
 Gaara turned that clerk's sand cuff a fraction tighter. Short of blood. Long enough for honesty.
 
@@ -158,13 +158,13 @@ He had the marked line drink first, one cup each, watched by sand. Thirst made p
 
 Gaara sent two jonin for water and dry bread from the kitchen stores. He sent the third to ride a short tube back along the salt road: house taken, eleven marked, well open, no living below. He kept the buyer sheet in his vest for Okabe's kind of ink.
 
-Hinata rinsed her temples with a damp cloth and let the Byakugan fade. Ordinary dark returned to her eyes. She looked younger without the veins. She kept the same hard edge.
+Hinata rinsed her temples with a damp cloth and let the Byakugan fade. The veins at her temples settled. She looked younger without the veins. She kept the same hard edge.
 
 "The north braid is still loud," she said. "Clearing this yard leaves the road it points to."
 
 "I know," Gaara said.
 
-He walked the courtyard rim once more. Salt. Tar. Camel. The slab lying on its side, pulled too late to hide the mouth. Sand whispered along the well's lip and tasted the fresh prints again.
+He ordered the slab replaced and sealed as soon as he finished the last inspection. He walked the courtyard rim once more. Salt. Tar. Camel. The slab lying on its side, pulled too late to hide the mouth. Sand whispered along the well's lip and tasted the fresh prints again.
 
 Down. Down. Down.
 

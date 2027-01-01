@@ -6,13 +6,13 @@
 
 Hotaru counted on her fingers because her mother had taught her to.
 
-Left hand for ones, right hand for tens. A finger folded for each pulse that came down the thread, then unfolded when the run stopped, and the number said out loud before it could slip away. *Fourteen.* Ren wrote it on the slate. *Three.* Ren wrote it. *Twenty-two.*
+Her left thumb counted the joints of her fingers, her right hand the tens. A touch for each pulse that came down the thread, and the number said out loud before it could slip away. *Fourteen.* Ren wrote it on the slate. *Three.* Ren wrote it. *Twenty-two.*
 
-The thread hung in the air above the well where nobody else could see it. To her it was a cord of dull red light no thicker than a hair, running down from the eaves of the long-house, where her mother's room was, across the yard, and into the water. Below the water it went on, fainter and fainter, until the stone swallowed it.
+The thread hung in the air above the well where only Sasuke could see it with her. To her it was a cord of dull red light no thicker than a hair, running down from the eaves of the long-house, where her mother's room was, across the yard, and into the water. Below the water it went on, fainter and fainter, until the stone swallowed it.
 
 When her mother walked, the light ran along it in little beads. When her mother stopped, the beads stopped.
 
-She had worked that out by the second morning. It had taken her the whole first day to believe it.
+She had watched it all night and named the steps at dawn. It had taken her the whole first day to believe it.
 
 ---
 
@@ -117,7 +117,7 @@ He sat on the step below Hotaru, forearms on his knees, and looked where she loo
 
 "Ren did."
 
-"Ren heard it. You read it." He kept his face to the yard. "I watched that thread for two days and saw lights in it. I didn't see feet."
+"Ren heard it. You read it." He kept his face to the yard. "I watched that thread beside you and saw lights in it. I didn't see feet."
 
 Hotaru pulled her blanket tighter. "You don't know how she walks."
 
@@ -143,7 +143,7 @@ Okabe brought the copies down on the third morning, laid out in order on three l
 
 He unrolled them along the porch boards and weighed the corners with stones from the yard. Kirie knelt at one end. Ren knelt at the other. Hotaru stayed on her step, because if she looked away from the thread she might miss a run.
 
-"I have put them in sequence," Okabe said. "Each run is a stretch of walking. Each stop is a halt, which by Ren's account means a turn or a change. I have assumed nothing else." He touched the first sheet. "The first night is long. She walked for some hours. After that, shorter. She walks in the morning by our sun, and again late, and sleeps between."
+"I have put them in sequence," Okabe said. "Each run is a stretch of walking. Each stop is a halt, which by Ren's account means a turn or a change. I have assumed nothing else." He touched the first sheet. "The first night is long. Hotaru gave me those first runs from memory at dawn. She walked for some hours. After that, shorter. She walks in the morning by our sun, and again late, and sleeps between."
 
 "How do you know she sleeps?" Ren asked.
 
@@ -157,7 +157,7 @@ Kirie was running her finger down the columns. Her lips moved. "These are short,
 
 "Or a corridor with doors," said Okabe, "and she stops at each door to listen."
 
-"Stairs," Ren said again. "She stops on every landing. She always did on the Well stairs. Akane told me."
+"Stairs," Ren said again. "She stops on every landing. She told Akane she used to do that on the Well stairs."
 
 Okabe made a small mark in the margin and said nothing, which Hotaru had learned was how he agreed.
 
@@ -167,7 +167,7 @@ Hotaru kept her eyes on the red cord above the well. She wouldn't glance down at
 
 Akane took the three long sheets down to the drill yard before noon.
 
-Hotaru could see her from the porch: her sister at the head of the Reds with the first sheet folded small in her left hand and her eyes shut. She walked the first run of the first night. Sixty-four paces across the frozen ruts to the cold-store wall. Stop.
+Hotaru could see her from the porch: her sister at the head of the Reds with the first sheet folded small in her left hand and her eyes shut. She walked the first run of the first night. Thirty-one paces across the ruts. Stop. Another thirty-three to the cold-store wall. Stop.
 
 She turned on her heel without opening her eyes and walked the next. The Reds came after her in a line, eyes shut too, each with a hand on the shoulder in front.
 

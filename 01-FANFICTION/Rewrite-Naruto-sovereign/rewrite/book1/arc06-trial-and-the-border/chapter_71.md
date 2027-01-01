@@ -1,6 +1,6 @@
 # Chapter 71: The Border Stone
 
-*Kōgetsu, the east boundary. Night of 28 April.*
+*Kōgetsu, the west boundary. Night of 28 April.*
 
 ---
 
@@ -8,11 +8,11 @@ Karin ran through the cold dark past the bench-house with one sandal on and the 
 
 Kenzō was on the step with his spear across his knees and a lamp at his feet. He was on his feet before she reached him.
 
-"East," she said. "The stone. Two of them. Bring the lamp and don't you dare bring that spear up, I mean it."
+"West," she said. "The stone. Two of them. Bring the lamp and don't you dare raise that spear, I mean it."
 
-He didn't ask who. He picked up the lamp and came.
+He didn't ask who. He tucked the spear under his arm, point down, picked up the lamp and came.
 
-The east fields were black and wet. The millet was a hand high, and it soaked her to the shins in twenty steps. She got the other sandal on somewhere along the third row without stopping and nearly went over in the ditch.
+The west fields were black and wet. The millet was a hand high, and it soaked her to the shins in twenty steps. She got the other sandal on somewhere along the third row without stopping and nearly went over in the ditch.
 
 The cold chakra held steady ahead of her, and it never wavered. The other one was getting worse. She could feel it like a pulse under her thumb: a flare, a long dip, a smaller flare.
 
@@ -42,9 +42,9 @@ There was blood all down the man's front. His old binding was still round his ri
 
 Karin stared up at her.
 
-The woman's face was gray in the lamplight, older than at the coast, with lines dug in round her mouth. Her bad knee was locked straight. She was holding herself up on it with what looked like nothing but will.
+The woman's face was gray in the lamplight, with lines dug in round her mouth. Her bad knee was locked straight. She was holding herself up on it with what looked like nothing but will.
 
-"Cross, and you count us," the woman said. "That's your rule. Your keeper told me so on the shingle. Anyone who steps over and asks."
+"Cross, and you count us," the woman said. "That's your rule. Your keeper told me so on the road. Anyone who steps over and asks."
 
 "He doesn't have to ask! I don't care about the book, I care about the hole in his chest."
 
@@ -116,7 +116,7 @@ When the man let go of her arm, the cut on his chest had pulled shut along half 
 
 Karin sat back on her heels in the ditch. The world swung once, slowly, and came back. Her arm was a bracelet of purple tooth marks above the wrist. She'd had worse.
 
-"He'll live," she said. "If he doesn't walk on it for three days. Or fight anybody. Or fall in a river."
+"He'll live," she said. "If he stays off his feet for three days. No fights. No falling in rivers."
 
 The woman lowered herself down onto the road with her bad leg out straight. She sat with her back against the man's back, both of them propped on the same stone.
 
@@ -148,7 +148,7 @@ Karin's skin went cold.
 
 "He folded that one and put it in his coat," the woman said. "So we went for the coat. He went for us."
 
-Karin pictured it. The cut, diagonal, shoulder to hip. A man reaching for a coat.
+Karin pictured it. The cut, diagonal, shoulder to ribs. A man reaching for a coat.
 
 "It was hers," she said. "Wasn't it. The girl's page."
 
@@ -160,7 +160,7 @@ Kenzō set the lamp on the stone's flat top, close enough that the light fell on
 
 "You know about the girl," Karin said.
 
-"We know what's in the books we've seen." The woman lifted one shoulder. "We know there was a woman in a salt cellar on the Water coast who could make ice. We know who paid to watch her."
+"We know what's in the books we've seen." The woman lifted one shoulder. "We know there was a woman in a salt cellar on the Water coast who could make ice. We know someone paid to watch her."
 
 "Who?"
 

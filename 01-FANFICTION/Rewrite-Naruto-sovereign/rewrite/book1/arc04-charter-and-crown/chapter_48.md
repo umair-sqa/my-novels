@@ -138,7 +138,7 @@ An hour past sunset, Sai stepped out of the dark archway wearing frost thick alo
 
 "The handler took a room above a dye shop in the lower town," Sai said, flat and clipped. "Uses a trader's name. First night in, he paid three months' coin up front for a hawk loft down the street."
 
-Minato's shoulders locked straight. His hand dropped off Naruto's sleeve.
+Minato's shoulders locked straight.
 
 "Birds?" Minato said.
 
@@ -146,7 +146,7 @@ Minato's shoulders locked straight. His hand dropped off Naruto's sleeve.
 
 ---
 
-Frost already feathered the dark clay tiles along the guesthouse roof past midnight. Yellow light smudged the far valley floor where the lower town's lamps burned behind sleet clouds. Mountain wind smelled sharp of wet slate and pine smoke.
+Frost already feathered the dark clay tiles along the guesthouse roof late that evening. Yellow light smudged the far valley floor where the lower town's lamps burned behind sleet clouds. Mountain wind smelled sharp of wet slate and pine smoke.
 
 Sasuke sat high along the ridge beam, coat collar turned over his ears, both arms locked round his knees.
 
@@ -226,7 +226,7 @@ Sasuke turned his head sharply toward him, brow dark. "Nothing," he said. "Ink o
 
 Naruto rolled upright onto one elbow, facing Sasuke dead on across the cold ridge. His knuckles dug into the tile edge between them.
 
-"Then stop holding one ditch all by yourself," Naruto said. "Cloud parks sixty soldiers on your grass. Mist drops one of the Seven inside your inn. Come back through our gates once this week ends, Sasuke."
+"Then stop holding one ditch all by yourself," Naruto said. "Cloud parks sixty soldiers just off your grass. Mist drops one of the Seven inside your inn. Come back through our gates once this week ends, Sasuke."
 
 "I've got a roof," Sasuke said, jaw setting hard.
 

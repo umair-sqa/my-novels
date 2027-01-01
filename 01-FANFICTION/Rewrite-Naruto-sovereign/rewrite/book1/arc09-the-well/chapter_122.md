@@ -18,15 +18,17 @@ Her branded palm glowed faint under his grip. Her feet scraped stone toward the 
 
 "Doors can want whatever they want. You are staying."
 
-Naruto's shout rolled down from the rim. Sasuke's shorter bark followed. Madara's silence sat over both like weather. Toma could not fight any of that. He owned a boat hook and a stubborn back and a girl who kept trying to walk into a hole.
+Naruto's shout rolled down from the rim. Sasuke's shorter bark followed. Madara's silence sat over both like weather. Toma could not fight any of that. He had a boat hook and a stubborn back. Neither could keep Kirie here forever.
 
-The Matron ran past the mouth of their shelf with a box of papers hugged to her chest and ink on her thumb and her pleasant face cracked open into hurry.
+The Matron ran past the mouth of their shelf with two boxes hugged to her chest and ink on her thumb and her pleasant face cracked open into hurry.
 
 Toma's body moved before his head finished the sentence.
 
-A Naruto clone caught Kirie's wrist as Toma let go, and from the terrace below the real one yelled, "I got her! Go!" He hit the Matron at the hip in a stretch of dirty snow between terrace houses and took them both down hard.
+The clone on Kirie's other side caught her wrist as Toma let go. "I got her! Go!"
 
-Papers sprayed. The box skidded. The Matron elbowed him in the mouth. He tasted blood and kept his seat on her back anyway, boat hook across her shoulders, knees in the snow, no technique, only mass.
+Toma hit the Matron at the hip in a stretch of dirty snow between terrace houses and took them both down hard.
+
+Papers sprayed. The second box skidded. The Matron elbowed him in the mouth. He tasted blood and kept his seat on her back anyway, boat hook across her shoulders, knees in the snow, no technique, only mass.
 
 "Clerk," she spat. "Little Crab trash. Get off."
 
@@ -34,7 +36,7 @@ Papers sprayed. The box skidded. The Matron elbowed him in the mouth. He tasted 
 
 ---
 
-Haruka's voice found him from a step above, half blind and exact.
+Haruka had followed the sound of the chase down the steps, one hand on the rail. Her voice found him from a step above.
 
 "The box with the red cord," she called. "Leave the open one. Take the corded one. That is the copy set. Dates. Counts. The Matron's private tally."
 
@@ -60,11 +62,11 @@ From the rim came the sound of Sasuke's blade striking sealed stone again and ag
 
 Toma spat pink into the snow and kept his seat. The lamp girl watched him spit and copied nothing, which he counted as wisdom. Cold bit his ears. He ignored it the same way he ignored the Matron's curses: by deciding they were weather.
 
-Naruto dropped onto their shelf in a flare of gold, Kirie under one arm, still twitching toward the shaft. "Toma. You sat on the Matron. I love this plan. Horrible. Effective."
+Naruto dropped onto their shelf in a flare of gold and took Kirie from his clone. She still twitched toward the shaft. "Toma. You sat on the Matron. I love this plan. Horrible. Effective."
 
 "Hook," Toma said, breathless. "I own a hook."
 
-"You own a victory," Naruto said. He set Kirie against the step beside Haruka and planted a clone to hold her shoulders. "Sasuke is trying to cut the floor open. Madara says cutting will not help. I am choosing to believe both of them and also let my mouth do the shaking so my hands can stay useful."
+"You own a victory," Naruto said. He set Kirie against the step beside Haruka and had the clone hold her shoulders. "Sasuke is trying to cut the floor open. Madara says cutting will not help. I am choosing to believe both of them and also let my mouth do the shaking so my hands can stay useful."
 
 Sasuke landed a breath later, blade scored, eyes burning. He took in Toma on the Matron, the corded box under Toma's knee, Haruka on the step, Kirie straining against the clone.
 
@@ -114,7 +116,7 @@ Kirie's gaze flicked to him. A real crease threatened at the corner of her mouth
 
 "I am holding you next. Box is temporary."
 
-Naruto crouched in front of her. "Kirie. Can you hear me without hearing it."
+Naruto crouched in front of her. "Kirie. Can you hear me without hearing it?"
 
 "Both," she said. "It is quieter since it went under. Quieter is not gone."
 
@@ -128,7 +130,7 @@ Chaos kept rolling uphill and down. Someone had opened a storehouse and flung dr
 
 Haruka lowered herself to sit on the step. "Read me the first page when the rope is done. I want a date. I want a name. I want proof this house counted my children into silence."
 
-Naruto cut the red cord with a kunai and set the first sheet in Toma's hands because Toma was already on the box. Toma's reading had always been slow. He made it careful.
+Toma stood long enough for Naruto to cut the red cord, lift out a sheaf and shut the lid again. He sat back down and took the papers. Toma's reading had always been slow. He made it careful.
 
 "Column heads," he said. "Land marks. Palm counts. A night in August underlined twice."
 
@@ -164,9 +166,9 @@ His fingers caught the edge of her sleeve and lost it. The brand pulled harder t
 
 She kept her face forward. Her feet slid on the stone, fighting her a little, losing, still going. Snow melted under one heel and left a thin wet line. The next step erased it.
 
-Haruka's blind face snapped toward the sound of sliding sandals. "Stop her."
+Haruka's face snapped toward the sound of sliding boots. "Stop her."
 
-Toma scrambled, slipped in snow, got up, ran. The corded box sat abandoned behind him with the Matron bound beside it. Naruto's gold flared. Sasuke dropped the chain. Madara's head turned a fraction.
+Toma scrambled, slipped in snow, got up and ran up the two flights after her. The corded box sat abandoned behind him with the Matron bound beside it. Naruto's gold flared. Sasuke dropped the chain. Madara's head turned a fraction.
 
 The sealed place waited, black and smooth, scorched circle almost gone under frost. The rock had already healed itself shut over tar and ledger, a closed lid where a throat had been. Her branded hand reached for it. Her heels left thin wet lines on the rock.
 

@@ -10,7 +10,7 @@ Okabe arrived well before the first bell of the day with the register of the liv
 
 Natsu was already at his desk.
 
-A bent red bottle cap sat beside the inkstone. He had been turning it in his fingers. When Okabe came in he set it down beside the stone, in exactly its place, and picked up his pen.
+He was turning a bent red bottle cap in his fingers. When Okabe came in he set it down beside the stone, in exactly its place, and picked up his pen.
 
 "The hawks?" Okabe said.
 
@@ -22,11 +22,11 @@ Okabe checked both seals before he broke them. Rice reported a well collar with 
 
 Natsu went to the cabinet. The two books Kirie had copied in her first winter on the land had gone soft at the corners from handling, and the spine of the older one had begun to part from its boards. Natsu carried them to the table in both arms, slowly, as if one of them might wake.
 
-"Ten gone since December," Okabe said. "Counting this one."
+"Ten households gone since December," Okabe said. "Counting this one."
 
-"Eleven, if you count the Stone man in the annex."
+"Does that include the Stone family whose father we have in the annex?"
 
-"He's in the annex. He isn't gone."
+"Yes. We have one of the four. Three are still gone."
 
 Natsu thought about that, and wrote *ten* on the slate.
 
@@ -62,7 +62,7 @@ She laid down the last copy. Below Kaito's name on the collar of the east well, 
 
 Kirie pressed her good palm flat on the book. "The plain word is *key*."
 
-Okabe took his coat off the hook before it had stopped steaming.
+Okabe took his coat off the hook and felt the damp lining cling to his wrists.
 
 "Show me."
 
@@ -137,7 +137,7 @@ He had never thought the source would become a road.
 
 Okabe nodded to Natsu. "The watchers section. The roll Kirie copied from the lowest terrace."
 
-Natsu turned the old volume carefully to the section headed in the Count's administrative hand. The heading said *Fixed posts*. Under it ran the names of everyone who had been chained to one place in the Well: doors, stairs, the ledger room, the lamp galleries, the shaft.
+Natsu turned the old volume carefully to the section headed in Kirie's careful imitation of the Count's administrative hand. The heading said *Fixed posts*. Under it ran the names of everyone who had been chained to one place in the Well: doors, stairs, the ledger room, the lamp galleries, the shaft.
 
 "Read the struck ones aloud," Okabe said. "Then the ones not struck."
 
@@ -157,7 +157,7 @@ Nobody said the name.
 
 Kirie's burned hand had come out of her sleeve and lay on the edge of the table, the shiny skin pulled tight over the knuckles. Her eyes stayed on the page as if it might change.
 
-Natsu dipped his pen and wrote the name on the slate under *key*, in his clear small hand, so that nobody had to say it.
+Natsu took up the chalk and wrote the name on the slate under *key*, in his clear small hand, so that nobody had to say it.
 
 ---
 
@@ -171,19 +171,19 @@ Okabe laid the copies one more time end to end. Families. Then the body. Then th
 
 "Or he waits, and asks for one with the other."
 
-Okabe studied the slate. He tapped the edge of the slate with one fingernail. A tidy column was supposed to close a matter. Lately every tidy column he built opened another door.
+Okabe studied the slate. He tapped its edge with one fingernail. A tidy column was supposed to close a matter. Lately every tidy column he built opened another door.
 
 "Kirie, take this to Sasuke and Naruto. Today. Both of them, together." He wrote the summary out on a fresh sheet in six lines, reached for the sand, and stopped.
 
 The watchers page lay open under his elbow.
 
-The page was old paper, the Count's paper, gone the color of weak tea. Okabe had sanded every sheet he had ever copied, and Kirie sanded hers, and the sand left a fine grit in the fibers that caught the light.
+The copy had aged to the color of weak tea. Okabe had sanded every sheet he had ever copied, and Kirie sanded hers, and the sand left a fine grit in the fibers that caught the light.
 
 Down the margin of this page, beside the line about the shaft, the grit had been brushed flat by a finger. Someone had followed that line slowly, and recently.
 
 "Natsu," Okabe said.
 
-His hand went to the red bottle cap on his desk and closed round it.
+Natsu's hand went to the red bottle cap on his desk and closed round it.
 
 "Has this page been opened since Kirie copied it?"
 

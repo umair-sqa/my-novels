@@ -6,11 +6,11 @@
 
 The black rock rose out of the white before noon, and Sasuke saw the Well for the first time as a stone circle cut open to the sky.
 
-It sat on a rise that seemed poured, dark basalt shoulders shouldering up through the ice, wind scraping grit off its face. The ring itself was a rim of fitted blocks wide enough for three men to walk abreast, open in the middle, no roof, no gate he could name.
+It sat on a rise that seemed poured, dark basalt thrusting up through the ice, wind scraping grit off its face. The ring itself was a rim of fitted blocks wide enough for three men to walk abreast, open in the middle, no roof, no gate he could name.
 
 Inside the rim the ground fell in terraces. Houses clung to those steps in tight rows, walls the same black stone, roofs of hide and bone and packed snow. At the center a shaft went down, round and deep, its mouth a darker circle inside the circle.
 
-Naruto stopped so hard the sledge runners chirped. "That's a town in a bowl."
+Naruto, back in the traces, stopped so hard the sledge runners chirped. "That's a town in a bowl."
 
 "That's a watching place," Sasuke said. His left eye burned open a slit. Threads ran up the terraces and down the shaft and out along the rim in script he could almost taste. "Built for the moon."
 
@@ -90,7 +90,7 @@ Naruto climbed up beside him and peered. "Looks like chicken scratch with a dipl
 
 "Moon calendar," Sasuke said. "Nights counted. Held nights marked heavier."
 
-Kirie came to the curb without climbing. Her branded hand rose a finger-width and the script seemed to lean toward her, or his eye lied. Toma stayed on the terrace below, hook ready, face tipped up toward a rim that might fall. Grit skated along the curb under his glove. He brushed it aside and kept reading the next band.
+Kirie came to the curb without climbing. Her branded hand rose a finger-width and the script seemed to lean toward her, or his eye lied. Toma stayed on the terrace below, hook ready, face tipped up toward a rim that might fall. Grit skated along the curb under Sasuke's glove. He brushed it aside and kept reading the next band.
 
 Sasuke walked the curve.
 
@@ -120,7 +120,7 @@ Sasuke bared his teeth. "I'm counting."
 
 "Then give leave," Naruto said, loud, warm, planted. "Or say what happens if we keep reading. I like clear prices."
 
-The elder's gaze flicked to Kirie. "Does your escort speak for you."
+The elder's gaze flicked to Kirie. "Does your escort speak for you?"
 
 "They walk because I walk," Kirie said. "The Voice wanted me home. Home includes the rim."
 
@@ -158,7 +158,7 @@ He stopped at a section where five lines met in a star of grooves around the dee
 
 A flake of old oil clung to his glove tip from a groove he had brushed. He rubbed it off on his cloak and left a dark smear. The smear smelled faintly of fish lamp and iron.
 
-Naruto leaned in. "Sasuke. Talk to me. How many nights."
+Naruto leaned in. "Sasuke. Talk to me. How many nights?"
 
 "Under thirty," Sasuke said. "Enough to run. Too few for comfort."
 
@@ -190,7 +190,7 @@ On the far side an open stair led down into the upper terraces toward houses wit
 
 Sasuke stood on the rim a breath longer and let his eye finish one more pass of the nearest band. The deep night sat under his glove. The count under it was short enough to make his teeth itch. He checked the numbers twice, then a third time, hunting for a band that aimed somewhere else and finding none.
 
-He dropped back to the terrace beside Kirie and Toma. Naruto landed after him with a grunt. Grit from the rim stuck to Sasuke's glove; he brushed it off on his cloak and left a dark smear that smelled of lamp oil.
+He dropped back to the terrace beside Kirie and Toma. Naruto landed after him with a grunt.
 
 "Well?" Naruto said.
 
@@ -198,4 +198,4 @@ Sasuke tipped his chin at the carved stone. His eye still streamed. He wiped it 
 
 A cook fire popped on the terrace below. Toma's hand found Kirie's sleeve and stayed there. Kirie let him. Her branded palm stayed open toward the shaft, and Sasuke put his body half a step between that palm and the nearest doorway.
 
-"Same night on every band," Sasuke said. His eye ran the carved columns down to the last mark. "And the count has already started."
+"Same night on every band," Sasuke said. "And the count has already started."

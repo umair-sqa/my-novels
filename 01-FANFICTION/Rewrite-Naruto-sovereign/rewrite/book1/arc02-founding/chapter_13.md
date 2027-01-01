@@ -1,6 +1,6 @@
 # Chapter 13: Two Days Out
 
-*July. Kōgetsu.*
+*July into August. Kōgetsu.*
 
 Karin ran the last mile in the July noon heat, because she wanted to say it to Sasuke's face, and walking would have given her too much time to choose her words.
 
@@ -62,9 +62,13 @@ Karin glanced at Sasuke. He had become very busy with the rice.
 
 "Mother. Grandfather. Daiki and Shō, they're my brothers. Auntie with the bees." The girl said it fast and flat, as if she had said it a hundred times. "From Kusabe. Can you find them?"
 
-Karin reached, because the girl was looking at her like that, and because it cost nothing to look. Two hundred small lights. This girl's people weren't among them.
+Karin reached. Two hundred small lights. She could have put a finger on Sasuke's from the other side of the ridge. She had no idea which of them, if any, belonged to a woman who kept bees.
 
-"They're not here," she said. "I'm sorry. But I'll keep listening. Every new person who walks in, I'll know."
+"I've never felt their chakra," she said. "I'd have to meet them first."
+
+The pencil came out from behind the girl's ear. "Then how do we start?"
+
+"With the people who came in today. You ask them about the bees. I'll take the ones who come in tomorrow."
 
 The girl gave one short nod. "Hibiki," she said, and went back to the well.
 
@@ -104,7 +108,7 @@ The scrub scratched. The riverbed was dry, which he took personally. The food wa
 
 Then one afternoon he drifted off down the empty riverbed, whistling, and strolled back at dusk to mention that there was water ten feet under the second bend, if anybody cared.
 
-Everybody cared. They dug a second well. Suigetsu supervised from a rock with the cleaver across his knees and gave advice nobody wanted.
+Everybody cared. They started digging a second well. Suigetsu supervised from a rock with the cleaver across his knees and gave advice nobody wanted.
 
 "Where'd you get that thing?" Karin asked him.
 

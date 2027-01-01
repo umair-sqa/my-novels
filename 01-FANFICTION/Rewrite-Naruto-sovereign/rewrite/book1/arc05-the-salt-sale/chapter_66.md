@@ -8,7 +8,7 @@ The sea was black and loud, and Naruto ran across it on chakra, flat out.
 
 The white boat had a fifty-stroke lead. Its oarsman was pulling hard now, no longer the patient rower of the evening, and the man in wool sat upright in the stern with his gloved hands on his knees. Between the boat and Naruto, three heads bobbed in the swell. The porters were swimming for it.
 
-The first porter reached the gunwale and got an arm over. The oarsman hauled him in by the collar without missing a stroke.
+The first porter reached the gunwale and got an arm over. The oarsman hauled him in by the collar, then took up his oars again.
 
 Naruto put on speed. Spray came off his sandals in sheets.
 
@@ -32,7 +32,7 @@ Back where the barge had been, a giant stood in the sea. It rose from the water 
 
 For a breath Naruto just stood on the bow and grinned at it.
 
-Then he turned back to work.
+The third porter surfaced astern, coughing. Naruto sent the clone back to pull him in.
 
 ---
 
@@ -70,7 +70,7 @@ She caught sight of Naruto and lifted her free hand.
 
 The physician sat very straight. His long hands were folded inside the blanket.
 
-"You're both coming to the barge," Sakura said, more to him than to Naruto. "Then you're coming to Iron, and you're going to tell a court exactly what you fitted, and for whom, and what they paid."
+"You're coming to the barge," Sakura said, more to him than to Naruto. "Then you're coming to Iron, and you're going to tell a court exactly what you fitted, and for whom, and what they paid."
 
 "They paid. I did the work," the old man said.
 
@@ -154,11 +154,11 @@ Then he carried them one by one, in the order the treaty named the villages.
 
 The first went into Sakura's hands, and she tucked it inside her vest unopened. Temari got the next for the Sand. Kurotsuchi weighed hers in her palm and nodded once. Darui took Cloud's and passed it straight to Toki.
 
-Funayama took Mist's packet in both hands. He looked down at it for a long moment. Then he turned and held it out to Chōjūrō. The hooded man behind him followed the packet with his eyes until it was inside Chōjūrō's coat.
+Funayama took Mist's packet in both hands. He looked down at it for a long moment. Then he turned and held it out to Chōjūrō.
 
 "For the Mizukage," he said. "From your hand to hers. Nobody else's."
 
-Chōjūrō's ears went red again. He took it.
+Chōjūrō's ears went red again. He took it. The hooded man behind Funayama followed the packet with his eyes until it was inside Chōjūrō's coat.
 
 Naruto carried the last packet to Sasuke, who was sitting against the deckhouse wall with a strip of Sakura's bandage tied over his left eye.
 
@@ -194,7 +194,7 @@ It asked the land's bench to hear Kanoe's case in the open, at a public sitting,
 
 "My village has tried its own people in cellars for a long time," Funayama said, his eyes still on the page. "It found out what that costs. I'd like to watch it done in the daylight once."
 
-Sasuke went through it slowly, start to finish, and a second time. He creased it in half and laid it on top of the packet.
+Sasuke went through it slowly, start to finish, and a second time. He creased it in half and handed it back to Funayama.
 
 ---
 

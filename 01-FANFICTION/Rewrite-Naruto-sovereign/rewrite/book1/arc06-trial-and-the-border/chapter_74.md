@@ -12,7 +12,7 @@ The woman was standing under her tarp beyond the stone with her bare palm held u
 
 "It's her," Karin said, out of breath. "Isn't it. The one from Rain."
 
-"I've never met her." The woman's eyes stayed on the trees. "But that's a Water coast chakra, and it's singing your girl's tune. So yes."
+"I stopped her ice once. In the Cold House." The woman's eyes stayed on the trees. "But that's a Water coast chakra, and it's singing your girl's tune. So yes."
 
 Karin's head came round. "Her tune?"
 
@@ -74,7 +74,7 @@ There was no hawk from the north. No word from Sasuke at all.
 
 At dusk Akane came to the clinic and put something into Karin's hand. A kunai with three prongs, heavy, the grip wrapped in leather and a seal written small up the flat of the blade.
 
-"The Hokage left it with the bench," Akane said. "The day Naruto went home. For the day we need the envoy back fast."
+"Naruto left it with the bench for his father," Akane said. "The day Naruto went home. For the day we need the envoy back fast."
 
 Karin turned it over. The seal was warm.
 
@@ -86,7 +86,7 @@ She took the kunai back and tucked it in her sash, and went to walk the braziers
 
 ---
 
-She was awake until two. She knew that because she heard the long house bell for the change of the watch, and because she counted the strokes, and because after the second stroke she closed her eyes for what felt like one breath.
+Karin was awake until two. She knew that because she heard the long house bell for the change of the watch, and because she counted the strokes, and because after the second stroke she closed her eyes for what felt like one breath.
 
 She woke because her blanket was stiff.
 
@@ -102,7 +102,7 @@ The back door stood open on the night. Kurogane lay across the step outside it, 
 
 She had felt nobody come. Whoever had knelt on this step and knotted that cloth had been wrapped in the same stuff, and to her sensing the yard had stayed empty all night. Out front, Hayato's chakra still sat by the door, steady and bored. He had heard nothing either.
 
-Karin went over him barefoot and into the yard.
+Karin stepped over Kurogane barefoot and into the yard.
 
 ---
 
@@ -122,7 +122,7 @@ Suzu didn't turn.
 
 Down at the stone, the lantern swung. Kenzō's voice shouted something.
 
-Then shapes came out of the alders, three, four of them, road men in patched coats with dark cloth wound round their arms, and Karin felt Kenzō's chakra stagger and the two boys' chakras go out together.
+Then shapes came out of the alders, three of them, road men in patched coats with dark cloth wound round their arms, and Karin felt Kenzō's chakra stagger and the two boys' chakras go out together.
 
 Mina caught Suzu at the edge of the ditch and grabbed her by the hand.
 
@@ -138,7 +138,7 @@ Mina was seven. She was holding Suzu's hand. She didn't let go.
 
 The edge took her across the upper arm and along the ribs, and she sat down hard in the frost with her mouth open and no sound coming out of it.
 
-Suzu stopped humming.
+Suzu stopped walking.
 
 For one breath she stood quite still, staring down at Mina. Then the ice-maker's song came again out of the mist, low and patient, and Suzu's face went smooth and empty, and she turned and walked across the ditch toward the voice.
 
@@ -152,7 +152,7 @@ The cut was shallow. That was the first thing. A child's arm, a child's ribs, an
 
 The second thing was the gray. It was spreading from the edges of the cut as she watched, flat and dull, a stain soaking outward through clean skin. Mina's chakra was small, as children's are, and it was draining out of the wound faster than Karin had ever felt anything drain.
 
-The man at the stone was a grown man, and his cut had taken days to hurt him. This was on a girl who weighed less than a sack of rice.
+The man at the stone was a grown man, and his cut had taken days to bring him this low. This was on a girl who weighed less than a sack of rice.
 
 "Mina." Karin pulled her own sleeve up. "Mina, look at me."
 

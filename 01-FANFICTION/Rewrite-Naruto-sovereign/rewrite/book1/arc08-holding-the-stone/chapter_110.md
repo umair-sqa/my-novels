@@ -8,7 +8,7 @@ Shun had seen Kenzō on the stone at dawn of the thirteenth: barefoot, cold to t
 
 Karin had ordered Kenzō off the rock before the sun cleared the alder. Hayato's stick had finished the order. The new mark stayed. The list waited.
 
-Two days later Shun counted with his eyes nearly closed and his hands open on his knees.
+The next morning Shun counted with his eyes nearly closed and his hands open on his knees.
 
 The clinic table held a blank sheet, a brush, and a dish of ink. Karin sat opposite with her glasses low and her sensing held in a narrow beam. Between them the first marked palm of the morning lay flat: the fisherman's, brand shallow, thread still humming north after the night of walks.
 
@@ -38,11 +38,15 @@ Shun sat through each hand. He refused to rush. Rushing made him jump, and jumpi
 
 The wool-carder stared at the wall and left her hand on the table until Shun said the next number.
 
-Asa arrived holding her mother's sleeve. The small palm she offered was marked neat. The pale circle sat neat in the center. Shun's sense found the thread and the leftover night-pull still wound in it. He kept his face flat so the mother would miss the flinch in his shoulders.
+Asa arrived holding her mother's sleeve. The pale circle sat neatly in the center of the small palm she offered. Shun's sense found the thread and the leftover night-pull still wound in it. He kept his face flat so the mother would miss the flinch in his shoulders.
 
-"Four," he said earlier in the day for someone else. Later, "eleven." Later, "nineteen."
+"Four," he said.
+
+By the time the first lunch pots came off the fires he was at eleven.
 
 Karin sanded the lines. Okabe came at noon and copied the sheet for the bench. Mori read it twice without moving his face. Ukai grunted.
+
+By midafternoon, nineteen.
 
 Akane brought water and took Shun's pulse with two fingers like Karin had taught her. "You stop when your head hurts."
 
@@ -124,7 +128,7 @@ The soft woman remained at the ferry lodging through those days. Whites reported
 
 Kenzō came on the morning of the twentieth with the spear and a face that had slept too little.
 
-He stood inside the clinic door and stayed on his feet. Black flickered once under his forearms and went down. His right hand stayed closed.
+He propped his spear against the clinic wall and stayed on his feet. Black flickered once under his forearms and went down. His right hand stayed closed.
 
 "I am not on that sheet," he said.
 

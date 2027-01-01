@@ -100,7 +100,7 @@ At noon, pine pitch drifted across the yard and green shoots edged every fence p
 
 Only full-season citizens voted, in a line looping twice round the second well. Muddy farmers, Rain grandmothers on birch canes, Grass men in brushed coats. Each closed a fist over one pebble, sank it down a jar, and pulled out an empty palm.
 
-Three months of shouting around evening fires had settled most arguments. When Mori dumped both jars onto the sorting cloth, nobody needed a recount.
+Weeks of shouting around evening fires had settled most arguments. When Mori dumped both jars onto the sorting cloth, nobody needed a recount.
 
 Okabe climbed the step beneath the board and read the count dry and even. Then he unrolled the founding charter and read its last article across the crowd.
 
@@ -150,7 +150,7 @@ Next, eight ronin knelt in bright straw to swear service to a written charter. M
 
 Outside, Kurogane fell in beside Sasuke across the yard.
 
-"Told you I might win that vote," Kurogane said.
+"You said I might win that vote," Kurogane said.
 
 "Maybe next time."
 
@@ -206,7 +206,7 @@ Naruto spotted Sasuke standing on the willow bank with his arms folded. He jumpe
 
 "I ate last night."
 
-"One plum doesn't count." Naruto hauled him three steps onto the meadow grass by the sleeve. "Look over there."
+"One bowl of rice at midnight doesn't count." Naruto hauled him three steps onto the meadow grass by the sleeve. "Look over there."
 
 Kaito stood by the ice bowl balancing a frosted cup on one bone nub poking past his wrist. Suzu slapped it sideways; it bounced off Natsu's chest and splashed plum juice down his chin. From Shinjirō's shoulders, Yuzu shrieked with laughter until Shinjirō tipped his head back and let out a rusty bark of his own.
 

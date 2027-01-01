@@ -6,7 +6,7 @@
 
 The cold store smelled of wet stone and fish oil and the sweet edge of milk gone almost to cream.
 
-Suzu stood barefoot on the packed earth and held both palms over the nearest trough. Frost crawled out of her skin in a thin white sheet and settled on the water. The milk under it went quiet. Bubbles stopped. The surface stiffened into a clear lid she could tap with a knuckle.
+Suzu stood barefoot on the packed earth and held both palms over the nearest trough. Frost crawled out of her skin in a thin white sheet and settled on the milk. The little ripples went quiet. Bubbles stopped. The surface stiffened into a clear lid she could tap with a knuckle.
 
 "Harder," Hisame said.
 
@@ -24,7 +24,7 @@ Suzu watched the hands.
 
 The left one had an old burn across the palm, pale and tight, the color of spilled wax gone cold. The two fingers beside it never quite closed fully. They hooked when Hisame gripped a knife.
 
-Suzu had seen that burn two weeks ago, when Hisame scrubbed tally marks off a doorframe and went still. She had not asked then. Akane's flat stare lived in her mouth these days. She kept it there when she wanted something and refused to beg.
+Suzu had seen that burn two weeks ago, when Hisame scrubbed tally marks off a doorframe and went still. She'd asked how. Hisame had said later. Suzu had given her two weeks of later.
 
 Today the burn sat in the open under the fish light. Today Hisame had the sleeves rolled.
 
@@ -76,13 +76,13 @@ Suzu's eyes went to Hisame's scar. The shape under the burn was almost a circle 
 
 "They did then, too." Hisame's free hand made a small line in the air, north. "At night you felt it. A tug. Toward whoever kept the books that season. Toward the empty circle people. Toward the house that wrote you down."
 
-Suzu's jaw set. "Asa has one. The fisherman. The ferry man. Karin counted four."
+Suzu's jaw set. "Asa has one. The fisherman. The ferry boy. The wool-carder. Karin counted four."
 
 "I know."
 
 "You scrubbed their tallies off our doors."
 
-"I know what that hand looks like when it writes," Hisame said. "I scrubbed what I could reach. Marks on wood are only ink. Marks in skin are debts."
+"I know what that hand looks like when it writes," Hisame said. "I scrubbed what I could reach. A cut in a door stays put. Marks in skin are debts."
 
 The milk lid on the near trough ticked as it settled. Somewhere up the hill a goat complained. Suzu waited.
 

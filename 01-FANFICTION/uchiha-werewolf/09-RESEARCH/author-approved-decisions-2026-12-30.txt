@@ -1,0 +1,135 @@
+# Uchiha Werewolf — Approved Decision Answers (v0.2)
+Date: 30 December 2026 | Ready to paste into Decision Register v0.2 / Foundation v0.2
+Note: Directional approvals only; canon ages, Kagami Uchiha's status, and P1–P4 custody dates still require verification before Chapter 1 prose begins. No repository or Drive edits authorized yet.
+
+---
+
+## Quick Bundle Reply
+Approve all recommended directions in Decision Register v0.2 with the following explicit overrides and locks:
+- D01: Pre-Second Shinobi World War (~12–18 months before full mobilization), manga-first canon.
+- D03: Base wolf transformation permanently raises unshifted chakra via increased Physical Energy + passive environmental Yin-heavy Natural Energy absorption (Spiritual Energy stays earned). Patient Zero jumps higher than standard wolves: 1.5 K pre-Bite host -> ~5.0 K permanent unshifted base (~3.3x).
+- D04: Keep Day 3 uncontrolled full four-legged wolf shift, then partial/Hybrid shifts once controlled.
+- D12 / D14: Swap Massacre-era cast and Fugaku-as-Clan-Head assumptions to the pre-Second War roster (sitting original senior Clan Head; Fugaku is a rising young officer/heir; Itachi, Shisui, Sasuke, and Naruto are unborn; Orochimaru is an in-village Konoha jonin).
+- D02 / D17: Unlawful custody transfers confirmed; Arc 1 targets 12 chapters across ~6 months (expandable to 14–16 if aftermath requires room).
+
+---
+
+## Full Item-by-Item Answers (D01–D18)
+
+### D01 — Reincarnation Chronology and Canon Scope | APPROVED (Modified)
+- Decision: Day 1 is placed about 12–18 months before full Second Shinobi World War mobilization (roughly ~22–26 years before Part 1; no invented Gregorian calendar). Day 3 is Full Moon #1.
+- Canon scope: Manga-first canon; selective databook/anime backfill only where non-contradictory.
+- Era impact: Shifts the primary ticking clock from the Uchiha Massacre to approaching war mobilization and espionage paranoia. After Day 1 divergence, canon timelines are treated as provisional hypotheses rather than fixed dates.
+- Still to verify before Ch 1: Exact relative ages/ranks of Hiruzen (prime Third Hokage, likely ~40s), Danzo/Homura/Koharu (peers, younger Root), Jiraiya/Tsunade/Orochimaru (likely early-to-mid 20s, not yet Sannin), Sakumo Hatake, young Fugaku (late teens to early 20s), Minato (pre-teen/Genin range), Kakashi/Obito (infants, toddlers, or unborn depending on exact cut), and Kagami Uchiha's living/deceased status (provisional default: mark Kagami TBD pending canon-death check). Itachi, Shisui, Sasuke, and Naruto are unborn.
+
+### D02 — Prison Authority and Independent Inquiry | APPROVED (Recommended)
+- Decision: Independent custody review led by Iori Kameda plus internal Police Force workplace scrutiny by Masanori.
+- Legal status: Kaito's bunker transfers of detainees are explicitly a serious unlawful act with zero legal right over condemned inmates. No perfect cover-up assumptions.
+- Arc consequence: Missing border detainees trigger real espionage/leak anxiety during pre-war buildup; inquiry ends Arc 1 with legitimate restrictions/reassignment and incomplete evidence, creating direct pressure behind Arc 2's risky Day 180 mistake.
+- Still to verify before Ch 6–12: Exact custody chain, transfer paperwork, and dates for P1–P4.
+
+### D03 — Starting Pool, Post-Bite Rewrite, and Hidden Metrics | APPROVED (Modified)
+- Core chakra mechanic (Naruto equation): Base werewolf transformation permanently increases unshifted chakra capacity because (1) Physical Energy rises (higher muscle density, cellular resilience, organ output) and (2) Yin-heavy Natural Energy is continuously sipped from the environment at a stabilized baseline trickle. Spiritual Energy remains earned, so freshly turned wolves feel heavy and clumsy on precision skills (subtle Genjutsu, sealing, signature suppression) until trained.
+- Author-only K yardstick (1.0 K = Part 1 Kakashi, ~4 average Konoha chunin):
+  - Pre-Bite Host (Uchiha Kaito): 1.5 K.
+  - Ordinary Adult / Minor Criminal Beta: ~1.5x–2.0x permanent unshifted jump (e.g., ~0.25–0.50 K -> ~0.40–1.00 K).
+  - Solid Missing-Nin / Chunin–Jonin Beta: ~1.5x–2.0x permanent unshifted jump (e.g., ~1.0 K -> ~1.5–2.0 K).
+  - Promoted Regular Alpha: ~2.0x–2.5x permanent unshifted jump (e.g., ~1.0–1.5 K -> ~2.0–3.75 K).
+  - Patient Zero (Kaito, post-Day-3 permanent unshifted base): ~5.0 K (~3.3x rewrite; higher than standard wolves due to Patient Zero engine).
+- Temporary active-shift and Full Moon fuel (layered on top of permanent unshifted base):
+  - Regular Shift: ~+40% to +50% temporary fuel (~7.0–7.5 K effective combat pool for Kaito).
+  - Full Moon: ~2x temporary fuel (~10.0 K effective combat pool for Kaito).
+- Pack tether stability rule: Tether caps read permanent unshifted base only (never temporary shift or Full Moon surges) so Pack Bonds do not break at sunrise.
+- Separate tracked variables (author-only): (1) permanent unshifted capacity, (2) locked tether load, (3) current spendable charge, (4) output ceiling, (5) environmental Natural Energy intake, and (6) physical stamina / ocular tissue strain.
+- Presentation rule: Zero System/LitRPG interface. Keep all numbers author-only; show weight, control drag, exhaustion, and Kaito's urgent need to suppress ~5.0 K down to look like old 1.5 K Kaito qualitatively on-page.
+
+### D04 — Lunar Engine and Shift Forms | APPROVED (Recommended + Form Locked)
+- Decision: Environmental Yin-heavy Natural Energy resonance tied to the Moon's existence, not direct siphoning of Kaguya or Gedo Mazo chakra. Patient Zero's Day 3 activation differs mechanically from the Bite.
+- Form lock: Keep the uncontrolled, painful full four-legged wolf shift on Day 3 (with realistic size, lost-gear, and no-speech constraints for the Forest of Death scene). Subsequent mastered transformations use partial and Hybrid shifts, with optional refined apex shroud later.
+
+### D05 — Eye Colors and Universal Kill-Rule Edge Cases | APPROVED (Recommended + Edge Cases Locked)
+- Decision: Unblooded = Amber Gold (yellow); killer = Electric Blue; Alpha / True Alpha = Bright Crimson (overrides Gold/Blue on both Uchiha and non-Uchiha Alphas). Human-form Sharingan stays unchanged (white sclera, crimson iris, black tomoe). Pre-Bite direct kills imprint beforehand, so veterans wake up Electric Blue on Shift #1.
+- Kill-rule edge cases:
+  - Direct kill, personally triggered lethal trap, accidental direct fatality, mercy killing -> Electric Blue (universal kill rule, no moral filter).
+  - General command kill executed solely by a subordinate, shadow clones, chakra constructs -> stays Amber Gold.
+
+### D06 — Pack Limits, Healing, and Resource Economics | APPROVED (Recommended)
+- Decision: Separate locked tether space from spendable charge. One-time Bite (~0.125 K) drains current spendable charge only (does not add against the 40%/60% tether lock). Released/dead Beta slots free after ~24 hrs with no instant chakra refill. Burnout suppresses usable output and triggers up to ~6 months capacity recovery even when Alpha/True Alpha rank is retained.
+- Kaito tether math at ~5.0 K unshifted base (author-only reference):
+  - Regular Alpha (0.0625 K / Beta): 32 Safe (40%, 2.00 K locked, 3.00 K free) / 48 Hard Max (60%, 3.00 K locked, 2.00 K free).
+  - True Alpha (0.04 K / Beta): 50 Safe (40%, 2.00 K locked, 3.00 K free) / 75 Hard Max (60%, 3.00 K locked, 2.00 K free).
+  - Foreign rigid Kekkei Genkai: 1.5x upkeep (~0.094 K Alpha / 0.06 K True Alpha). Rejection symptoms/thresholds remain open pending Arc 2+.
+- Other limits: Above ~15 km, Pack Bond drops to binary telemetry only (alive/critical/dead + vague cardinal pull; no telepathy or GPS coordinates). Finite Roar and Pain Siphoning (shock/nerve feedback only, no limb regrowth for allies). Rank multipliers replace rather than stack with Full Moon baseline.
+
+### D07 — True Alpha <-> Mangekyo Mechanics | APPROVED (Recommended)
+- Decision: Keep reciprocal True Alpha <-> Mangekyo lock strictly for Uchiha with a stable, mature 3-Tomoe Sharingan.
+  - Pre-existing MS user receiving the Bite stabilizes into True Alpha once Bite assimilation completes.
+  - Lower-tomoe Uchiha reaching True Alpha holds MS dormant until 3-Tomoe maturity.
+  - Zero automatic jutsu mastery, reserve refill, or unlimited stamina.
+
+### D08 — Wild Wolf Sparks, Pack Movement, and Inheritance | APPROVED (Recommended)
+- Decision: Wild Wolves (born from MC Full Moon / Mogetsu Bite or broken-Anchor collapse) snap off the Pack Bond, obey no pack, and cannot pass the Bite. Only adult/developed shinobi victims condense a viable Alpha Spark.
+- Spark economy: Strictly one first eligible Alpha Spark per ordinary Beta (no stacking or duplicated farming). Ordinary Betas may voluntarily drop to Omega and re-bind elsewhere with mutual consent (one direct tether at a time).
+- Inheritance & reversal: No automatic birth-shift hereditary werewolves and no accidental blood-contact turning. Ordinary reversal remains unknown.
+
+### D09 — Deucalion Growth | APPROVED (Recommended)
+- Decision: Retain 10%–20% yield (20%–30% with Gesshoku) with no arbitrary lifetime cap.
+- Brakes: Only the victim's own native post-settlement unshifted capacity/traits count (no recursive harvesting of previously stolen power or temporary Full Moon spikes). One victim harvested once; Wild Wolves cannot be harvested. Minimum ~1 lunar cycle incubation before harvesting, plus ~1 lunar cycle safe assimilation before the next permanent gain.
+- Scaling note with ~5.0 K Kaito start: Minor 1.0–1.5 K missing-nin produce modest gains, pushing Kaito toward riskier, stronger targets (and steeper custody/moral hazards). Physical density means reinforcement rather than infinite mass; life-force gain is not immortality.
+
+### D10 — Ocular Cure, EMS, and Wolf Susanoo | APPROVED (Recommended)
+- Decision: Retain Mogetsu (Sage Moon Seal) and Gesshoku (Lunar Eclipse), four lupine Wolf Susanoo tiers, no permanent MS nerve blindness, and no feralization drift.
+- Clarifications:
+  - Strongest Mogetsu field governs (no double-stacking on real Full Moon; casting on real Full Moon lowers cost).
+  - Gesshoku drains available energy only outside explicit Deucalion harvests.
+  - Eye healing repairs viable optic tissue only: Izanagi conceptual Yin-seal sacrifice remains permanently blind, and missing/destroyed sockets are not guaranteed to regrow.
+  - EMS stays a future research gate that removes cellular Susanoo crashes only (stamina/charge costs remain).
+  - Full Moon and Pack Recovery Resonance reductions apply sequentially. Even Biju/Naruto-scale reserves enable repeated deployments with recovery, not literally zero-rest infinite spam.
+- Explicitly open for later: Izanami, Complete/Perfect upper bounds, and EMS acquisition source.
+
+### D11 — OC Cast, Identity, and Psychology | APPROVED (Recommended)
+- Protagonist: Uchiha Kaito (27, Investigator, provisional). Earth identity: technical quality investigator (29). Host: orphan Uchiha jonin prison guard. Consciousness model: single active consciousness with incomplete host autobiographical memory plus inherited combat skills and attachment to Tadayoshi. Kaito stays for Tadayoshi and the clan, growing progressively ruthless without compulsory remorse or redemption.
+- Supporting cast (exact Studio personality library labels, provisional):
+  - Masanori (48, Rule-follower) — veteran Police Force guard, workplace scrutiny.
+  - Soma (19, Hot-headed) — junior Uchiha colleague, daylight sparring mirror.
+  - Tadayoshi (63, Mentor) — First Shinobi World War veteran, close Elder.
+  - Iori Kameda (39, Investigator) — independent custody review official.
+- Arc 1 captives: Genzo (P1, killer, harvested Ch 10), Rei (P2, killer, survives as independent witness), Nao (P3, non-violent control -> forced kill Ch 9, survives as independent witness), Daichi (P4, condemned killer, dies Ch 9).
+
+### D12 — Clan Merger and Dual Authority | APPROVED (Modified)
+- Decision: Voluntary, phased public merger into the Uchiha Werewolf Clan under medical consent and independent oversight; no mandatory turning of civilians or children.
+- Pre-Second War political authority: Sitting pre-Fugaku Clan Head (original senior Uchiha head) retains political office pending legitimate decision, while Alphas hold separate tactical/pack authority (constitutional friction drives Arc 2–3).
+- External factions: Hiruzen negotiates safeguards; Danzo/young Root push to contain or acquire without omniscience; Inuzuka disagree/cooperate over wartime tracking rather than knee-jerk hostility; Hyuga focus on bloodline precedent; Orochimaru observes as an in-village Konoha jonin. Every faction carries internal disagreement.
+
+### D13 — Elder and Two-Eye Proof Subject | APPROVED (Recommended)
+- Decision: Tadayoshi carries early Mangekyo haze (not revealed in Ch 1). Nobutaka is a separate retired First War volunteer with one physically present MS-degraded eye and one physically present Izanagi-sacrificed eye. Consent and provenance confirmed before trial; MS eye clears, Izanagi eye stays permanently blind.
+
+### D14 — Canon Roles and Political Agency | APPROVED (Modified)
+- Decision: Preserve recognizable canon characterization; use the pre-Second War roster (prime Hiruzen, Danzo/young Root, Homura, Koharu, young Jiraiya/Tsunade/Orochimaru, Sakumo, young Fugaku, Hanzo off-screen, Kagami Uchiha TBD pending canon-death check). No automatic allies or instant Root omniscience. Log source canon and AU deviations separately.
+
+### D15 — Macro Scope | APPROVED (Modified — Provisional)
+- Decision: Four provisional sagas around the Second War era (Arcs 3+ stay flexible):
+  1. Hidden Moon & War Clouds (Arcs 1–2)
+  2. Fang of the Second War (Arcs 3–4)
+  3. Long Peace & Third War (Arcs 5–6)
+  4. World-Changing Bloodline (Arcs 7–9+)
+- Long-term horizon: Reshape later Kyubi/Massacre pressures through earned political agency and meaningful cost rather than replaying canon unaltered. No locked final ending yet.
+
+### D16 — Style Contract | APPROVED (Recommended)
+- Decision: Close third-person, past tense. Typically under 70 words/paragraph, zero em dashes, no raw named emotions in narration (use individualized emotional stacking and reflection grounded in dossier cues). Qualitative measurements only in prose (no LitRPG stats). Varied forward-pulling chapter endings (quiet revelation or decision allowed, no fake-out cliffhangers). Flexible ~2,000–2,500 words/chapter.
+
+### D17 — Arc 1 Structure and Ending | APPROVED (Recommended)
+- Decision: Target 12 chapters across ~6 months (expandable to 14–16 chapters if aftermath needs room). Integrate Iori's custody inquiry and Masanori's scrutiny as the active external conflict alongside Kaito's suppression cover (~5.0 K masked as ~1.5 K).
+- Key placements: Competing lore hypotheses listed early (TVD, Underworld, Teen Wolf); Ch 8 control subject Nao shows yellow -> Teen Wolf dominates; Ch 9 forced-kill flip on Daichi proves universal kill rule; Ch 10 Deucalion harvest on Genzo; Ch 11 Mountain Ash fails; Ch 12 Tadayoshi eye haze + restriction/reassignment pressure propelling Arc 2's Day 180 Full Moon Bite error. Rei (P2) and Nao (P3) survive as independent witnesses.
+
+### D18 — State and Approvals Workflow | APPROVED (Recommended)
+- Decision: Lock Foundation v0.2 -> verify canon ages, Kagami status, and P1–P4 custody chronology -> rebuild Story Book 00–10 and workspace/arc-01/ files cleanly -> run full Studio Phase 3 loop (beats -> draft -> 4 distinct QA passes incl. cold read -> line edit -> post-edit regression -> diff & 00–10 reconciliation -> lock + separate release approval). No Drive/repo writes without explicit authorization.
+
+---
+
+## Decision Record Log
+| ID | Author Decision | Date | Rationale / Changed Sections | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| D01–D18 | Approved per bundle above (D01, D03, D04, D12, D14, D15 modified; rest accepted as recommended) | 2026-12-30 | Pre-Second Shinobi World War shift; permanent unshifted rewrite (~5.0 K Patient Zero); Story Book 00–10 & Arc 1 brief pending rebuild | APPROVED (Direction) |
+
+Note: Chapter 1 production remains BLOCKED until canon ages/Kagami status, P1–P4 custody timeline, and actual Story Book 00–10 + Arc 1 files are verified and rebuilt.

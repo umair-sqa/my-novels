@@ -28,7 +28,7 @@ Kenzō's fingers tightened on the tube until the wood creaked.
 
 "Say it."
 
-"'Uchiha, H.'" The toad blinked. "Held. North of the ice. That's the line."
+"'Uchiha, H.'" The toad blinked. "Held. That's the line. The man on the floe said north of the ice."
 
 Kenzō stood very still. The morning insects kept going in the ditch. His face went white, then set, the same change it had made the night Sasuke put the stone in his keeping.
 
@@ -98,13 +98,13 @@ In the shade of the shed, Kenzō opened the scroll and read the line Naruto had 
 
 Akane's shoulders set.
 
-"One entry reads Uchiha, H. Held, north of the ice."
+"One entry reads Uchiha, H. Held. The man they caught on the floe gave Naruto the rest. North of the ice, at the Well."
 
-Akane's face held. It went flatter. Her hand found the fork hilt and stayed there.
+"The file Sakura brought me said she died in custody." Akane stared at the ink. Her hand found the fork hilt and stayed there.
 
 "H," she said.
 
-"Haruka." Kenzō made himself say the name. "Your mother's name. The one on Karin's paper from the lab. The one Natsu heard by the fire."
+"Haruka." Kenzō made himself say the name. "Your mother's name. Naruto wrote it out in full here, under the entry."
 
 For a moment the only sound was a goat complaining past the fence.
 
@@ -112,7 +112,7 @@ Akane's breath came once, sharp through her nose. Her knuckles on the fork went 
 
 "Alive."
 
-"The line says held," Kenzō said. "It leaves room for living."
+"The stone says held. The man said alive at the last count," Kenzō said. "He didn't say when they counted."
 
 "Then she's alive until someone proves otherwise." Akane's eyes were on the north haze above the trees. "When do we leave."
 
@@ -170,7 +170,7 @@ Akane searched his face. Whatever she found there, she kept without naming it. S
 
 "And tell the toad: if they find her, they don't leave her in a cellar for the season. They bring her or they burn the house trying."
 
-Kenzō's throat worked. "I'll write your words. Exact."
+Kenzō's throat worked. "I'll send your words. Exact."
 
 "See that you do."
 
@@ -182,7 +182,7 @@ Kenzō stood in the shed shade until his hands stopped shaking on the spear. The
 
 At the bench house he dictated while Okabe wrote.
 
-The reply went onto a fresh scroll in Okabe's square hand: marks on the doorframes, yes; empty circles, yes; Karin counting threads north; Kenzō at the stone; Akane informed; bring her or burn the house trying. Kenzō signed under it with a spear-callused thumb and the name Iron had once struck off a roll.
+The reply went onto a fresh scroll in Okabe's square hand: marks on the doorframes, yes; empty circles, yes; Karin counting threads north; Kenzō at the stone; Akane informed. He gave Okabe her last words exactly. *If they find her, they don't leave her in a cellar for the season. They bring her or they burn the house trying.* Kenzō signed under it with a spear-callused thumb and the name Iron had once struck off a roll.
 
 Mori read the copy once. "Harsh."
 
@@ -200,7 +200,7 @@ Hayato came by with water and kept his questions behind his teeth. Genta brought
 
 From the yard he heard Akane call the next form, voice flat, poles knocking wood. Ren answered her. Hotaru did not. The sound of training went on as if the scroll had never opened. Kenzō planted the spear harder and watched the empty road instead.
 
-Karin crossed once from clinic to bench house, glasses high on her head, and slowed when she saw his face.
+Karin crossed once from bench house to clinic, glasses high on her head, and slowed when she saw his face.
 
 "You told her," she said.
 

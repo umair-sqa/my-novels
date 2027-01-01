@@ -90,7 +90,7 @@ Sasuke's voice came back on the wind. "Stop auditioning. Walk."
 
 ---
 
-The first night they pitched Saeko's lean canvas against a buckled rise of ice and cooked a thumb of seal fat over a flame Sasuke kept tiny on purpose.
+That night they pitched Saeko's lean canvas against a buckled rise of ice and cooked a thumb of seal fat over a flame Sasuke kept tiny on purpose.
 
 Naruto scorched his tongue on the first bite and made a production of it until Toma told him to chew quieter. Kirie ate neat. Toma ate without tasting, eyes on the dark beyond the rise.
 
@@ -158,7 +158,7 @@ Sometimes the stride shortened on a climb. Sometimes it lengthened on a flat. It
 
 Naruto's hands flexed at his sides until the knuckles ached, and he shoved that ache down into his legs where it could do work.
 
-Toma refused the trace at every offer. His side seeped once through the bandage; Naruto smelled iron and moved in with gold muted in his palm. Toma let him seal the seep and then took the rope again before Naruto could steal it.
+Toma refused to give up the trace. His side seeped once through the bandage; Naruto smelled iron and moved in with gold muted in his palm. Toma let him seal the seep and then took the rope again before Naruto could steal it.
 
 "Stubborn," Naruto said.
 
@@ -232,11 +232,11 @@ Kirie's fingers opened again to the wind. The brand stayed dull. She walked.
 
 The thirteenth was the longest day. White underfoot. White overhead. The tracks always one ridge ahead, sandaled and sure, never a companion print beside them.
 
-Naruto's sage sense found nothing living from dawn until dusk went pale. He stopped opening it every mile. Empty still hurt when you asked for it on purpose.
+Naruto's sage sense found nothing living beyond the four of them from dawn until dusk went pale. He stopped opening it every mile. Empty still hurt when you asked for it on purpose.
 
 He asked less and marched more. Toma pulled. Sasuke pointed.
 
-Twice Naruto offered the trace and twice Toma stepped out of reach without breaking stride. On the third offer Naruto stopped asking and put his shoulder into steering the sledge around a black seam instead, boots skating until he found purchase.
+Twice Naruto offered to take the trace and twice Toma stepped out of reach without breaking stride. On the third offer Naruto stopped asking and put his shoulder into steering the sledge around a black seam instead, boots skating until he found purchase.
 
 Kirie walked coatless and unshaking, and once, when Naruto slipped on black glass and sat down hard, she made that same small mouth-twitch again without him trying.
 
@@ -268,6 +268,6 @@ A tune. Low. One note held and then another, the same river of sound he had hear
 
 He set his palm flat to the ice.
 
-The plate answered through skin and bone, the same tune the sleepwalkers had hummed on the quay.
+The note climbed the bones of his arm.
 
 He lifted his hand. The humming went on without him.

@@ -48,7 +48,7 @@ A murmur went along the benches. Okabe wrote it.
 
 "Then the court reads the buyers," Mori said. "That's the rule we made at Founding Day. What was done in the dark gets read in the light, in front of the villages who did it."
 
-He nodded to Temari, who had the sixth copy on her knees in a wooden box with five seals on the lid. She broke them one at a time, slowly, so everyone saw.
+He nodded to Temari, who held the bench's sixth copy on her knees in a wooden box with five seals on the lid. She broke them one at a time, slowly, so everyone saw. Then she brought the open box to Okabe.
 
 Okabe read the names.
 
@@ -70,7 +70,7 @@ Mori called the keeper before the children.
 
 Sasuke got up off the clay and stood where the witnesses stood. He answered short, the way he always answered the bench, and Okabe wrote it down word for word.
 
-She had come to the rail of her own barge in the dark. She had asked for a court. She had handed over six sealed packets and her own hands, with the Mist coast guard watching from the shingle.
+She had asked for a court in the cabin of her barge. At dawn she had handed over six sealed packets. On the shingle, Mist had given her into the land's keeping.
 
 "Did she bargain?" Ukai asked.
 
@@ -92,7 +92,7 @@ He sat back down on the bare clay, and Akane noticed he'd chosen the spot neares
 
 Akane rose again.
 
-The bench had argued about this for three nights. She'd sat on the clinic step and heard them through the bench-house wall. Okabe wanted every line read because the law said everything. Ukai said a child's page was a child's own.
+The bench had argued about this for three nights. She'd sat on the bench-house step and heard them through the wall. Okabe wanted every line read because the law said everything. Ukai said a child's page was a child's own.
 
 Mori listened and said nothing, and then said, at the very end, that the person in the page decided. If they were old enough. If they were too small, the guardian decided for them, and wrote down why.
 
@@ -104,7 +104,7 @@ Kaito wanted his read so everyone heard the price, because he thought it was too
 
 Hotaru had said no and gone to bed.
 
-"Kaito's page, read. Ren's page, read. Hotaru's page, held." Akane kept her voice level and carried on down her list. "Daichi and Yuzu, held, by me, because of their age. Suzu's page, held."
+"Kaito's page, read. Ren's page, read. Hotaru's page, held." Akane kept her voice level and carried on down her list. "Daichi and Yuzu, held, by me, because of their age. Shun and Natsu gave me their answers in writing." She set the two slips before Mori. "Suzu's page, held."
 
 Behind her, somebody drew a sharp breath.
 
@@ -128,9 +128,9 @@ The cold reached Akane's neck from two rows back, a thin, sharp draught on a day
 
 ---
 
-Temari found it in the box and brought it over herself.
+Temari came up to the table, found it in the box and brought it over herself.
 
-It was a single line, near the bottom of a page in the forty-fourth book. The ink had gone brown. The hand was small and slanting, the same one that corrected the common store's oil every evening now.
+It was a single line, near the bottom of a page in the forty-fourth book. The ink was fresh on the copy. The hand was small and slanting, the same one that corrected the common store's oil every evening now.
 
 Akane held it in both hands so it wouldn't shake.
 
@@ -152,7 +152,7 @@ Kanoe's lips parted. For a moment she had no answer at all.
 
 "I don't know," she said. "Forty years. I don't remember one crate." She drew one slow breath. "That's what the book was for."
 
-Akane folded the page along its old crease. She handed it back to Temari, sat down, and put her hands flat on her knees again. They stayed there. Down the bench, very slightly, Ren leaned until his shoulder touched hers, and stayed leaning.
+Akane folded the page along its crease. She handed it back to Temari, sat down, and put her hands flat on her knees again. They stayed there. Ren had left the stubble and come to sit beside her. He leaned until his shoulder touched hers, and stayed leaning.
 
 Over by the sail, Sasuke was on his feet, one hand pressed to his ribs like it hurt him. This time Mori let him stand.
 
@@ -180,7 +180,7 @@ The bench-house lamp moved again. Neither of them watched it.
 
 He waited. He was better at waiting than he'd been in the autumn.
 
-"I read mine," Akane said. "In front of four hundred people. Fed twice on the barge." She stared at the dark. "She's eleven. She freezes a grain bin when someone breaks a bowl."
+"I read mine," Akane said. "In front of four hundred people. Fed twice on the barge." She stared at the dark. "She's eleven. A broken bowl turned her lips blue. Tonight she froze the grain bin."
 
 Sasuke didn't argue. After a while he reached up without looking and set two fingers on the chest's lid next to her hand, and left them there till the lamp went out.
 
@@ -188,7 +188,7 @@ Sasuke didn't argue. After a while he reached up without looking and set two fin
 
 The court sat again at the third bell of the sixteenth.
 
-The benches filled even faster than the day before. The Mist stool stood in its place, the painted wave tied over its back, and nobody sat on it.
+The benches filled even faster than the day before. The Mist chair stood in its place, the painted wave tied over its back, and nobody sat on it.
 
 Mori read the verdict himself.
 

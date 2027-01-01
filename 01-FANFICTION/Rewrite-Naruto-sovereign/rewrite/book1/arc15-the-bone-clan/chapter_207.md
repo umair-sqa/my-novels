@@ -28,7 +28,7 @@ There was a hollow behind it where the Whites kept a brazier in winter. There wa
 
 Hayato came down off the platform when the monk was a hundred paces out and went to stand by the stone with his spear grounded. Goro came with him. Yori stayed up top with the signal horn.
 
-Since the night Haruka went into the well, every White on the land had stood their watch with the cuff Masu made on their spear hand. Hayato felt the cold of it on his wrist now. He had stopped noticing it. Then he noticed it again.
+Since the night Haruka went into the well, every White on the land had stood their watch with the cuff Masu made on their spear hand. Hayato felt the cold of it on his wrist now. He turned his wrist until the hinge lay clear of his grip.
 
 The monk stopped at the stone.
 
@@ -157,10 +157,10 @@ The monk sat by the stone with his eyes open now, gazing up the south road. He s
 
 "How long," Hayato said, "have you been looking for him?"
 
-"For the man with the eye?" Jigen considered. "Eight years. Since the night he went up. I felt it, far away, a door swinging open in an empty house. I have been walking toward it ever since." He turned the beads once. "I am slower than I used to be."
+"For the man with the eye?" Jigen considered. "Eight years. Since the night he went up. I felt it, far away, a door swinging open in an empty house. I have been looking for the road to it ever since." He turned the beads once. "I am slower than I used to be."
 
 
-Karin's hand went to the cuff on her own wrist. It was a gesture Hayato had seen on every face in the land since the rain. The steel was cold. Seal-steel did not care what you were. It only burned what it was made to burn.
+Karin's hand went to the cuff on her own wrist. It was a gesture Hayato had seen all over in the land since the rain. The steel was cold. Seal-steel did not care what you were. It only burned what it was made to burn.
 
 "Are you from the well?" Hayato said.
 
@@ -180,7 +180,7 @@ Goro said, low, "Captain."
 
 "I know."
 
-Hayato thought about Haruka on the porch with her cane, the morning she had told him he walked like a man trying not to wake the house. He thought about the thread that had been still for three days now, warm and still, and Hotaru on the porch who had not slept. He thought about the hole Naruto said was down there, the place where everything went quiet.
+Hayato thought about Haruka on the porch with her cane, the morning she had told him he walked like a man trying not to wake the house. He thought about the thread that had been still for nearly three days now, still warm, and Hotaru sleeping in snatches on the porch. He thought about the hole Naruto said was down there, the place where everything went quiet.
 
 The monk was watching him with those ordinary brown eyes. Hayato had the feeling that something behind them was watching him too.
 
@@ -188,7 +188,7 @@ Hayato turned his head without taking his eyes off the monk.
 
 "Yori," Hayato said. "Bench-house. Find Sasuke. Find Naruto. Tell them there's a man at the stone asking for them."
 
-"What do I tell him he wants?"
+"What do I say the monk wants?"
 
 The monk answered before Hayato could.
 

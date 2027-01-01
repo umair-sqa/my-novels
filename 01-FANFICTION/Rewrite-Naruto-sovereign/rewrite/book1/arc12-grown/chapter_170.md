@@ -14,27 +14,31 @@ Hotaru stood in the doorway with her lids shut and both palms flat against the f
 
 "Toki ran. Kakashi lost. The clerk at the Cloud post sat dead at his desk with an empty circle chalked on the ledger." Hotaru's mouth stayed even. "Ren told me. Akane told me. Natsu wrote it twice."
 
-"And."
+"And?"
 
 "Yes." Hotaru's fingers tightened on the wood. "Rebuild what Root cut. Tonight. Before another mark walks in while I sit on a roof and listen."
 
 Sakura's breath left her in one clean push. She set the towel down. She uncovered the chart and pinned each corner with a clinic stone she had used since winter.
 
-"Hinata is on the land. Karin is fed and already muttering. I hold the tissue. You keep still."
+"Hinata is on the land. Karin has the seals ready. I hold the tissue. You keep still."
 
 "I can keep still."
 
-"You will keep still because I will strap your wrists if you twitch." Sakura tipped Hotaru's chin with two fingers, medical and brief. "Sit. Water. Then we scrub."
+"I can wrap your wrists against the board. If a nerve jumps, the wraps take it. Your choice." Sakura tipped Hotaru's chin with two fingers, medical and brief. "Sit. Water. Then we scrub."
+
+"Show me how to get loose first."
+
+Sakura laid a strip across her own wrist and pulled the free end with her teeth. Hotaru felt the knot give under her fingers. "All right," she said.
 
 Hotaru found the stool by knuckle and sat. Outside, a cart axle complained and a child argued over melon rind. Kōgetsu went on being ordinary while the chart finally came into open air.
 
 Sakura washed Hotaru's face with cool water and green soap. She mapped the scar lines under the lids with a light press. The pathways ended in knots Root had left on purpose. She had unpicked worse in hospital basements. She had never done this with the patient awake enough to hear every breath in the room.
 
-Karin appeared with a tray and a face already set for a long watch. "About time. I stocked the feed seals before lunch because someone finally grew a spine."
+Karin appeared with a tray and a face already set for a long watch. "I stocked the feed seals before lunch. For once I beat Sakura to a tray."
 
 "Karin."
 
-"What. Praise is rare. I spend it where it lands." Karin set cups, needles, and a folded wrap on the side board. "Sasuke knows?"
+"What? Let me enjoy it." Karin set cups, needles, and a folded wrap on the side board. "Sasuke knows?"
 
 "He will. After the first join holds. If I tell him now he will pace until the floorboards fail."
 
@@ -58,11 +62,11 @@ Hinata arrived without knocking, travel dust still on her sandals. Naruto's loud
 
 Hinata nodded once. She sat at Hotaru's left. Karin took the right with two fingers already bright on Hotaru's wrist pulse.
 
-Sakura strapped Hotaru's forearms to the board with soft wraps. Hotaru did not argue. Her lids stayed shut. A thin sweat stood on her temples from the room heat. The straps had nothing to do with it.
+Hotaru laid her forearms on the board. Sakura tied the soft wraps and tucked the loose ends under Hotaru's thumbs. Her lids stayed shut. A thin sweat stood on her temples from the room heat. Sakura waited for her nod.
 
-"Last chance to keep the dark," Sakura said.
+"We can still stop," Sakura said.
 
-"I already spent that chance in April." Hotaru's voice stayed flat. "Open the roads. I will walk them when you say."
+"I said no in April. I meant it then." Hotaru's voice stayed flat. "Open the roads. I will walk them when you say."
 
 Sakura washed again. Green rose under her palms. She set the first light on the left socket and felt the scar ridge answer under skin.
 
@@ -80,7 +84,7 @@ She asked for angles and nothing else. Hinata gave them in short measures: a hai
 
 Karin counted breaths under her tongue. She topped the feed whenever Hotaru's pulse thinned. The moths beat the lamp glass in a stupid rhythm. Outside, August night settled over bean rows and the sealed wells. Somewhere Sasuke would be standing near the stone whether anyone had told him or not.
 
-The first join closed clean. Sakura tasted copper and ignored it. She moved to the second knot and found it uglier. Root's deliberate cuts still lived in the tissue and signed its own name there.
+The first join closed clean. Sakura called to the White outside to send word to Sasuke. She tasted copper and ignored it. She moved to the second knot and found it uglier. Root had left the same ugly signature in both knots.
 
 "Here," Hinata said. "This one tried to wire into the tear ducts. Peel. Do not yank."
 
@@ -136,7 +140,7 @@ Sakura went soft. The knot gave. The pathway opened. Green flooded and then sett
 
 Sakura held. She counted. At twenty she eased the light down and left the tissue sealed under a thin wash of chakra that would keep until morning checked it.
 
-Karin's feed tapered. Hotaru's pulse stayed even. Hinata let the white sight drop. Dark eyes looked back at Sakura, heavy-lidded in the ordinary way.
+Karin's feed tapered. Hotaru's pulse stayed even. Hinata let the white sight drop. Pale eyes looked back at Sakura, heavy-lidded in the ordinary way.
 
 Sakura wiped both lids with a clean cloth and checked the strap marks on Hotaru's wrists. Skin held. No tear. She loosened the wraps one finger's width so blood could move without inviting a twitch.
 
@@ -148,13 +152,13 @@ Sakura sat at last on the low bench with her elbows on her knees and green still
 
 Outside, August morning found Kōgetsu early: a broom, a kettle, the school bell giving a cracked note from the lane. The heat would return. For now the air smelled of wet ash from overnight cookfires and the cold mineral of the sealed wells.
 
-Sakura flexed her fingers until the green ghost faded. She checked the chart against what she had done and found the red ink marks matched living tissue for the first time since she had drawn them. She wrote nothing down. She wrote a short clinic note on a scrap: joins held, feed stable, lids stay shut until patient agrees to open on my count.
+Sakura flexed her fingers until the green ghost faded. She checked the chart against what she had done and found the red ink marks matched living tissue for the first time since she had drawn them. She left the chart untouched and wrote a short clinic note on a scrap: joins held, feed stable, lids stay shut until patient agrees to open on my count.
 
 Karin peered over. "Poetic."
 
 "Accurate."
 
-"Same thing when you do it." Karin stood, stretched until her back cracked, and poured the promised tea into three cups without asking who wanted which.
+"Same thing when you do it." Karin stood, stretched until her back cracked, and poured the promised tea into four cups without asking who wanted which.
 
 Sakura drank. The tea was too strong and exactly right. Hinata took hers in both hands and let the steam hit her face. Hotaru's cup waited untouched at the stool edge. Sakura left it there. Opening came before drinking.
 

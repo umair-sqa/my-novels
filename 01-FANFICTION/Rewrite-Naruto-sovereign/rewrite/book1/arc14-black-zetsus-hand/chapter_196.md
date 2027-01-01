@@ -62,7 +62,7 @@ Akane stopped beside him. "That coat needs replacing."
 
 "The sleeves don't."
 
-"They tore."
+"The first ones tore. These they cut."
 
 "I saw."
 
@@ -104,7 +104,7 @@ Sakura stood over him with a slate in her hand.
 
 "Can you wake him?"
 
-"I won't force it. When Sasuke cut the Yorikawa boy loose, it took two days of his sight." Sakura's eyes moved past Akane. "Sit down, Kaito."
+"I won't force it. After Sasuke cut the Yorikawa boy loose he couldn't read a thread for two days." Sakura's eyes moved past Akane. "Sit down, Kaito."
 
 He stayed by the door.
 
@@ -240,7 +240,7 @@ Haruka's fingers moved around the cup. "Sayo."
 
 Akane's thumb moved along the fork's shaft.
 
-"Daichi's mother was called Sayo," she said. "Kaito told Sakura that on the Mist coast, years ago."
+"Daichi's mother was called Sayo," she said. "Shinjirō told Sakura that on the Mist coast, years ago."
 
 Haruka's head turned a little toward the yard, toward the two sets of feet crossing it, one heavy and slow, one light and close beside.
 
@@ -274,7 +274,7 @@ Inside, Kirie set her book on the small table and opened it to pages she had cop
 
 "Turn him," she said.
 
-Sakura and a White eased the man onto his side toward the window. His head rolled, and the cloth slid off the back of his neck.
+Kaito and Daichi were back on the bench by then. Sakura and a White eased the man onto his side toward the window. His head rolled, and the cloth slid off the back of his neck.
 
 The mark sat just under the hairline: a narrow circle, three hooked lines around it, and below them one longer stroke that ran down under the collar.
 
@@ -288,7 +288,7 @@ Her burned hand came halfway out of her sleeve and stopped there.
 
 "Does it name him?"
 
-Kirie ran her finger down a column in her book, matching stroke to stroke. Sakura watched her face. Kaito had come to the door and stood in it with his bare arms crossed over his chest, the plates pressed together.
+Kirie ran her finger down a column in her book, matching stroke to stroke. Sakura watched her face. Kaito had crossed from the bench to the door and stood in it with his bare arms crossed over his chest, the plates pressed together.
 
 The man on the cot shifted against the ropes. His mouth opened, and the low sound came out of him again.
 
