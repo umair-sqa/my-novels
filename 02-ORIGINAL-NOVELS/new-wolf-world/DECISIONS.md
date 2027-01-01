@@ -1,6 +1,6 @@
 # Decisions for Umair
 
-**Last updated by Claude, 2026-12-30.**
+**Last updated by Claude, 2027-01-01.**
 
 ## Settled
 
@@ -107,6 +107,14 @@ Asked "Should I put the 90 corrected chapters into the book?", Umair wrote **"Pu
 Asked "Should I keep Rusk's first rise in rank in Chapter 29?", Umair wrote **"Keep it in Chapter 29"**. NWW-PAC-005 is accepted.
 
 After that, new versions of 41 chapters took out the 28 named feelings that Reader 38 had listed, because his contract says never, and mended small slips. Nothing in the plot changed. What changed is in [CHANGES-2.md](PROPOSED-REVISION/CHANGES-2.md).
+
+### 2027-01-01: the voice, and the rule on feelings
+
+Claude told Umair that an outside review wanted "your no-named-feelings rule loosened". Umair quoted that line and wrote: **"Yes, it’s fine I am unable to read even 10 lines of this that’s why I had it reviewed,"**
+
+- **The rule is loosened.** Narration may name a feeling when that is the plainest way to share it. This changes rule 2 of the writing contract in [01-STYLE-GUIDE.md](01-STYLE-GUIDE.md). Nothing was said about the other rules or about Chapter 29, so those stand.
+- **The book as written doesn't work for Umair.** That outranks every score an AI reader gave it. It is NWW-CLR-006 in [findings.json](12-STUDIO/findings.json), and it holds all of Book 1.
+- **Next** (Claude's plan, not Umair's words): a fresh first page in [NEW-VOICE](NEW-VOICE/README.md). Nothing else is rewritten, and Arc 4 isn't started, until Umair would happily keep reading that page. Then it becomes the voice reference.
 
 ## Title check (2026-12-30)
 

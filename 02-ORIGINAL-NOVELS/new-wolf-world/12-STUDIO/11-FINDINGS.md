@@ -304,6 +304,22 @@ Umair kept the first rise in Chapter 29, so **no serious finding is open in the 
 | NWW-CHR-020 | Minor, partly fixed | Reader 39: Ketta's decision is told in order. The four helpers are still alike |
 | NWW-STY-008 | Minor, open | Nothing done |
 
+## Seventh run: Umair tries to read it, 2027-01-01
+
+Umair posted an outside review of all 100 chapters, made with Grok (C+ overall), and then wrote: "I am unable to read even 10 lines of this that's why I had it reviewed". Every score in this file came from an AI that was told to read to the end. This one came from the person the book is for.
+
+| ID | Severity | What | Now |
+|---|---|---|---|
+| NWW-CLR-006 | **Blocker** | The first page doesn't tell a reader who is in danger, from what, or why it matters, and the old British voice goes on through the book | Confirmed by Umair. A fresh first page is proposed in [NEW-VOICE](../NEW-VOICE/README.md). Only Umair can settle it |
+| NWW-STY-001 | Minor | Named feelings in the narration | Accepted. Umair loosened the rule, and five turns of phrase are no longer a fault |
+
+The full check of the Grok review is paused, because most of it is about prose that may be replaced. What was already counted in the current text, in case it is needed:
+
+- **True:** Chapters 1 and 65 are both called "The Box". "Had got" or "'d got" comes 278 times in 89 chapters, "you could see" 90 times in 60, and "got as far as" 35 times in 32. 79 chapters end on a sentence of 8 words or fewer, and 42 end on spoken words.
+- **Smaller than it looks:** 64 in 100 of all the sentences in the book are that short, so the endings mostly follow the style of the whole book.
+- **Counted higher than here:** hands, fingers and fists come 1,046 times. The review says 1,240, and it doesn't say which words it counted.
+- **Not checked yet:** the cuts it wants, the voices, the climax in 95, and the clues.
+
 ## How to add one
 
 ID, chapter, severity, the words from the text, why a reader would mind, and what you would do about it in one line. Never edit somebody else's finding. Add a line under it. The register comes first: put it in [findings.json](findings.json) with every field, then tell the story here, then run `tools/build_book.py`.

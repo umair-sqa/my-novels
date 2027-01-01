@@ -33,6 +33,7 @@
 
 ## How Claude applies it here
 
+- **Rule 2 is loosened since 2027-01-01,** on Umair's word ("Yes, it’s fine"). Narration may name a feeling when that is the plainest way to share it. The contract above is left as Umair sent it. See [DECISIONS.md](DECISIONS.md).
 - The code block is for a chapter pasted into a chat. A chapter file in this folder is plain Markdown, so the novel tools can read it.
 - [lessons.md](../../lessons.md) still applies, above all lessons 14 to 17: the biggest event drives every arc, name the place in every scene, people with no choice accept it and wait and see, and big decisions happen on the page.
 - The world has no wolves, dogs or foxes that aren't people, so narration never compares anything to one.
