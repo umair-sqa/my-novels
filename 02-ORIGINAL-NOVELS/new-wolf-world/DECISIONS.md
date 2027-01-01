@@ -134,6 +134,14 @@ While reviewing the new arc plan, Umair wrote: **"Add an arc at the end and Begi
 - **Changed to fit:** he no longer wakes in Arc 8 or lives in the village.
 - **Still open:** the rest of the plan, and why the two fought.
 
+### 2027-01-01: Umair's own Chapter 1
+
+Umair sent a full Chapter 1 under the words **"Chap 1 sample"**. It is saved word for word in [NEW-VOICE](NEW-VOICE/chapter-001-umair-sample.md), with one spelling fixed ("Townfolk").
+
+- **It is Chapter 1,** and it replaces the one Claude wrote. Umair's rule for this is to use their wording and fix only spelling.
+- **Settled by it:** the world is called Ashmara. Everyone is a shifter whose true shape is a giant beast, folded down to human size in cities. Strays pay double toll. Rusk carries a list of the 204, and has a half-sealed scar on his neck from a cutter's blade. Oldroot was marched away in iron collars. Ketta is his own age and works in Grayle's mine.
+- **Not settled:** what is in the box. The plan proposes an answer.
+
 ## Title check (2026-12-30)
 
 - **Rules:** nothing found in WebNovel's public author pages forbids it. An editor says the title is the first thing they look at and that it "needs to be engaging". WebNovel's own publishing guide says the title can't be changed once a contract has been offered, so it has to be right before applying.

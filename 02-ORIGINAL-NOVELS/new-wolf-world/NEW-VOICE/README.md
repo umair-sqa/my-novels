@@ -4,7 +4,8 @@
 
 Umair sent in an outside review (made with Grok) and then said why: "I am unable to read even 10 lines of this that's why I had it reviewed". That outranks every score an AI reader gave Book 1. So the first job was a page that Umair would happily keep reading. That page is here now. 
 
-- [chapter-001-opening-sample-v1.md](chapter-001-opening-sample-v1.md): the start of Chapter 1, written fresh. Same chase, same box, same three wolves, same reason for running. Asked "Would you keep reading after this new first page?", Umair wrote **"Yes, keep going"** (2027-01-01). **This page is the voice reference.**
+- **[chapter-001-umair-sample.md](chapter-001-umair-sample.md): Umair's own Chapter 1, sent on 2027-01-01. This is Chapter 1 now, and the first reference for mood and pace.** It is saved word for word, and only the spelling of "Townsfolk" is changed. The two files below are older, and their story no longer fits.
+- [chapter-001-opening-sample-v1.md](chapter-001-opening-sample-v1.md): the start of Chapter 1, written fresh. Same chase, same box, same three wolves, same reason for running. Asked "Would you keep reading after this new first page?", Umair wrote **"Yes, keep going"** (2027-01-01). It is still a good guide to plain sentences.
 - [chapter-001-the-box-v1.md](chapter-001-the-box-v1.md): all of Chapter 1 in that voice, about 2,030 words. It opens with the approved page, word for word. The rest is waiting for Umair to read it.
 
 ## Why the old first page loses a reader
