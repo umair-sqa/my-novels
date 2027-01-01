@@ -181,7 +181,7 @@ Everybody believed Violet was a children's story. Now it is real, and it is the 
 
 ### Arc 11. The First World Wolf (336 to 365)
 
-**Because** Odran tore so much strength out of the world, the wolf in people is dying. **Place:** from one end of the world to the other, and home to Oldroot. **Enemy:** time.
+**Because** Odran tore so much strength out of the world, people are losing their true shape. **Place:** from one end of the world to the other, and home to Oldroot. **Enemy:** time.
 
 All over the world, eyes go dark. People can't change shape, and then they get cold, and then they don't wake up. The Reds go first. Somebody has to carry all of them at once, and no Alpha, King or Emperor ever could. Rusk would have to hold everyone alive. He can only hold people who choose him.
 

@@ -1,38 +1,38 @@
 # Chapter 13: Whose Are You?
 
-They did it in the mining yard, at a kitchen table.
+The King’s men put three hundred and sixty people in chains that afternoon, and they did it at a kitchen table.
 
-Somebody had carried it out of Berrand’s house. It still had a ring on it from a hot pan. They stood it in the snow in front of the weighing shed, and put a chair behind it, and a corporal sat down with a pen and a big new book.
+Somebody had carried it out of Berrand’s house. It still had a ring on it from a hot pan. They stood it in the snow in front of the weighing shed, and a corporal sat down behind it with a pen and a big new book, and blew on his fingers.
 
-He blew on his fingers. Beside him two soldiers were unloading a crate. They laid the collars out on the table in rows.
+Beside him, two soldiers unloaded a crate. They laid the collars out in rows. Gray iron, hinged on one side. They came in three sizes.
 
-They were gray iron, hinged on one side. They came in three sizes.
+Rusk lay on his stomach behind the ore-bins, and counted, because there was nothing else he could do. Fifty soldiers in the yard now, and more down by the wagons. Ropes along both sides.
 
-Rusk was watching from behind the ore-bins. He was on his stomach in the slot, with Hobb next to him, and the snow was coming down hard enough to hide their breath. He could see the whole yard from here. There were three hundred and sixty people in it.
+Three hundred and sixty people, eight abreast, all the way back to the steps and on down the main walk. They were stamping their feet a little, and looking about them with mild interest.
 
-They’d been lined up, eight wide, all the way back to the steps and down the main walk out of sight. Hardly anyone was talking. They were stamping their feet a little, and looking about them. Some of the soldiers had run ropes along the sides.
+Teck was tied to a leg of the table.
 
-There were fifty-four soldiers now. Four of them had gone straight into the mine with lanterns. They had come out again in a few minutes.
+Four soldiers had gone straight into the mine with lanterns. They were out again in a few minutes.
 
-“There’s an iron gate, ma’am. It’s locked. There’s nobody there.”
+“There’s an iron gate, ma’am. It’s locked.”
 
 “Who’s got the key?”
 
-Nobody knew.
+Nobody knew. Nobody in that line had the faintest idea, and for once it was the truth.
 
-Good man, Rusk thought. Dunn must have heard the boots. He would be behind those bars now, sitting on the stairs in the dark with his lamp out. He’d be listening to the water come up.
+Good man, thought Rusk. Dunn would be sitting behind those bars with his lamp out, listening to the water come up.
 
-“Two on the mine,” said Sorrel. “We’ll cut it open afterward. Let’s get started.”
+“Two on the mine. We’ll cut it open afterward,” said Sorrel. “Let’s get started.”
 
-“Ma’am?” It was Voll. He stood by the table with the sacking under one arm, as pleased as somebody at a wedding. “I only mention it. That’s just the two nights they’ve had. Law says three.”
+“Ma’am.” It was Voll. He stood there with the sacking under his arm, as pleased as somebody at a wedding. “I only mention it. That’s just the two nights they’ve had. Law says three.”
 
-Rusk saw it reach her. She’d been pulling on her gloves. She stopped with one of them half on.
+Rusk saw it reach her. She’d been pulling on her gloves, and she stopped with one of them half on.
 
-*I would know*, she’d said, only yesterday, in that kitchen. *It’s the only difference there is between us and a gang of thieves.*
+*I would know*, she’d said, in that kitchen. *It’s the only difference there is between us and a gang of thieves.*
 
-The snow came down between them. The corporal waited with his pen in the air.
+The corporal waited, with his pen in the air. Snow came down between them.
 
-“Somebody has stolen forty of the King’s people,” said Captain Sorrel. She was talking to the glove. “And his property. The law allows for...” She didn’t say what it allowed for. She pulled the glove on hard, one finger at a time. “Write down the third night, Corporal. I’ll sign it.”
+“Somebody has stolen forty of the King’s people,” said Captain Sorrel. She was talking to the glove. “And his property. The law allows for...” She didn’t say what it allowed for. She dragged the glove on hard, one finger at a time. “Write down the third night, Corporal. I’ll sign it.”
 
 “Yes, ma’am,” said Voll softly. He was smiling at her like a proud uncle.
 
@@ -40,49 +40,57 @@ The snow came down between them. The corporal waited with his pen in the air.
 
 They brought up the Alpha first.
 
-He came between two soldiers, in his shirtsleeves. He wouldn’t wear the blanket. When he got to the top of the steps, he saw them all standing there, and he faltered. Rusk saw his eyes going from face to face along the rows. He was still trying to do it. He was still trying to feel where they were.
+He walked between two soldiers in his shirtsleeves. He’d refused the blanket. When he got to the top of the steps and saw them all standing there, he faltered, and his eyes went along the rows from one face to the next. He was still trying to feel where they were.
 
 “Captain,” he said. “I’d like a word, before you begin.”
 
 “Go on, sir.”
 
-“I signed for that box. They didn’t. They didn’t even know that it had come.” He had pulled himself up straight. It was easy to see what he had been. “I owed three years on the coal. It’s my debt. So you take me for it. I’m a Yellow. There’s not forty of those in the kingdom, and he could use me. I’d kneel to him. I’d do it here, in front of everyone. I’d swear whatever he likes. I’m worth a whole town of hewers and washerwomen. And you could let them go home.”
+“I signed for that box. They didn’t. They didn’t even know it had come.”
 
-It was so quiet that the rope creaked.
+He’d pulled himself up straight. You could see what he used to be.
+
+“I owed three years on the coal. It’s my debt, so take me for it. I’m a Yellow. There aren’t five hundred of us in the whole kingdom. I’d kneel to him. I’d do it here, in front of everyone, and swear whatever he likes. I’m worth more than a town full of hewers and washerwomen. You could let them go home.”
+
+It was so quiet that the ropes creaked.
 
 Sorrel looked at him. And then she laughed.
 
-There was nothing cruel in it. It jumped out of her before she could stop it, one short tired breath, and she put the back of her hand against her mouth. That was what made it so bad. Everyone in the yard heard it.
+It jumped out of her, one short tired breath, before she could stop it. She put the back of her hand against her mouth. There was nothing cruel in it at all. It would have been easier to listen to if there had been.
 
-“I’m sorry,” she said. “Sir, I am sorry. But look at yourself.”
+“I’m sorry,” she said. “I *am* sorry, sir. But look at yourself.”
 
-Somebody had left a pan of water on the edge of the shed step. It had a skin of ice on it. Berrand glanced down, and he must have seen them there, his own two eyes. There was no more yellow in them than there is in dishwater.
+Somebody had left a pan of water on the step of the shed. Berrand glanced down at it, and he must have seen them there, his own two eyes. There was about as much yellow in them as there is in dishwater.
 
-“You were worth all that because of them,” Sorrel told him. She said it gently. “I thought you knew. It was never you.”
+“You were worth all that because of them,” Sorrel told him gently. “I thought you knew. It was never you.”
 
-He didn’t answer. He stood there for a little while with his big hands open. Then he went over to the side and stood next to the clerk, and after a moment he put his arm around the clerk’s shoulders, because the man was shivering.
+He stood there for a while with his big hands open. Then he went over to the side and stood by his clerk. The man was shivering. After a moment Berrand put an arm around him.
 
 ***
 
 “Name,” said the corporal.
 
-“Garrick Stiles,” said the clerk. He was the first in the line. He’d been standing closest to the table.
+“Garrick Stiles,” said the clerk. He was the first in line, because he’d been standing nearest.
 
 “Trade?”
 
-“I’m the clerk. I do the weighing.” He peered at the book, upside down. “You’ve spelled it with a *y*.”
+“I’m the clerk. I do the weighing.” He was reading the book upside down. “You’ve spelled it with a *y*.”
 
-The corporal corrected it. He had a printed card propped against the inkwell, and now he read from it, in the sort of voice that people use for saying grace.
+The corporal corrected it. There was a printed card propped up against his inkwell, and now he read from it, in the voice that people use for saying grace.
 
-“Garrick Stiles. In the sight of these witnesses and by the King’s law, I ask you. Whose are you?”
+“Garrick Stiles. In the sight of these witnesses, and by the King’s law, I ask you. Whose are you?”
 
 “I beg your pardon?”
 
 “You’ve got to answer, or it doesn’t count. Whose are you?”
 
-It was the law, all right. Rusk had been asked it himself at a hundred gates. They asked it of Strays so that they could write down the answer and charge you double. He’d never thought about why it was put like that. They didn’t ask, who are you? Nobody cared who you were.
+It was the law, all right. Rusk had been asked it at a hundred gates. They wrote down your answer, and then they charged you double.
 
-Garrick Stiles thought it over. He was a precise man. His hand went to the left side of his chest, and felt about. He turned his head and looked up at Berrand, who had his arm around him. They’d stood side by side in that shed for eleven years.
+He’d never wondered why they put it like that. It was never, who are you? Nobody cared who you were.
+
+Garrick Stiles gave it some thought. He was a precise man. His hand went to the left side of his chest and felt around in there.
+
+He turned his head, and looked up at Berrand, who had an arm around him. They’d stood side by side in that shed for eleven years.
 
 “I used to be his,” he said, doubtfully.
 
@@ -90,19 +98,19 @@ Garrick Stiles thought it over. He was a precise man. His hand went to the left 
 
 “Well. Now I’m not anybody’s, I suppose.”
 
-“You have to say it. It’s just the one word. It’s on the card.”
+“You have to say it. It’s only the one word.”
 
-Say something else, Rusk thought. He had his fingers dug into the frozen mud. Say anything else. Say you’re your mother’s. Say you’re the cat’s.
+Say something else, thought Rusk. His fingers had dug themselves into the frozen mud. Say anything. Say you’re your mother’s. Say you’re the cat’s.
 
 “Nobody’s,” said the clerk.
 
 *Clack.*
 
-It was a good, well-oiled sound. The soldier ran a finger around the inside of the iron, to check that it wasn’t pinching, and gave him a friendly pat.
+It was a good, well-oiled sound. The soldier ran a finger around the inside of the iron, to make sure it wasn’t pinching, and patted him on the shoulder.
 
-“There you go,” he said. “Don’t unfold in that, will you? It won’t stretch.”
+“There you go,” he said. “Don’t get big in that, will you? It won’t stretch.”
 
-Garrick put up a hand and touched it. He still had his pen behind his ear. Then he was led off to the left, toward the top of the steps and the wagons. He went like somebody being shown to his seat.
+Garrick put up a hand and touched it. His pen was still behind his ear. He was led off toward the steps, and the wagons, and he went like somebody being shown to his seat.
 
 “Next,” said the corporal.
 
@@ -114,33 +122,39 @@ Name. Trade. Whose are you? *Nobody’s.* Clack.
 
 *Nobody’s.* Clack.
 
-It turned into a kind of rhythm. People farther back in the line could hear what the answer was going to be, and by the time they reached the table they had it ready. Tom Askew said it. The man with the broken nose said it, and then the one who shared a wall with him.
+It got to have a sort of rhythm. People farther back could hear what the answer was going to be, and by the time they reached the table they had it ready. Tom Askew said it. The man with the broken nose said it, and then the one who shared a wall with him.
 
-Old Peter Lowe from Slate Row came up with his wife holding on to his sleeve. He said it very politely, and asked if she could have the same wagon. They told him that it went by sizes. He went off down the steps with a collar on, and she stood there with her hand still out, waiting to be next.
+Old Peter Lowe from Slate Row came up with his wife holding on to his sleeve. He said it very politely, and asked if she might have the same wagon. They told him it went by sizes. He went off down the steps in his collar, and she stood there with her hand still out.
 
-One man couldn’t do it. He was a young hewer with a red beard. He stood there with the iron around his neck, and the corporal read him the card, and he just went on standing there.
+One man couldn’t do it. He was a young hewer with a red beard, and he stood at the table with the iron open around his neck, and said nothing.
 
-“It’s one word,” the corporal said.
+“It’s one word,” said the corporal.
 
 “I know it is.”
 
 “What’s the trouble?”
 
-“I don’t know,” said the young man. He was sweating, in that cold. “It won’t come out. What happens if I don’t say it?”
+“I don’t know.” He was sweating, in that cold. “It won’t come out. What happens if I don’t say it?”
 
 The corporal looked around for the captain. It didn’t seem to be on the card. “Then we wait, I suppose,” he said.
 
-So they waited. The line stood behind him, with the snow settling on their shoulders. A baby began to fuss. Somebody coughed, and somebody sighed. The red-bearded man turned around and saw them all there, getting cold on account of him.
+So they waited. Snow piled up on people’s hats. A baby started to fuss. Somebody coughed.
+
+Somebody sighed. The red-bearded man looked back over his shoulder, and saw them all standing there getting cold on his account.
 
 “Sorry,” he mumbled to them. “Sorry. Nobody’s.”
 
 *Clack.*
 
-It can’t make you, Rusk thought. That’s why they have to ask. There’s something in the law that knows it can’t just take you. You’ve got to hand yourself over.
+It can’t make you, thought Rusk.
 
-It seemed to him that there was something important in that. He tried to hold on to it. But the line was moving again, and he had his forehead on the ground, and he had to make himself lift it up.
+He lifted his head. Fifty soldiers, a crate of iron, and the whole business had ground to a halt because one miner couldn’t get a word out. They had to *ask*.
 
-“Fifty-four of them,” Hobb said, close to his ear. He had a slow, careful way of speaking. He’d been looking along the walls. “Two at the mine. Two on the gate. Everyone else is in here or down by the carts. You see over there, past the lamp house, where the stakes came down? There’s nobody on it. They’ve forgotten it.”
+There was something in the King’s own law that knew it couldn’t just take you. You had to hand yourself over.
+
+It seemed to him that there was something important in that. He tried to get hold of it. Then the line moved up again, and he lost it.
+
+“Two at the mine,” said Hobb, close to his ear. He had a slow, careful way of speaking. “Two on the gate. Everyone else is in here, or down by the wagons. You see past the lamp house, where the stakes came down? There’s nobody on it. They’ve forgotten it.”
 
 “Yes.”
 
@@ -148,22 +162,26 @@ It seemed to him that there was something important in that. He tried to hold on
 
 “I know.”
 
-“I only mention it,” said Hobb, “because I can see you looking at it.”
+“I only mention it,” said Hobb, “because I can see you looking.”
 
-He was. He hadn’t noticed. It was a habit, like breathing. There was the gap, thirty yards off, with the white hill behind it. Every rule that he’d ever had was standing in that gap and beckoning to him. You’ve done what you could.
+He was. He hadn’t noticed. It was like breathing. There was the gap, thirty yards off, with the white hill behind it, and every rule he’d ever had was standing in it with its hat on, holding the door for him.
 
-Forty-four of them! That’s forty-four more than anyone else has ever done. You could be in Birkrigg by dark. There are two hundred and three other people on your list, and who’s going to look for them if you’re lying in a hole?
+Forty-four of them, it said. That’s forty-four more than anyone else has ever gotten out of one of these. You could be in Birkrigg by dark. There are two hundred and three other names in that tube, and who’s going to look for them when you’re lying in a hole?
 
-It was all perfectly true. He couldn’t find anything wrong with it.
+It was all perfectly true. He went over it twice, and couldn’t find anything wrong with it.
 
-Teck lay in the snow beside the table. They’d tied his wrists to the leg of it. He’d curled up like a caterpillar. One of his eyes was open, though. It was looking straight at the ore-bins, and when Rusk moved, it closed and opened again, slowly. Then the boy shook his head. It was the smallest movement he could make.
+Teck was curled up in the snow with his wrists tied to the table. He had one eye open. It was looking straight at the ore-bins.
 
-*Don’t*, it meant.
+When Rusk moved, it closed, and opened again, and then the boy shook his head. It was the smallest movement he could make.
+
+*Don’t.*
 
 “Next,” said the corporal.
 
-The line moved up. There had been two big hewers standing in the way, and now they stepped forward to the table, and he could see who was behind them.
+Two big hewers stepped up, and now Rusk could see who’d been standing behind them.
 
-She was four rows back. Her red hands were folded in front of her. She’d done up her hair. She looked like somebody waiting to see the doctor. And holding on to her skirt, with a smear of coal across his nose and his shoes on the wrong feet, was Wen.
+She was four rows back. Her raw red hands were folded in front of her, and she’d done up her hair. She might have been waiting to see the doctor. Holding on to her skirt, with a smear of coal across his nose and his shoes on the wrong feet, was Wen.
 
-He was looking at the table. You could see that he was interested. At the end nearest to him was the third size of collar. They were small, and very neatly made. Someone had thought to line them with felt.
+He was looking at the end of the table. That was where they’d put the third size. They were small, and very neatly made.
+
+Somebody had thought to line them with felt.

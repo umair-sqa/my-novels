@@ -1,139 +1,175 @@
 # Chapter 25: The Anvil
 
-“I can take forty,” said Una Birk.
+“You’ve got *one*,” said Una Birk. She had Rusk by the chin. “One tired woman and a pair of boots. I had two hundred people believing in me every day of the week, and it took them ten years to get me out of Red. It took you about as long as a sneeze.”
 
-She had called them together in her barn. It was the morning after the burial. There were as many people from Grayle in there as could be packed in, on hay bales and on beams and on each other’s laps. The Alpha of Birkrigg stood on a feed bin, because otherwise nobody would have been able to see her.
+She had to stand on a feed bin to do it. She turned his face to the light from the barn door, and peered into one eye, and then the other. Her breath smelled of cold tobacco.
 
-“I’ve sent around to the other villages,” she said. “There are fourteen of us in these hills, and we can’t stand one another. I’ve had some very rude answers. But Three Barns will take fifty, and Cold Keld thirty if they’re quiet, and so on. You won’t be together. I’m sorry about that. You won’t starve, either.” She puffed at her pipe.
+“I don’t know how it works, ma’am,” said Rusk.
 
-It had gone out. “I don’t ask anybody to swear to me. If you want to, later on, when you know what you’re doing, you can come and talk about it. Until then you can just live here. I’ve never tried it before. I don’t suppose that it’ll kill me.”
+“No. I can see that you don’t.” She let go. She had the look of a farmer who has just noticed the color of the sky. “I’ll tell you what I lay awake over last night. I thought, what does he look like when he’s got ten?”
 
-There was a rustle all through the barn. People were turning around to find each other.
+He’d been wondering that himself. He hadn’t slept very well, either.
 
-Rusk was sitting on a crossbeam, near the back. He’d had eleven hours’ sleep, and everything hurt. He had been trying to do the sum. There had been four hundred and six of them. A hundred and thirty were on the road to Highmark, in iron. One was under a thorn tree. That left two hundred and seventy-five, and they were sitting in a barn, arguing about who snored.
+The barn was emptying out around them. It was the morning after the burial. She’d just told two hundred and seventy-five people where they were going to live.
 
-I carried that in, he thought. I didn’t carry it alone. But I had it on my back.
+There were fourteen villages in these hills, and they couldn’t stand one another, and she had sent around to all of them and gotten some very rude answers. But Three Barns would take fifty. Cold Keld would take thirty, if they were quiet.
 
-It didn’t get any lighter. He hadn’t really expected that it would. It was only that he had a better grip on it.
+“I don’t ask anyone to swear to me,” she’d said. “If you want to, later on, when you know what you’re doing, come and talk about it. Till then you can just live here. I’ve never tried it. I don’t suppose it’ll kill me.”
 
-“You. Carrier,” said Una Birk.
+Rusk had sat on a beam at the back and done the sum. Four hundred and six. A hundred and thirty were on the road to Highmark, in iron.
 
-The barn was emptying out. She had climbed down from her feed bin, and she poked him in the shin with her stick until he climbed down as well. She wanted him to bend over. She took hold of his chin, and turned his face to the light from the door, and peered into one eye and then into the other. Her breath smelled of cold tobacco.
+One was under a thorn tree. The rest were in a barn, arguing about who snored.
 
-“I was Red till I was thirty,” she said. “I got to be Alpha here because nobody else would do it. It took two hundred people ten years, believing in me every day of the week, to get me from that to this.” She tapped the corner of her own yellow eye. “You’ve got one. One tired woman and a pair of boots. And it took you as long as a sneeze.”
-
-“I don’t know why, ma’am.”
-
-“No. I can see that you don’t.” She let go of his chin. She didn’t look frightened, exactly. She looked like a farmer who has just noticed the color of the sky. “I’ll tell you what I lay awake over last night. I thought, what does he look like when he’s got ten?”
+It didn’t come out any better than last time. He’d noticed that about it. He was just getting a better grip.
 
 ***
 
 “There’s a house,” said Ketta.
 
-She’d come to find him, afterward. He was behind the smithy, splitting wood, because nobody at Birkrigg would let him do anything more useful. She stood there with her hands in her sleeves. Dunn was a little way off, showing Wen how to walk along the top of a wall.
+He was behind the smithy, splitting wood, because nobody at Birkrigg would let him do anything more useful. She stood there with her hands up her sleeves. A little way off, Dunn was showing Wen how to walk along the top of a wall.
 
-“It’s only two rooms,” she said. “It was somebody’s aunt’s. It’s got a proper stove. She wants Dunn for the lamps, and there’s work for me in the dairy. Nobody would know I was there. It’s so far up that they only get the post once a month.” She was talking too fast. “It’s got a shelf by the window. Wen’s already put a stone on it.”
+“It’s only two rooms. It was somebody’s aunt’s. It’s got a proper stove. They want Dunn for the lamps, and there’s work for me in the dairy, and it’s so high up that they only get the post once a month.” She was talking too fast. “There’s a shelf by the window. Wen’s already put a stone on it.”
 
-“That’s good,” said Rusk. He meant it. He put another log on the block. “That’s really good. I’m glad.”
+“That’s good,” said Rusk. He set another log on the block. “That’s really good. I’m glad.”
 
 “Don’t be *glad* at me. I can feel what you’re doing.”
 
 “What am I doing?”
 
-“You’re shutting the door,” said Ketta. “Very politely. You’ve been doing it since last night. You’re going to go to Tolbridge, aren’t you? You were going to get up before it was light, and leave me a note.”
+“You’re shutting the door,” said Ketta. “Very politely. You’ve been at it since last night. You’re off to Tolbridge, aren’t you? You were going to get up before it was light, and leave me a note.”
 
-He split the log. The two halves fell on either side.
+He split the log. The halves fell on either side.
 
 “I can’t spell ‘sorry,’” he said.
 
 “I looked in your pack. You’ve got a loaf in there.”
 
-There didn’t seem to be much that he could say to that. He leaned on the axe. The sky was very blue, and the whole white line of the hills stood up against it. You could see for thirty miles.
+There wasn’t much that he could say to that. He leaned on the axe. The sky was very blue, and you could see for thirty miles. None of it looked as if anything had happened.
 
-“You’ve got somewhere,” he said at last. “You’ve got a boy with a stone on a shelf. Do you know what I’d have given for that? I spent eight years thinking that if I found any of you, I’d bring you home. There isn’t any home. There’s a house with two rooms, and you ought to live in it. I’ll find your dad. I’ll tell him where you are. It’s what I do. I take things to people.”
+“You’ve got somewhere,” he said. “You’ve got a boy with a stone on a shelf. I spent eight years thinking that if I found any of you, I’d bring you home. Well, there isn’t one. There’s a house with two rooms, and you ought to live in it. I’ll find your dad. I’ll tell him where you are. It’s what I do. I take things to people.”
 
-“And if you get killed?”
+“Yes,” said Ketta. “I’ve seen how that goes.”
 
-“Then you’ll know about it before anyone.”
+He shut up.
 
-It was meant to be a joke. It didn’t come out as one. She looked at him, and he felt her turn it over. She didn’t like it. She didn’t pretend to.
+“And if you get killed?” she said.
 
-“I had to think about it, you know,” she said slowly. “I thought you’d like to hear that. I stood in that kitchen this morning for an hour. I want it so badly that my teeth hurt. I want to hang up my coat on a nail and have it be my nail. I thought, I’ve done my share. I thought, my dad would *tell* me to stay there.” She scuffed the snow with her boot. “I’d nearly made up my mind to it.”
+“Then you’ll be the first to know.”
+
+It was supposed to be a joke. She looked at him, and he felt her turn it over and not care for it.
+
+“I stood in that kitchen this morning for an hour,” she said slowly. “I want it so badly that my teeth hurt. I want to hang up my coat on a nail, and have it be *my* nail. I thought, I’ve done my share. I thought, my dad would tell me to stay put.” She scuffed at the snow with her boot. “I’d nearly made up my mind to it.”
 
 “Then do it.”
 
 “I said nearly.”
 
-“Da!” shouted Wen, from the wall. “Da, look! I’m not holding on!”
+“Da!” yelled Wen, from the wall. “Da, look! I’m not holding *on!*”
 
-They both looked. Dunn was walking along below him, with his arms half out. He wasn’t touching him. He was whistling through his teeth, and he had a perfectly terrified expression. Ketta watched the two of them, and her face did something complicated.
+They both looked. Dunn was walking along below him with his arms half out. He wasn’t touching the boy. He was whistling through his teeth, and his face was gray with terror.
 
-“He remembered the cough this morning,” she said. “He came and told me. He said, it isn’t in the shop window anymore. He said it *smelled* of something.”
+Ketta watched the two of them. It went through Rusk like a warm knife.
+
+“He remembered the cough this morning,” she said. “He came and told me. He says it isn’t in the shop window anymore. He says it *smelled* of something.”
+
+She wasn’t going anywhere. He was sure of it. He was glad, too, in a way that felt a lot like being kicked. He picked up the next log.
 
 ***
 
-It was Dosha who settled it. She didn’t mean to.
+“Read us this one,” said Teck. “It’s got a picture.”
 
-She was off down to the valley with what was left of her salt. She had a black eye and a new hat, and she had already had three offers to stay, and couldn’t make out what to do about it. “They keep asking me *in*,” she told everybody. She’d spread her things out on the smithy bench to pack them. There were a dozen paper twists of salt in a row, and Teck was helping. That is, he was sitting on the bench and reading the wrappers.
+Dosha was off down to the valley with what was left of her salt. She had a black eye and a new hat. She’d had three separate people ask her to stay, and it had rattled her badly.
 
-He couldn’t leave a bit of paper alone. He smoothed them all out on his knee.
-
-“There’s half a hymn here,” he said. “This one’s a bill for some pants. What’s a *farrier?* Oh, this is a good one. It’s got a picture.”
+Her things were spread out on the smithy bench, a dozen paper twists in a row, and Teck was helping her pack. That is, he was sitting on the bench and unwrapping them to look at the paper.
 
 “Mind my salt,” said Dosha.
 
-“It’s from Tolbridge. It’s for the pits. Look at the size of him!” He held it out at arm’s length. “*The House of Vane presents.* It’s got all stars around it. *Undefeated. Forty-one fights.* They say he’s never said a word. They say he doesn’t know his own *name*. They just call him...”
+“I *am*. Look at the size of him!”
+
+Rusk had only come in to put the axe away. Marl sat by the forge with her back to them, mending a strap. It was warm in there, and it smelled of hot iron. He took the paper, and held it up to the light.
+
+It was a handbill. It was cheap and yellow and greasy from the salt, and there was a mark printed at the top, a fist with a chain in it.
+
+“*The House of Vane presents*,” he read.
+
+Behind him, a stool went over.
 
 “Give me that,” said Marl.
 
-Rusk had never heard her use that voice before. He’d come in to put the axe away. Marl had been mending a strap by the forge, with her back to them, and she’d stood up so quickly that the stool had gone over.
+He’d known her for eight years. He had seen her face down toll-keepers, and frostbite, and a man with an axe. He’d never heard her use that voice. All the brown had gone out of her skin.
 
-All the brown had left her face. She took the paper out of Teck’s hand, and looked at it. She wasn’t looking at the picture. She was looking at the top line.
+She took the thing out of his hand, and she didn’t look at the picture. She was looking at the fist.
 
-“That woman’s still going,” she said. “I thought that she’d be dead by now.”
+“That woman’s still going,” she said. “I thought she’d be dead by now.”
 
-“Who?” said Rusk.
+“Who?”
 
-“Nobody.” She folded the paper up, small, and then smaller. Those big scarred knuckles had gone white. She saw him looking at them. She put her hands behind her back. “It’s a bad town, that’s all. I don’t go there. I’ve never taken you there, have I? Eight years, and you’ve never once asked me why. You can do it by letter, whatever it is.”
+“Nobody.” She folded the handbill, small, and then smaller. Those big scarred knuckles were white. She caught him looking at them, and put her hands behind her back. “It’s a bad town, that’s all. I don’t go there. Eight years, and I’ve never once taken you there, and you never asked me why. Whatever it is you want in Tolbridge, you can do it by letter.”
 
-“*1. Wendel*,” said Rusk slowly. “*Tolbridge, to the House of Vane.*”
+“*1. Wendel*,” said Rusk. “*Tolbridge, to the House of Vane.*”
 
-It was warm in there. The forge was lit. But something cold went down the back of his neck, and it had nothing to do with the scar. He put out his hand, and waited. It took her a long time.
+The forge ticked. Something cold went down the back of his neck. It had nothing to do with the scar.
+
+He held out his hand. It took her a long time.
 
 She gave it to him.
 
-It was cheap yellow paper, and it was greasy from the salt. He unfolded it on the bench. He had to hold down the corners.
+He spread it out on the bench, and had to hold down the corners. It was a woodcut, and not at all a bad one. There was a ring of sand, and lanterns, and hundreds of little faces.
 
-It was a woodcut, and not at all badly done. There was a ring of sand, and a great many little faces, and lanterns. And there in the middle stood a wolf, at full size, with his head down. He was huge.
+In the middle stood a wolf, at full size, with his head down. He had shoulders like a bridge.
 
-He had shoulders like a bridge. Somebody had put an iron band around his neck, over the fur, with a chain going up out of the picture. You could see all the places where he’d been hurt. The artist had counted them carefully.
+They’d put an iron band around his neck, over the fur, with a chain going up out of the picture. You could see every place that he’d been hurt.
 
-They’d even put in his eyes. They had just left them white.
+The artist had counted them. He’d even done the eyes. He had just left them white.
 
-*THE ANVIL*, it said. *He feels nothing! Will NOBODY stand against him?*
+Rusk read it out, because Teck was tugging at his elbow. He wished afterward that he hadn’t.
 
-And across his chest, from the left shoulder down to the ribs, there was a long pale mark, with a fork in it, like a branch. Rusk had seen that mark. He’d sat on that shoulder when he was five. A bar of hot iron had slipped. They used to ask him about it, all the children did, and he told them a different story every time.
+*THE ANVIL. Undefeated! Forty-one fights! He knows not his own NAME! He feels NOTHING!*
 
-“Ketta,” said Rusk. “Don’t come in here for a minute.”
+*Fifty pieces of GOLD to the one who puts him down.*
 
-But it was too late for that, of course. It had been too late since he first saw it. She had felt his stomach drop, all the way from the other side of the yard, and she was standing in the door with snow on her boots and her son on her hip.
+*Will NOBODY stand against him?*
 
-“What’s the matter?” she said. “What is it? Who’s hurt?”
+“Fifty *gold*,” breathed Teck.
 
-Nobody answered. Dosha had her hand over her mouth. Teck was sliding backward along the bench, very slowly, as if he could get out of having read it. She put Wen down. She came across the floor, and looked over Rusk’s shoulder at the paper on the bench.
+Rusk wasn’t listening. He was looking at the wolf’s chest. There was a long pale mark on it, from the left shoulder down to the ribs, with a fork in it, like a branch.
 
-She looked for a long time. The forge ticked. He couldn’t feel anything from her, nothing at all. It was like the moment after the lid came up.
+He knew that mark. He’d sat on that shoulder when he was five. A bar of hot iron had slipped. All the children used to ask about it, and they got a different story every time.
 
-Then she reached past him, and laid her finger, very lightly, on the long forked scar.
+“Ketta,” he said, not very loudly. “Don’t come in here for a minute.”
+
+It was no good, of course. She’d felt his stomach drop from the far side of the yard. She was standing in the doorway with snow on her boots and her son on her hip.
+
+“What is it?” she said. “Who’s hurt?”
+
+Nobody answered. Dosha had her hand over her mouth. Teck was sliding backward along the bench, very slowly, as if he could get out of having found it.
+
+Ketta put Wen down. She came across the floor, and looked over Rusk’s shoulder.
+
+She looked for a long time. He couldn’t feel anything from her at all. It was like the second after the lid came up.
+
+Then she reached past him, and laid one finger, very lightly, on the long forked scar.
 
 “He told me that was from a dragon,” said Ketta.
 
-She went on standing there. Her finger moved up, over the iron band, to the blank white eyes. And Rusk felt it come. It was slow, and it was very hot. It started somewhere down by her boots.
+The finger moved up. It went over the iron band. It stopped at the blank white eyes.
+
+And then Rusk felt it. It was slow, and it was very hot, and it started somewhere down around her boots.
 
 “Wen,” she said, in an ordinary sort of voice. “Run and get your da. Tell him I want that stone off the shelf.”
 
-“Why?”
+“*Why?*”
 
-“Because I’m going to need something to hold on to,” said Ketta, “and I might be gone for a while.” She picked up the poster. She folded it in half, and then in half again, and she put it inside her dress. When she looked at Rusk her eyes were burning like two coals.
+“Because I’m going to need something to hold on to, and I might be gone for a while.”
 
-“Ten days,” she said. “I can do it in six. Can you keep up?”
+She picked up the handbill. She folded it in half, and in half again, and put it away inside her dress.
+
+“It’s ten days,” said Rusk. “By the road.”
+
+“And if you don’t go by the road?”
+
+He didn’t like where that was heading. “Then it’s straight over the top, and through the Deep-Wilds. There are frost-bears back there, Ketta. They’re Yellow. They *breathe* on you. Nobody goes through there.”
+
+She turned around. Her eyes were burning like two coals.
+
+“I can do it in six,” she said. “Can you keep up?”

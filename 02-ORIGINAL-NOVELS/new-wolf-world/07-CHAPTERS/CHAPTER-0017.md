@@ -1,80 +1,80 @@
 # Chapter 17: The Gate
 
-At the top of the slate steps there was a gate. It shut the mining yard off from the rest of Grayle. It was oak, a foot thick, and bound with iron, and it had been built to keep people from stealing coal. In the eleven years that the clerk had worked there, nobody had ever closed it.
+“My sister’s down there,” said the woman in the gray shawl. She stood at the top of the slate steps with somebody else’s blood on her chin. Then she frowned. “No. I’m the sister. Who’s down there? *Somebody’s* down there!”
 
-They closed it now.
+They’d won. It had taken about four minutes. Two hundred maddened coal miners had gone into fifty soldiers who were still fighting with their buckles, and had carried them off down the steps in a heap.
 
-It took twenty of them. The soldiers had gone back down those steps in a heap, half in and half out of their harness, with a couple of hundred maddened coal miners on top of them. Voll had gone down with them, yelling. And Captain Sorrel had been carried off her feet, still clutching the jaw, with her braid in her eyes. Somebody had hit her with a broom.
+Voll had gone with them, yelling. So had Captain Sorrel, hugging the jaw to her chest, because someone had hit her in the eye with a broom.
 
-Then the crowd at the top had looked down and seen the other half of the line. They were a hundred yards away, by the wagons. They’d been roped.
+And now the crowd at the top looked down, and saw the other half of the line.
 
-“My sister’s down there,” said the woman with the headscarf’s sister. “No. I’m the sister. Who’s down there?” She had started to shake. “*Somebody’s* down there!”
+There were a hundred and thirty of them, down there on the main walk, beside the wagons. They were roped together. Thirty soldiers stood in between, and those had had all the time in the world to get their iron off.
 
-There were a hundred and thirty people on the main walk. There were thirty soldiers between, and those had had plenty of time to get their iron off.
+Rusk made it to the third step. They hit him so hard, all at once, that he came back up without touching the other two.
 
-Rusk got as far as the third step. They hit him so hard, all together, that he came back up without touching the other two. He tried it again. He had Ketta’s legs, and he used them. He was fast. He was much too fast for any one of them. There were thirty. They shut in front of him like a door.
+He tried it again. He had Ketta’s legs, and he was much too fast for any one of them. It didn’t matter. They moved like a single animal.
 
-He could see over their heads. That was the worst of it. There were the wagons, and the people standing by them in their good coats, looking up the steps with mild interest to find out what all the noise was.
+He went left, and there was a shoulder there. He went right, and four heads had already turned. That’s an oath for you. They shut in front of him like a door.
 
-Old Peter Lowe was there. He was holding on to a wheel. Tom Askew was next to him, with the iron on his neck, and he’d put up a hand to shade his eyes from the snow.
+He could see over the top of them. That was the worst of it. He could see the people by the wagons in their good coats, looking up the steps to find out what all the noise was about.
 
-“Run!” Rusk yelled at them. “*Run!* Get over the wall! Go *on!*”
+Old Peter Lowe had hold of a wheel. Tom Askew stood next to him, with the iron on his neck, and shaded his eyes.
+
+“*Run!*” Rusk yelled at them. “Get over the wall! Go *on!*”
 
 They looked at each other. Tom Askew pointed to himself, as if to say, who, me?
 
-A few of them did. There was a girl who picked up her skirts and bolted, and two young men went after her, and the soldiers brought them back. The rest just stood there. Nobody had said anything to them. They’d been too far down the line to hear it.
+A few did run. There was a girl who picked up her skirts and bolted, and two young men after her, and the soldiers brought them back. The rest just stood there. They’d been too far down the line to hear any of it.
 
-“Son,” somebody said behind him. “You can’t. Come up out of there.”
+“Son,” said somebody behind him. “You can’t. Come up out of there.”
 
 “There’s people...”
 
-“I know who they are. Come up. We’ve got to shut it.”
-
-It was Berrand.
+“I know who they are,” said Berrand. “Come up. We’ve got to shut the gate.”
 
 ***
 
-It went *boom*. That was the first one.
+*Boom.*
 
-They had dragged a wagon up the steps and were using it for a ram. Snow jumped off the top of the gate. On the inside, a dozen men had their backs against the oak, and their boots were sliding.
+They’d turned a wagon around, and were using it for a ram. Snow jumped off the top of the yard gate. It was oak, a foot thick, and it had been built to stop people stealing coal. A dozen men had their backs to it, and their boots were sliding.
 
-Across the yard the people were going into the mine. It was like watching sand go through a funnel. They went in four at a time, holding up lanterns from the lamp house, sixty of them, all trimmed and filled. Dosha was at the entrance, yelling at them. She’d lost her mop and had a black eye, and she was having the time of her life.
+Across the yard, people were snatching coats up off the snow, anybody’s coats, and going into the mine four at a time. It was like watching sand go through a funnel. They had lanterns from the lamp house, sixty of them, trimmed and filled.
+
+Dosha stood at the entrance, yelling. She’d lost her mop, and had a black eye, and was having the time of her life.
 
 “Hold on to the one in front! Mind your heads! There’s a step!”
 
-Rusk had folded to save his strength. He stood in the middle of it, holding his ribs, and did sums. There were two hundred and thirty left to go. They went four at a time. There was the gallery, and then the iron gate, and one narrow staircase. Dunn said that it took two hours to get through to the other side.
+Rusk had folded, to save what he had left. He stood there holding his ribs, and did sums. Two hundred and thirty to go.
+
+Four at a time. Then the gallery, and the iron gate, and one narrow staircase.
 
 *Boom.*
 
 A hinge squealed.
 
-“That won’t last ten minutes,” said Rusk.
+“That won’t last ten minutes,” he said.
 
-“No,” Berrand said. He’d been looking it over. He had his hands on his hips and his head on one side, like a man deciding about a horse. “It’s a good gate. It’s the post that’s rotten. I’ve been meaning to have that seen to.” He patted it. “It wants something behind it.”
+“No,” said Berrand. He was looking it over with his hands on his hips, like a man deciding about a horse. “It’s a good gate. It’s the post that’s rotten. I’ve been meaning to have that seen to.” He gave it a pat. “It wants something behind it.”
 
-He started to roll up his sleeves. He did it neatly, two turns each.
+He unbuttoned his shirt. He took it off and folded it, and hung it on the hook where they kept the gate lantern.
 
-Rusk looked at him. “You’re not...” he said. “Look at your eyes! You can’t hold that. You haven’t got anybody.”
+Rusk looked at him. “You’re not...” he said. “You *can’t* hold that. Look at your eyes! You haven’t got anybody.”
 
-“It’s a funny thing. I was thinking about that, in my cellar. I was Alpha here for twenty-six years. I thought that they were mine.” The old man was watching them go by. A boy went past with a crate of hens. “I never thought to look at it from the other end. That I was *theirs*. Nobody’s cut that, have they? I don’t see how you could.”
+“It’s a funny thing. I was thinking about that, in my cellar. Twenty-six years I was Alpha here, and I thought that they were mine.” The old man was watching them go by. A boy trotted past with a crate of hens. “I never thought to look at it from the other end. That I was *theirs*. Nobody’s cut that, have they? I don’t see how you could.”
 
 *Boom.*
 
-One of the men at the gate fell down. He got up again with blood running out of his nose.
+One of the men at the gate went down on his knees. He got up again, with blood running out of his nose.
 
-“All right, lads,” said Berrand, in a different voice. It was deep and easy, and it went all over the yard. Heads came up. “That’s enough, now. I’ve got this. You go along with your families.”
+“All right, lads,” said Berrand, in a different voice. It was deep and easy, and it carried all over the yard. “That’s enough, now. I’ve got this. You go along with your families.”
 
-They hesitated. They couldn’t feel a thing from him. He had no hold on them at all.
+They hesitated. He had no hold on them at all. There was nothing in his eyes but brown.
 
-“Yes, sir,” said Tom Askew’s brother. He wiped his eyes. They left the gate, one after another, and as they went by him, each of them put out a hand and touched him on the arm.
+“Yes, sir,” said Tom Askew’s brother. He wiped his face. They left the gate, one after another, and as they went by him each of them put out a hand, and touched him on the arm.
 
 ***
 
-Berrand unfolded.
-
-Rusk had seen it from across the yard two days ago, that heavy yellow weight that made you want to kneel. That was gone. But nobody had taken away the size of him.
-
-He went up, and up, gray and scarred and deep in the chest, until he stood as high as the gate itself. He turned around. He set his back against the oak, with his hind feet dug into a crack in the rock, and he leaned.
+He went up, and up, gray and scarred and deep in the chest, until he stood as tall as the gate itself. They’d taken the yellow. Nobody had thought to take away the size of him. He turned around, set his back against the oak, dug his hind feet into a crack in the rock, and leaned.
 
 *Boom.*
 
@@ -82,57 +82,67 @@ The gate didn’t move.
 
 “There,” said Berrand. He sounded satisfied.
 
-Rusk ought to have gone. He could feel Ketta pulling at him from somewhere inside the mountain. She had Wen on her back. She had found Dunn. It was very bright down there, where she was. He stayed where he was.
+Rusk ought to have gone. He could feel Ketta pulling at him, from somewhere inside the mountain. She had Wen on her back.
 
-“Did you know?” he said.
+She’d found Dunn. It was very bright, down there where she was.
+
+He stayed where he was.
+
+“You knew,” he said. “When I asked you not to. You already knew.”
 
 *Boom.* Dust ran down.
 
-“There was a letter,” said Berrand. The big jaws made the words come slowly. “It came at harvest. It said, we’ll forget about the three years you owe us. You only have to take delivery of a box and open it in front of your people. And I thought, that’s a lot of money for a box.” His legs were trembling a little.
+“There was a letter,” said Berrand. The big jaws made the words come slowly. “At harvest. It said, we’ll forget about the three years you owe us. Only take delivery of a box, and open it in front of your people. And there were five gold pieces in with it, for my trouble. *Gold.*”
 
-He shifted them. “I had the letter in my desk for six weeks. I used to take it out and look at it. I never asked anyone what was in it. And I thought, well, if I don’t ask, then I don’t know.”
+His legs had begun to tremble. He shifted them.
+
+“Nobody pays you gold for something that you’d do for nothing. I had it in my desk for six weeks. I used to take it out and look at it. I never asked what was in the box. I thought, well, if I don’t ask, then I don’t know.”
 
 “But you did.”
 
-“You don’t make up your mind not to ask something unless you know already.” He turned his head. His eyes were on a level with the sheds. They were only brown, now. They were an old man’s eyes. “You asked me not to open it. You came right across that yard, covered in mud. I had my hand on the lid. I had all the time in the world, and I thought about the *money*.”
+“You don’t make up your mind not to ask something, unless you know already.” He turned his head. His eyes were level with the roof of the shed. They were an old man’s eyes. “You came right across that yard, covered in mud. I had my hand on the lid. I had all the time in the world, son. And I thought about the *money*.”
 
-*Boom.* This time something cracked, low down. The post had split. Berrand grunted and put his shoulder in the place.
+*Boom.* Something cracked, low down. The post had split. Berrand grunted, and put his shoulder in the place.
 
-“I carried it here,” said Rusk.
+“I got four silver,” said Rusk.
 
-“Yes. So we’ve both got that.” He was breathing hard. “The difference is, you’ve got forty years left to do something about it. Don’t sit about. I’ve tried that. Now get down that hole, and see to my people.”
+“Then they robbed you.” He was breathing hard. “We’ve both got that, then, you and me. The difference is, you’ve got forty years left to do something about it. Don’t sit around with it in a desk. Now get down that hole, and see to my people.”
 
 “Sir...”
 
-“And there’s a book,” said Berrand. “I gave it to Dunn for his wife. It’s wrapped up in my good vest. She’d been asking me since the first day that she came. I told her there wasn’t one. I want you to tell her...” The gate shook. He shut his eyes for a moment. “No. Don’t tell her anything. She’ll see what it is.”
+“That thing I gave to Dunn this morning,” said Berrand. “It’s a book. She’s asked me for it every year since she came here, and I told her that there wasn’t one. I want you to tell her...” The gate shook. He shut his eyes for a moment. “No. Don’t tell her anything. She’ll see what it is.”
 
-The last of the lanterns was going in under the rock. The yard was empty. There was the kitchen table, on its side, with the iron collars spilled all around it. There were a great many footprints.
+The last of the lanterns was going in under the rock. The yard was empty. There was a kitchen table on its side, with iron collars spilled all around it, and a great many footprints.
 
-Rusk put his hand on that huge gray leg. The fur was soaking wet. He could feel the blows coming through it from the other side.
+Rusk put his hand on that huge gray leg. The fur was soaking wet. He could feel the blows coming through from the other side.
 
-“They had their breakfast,” he told him. “All of them. I went around this morning. Hobb had been. Every stove on Slate Row was lit.”
+“Every stove on Slate Row was lit this morning,” he said. “I went around. Hobb had been before me. They’d all had breakfast.”
 
-Berrand didn’t say anything. But he lifted his head.
+Berrand didn’t answer. But he lifted his head.
 
 ***
 
-He ran for the mine. He looked back when he got there. It was against all the rules.
+Don’t look back. It was the oldest rule there was.
 
-The snow was coming down so thickly that he could only see the shape of it. There was the gate, and there was the great bent back against it, like part of the hill.
+He looked back, from the mouth of the mine.
 
-Every time the ram came, snow slid off his shoulders. He’d begun to hum. It was some old hauling song, the kind they use to keep the time when they’re pushing the tubs. He put his weight in on the beat.
+The snow was coming down so thickly that there was only the shape of it, the gate, and that great bent back against the gate, like part of the hill. Every time the ram came, snow slid off his shoulders.
+
+He’d started to hum. It was some old hauling song, the kind they use to keep time when they’re pushing tubs. He put his weight in on the beat.
 
 *Boom.* And push. *Boom.* And push.
 
-“Is he coming?” said someone at Rusk’s elbow.
+“Is he coming?” said somebody at Rusk’s elbow.
 
-It was the clerk. Garrick Stiles still had the collar on. He had been one of the first to get one, and had been standing with the rest at the head of the steps when it all started, and he’d been swept back in with the crowd. He had his ledger under his arm. He was squinting into the snow.
+It was the clerk. Garrick Stiles had been one of the first to get a collar, and he’d been swept back up the steps in the middle of it all. He was still wearing it. He had his ledger under his arm, and he was squinting into the snow.
 
 “He’s just holding the door for us,” said Rusk.
 
 “Oh,” said the clerk. And then, a little later, “He always did that.”
 
-He took him by the elbow and turned him away from it. They went in under the rock. The sound followed them. You could hear it along the whole length of the upper gallery, getting duller. At the iron bars, Dunn was waiting with the key in his hand. He was counting under his breath.
+Rusk took him by the arm and turned him around.
+
+The sound followed them in under the rock. You could hear it the whole length of the upper gallery, getting duller. At the iron bars Dunn was waiting with the key in his fist, counting under his breath.
 
 “Two hundred and twenty-nine,” he said. “Two hundred and thirty, with him. Is there anyone else?”
 
@@ -140,9 +150,11 @@ He took him by the elbow and turned him away from it. They went in under the roc
 
 Rusk shook his head.
 
-Dunn looked past him, up the tunnel, toward the small gray square of daylight. He waited. They all did. Nobody could feel anything. In any other town in the world they would have known. There’d have been two hundred people on that staircase with their hands on their hearts, and every one of them would have been up there with him, holding his back straight.
+Dunn looked past him, up the tunnel, at the small gray square of daylight. He didn’t turn the key. They all stood there on the stairs with their faces lifted. In any other town in the world they’d have *known*.
 
-There was only the sound to go by.
+There’d have been two hundred people with their hands on their hearts, and every one of them would have been up there with him, holding his back straight.
+
+All they had was the sound.
 
 *Boom.* And push.
 
@@ -150,6 +162,6 @@ There was only the sound to go by.
 
 *Boom.*
 
-They listened for it.
+They waited for it.
 
 Then there was a long, splintering crash, and a great many voices shouting, and the gate came down.

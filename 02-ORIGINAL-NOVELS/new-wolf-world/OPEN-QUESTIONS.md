@@ -4,7 +4,7 @@ Updated by Claude, 2027-01-02. Settled answers live in [DECISIONS.md](DECISIONS.
 
 **Only Umair can answer**
 
-- Which rules from the Ashmara story book in Google Drive (CAN-ASH-01 to 07) are in force. Claude hasn't been able to read it. See DECISIONS.md, 2027-01-02.
+- Whether the Ashmara story book may be copied into this repository, which is public.
 - Why the two Cosmic Wolves fought.
 - Whether the writing contract may have exceptions.
 - How the One Howl works. He said "later". There is a [proposal](12-STUDIO/01-WORLD-MECHANICS.md) in section 13, and it is needed before Arc 6.
