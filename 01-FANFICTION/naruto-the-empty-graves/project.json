@@ -3,7 +3,7 @@
   "projectId": "naruto-the-empty-graves",
   "title": "Naruto: The Empty Graves",
   "type": "fanfiction",
-  "status": "PLANNING / ARC 1 DRAFTING",
+  "status": "ARCS 1 AND 2 DRAFTED",
   "genre": "Naruto AU / dark research progression / clan restoration",
   "storage": {
     "path": "01-FANFICTION/naruto-the-empty-graves",
@@ -30,8 +30,8 @@
     "automaticUniverseUpgrade": false
   },
   "contentState": {
-    "chaptersCreated": 15,
+    "chaptersCreated": 29,
     "chapterDraftingAuthorized": true,
-    "scope": "arc01-draft-complete; later arcs planning-only"
+    "scope": "arc01 and arc02 draft-complete; later arcs planning-only"
   }
 }

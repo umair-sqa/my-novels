@@ -1,6 +1,6 @@
 # Full Outline
 
-Only Arc 1 is broken into chapters. Arcs 2 to 17 are broken into steps in `05-STORY-STRUCTURE.md`. Arc 1 is fully drafted.
+Arc 1 is broken into chapters below and is fully drafted. Arc 2 is outlined in `06A-ARC-2-OUTLINE.md` (approved 2027-01-01) and fully drafted. Arcs 3 to 17 are broken into steps in `05-STORY-STRUCTURE.md`.
 
 ## Arc 1: Two Coffins
 
