@@ -34,7 +34,7 @@ Outside, the lane baked. Inside, the air bit the soft place under the jaw. Hisam
 
 "Break," she said.
 
-They sat on the bottom step with a shared rice ball wrapped in a cloth. Suzu tore hers small and ate without talking. Hisame ate half and wrapped the rest for later.
+They sat on the bottom step with two rice balls wrapped in a cloth. Suzu tore hers small and ate without talking. Hisame ate half and wrapped the rest for later.
 
 A beetle crawled along the clay wall and froze when the cold reached it. Suzu watched it until it moved again.
 
@@ -128,7 +128,7 @@ Suzu came back with the knives wrapped in wet cloth and stopped on the step.
 
 "Hisame."
 
-Hisame put the knife away in her belt after a breath. She set her palm flat beside the fresh cuts, clear of the wood, measuring the spacing with her eye.
+Hisame put the knife away in her belt after a breath. She held her palm just above the fresh cuts, measuring the spacing with her eye.
 
 Suzu came closer. "What is that."
 
@@ -160,7 +160,7 @@ The girl stared. Her mouth opened and shut.
 
 "Old."
 
-"It looks like the fisherman," Suzu said. Her eyes had gone to the empty circle ghost on the wood and back to the palm. "Like Asa's mother showed Karin. Same shape."
+"It looks like the fisherman," Suzu said. Her eyes had gone to the empty circle ghost on the wood and back to the palm. "Like the one on Asa's hand. Same shape."
 
 Hisame's jaw set. She drew her hand back and wiped it once on her trousers, as if oil clung there.
 
@@ -176,7 +176,7 @@ They finished the last three fish in silence. Suzu's frost came harder than it n
 
 ---
 
-Outside in the dark, the lane up from the well held more of the same.
+In the long shadow of the hill, the lane up from the well held more of the same.
 
 Hisame saw them as soon as her eyes adjusted: three cuts on the post by the clinic fence, three on the corner of the grain shed, three low on a door that belonged to a Rain family with a baby. The empty circle showed on two of them, chalk or grease, already half wiped by people who had flinched from touching it and touched it anyway.
 

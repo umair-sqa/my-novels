@@ -18,7 +18,7 @@ From the drill line came the knock of a spear butt on frozen ground.
 
 "Again," Akane called.
 
-The Reds moved together. Fourteen pairs of boots, and one pair late by half a beat.
+The Reds moved together. Fourteen pairs of boots, one pair late by half a beat.
 
 "Your right foot's open," Akane said. "Again."
 
@@ -58,13 +58,17 @@ Near the bottom, his voice slowed.
 
 "Haruka. Shaft, lowest. Ring watch at the full moon. Eleven years." He stopped. "The line beside it isn't struck through."
 
+"Once more. Just my line."
+
+He read it again.
+
 "No," she said. "It wouldn't be."
 
 The stove ticked. Natsu breathed through his nose, short and fast, and his pen tapped once against the desk.
 
 "Read the ones after mine," she said.
 
-He did. There were three, and all three were struck. Natsu read the last one twice, and his finger stayed on the page after his voice stopped; she could hear the faint rasp of skin on the paper's grain.
+He did. There were three, and all three were struck. Natsu stumbled over the last one, and his finger stayed on the page after his voice stopped; she could hear the faint rasp of skin on the paper's grain.
 
 "Thank you, Natsu."
 
@@ -196,7 +200,7 @@ Except one.
 
 She opened her fist and closed it again round the ring. Masu had filed the edges until there was no edge, only a curve that went on round and came back.
 
-On her left shoulder, under three layers of wool, was the Count's old brand, the first one he ever put on her. For eight years she had felt nothing from it but the cold.
+On her left shoulder, under three layers of wool, was the Count's old brand, the first one he ever put on her. For eight years she had felt nothing from it but the cold. Then in December it had warmed against her skin.
 
 ---
 

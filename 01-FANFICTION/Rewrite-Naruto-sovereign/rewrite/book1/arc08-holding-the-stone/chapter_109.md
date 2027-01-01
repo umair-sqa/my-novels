@@ -18,7 +18,7 @@ The fisherman came first. The wool-carder followed. The ferry boy. Asa between h
 
 He took a sleeping aunt out of a doorway before a walker climbed the step. He set her on a stool in the mud court and went for the next person in the path. Hitai-ate crooked. Two plain eyes on feet and hands. He shifted people with a tired man's care: quick, exact, without speeches.
 
-Kenzō was already at the stone with the spear and Black rising under his skin in a full coat. Hayato's Whites ringed the rock with points low. Akane had the nine behind the long-house latch except Suzu, whom Hisame had brought because ice might hold what spears could not touch.
+Kenzō was already at the stone with the spear and Black rising under his skin in a full coat. Hayato's Whites ringed the rock with points low. Akane had the younger children behind the long-house latch except Suzu, whom Hisame had brought because ice might hold what spears could not touch.
 
 Hinata's pale sight filled with threads.
 
@@ -88,7 +88,7 @@ Hinata's fingers cramped. She switched hands. She pressed knots closer to the pa
 
 Kenzō went to one knee once when three walkers hit his coat together. Black flared. He shoved up and stood and put the spear shaft out again. His mouth bled where he had bitten it. He spat red into the mud and kept the line. Sweat ran under the full coat and turned the sheen dull, then bright again when he forced more Black up through the fatigue.
 
-"Heir," Hayato called. "Drop the coat for ten breaths and you cook. Keep it and you cook slower. Choose."
+"Heir," Hayato called. "Drop the coat for ten breaths and we take the weight. Keep it and you cook. Choose."
 
 "I keep it," Kenzō said.
 
@@ -118,7 +118,7 @@ Mori watched from a stool someone had dragged into the mud and said nothing. Oka
 
 Hinata lost count of the knots. She kept pressing anyway. Her sleeves stuck to her arms with sweat. Karin's hand found her shoulder once and squeezed and let go. Somewhere behind the long-house latch a child coughed and Akane's fork tapped wood once, a keep-quiet order that carried through the dark.
 
-The night stretched. Crickets quit. Dew gathered on spear shafts and on Suzu's ice until both shone the same dull gray. The well bell stayed silent between the hours Kakashi had told the Whites to ring only for fire or a broken cover.
+The night stretched. Crickets quit. Dew gathered on spear shafts and on Suzu's ice until both shone the same dull gray. Between hour strokes the Whites had orders to ring the well bell only for fire or a broken cover.
 
 ---
 
@@ -126,9 +126,9 @@ In the last dark before gray, Hinata pressed one more knot and felt the braid go
 
 Gray began at the eastern ditch while the humming still ran.
 
-Karin felt it first, on her knees by the stone. Far to the north the pull let go at its source, all at once. Whatever was counting had what it came for.
+"It let go," Karin called from her knees by the stone. "The north end. All at once."
 
-One by one the coins of light in the palms flickered. The pull slackened. Suzu's ice cracked and released ankles without tearing skin. Kenzō's Black peeled inward and dropped him to a sit against the stone before he could catch himself. Walkers blinked. Some fell to their knees. Some stared at their own glowing hands as the glow went out and left only the shallow rings behind.
+One by one the coins of light in the palms flickered. The pull slackened. Suzu's ice cracked and released ankles without tearing skin. Kenzō's Black peeled inward. For a moment the falling bodies hid him from her. Walkers blinked. Some fell to their knees. Some stared at their own glowing hands as the glow went out and left only the shallow rings behind.
 
 Asa started crying in ordinary child gasps. Her mother pulled her close and shook hard enough to rattle teeth. The fisherman stared at the ice cuffs melting around his feet and then at Suzu and then at nothing, mouth open on a hum that had nowhere left to go.
 

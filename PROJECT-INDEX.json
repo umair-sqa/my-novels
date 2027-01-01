@@ -6,7 +6,7 @@
       "projectId": "naruto-the-world-madara-could-not-control",
       "title": "Naruto: The World Madara Could Not Control",
       "type": "fanfiction",
-      "status": "DRAFTING / SERIAL RELEASE",
+      "status": "ARCHIVED / SUPERSEDED BY UCHIHA SOVEREIGN",
       "genre": "Naruto AU / post-war political fantasy",
       "path": "01-FANFICTION/naruto-the-world-madara-could-not-control",
       "manifest": "01-FANFICTION/naruto-the-world-madara-could-not-control/project.json",
@@ -24,7 +24,7 @@
       "projectId": "naruto-madara-wins-but-gives-up",
       "title": "Naruto: Madara Wins but Gives Up",
       "type": "fanfiction",
-      "status": "ARCS 1–3 WORKING DRAFT / LATER ARCS IN PLANNING",
+      "status": "ARCHIVED / DUPLICATE — EXCLUDED FROM ACTIVE PORTFOLIO",
       "genre": "Naruto AU / political fantasy / post-war reconstruction",
       "path": "01-FANFICTION/naruto-madara-wins-but-gives-up",
       "manifest": "01-FANFICTION/naruto-madara-wins-but-gives-up/project.json",
@@ -71,6 +71,24 @@
       "manifest": "01-FANFICTION/naruto-the-empty-graves/project.json",
       "legacyFolderSlug": "naruto-the-empty-graves",
       "stateKey": "naruto-the-empty-graves",
+      "universes": [
+        {
+          "universeId": "naruto",
+          "version": "1.6.0",
+          "relationship": "adapted-franchise"
+        }
+      ]
+    },
+    {
+      "projectId": "naruto-the-infinite-dream",
+      "title": "Naruto: The Infinite Dream",
+      "type": "fanfiction",
+      "status": "ARC 1 DRAFTING",
+      "genre": "Naruto AU / dark fantasy / political intrigue",
+      "path": "01-FANFICTION/naruto-the-infinite-dream",
+      "manifest": "01-FANFICTION/naruto-the-infinite-dream/project.json",
+      "legacyFolderSlug": "naruto-the-infinite-dream",
+      "stateKey": "naruto-the-infinite-dream",
       "universes": [
         {
           "universeId": "naruto",

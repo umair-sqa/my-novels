@@ -4,7 +4,7 @@
 
 ---
 
-Even before the shutters opened on the July morning, stale heat hung inside the inn common room in Kōgetsu. The room smelled of sour barley water and cedar sweat. Flies buzzed over bowls of pickled plum.
+Even before the shutters opened on the first morning of July, stale heat hung inside the inn common room in Kōgetsu. The room smelled of sour barley water and cedar sweat. Flies buzzed over bowls of pickled plum.
 
 Toki sat hunched at the long timber table stitching a split corner in his oilskin book. His nine declared riders spooned morning porridge and argued over horseshoes. At the window seat, the hooded tenth kept his courier tube pressed beneath his coat.
 
@@ -22,7 +22,7 @@ Toki's grin thinned halfway and stuck against his teeth. His thumb stopped turni
 
 Ren unwrapped the cloth bundle and set Natsu's neat crossing sheet beside Toki's tea. Twelve names lined one inked column.
 
-"Every clean newcomer came through mixed gates," Ren said. "Leaf, Grass, Sand, Rain, Iron. All twelve scarred ones share one stamp. Cloud south post."
+"Every clean newcomer came through mixed gates," Ren said. "Leaf, Grass, Sand, Rain, Iron. Even Cloud, north and east. All twelve scarred ones share one stamp. Cloud south post."
 
 Ren placed a second sheet over the first: the copy Akane had drawn of Toki's March envoy papers. One chipped black notch marked both border stamps the same way.
 
@@ -30,19 +30,19 @@ Toki bent his head over the oak. His knuckles went white around the spine of his
 
 "Clerk Suda," Toki said, teeth tapping once. "Same notched corner on his stamp. I ride past that desk every envoy season."
 
-Akane cut one glance toward the window seat. "Your clerk slipped an extra hooded rider onto your March roster under that same seal."
+Akane cut one glance toward the window seat. "Your clerk waved a tenth rider through on papers that listed nine."
 
 Toki stood up so fast his stool tipped backward against the wall. "You," he said, pointing at the window. "Palms."
 
 The tenth rider stared back. He laid his courier tube across his lap and slapped both hands palm up on the table. Hard leather calluses. Clean skin, with no curved ridge anywhere.
 
-"Suda handed me a wax tube at sunrise," the courier said, voice tight. "Told me Darui needed it inside your pack. I never rode with any twelve laborers."
+"Suda handed me a wax tube at sunrise back in March," the courier said, voice tight. "Told me Darui needed it inside your pack. I never rode with any twelve laborers."
 
 Toki shifted his eyes to Ren. Ren gave one thin shake of his head. Clean hands, and a true mouth.
 
-Toki blew sharp air through both nostrils and set the stool upright. His grin stayed gone. "I signed no papers for twelve men. I know nothing about this."
+Toki blew sharp air through both nostrils and set the stool upright. His grin stayed gone. "I signed no papers for those twelve. I know nothing about this."
 
-"Paper says your seal stood on the line," Akane said. "Denials buy air."
+"Paper says your clerk stamped every one of them through," Akane said. "Denials buy air."
 
 "Then I leave air behind," Toki said, slipping his oilskin book inside his vest. "Suda answers me face to face. Saddle nothing. I go right now."
 
@@ -52,7 +52,7 @@ Toki walked toward the front step, eyes narrowed against the sunlit lane outside
 
 ---
 
-Out at the border stone by midmorning, July heat shimmered in white waves above the north ditch. Two Reds held their spears upright along the chalk groove while cicadas scratched in the alders.
+Out at the border stone an hour before noon, July heat shimmered in white waves above the north ditch. Two Reds held their spears upright along the chalk groove while cicadas scratched in the alders.
 
 Akane walked out beside Natsu, who gripped Okabe's brass-rimmed half-hour sandglass against his sleeve. Ren followed two steps back with the crossing sheet folded thin inside his cuff.
 
@@ -98,7 +98,7 @@ One white spark popped against dry rock. The cart driver swore at empty air whil
 
 ---
 
-By late morning, harsh July sunlight had eaten away the porch shade of Cloud's south post hut. Dry thistle scraped the bottom fence rail while a gray mule swatted flies alone.
+Less than half an hour later, harsh July sunlight had eaten away the porch shade of Cloud's south post hut. Dry thistle scraped the bottom fence rail while a gray mule swatted flies alone.
 
 Toki let the charge bleed away into packed gravel outside the gate ditch. His sandals skidded once and stopped. Faint smoke curled off his dusty ankle wraps while his chest heaved.
 
@@ -124,7 +124,7 @@ Back at the desk, he leaned forward carefully without brushing Suda's hanging sl
 
 Entries ran neat down the left page, dated all the way through late spring. Twelve lines stood untouched in Suda's precise, square clerk hand.
 
-Across the right half of the open spread, white chalk powder dusted the dry spine. Someone had drawn one wide ring over the blank June column.
+Across the right half of the open spread, white chalk powder dusted the dry spine. Someone had drawn one wide ring over the blank June column. Loose chalk had sifted off the page onto the wood, leaving a pale arc.
 
 An empty circle. Bare paper sat inside its white curve, untouched by ink, seal mark, or clerk tally.
 
@@ -133,6 +133,8 @@ Toki stood still until his soles seemed glued to the pine boards. Sweat dropped 
 He touched nothing on the desk. He turned back toward the blazing Cloud road.
 
 ---
+
+On the way back he passed Kakashi a mile short of the bridge. He had meant to shout something clever. All he got out was the clerk's name.
 
 Just shy of noon, Toki crested the final ridge rise of the Cloud road into the bright wash over Kōgetsu's border stone. Cicadas scratched thin and hot along the cedar trunks.
 
@@ -174,7 +176,7 @@ Above the clinic eaves, Hotaru tipped her chin down toward the border stone, lid
 
 "And Suda?" Akane asked, hand coming down lightly onto the iron fork at her belt.
 
-"Suda sat dead at his desk," Toki said. "Cold already. Ledger open flat right below his chin."
+"Suda sat dead at his desk," Toki said. "Ink dry on his fingers. Ledger open flat right below his chin."
 
 Ren stepped one pace closer. Natsu's brush hit clean paper with quick square strokes, copying the words straight into the bench book.
 

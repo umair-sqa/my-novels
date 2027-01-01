@@ -6,7 +6,7 @@
 
 Night air off Iron's west hills smelled of cold stone and lamp smoke when Hotaru stepped into the hall doorway.
 
-She had ridden out behind Sasuke when he came down off the noon stone, on Akane's order, and reached Iron's steps as the thread flared between Kenzō's knuckles. September chill already lived in the high passes.
+Akane had sent her out with Sasuke at noon. Naruto's gold had carried them both over the pass. She'd stayed outside with Naruto to catch her breath until the thread flared between Kenzō's knuckles. September chill already lived in the high passes.
 
 Her new eyes took the room in one sweep: envoys on their feet, brushes dropped, Sasuke bleeding at the lid, Kenzō seated with his right hand shut on the table while pale light climbed between his fingers toward the moon in the high glass.
 
@@ -50,13 +50,13 @@ September wind found the sweat at her hairline and dried it. Naruto put a rice b
 
 "You knew how to keep lids shut for years," he said. "Keeping a road shut is harder."
 
-Akane would have given orders in shorter words. Hotaru heard the short version under his temper anyway. She opened the rings again and found Kenzō's climb still burning through the hall wall like a lamp seen through paper. She slid her attention along the buried wire.
+Akane would have given orders in shorter words. Hotaru heard the short version under his temper anyway. She opened the Sharingan again and found Kenzō's climb still burning through the hall wall like a lamp seen through paper. She slid her attention along the buried wire.
 
-North.
+North first.
 
 The Iron hills fell away under the reading. Forest. Old quarry roads. She passed a Cloud border post with a dark desk and a chalk ghost where an empty circle had been scrubbed and still left a pale bruise on wood.
 
-Farther. The land's own sealed wells as black plugs in memory. Farther still, past the north ridge rock where the branded watcher had leaned, into country that held no charter chairs and no school bells.
+Farther. The land's own sealed wells as black plugs in memory. Past the ridge rock where the branded watcher had leaned, the pull swung south and east, through reed marsh and out under a weight that made her ears ache.
 
 Down.
 
@@ -98,7 +98,7 @@ She pushed for it, and the strokes swam and doubled, and copper filled her mouth
 
 Sasuke's voice reached her from a long way off, double-spoke as promised. "Hotaru. Hotaru."
 
-She pulled back a fraction. The chamber dimmed. The Iron step under her sandals came back as cold fact. Naruto's hand hovered near her shoulder without touching. Kenzō stood in the hall doorway now with his fist closed again and the light gone from his knuckles, face set to duty that had just been made public.
+She pulled back a fraction. The chamber dimmed. The Iron step under her sandals came back as cold fact. Naruto's hand hovered near her shoulder without touching. Kenzō stood in the hall doorway now with his fist still closed and the light gone from his knuckles, face set to duty that had just been made public.
 
 "What," Sasuke said.
 
@@ -124,13 +124,13 @@ She drank water Naruto pressed on her. She answered Toki's next three distance q
 
 Naruto rubbed his face with both hands. "I liked it better when the worst thing on a roof was a goat. We ride at first light. Sakura gets her eyes. Akane gets the report. Homura can invent a soft word for this later."
 
-Sasuke did not laugh. Hotaru almost did, and the almost was enough to keep her rings banked. Wind off the west hills bit the chapped skin of her upper lip and made it sting. She took that sting as proof she was still on Iron steps and not only in the vault.
+Sasuke did not laugh. Hotaru almost did, and the almost was enough to keep her eyes dark. Wind off the west hills bit the chapped skin of her upper lip and made it sting. She took that sting as proof she was still on Iron steps and not only in the vault.
 
 ---
 
 Toward dawn the Iron roofs went from black to gray, and Hotaru asked to look once more before the ride home.
 
-Frost filmed the hall steps. Her breath showed. Sasuke sat on the lower stair with a clean cloth Sakura had packed and a refusal to sleep written in his shoulders. Naruto dozed sitting up against the rail and woke the moment her rings lit.
+Frost filmed the hall steps. Her breath showed. Sasuke sat on the lower stair with a clean cloth Sakura had packed and a refusal to sleep written in his shoulders. Naruto dozed sitting up against the rail and woke the moment her eyes went red.
 
 "Twice," Sasuke reminded her.
 
@@ -160,7 +160,7 @@ Hotaru's breath caught. She named nothing that owned the hand. Cold sweat pricke
 
 Naruto was already on his feet. Kenzō's fist had gone white at the knuckles. Toki's book hung forgotten from his fingers.
 
-She pressed the cloth Sasuke shoved at her against her nose and kept her rings banked. Ordinary dawn eyes were enough for roofs and stairs. The chamber could wait for a second look on ground the land owned, with Sakura near and Akane's net ready.
+She pressed the cloth Sasuke shoved at her against her nose and let the red fade. Ordinary dawn eyes were enough for roofs and stairs. The chamber could wait for another look on ground the land owned, with Sakura near and Akane's net ready.
 
 Toki found his voice first. "Cloud will want a map of that down-road."
 
@@ -172,4 +172,4 @@ Hotaru stood. Frost cracked under her sandal. The ride home would be long. The b
 
 She touched the cloth once more and found the bleeding slower. Dawn wind smelled of horse and cold iron. Behind the hall doors, brushes had started again, softer now, trying to seal over what a lit fist had already shown.
 
-On the Iron step, September dawn made every roof edge sharp. Deep below, in a vault no snow had ever touched, a black hand in a dark room stopped turning ledger pages, and its one eye looked back at her.
+On the Iron step, September dawn made every roof edge sharp. She could still see that one pale eye looking back at her whenever she blinked.

@@ -56,7 +56,9 @@ An old man came out of the hut into the rain with no hood. He was small and bent
 
 "Rain wants a lot." His voice scraped. "Nobody's ever delivered." He held his hand out, and Sasuke put the end of the rope in it, and then an oilcloth packet: the dam, the drowned village, every year the Cold House had stood under that hill, in the woman's neat small hand.
 
-The old man bounced the packet on his palm, testing its weight.
+"The one with the beard asked for a hearing," Sasuke said. "I gave him my word he'd get one here."
+
+The old man bounced the packet on his palm, testing its weight. "He'll get his hearing."
 
 "I'm Fuyu," he said. "I put the last line on your leave. About the floor."
 
@@ -192,7 +194,7 @@ Naruto laid the two refusals next to each other on the desk.
 
 "Then you'd better be standing on that deck," Minato said mildly, "and make sure it doesn't."
 
-He went down to the archive that afternoon. Kakashi was on a ladder in the third room with a lamp hooked to the rung, and Sai sat cross-legged on the floor below him, copying a page from a box of damp files.
+Naruto went down to the archive that afternoon. Kakashi was on a ladder in the third room with a lamp hooked to the rung, and Sai sat cross-legged on the floor below him, copying a page from a box of damp files.
 
 Naruto held the invitation up.
 

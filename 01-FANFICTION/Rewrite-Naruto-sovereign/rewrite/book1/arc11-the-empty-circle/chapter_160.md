@@ -6,9 +6,9 @@
 
 Midwinter put a hard skin on every puddle and made the woodpile the loudest clock on the land.
 
-Kaito woke before the well bell, sleeves already tugged to the knuckles, and took the axe from its nail in the lean-to. The nine still slept in the long-house annex in the shapes they had chosen years ago: Ren neat, Natsu curled around a pouch of caps, Hotaru on her side with lids shut even in dreams. Akane's cot was empty. She would already be on the chalk counting Whites.
+Kaito woke before the well bell, sleeves already tugged to the knuckles, and took the axe from its nail in the lean-to. Most of the nine still slept in the long-house annex in the shapes they had chosen their first winter: Ren neat, Natsu curled around a pouch of caps, Hotaru on her side with lids shut even in dreams. Akane's cot was empty. She would already be on the chalk counting Whites.
 
-He split pine until his shoulders burned and the stack made a clean wall against the north wind. Snow squeaked under the maul. Each crack of wood sent a thin echo off the granary. Nobody watched him for long. Quiet work earned that mercy.
+He split pine until his shoulders burned and the stack made a clean wall against the north wind. Snow squeaked under his boots. Each crack of wood sent a thin echo off the granary. Nobody watched him for long. Quiet work earned that mercy.
 
 Ukai passed with a tally slate and a nod. Mori swept the bench steps and left Kaito the woodpile's kingdom. A goat tested the fence and thought better of it when the axe rose again. Midwinter on the land ran on small permissions.
 
@@ -22,9 +22,9 @@ Skin drew together hard, a ridge rising under the smear of blood, white showing 
 
 Kaito pulled his sleeve down over the palm until the cuff hid the ridge. He flexed the hand once inside the cloth. The spur stayed. It would grind when he made a fist. He made a fist anyway, then opened it, and went back to the axe with his mouth flat.
 
-Sakura would notice. Karin would notice. Akane would notice if he flinched on a drill. So he would not flinch. Younger of the nine. Quiet. Sleeves down. That had always been the job.
+Sakura would notice. Karin would notice. Akane would notice if he flinched on a drill. So he would not flinch. Quiet. Sleeves down. That had always been the job.
 
-He split three more logs to prove the hand still obeyed. The spur ground. The axe still bit true. He set the maul aside, stacked the new splits, and wiped bark grit from his cuff until the cloth hung honest.
+He split three more logs to prove the hand still obeyed. The spur ground. The axe still bit true. He set the axe aside, stacked the new splits, and wiped bark grit from his cuff until the cloth hung honest.
 
 ---
 
@@ -38,17 +38,17 @@ Yokes bit both their shoulders. Ice filmed the trough. Daichi's elbows stayed tu
 
 At the clinic rail Hinata tipped her head toward them, veins quiet at her temples. "Any brand hum from the waiting rooms?"
 
-"Same north pull," Kaito said. "Quiet today."
+"Shun says they still pull north," Kaito said. "Quiet today."
 
 He did not offer his palm for clinic light. A cut that healed with bone was a different sentence from a brand, and he refused to put both on the same blotter.
 
 Naruto crossed the lane with wet hair and a wrap that still smelled of north snow. He had come back the day before with a face that meant the chase had ended without a body. Sasuke walked beside him, pad in fist, eyes on faces. Neither stopped Kaito for talk. Loud people and quiet people shared a yard by leaving each other lanes.
 
-Kenzō held the rock, spear upright, right fist shut. Snow crusted the groove. The upward ring stayed a private weather under shut fingers. Kaito glanced once at the closed fist, and carried water past without inventing a question about moons.
+Kenzō held the rock, spear upright, right fist shut. Snow crusted the groove. The upward ring stayed a private weather under shut fingers. Kaito glanced once at the closed fist, and carried water past without asking how it felt.
 
 On the porch Kirie's one-handed desk held the buyer tracing under a river stone. Three children still practiced empty circles on a slate gone gray with charcoal. Toma rewired a shutter cord with his boat-hook patience. Haruka sat with Hotaru and turned an empty cup. Ordinary strip engine under a pale sky.
 
-Kaito paused at the porch rail long enough to see Natsu's circle improve by a hook's width. Kirie's good hand tapped the south break twice. Mina scrubbed and redrew. Daichi already had the lean right. Kaito left them the lesson and kept his own sleeves down.
+Kaito paused at the porch rail long enough to see Natsu's circle improve by a hook's width. Kirie's good hand tapped the south break twice. Mina scrubbed and redrew. Daichi put his buckets down, took the spare stick and got the lean right on the first try. Kaito left them the lesson and kept his own sleeves down.
 
 He set the yoke down, shook ice from the buckets, and went to mend the fence where a goat had tested a weak post.
 
@@ -56,13 +56,13 @@ Genta called a thank-you from the goat pen and tossed him a dried strip. Kaito c
 
 ---
 
-The fence wire bit him a second time before noon.
+Before noon the fence wire opened the cut again.
 
 He had pulled a staple free with the pliers and the wire sprang, a bright whip that opened the side of his left hand along the old cut. Blood again. Cold air in the split. He turned his back to the lane, crouched by the post, and watched the flesh decide.
 
 Too hard. Too quick. Bone rose under the skin in a pale seam, then a point, then a short spur that caught the cuff from inside. He pressed it down with his right thumb until the point stopped climbing. It stayed under the skin, a secret nail he refused to show the lane.
 
-He wrapped the hand in a strip of rag from his pocket, clumsy, left-handed over right, and finished the fence with his knuckles guarded. When Ren passed with a tally slate, Kaito kept the wrapped hand below the rail.
+He wrapped the hand in a strip of rag from his pocket, clumsy, working one-handed with his right, and finished the fence with his knuckles guarded. When Ren passed with a tally slate, Kaito kept the wrapped hand below the rail.
 
 "Goat won," Ren said.
 
@@ -72,7 +72,7 @@ Ren's eyes flicked to the rag and away. He wrote something small and did not rea
 
 At the woodpile again he worked until sweat cooled sticky along his spine. The spur ground when he gripped the axe. He adjusted his hold and kept splitting. Midwinter asked for stacks. Stacks asked for hands. Hands that grew bone still belonged to the land if the land let them work.
 
-A White came for two cords and helped load without chatter. Kaito counted the remaining wall and added three more splits to keep the line honest. Wind found the lean-to gap and left again. His left palm ached in a hard bright line under the rag.
+A White came with a cart and helped him load the split pine without chatter. Kaito counted the remaining wall and added three more splits to keep the line honest. Wind found the lean-to gap and left again. His left palm ached in a hard bright line under the rag.
 
 Natsu appeared with a red bottle cap and set it on the chopping block as tribute. "For the wall."
 
@@ -112,7 +112,7 @@ Once in the dark he woke when the spur caught the blanket thread. He freed it wi
 
 Before dawn he would split again. Before noon he would haul again. Before dusk he would hide the grind again. Midwinter on the land asked for that rhythm and paid in rice, rag, and a sleeve long enough to keep secrets.
 
-In the dark he touched the spur once with a fingertip, mapping its length, then tucked the hand away. Bone clan blood. Sayo's line. A private weather under cloth while the strip slept and the guest room stayed empty and the cutter's eyes rested for another night.
+In the dark he touched the spur once with a fingertip, mapping its length, then tucked the hand away. Bone clan blood. His mother's gift. A private weather under cloth while the strip slept and the guest room stayed empty and the cutter's eyes rested for another night.
 
 Far from the strip, under stone that had never seen snow, another counsel turned pages.
 

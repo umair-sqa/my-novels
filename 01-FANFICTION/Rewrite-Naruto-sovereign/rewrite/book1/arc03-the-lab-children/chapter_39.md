@@ -12,7 +12,7 @@ Thin. Ink on his fingers. A primer open in front of him at the same page it had 
 
 Sasuke crossed the room in two steps, took him by the front of the coat, and lifted him out of the chair and into the wall. Plaster cracked behind the man's shoulders. The brush clattered onto the floor and rolled.
 
-"Two weeks ago," Sasuke said. "Karin's chest."
+"Nearly a month ago," Sasuke said. "Karin's chest."
 
 The teacher's feet hung an inch off the boards. He didn't struggle. His eyes went to Sasuke's eyes and stayed there, and Sasuke felt the rings begin to turn on their own, reaching, ready to open the man like a ledger.
 
@@ -148,7 +148,7 @@ Akane chewed on that.
 
 She swung round. "Me?"
 
-"Five villages heard you ask. Somebody has to go on asking. Better it's the one who meant it."
+"The whole stable heard you ask. Somebody has to go on asking. Better it's the one who meant it."
 
 Akane's gaze went to the planks again and stayed there. At last she reached up and put one finger on the fourth line and touched it, carefully, as Natsu touched a word he was learning.
 

@@ -4,7 +4,7 @@
 
 The road ran north out of the river, straight through the falls and the statues and the hills behind them, and nobody else on the field could see it.
 
-Sasuke could. His left eye had been showing it to him since the moment Obito's eye opened. A gray road, flat and wide, with no edges and no end. At dawn it had been crowded. Now it was almost bare, and the three hundred who had stood on it were standing in the wet grass instead, holding on to each other.
+Sasuke could. His left eye had been showing it to him since the moment Obito's eye opened. A gray road, flat and wide, with no edges and no end. When the first of the dead stood up, it had been crowded. Now it was almost bare, and the three hundred who had stood on it were standing in the wet grass instead, holding on to each other.
 
 Almost bare.
 
@@ -132,7 +132,7 @@ The eye opened. Six rings, very bright, in a face that was almost a skull. It fo
 
 "Come here."
 
-Sasuke came.
+Sasuke leaned closer.
 
 "Take it." The voice was a thread. "When I'm gone. Don't let them cut it out. Don't let them put it in a jar." The eye held him. "You've seen the jars."
 
@@ -160,7 +160,7 @@ Obito breathed out. He didn't breathe in.
 
 ---
 
-Nobody moved for a long time. The sun slid lower over the river field, and the falls roared. On the dike, the Grass woman had stopped praying.
+Nobody moved for a long time. The sun climbed over the river field, and the falls roared. On the dike, the Grass woman had stopped praying.
 
 Sasuke got up. He walked three steps away across the grass, and stopped, and stood there facing the river, his right hand opening and closing at his side. The three hundred were watching him. He could feel every pair of eyes. He drove his heel into the turf, once, hard enough to split it.
 
@@ -186,7 +186,7 @@ The green reached the soles of Sasuke's feet. The cold reached the back of his s
 
 ---
 
-He lay on his back in the wet grass with his eyes shut while the evening cold came up off the river, and listened.
+He lay on his back in the wet grass with his eyes shut while a cold mist came up off the river, and listened.
 
 Kushina was crying, quietly, steadily. Minato's voice, low, close to her. Sakura saying his name. Karin saying it louder. Somebody running.
 
@@ -206,7 +206,7 @@ He knew. He could feel them, the pair of them, cool and heavy and even in his he
 
 The sky was there, and the falls, and the statues. And over all of it, laid across the valley like a second map, was every thread of chakra in the field: three hundred and twenty bright knots of it in the grass, Kakashi's gray and steady, Yamato's crowded with old green, Karin's a hot red coal. Obito's was gone. Where it had been there was a stillness, cool and complete.
 
-He lifted his head and looked north.
+He lifted his head and looked east.
 
 Far up the Leaf road, a morning's march beyond the hills, a small sun was moving along it. Gold and hot and too bright to look at straight. As Sasuke watched, it stopped.
 

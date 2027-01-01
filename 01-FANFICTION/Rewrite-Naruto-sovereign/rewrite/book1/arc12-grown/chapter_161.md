@@ -6,7 +6,7 @@
 
 On a cool March morning, Toki rode down the old road into Kōgetsu counting, which was how Cloud had taught him to enter any place that mattered.
 
-Nine riders behind him on the old road. Dust on the horses' legs. Spring light thin and clean over fields that had been scrub when he first walked this ground with a notebook and no plate on his forehead. Now he wore the envoy's gray with Cloud's mark, and the land had grown a country around the wells.
+Nine of his own riders behind him on the old road, and a stranger bringing up the rear. Dust on the horses' legs. Spring light thin and clean over fields that had been scrub when he first walked this ground with a notebook and no plate on his forehead. Now he wore the envoy's gray with Cloud's mark, and the land had grown a country around the wells.
 
 A school bell rang once from a low timber hall past the dawn yard. Children spilled into the lane with slates under their arms. A Rain grandmother herded three of them with a stick and a smile that still had three teeth. Toki grinned at her. She pinched the air toward his cheek from twenty paces and kept walking.
 
@@ -26,7 +26,7 @@ Toki let the tenth stay quiet. Darui had said an envoy declared his company. Tok
 
 Midmorning sun warmed the mud yard, though spring chill lingered in the shade. The cold store sat behind the clinic, half dug into the slope.
 
-Toki left the horses at the hitch and walked the lane with his book open. He smelled ice and wet grain and the mineral bite of sealed wells that no longer opened. A Black knight crossed the yard with a sack on one shoulder. Whites drilled near the dawn rows under a woman's voice that carried without shouting.
+Toki left the horses at the hitch and walked the lane with his book open. He smelled ice and wet grain and the mineral bite of the old sealed shaft. A Black knight crossed the yard with a sack on one shoulder. Whites drilled near the dawn rows under a woman's voice that carried without shouting.
 
 He stopped at the cold-store door and peered in. Blocks stacked in clean ranks. A slate on a nail listed names and weights in a square hand. A boy of about twelve argued with a clerk over a missing half-measure, then took the clerk's correction without flinching and went back for the cart.
 
@@ -86,7 +86,7 @@ He stopped at the dawn rows once more while the drill was up. Blacks and Whites 
 
 At the west well a woman drew water with a rope worn smooth. Two children waited with buckets. A Black stood off to the side doing nothing useful except being seen. Toki liked that kind of nothing. It meant someone had decided peace still needed a spear in the picture.
 
-He stopped once at the Red post again and asked the taller knight how many Reds sat the border on a quiet March day. The man said six on this watch, rotation of forty, Blacks inland. Toki wrote it. The knight's eyes flicked to the tenth horse's empty hitch where the hooded rider had already gone ahead to the inn.
+He stopped once at the Red post again and asked the taller knight how many Reds sat the border on a quiet March day. The man said six on this watch, rotation of forty, Blacks inland. Toki wrote it. The knight's eyes flicked to the empty hitch where the hooded rider had tied his horse before heading to the inn.
 
 "Your count," the knight said.
 
@@ -116,7 +116,7 @@ Toki's jaw eased a fraction. He had never ordered the tenth. The post clerk had 
 
 Toki set his book on the table and opened to a clean page.
 
-"School. Cold store. Five judges. Six Reds on the stone. Blacks in the yard. Bell once at noon. Citizen book past a thousand by my rough count. Write your own eyes and bring them to me before dark."
+"School. Cold store. Five judges. Six Reds on the stone. Blacks in the yard. School bell at morning drill. Citizen book past a thousand by my rough count. Write your own eyes and bring them to me before supper."
 
 The nine bent to work. The tenth stayed still.
 

@@ -38,7 +38,7 @@ She drew the empty circle lean on the slate, thin left edge, south break. Natsu 
 
 "Again," Kirie said. "The break sits south. If a buyer puts it east, the mark is a cousin and you walk away."
 
-Kenzō's closed fist itched once under the glove of cold. He did not open it. Upward thread belonged to cutters and moons. Porch work belonged to clerks who still had one good hand and children who would meet stamps for the rest of their lives.
+Kenzō's closed fist itched once under the glove of cold. He did not open it. If the thread stirred again, he would send for Sasuke. Porch work belonged to clerks who still had one good hand and children who would meet stamps for the rest of their lives.
 
 Toma held a board to the light, squinted, and planed another whisper of wood. "Height checks for your elbow," he told Kirie without looking up. "You said the burned side needs a shelf. Pity boxes are for other rooms."
 
@@ -70,17 +70,17 @@ Naruto stacked the pine into a tower that leaned, then overcorrected, then colla
 
 Naruto bowed to the fallen tower with full Kage ceremony. "International timber disaster. I accept full blame and partial glory."
 
-Haruka's shoulders jumped. Her mouth opened on a short sound that had not lived in her throat for months, a single bark of laugh that surprised even the cup in her hands. Hotaru did not open her eyes; her chin angled toward the sound and held there.
+Haruka's shoulders jumped. Her mouth opened on a short sound that had not lived in her throat for months, a single bark of laughter that surprised even the cup in her hands. Hotaru did not open her eyes; her chin angled toward the sound and held there.
 
 Naruto froze mid-bow, then straightened with care, sudden quiet treated as a wire underfoot. He did not ask what the sound meant. He rebuilt the pine stack smaller and left it true.
 
-Kenzō watched from the rock and kept the laugh to himself. Heir work left mothers their own ledgers.
+Kenzō watched from the rock and kept the laugh to himself. He made no sign that he had heard.
 
 Akane passed the chalk with a White file and corrected a stance by the angle of a heel in snow. Haruka, without rising, trimmed that fix by a finger-width of sound. Akane's jaw flexed. She fixed both. The strip trained living people while white covered yesterday's mud.
 
 Ren counted heads from the long-house door and reported the count to nobody in particular. Shun listened past the walls. Suzu kept frost under skin near the ice house track. Kaito hauled a water yoke with sleeves tugged to the knuckles and did not join the porch lesson.
 
-Kenzō tracked the yoke until it cleared the trough. Younger of the nine. Quiet winter. Bones kept private. The land had room for that kind of holding.
+Kenzō tracked the yoke until it cleared the trough. Older than Daichi by a little. Quiet winter. Bones kept private. The land had room for that kind of holding.
 
 ---
 
@@ -116,17 +116,17 @@ Near last light Kenzō saw Naruto, Hinata and Okabe gather on the clinic step wi
 
 Hinata lifted the man's branded wrist and stepped back. Her eyes could trace the north tether. Only Sasuke's could cut it.
 
-Sasuke fixed both eyes on the shallow ring. Red flared under the lids and the rings locked. One sharp blink, a sound like snapping twine, and the dull hum died. The white mark slackened into a flat, pale scar.
+Sasuke fixed both eyes on the shallow ring. Red flared under the lids and the rings locked. A black spark caught the tether midway between wrist and sky. One sharp blink, a sound like snapping twine, and the dull hum died. The white mark slackened into a flat, pale scar.
 
 Blood broke from Sasuke's left lid in the same breath. His right eye squeezed shut, and the stool scraped backward as Naruto caught his elbow.
 
-"Gone to smear," Sasuke said through his teeth, palm clamped across his face. "Both sides."
+"I can see," Sasuke said through his teeth, palm clamped over the bleeding lid. "Stop waving your fingers."
 
-Hinata already had clean linen. She wrapped his eyes while the ferryman stared at his quiet wrist and bowed twice. "A night under cloth before the right clears," she said. "Days before the left stops blurring. Every cut costs that."
+Hinata already had clean linen. She covered the left lid while the ferryman stared at his quiet wrist and bowed twice. "Keep the pad on till morning," she said. "That lid opens up every time you cut. Give it a few days to heal."
 
 Okabe dipped his brush. "One cut. Two hundred and five left. Give me a schedule for the book."
 
-"Two or three a month while the sight holds," Sasuke said from behind the cloth. "More only when Sakura clears it."
+"Two or three a month if the bleeding stops," Sasuke said from behind the cloth. "More only when Sakura clears it."
 
 "Years, then," Naruto said, quieter than usual, and steered him toward soup. "We pace it."
 
@@ -166,7 +166,7 @@ Hayato came up with two bowls and a question already dying on his mouth when he 
 
 "Guest room," Kenzō said.
 
-Hayato looked north, then at the made bed's empty window, then at the spear. "Do we send a runner."
+Hayato looked north, then at the made bed's empty window, then at the spear. "Do we send a runner?"
 
 "We hold the chalk," Kenzō said. "Runners invent wars for empty beds."
 

@@ -38,7 +38,7 @@ Naruto felt it in his belly first, a slow heat, a stove somebody had finally rem
 
 *I was resting. Your father's seal was a cramped room, and that statue was worse.* A grumble, deep down. *Why does it smell of Uchiha?*
 
-Naruto was sitting on the step with his chin in his hands. Through the open door he could see Obito, who was lying on his back on the cot with one arm across his eyes.
+Naruto was sitting on the step with his chin in his hands. Through the open door he could see Obito, who was lying on his back on the cot with one arm across his face.
 
 *He's in there.*
 
@@ -136,7 +136,7 @@ The rings had gone deeper. There were more of them now, six, nested one inside t
 
 "What?" Naruto said. "What is it?"
 
-Obito was staring at the empty yard. Kids running. A woman with laundry. Hibiki at the well with her pencil. Nothing.
+Obito was staring at the yard. Kids running. A woman with laundry. Hibiki at the well with her pencil. Nothing.
 
 "There's a road," Obito said, very quietly. "Under everything. I can see where it goes." His throat moved. "They're all on it. Everyone I left on that field."
 
@@ -146,13 +146,13 @@ The hair stood up on Naruto's arms.
 
 *I heard,* said the fox, and said nothing else.
 
-That night Naruto lay on the step with his hands behind his head and counted stars, wide awake. Somewhere north, Granny's desk sat waiting with his name on it and a stack of paper on top. A Hokage would be at that desk right now, signing things.
+That night Naruto lay on the step with his hands behind his head and counted stars, wide awake. Somewhere east, Granny's desk sat waiting with his name on it and a stack of paper on top. A Hokage would be at that desk right now, signing things.
 
 He chewed on that for a long time. Then he rolled onto his side, facing the hut door, and listened to Obito breathe until the sky went gray.
 
 ---
 
-Kakashi came south on the twentieth day, alone, on foot.
+Kakashi came in by the east road on the twentieth day, alone, on foot.
 
 He walked in at dusk with dust to his knees and his hands in his pockets, and stopped at the white board to read the records nailed to it, all of them, top to bottom. Then he came to the hut by the second well. Yamato stood up off the crate without being asked.
 

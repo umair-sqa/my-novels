@@ -3,7 +3,7 @@
 [Shared Naruto v1.6.0 and this novel’s AU exceptions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md)
 
 - **Project ID:** `naruto-madara-wins-but-gives-up`
-- **Status:** ARCS 1–3 WORKING DRAFT — LATER ARCS IN PLANNING
+- **Status:** ARCHIVED — author-designated duplicate in the Uchiha Sovereign project family; excluded from active portfolio and release. Historical drafts and continuity below are retained, not merged or deleted.
 - **Format:** Long-form Naruto alternate-universe fanfiction
 - **Current manuscript:** Arc 1 (5 draft chapters), Arc 2 (24 draft chapters, including 2 Sasuke POV chapters), Arc 3 (20 working chapters)
 - **Source of truth:** This project's AU Canon, with selected inherited decisions from the earlier project's maintained rewrite pipeline
@@ -37,6 +37,6 @@ This is a new continuity, not a continuation of the earlier project's existing m
 
 Where this project's explicit AU Canon differs from the earlier project's decisions, this project's AU Canon controls. In particular, Kaguya remains sealed and is not the agent behind Black Zetsu in this continuity.
 
-## Current status
+## Historical manuscript status
 
-Arc 1 has five draft chapters. Arc 2 has twenty-one numbered chapters after its structural revision, including two dedicated Sasuke POV chapters. The seven chapters of The Sixth Chair lead into Arc 3 v2 (26 chapters). The earlier 20-chapter version remains available. None is a locked final manuscript; see the arc READMEs for continuity notes and revision checks. Later movements remain concept-level planning. Do not create additional chapter files or prose drafts for later arcs until the author explicitly authorizes the next drafting task.
+Arc 1 has five draft chapters. Arc 2 has twenty-one numbered chapters after its structural revision, including two dedicated Sasuke POV chapters. The seven chapters of The Sixth Chair lead into Arc 3 v2 (26 chapters). The earlier 20-chapter version remains available. None is a locked final manuscript; see the arc READMEs for continuity notes and revision checks. Later movements remain concept-level planning. Do not create additional chapter files, revise, promote or schedule publication for this archived duplicate unless the author explicitly reopens it.

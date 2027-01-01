@@ -10,13 +10,13 @@ Stone sweated in the dark. Iron smelled of old blood and salt. The cold had a ta
 
 The left eye gave her only a smear of gray. The right took edges when the light was kind, which it rarely was. She sat with her spine to the wall and her palms flat on her knees, and she listened.
 
-Two sets of boots on the mid stair. Soft soles. Leaf weight. One heavy and careless, one that tried not to exist and failed.
+She had picked out two sets of boots on the mid stair. Soft soles. Leaf weight. One heavy and careless, one that tried not to exist and failed.
 
 She had heard that last gait before, years ago, in a compound yard under summer cicadas. The clan head's younger son. Grown into the walk, still putting the same hard strike into the heel.
 
 The words she had just thrown at him hung in the cold between them. She did not take them back.
 
-The steps stopped.
+Now the steps had stopped inside her cell.
 
 "Yeah," a loud voice said. "That's him. I'm the other one. Don't kick us yet."
 
@@ -62,7 +62,7 @@ She kept counting.
 
 ---
 
-"Name the chestnut seller outside the old Police gate," she said.
+"Tell me about the chestnut seller outside the old Police gate," she said.
 
 Silence held a breath.
 
@@ -84,7 +84,7 @@ She made no face. Her hands stayed on her knees.
 
 "Stump," Sasuke said. "Scarred. Three kunai holes on the north face."
 
-"Hokage Monument. Which mountain does it face."
+"Hokage Monument. What does it face?"
 
 "The village," Naruto said. "South. People wave at the noses."
 
@@ -186,7 +186,7 @@ Sasuke leaned in.
 
 "Where is it kept."
 
-"I will not leave this shaft until I know," she said. "Alive or carried. Find the room. Hear the wheels. Tell me the door. Then we go."
+"I will not leave this shaft until you see it," she said. "Alive or carried. Find the room. Hear the wheels. Tell me the door. Then we go."
 
 Naruto scrubbed a hand through his hair.
 
@@ -196,7 +196,7 @@ Naruto scrubbed a hand through his hair.
 
 Haruka's palms pressed her knees harder.
 
-"Root wrote me dead so Leaf would stop looking. The Count wrote my children stillborn so the books would balance. I am done being balanced. The ledger first."
+"Root wrote me dead so Leaf would stop looking. The Leaf wrote my children stillborn so the books would balance. I am done being balanced. The ledger first."
 
 Sasuke's mouth went thin. He nodded once, sharp, Fugaku's old nod for an ugly true report.
 
@@ -246,15 +246,15 @@ Her hands left her knees at last and found the wall.
 
 "They felt you on the stair. Or the Matron finished talking to whoever kept her busy."
 
-Sasuke rose in one motion. Chakra heated the cell. A thin edge of gold ran under Naruto's skin once and held.
+Sasuke rose into a crouch under the low ceiling. Chakra heated the cell. A thin edge of gold ran under Naruto's skin once and held.
 
-Haruka got her feet under her. Eleven years had stolen the spring from her ankles and left the balance. She stood. The smear in her left eye swam. The right held Sasuke's shoulder and Naruto's bright hair and the black mouth of the stair.
+Haruka got her feet under her. Eleven years had stolen the spring from her ankles and left the balance. She stood. The smear in her left eye swam. The right held Sasuke's shoulder and Naruto's bright hair and the black mouth of the cell.
 
 "If I fall," she said, "carry me. If you fall, I will still ask for the door."
 
 "We won't fall," Naruto said.
 
-Sasuke did not promise. He put himself between her and the stair mouth, blade already in his hand, and listened as she listened.
+Sasuke did not promise. He put himself between her and the cell door, blade already in his hand, and listened as she listened.
 
 She told them the rest while she still had time to tell it.
 
@@ -280,7 +280,7 @@ Naruto scrubbed dust from his eyebrow with a knuckle.
 
 "We'll get the door. We'll get you. Then your kids get their mother back in one piece."
 
-Haruka's dry mouth almost found that almost-smile again.
+One corner of Haruka's mouth lifted.
 
 "One piece is a guest's word. Walking is enough. Bring the door's location with you when you carry me, or leave me on the stair."
 

@@ -30,7 +30,7 @@ Suigetsu hit it from the side. He came over the Grass men's heads with the cleav
 
 At the front, the children's row had vanished behind a wall of orange. Twenty Narutos had popped up shoulder to shoulder in a ring, facing out, arms spread. Inside it Akane stood with the fork up and Yuzu shoved behind her knees.
 
-Sasuke's heel was still on the crushed shoot. His other hand had closed on the edge of the plank hard enough to dent it.
+Sasuke's heel was still on the crushed shoot. One hand had closed on the edge of the plank hard enough to dent it.
 
 At the back wall, the tall man held the slack end of nothing. He stared down the stable at the bench.
 
@@ -134,9 +134,9 @@ She breathed in. She said the rest to the whole stable, and the last of it to hi
 
 ---
 
-Naruto had twenty pairs of eyes on the room, and all twenty were on the end of the bench.
+Naruto and his clones watched the end of the bench.
 
-Nobody answered her. Akane stood out on the open boards with her fists at her sides. From three clones at once, Naruto could see the pulse jumping in her neck.
+Nobody answered her. Akane stood out on the open boards with her fists at her sides. Even from the floor, Naruto could see the pulse jumping in her neck.
 
 He knew the shape of Sasuke's silence. He'd seen it across a dozen battlefields and in a room full of Kage. Sasuke's hands were still on his knees. The boards beneath his boots had begun to split again.
 
@@ -170,7 +170,7 @@ He stepped down from the plank. His heel landed beside the green shoot he'd crus
 
 His voice sharpened.
 
-"So here's your answer, Akane. She can." He pointed at the five judges without turning his head. "They can. You can. Anybody in this room can tell me I'm wrong, out loud, and I'll stand still and hear it."
+"So here's your answer, Akane." He pointed at the five judges without turning his head. "They can. You can. Anybody in this room can tell me I'm wrong, out loud, and I'll stand still and hear it."
 
 He looked at Okabe.
 
@@ -190,7 +190,7 @@ Okabe held his eyes. Then he bent his head, very slightly, and his brush moved. 
 
 Sasuke walked the length of the stable with his arms loose, past Koharu's masks and Mizuchi's clerk, past the splintered hole where Nuibari had stood, past Kurogane, who turned on his heel to watch him go.
 
-At the back, by the hay bales where the Rain families sat with the ronin, he stopped. A Rain grandmother shoved her bale over with one foot to make room. He stood beside it with nothing in his hands and his jaw working, and he stayed there.
+At the back, by the hay bales where the Rain families sat, he stopped. A Rain grandmother shoved her bale over with one foot to make room. He stood beside it with nothing in his hands and his jaw working, and he stayed there.
 
 Naruto let the clones go. They went out in a soft run of pops, row by row, and the smoke drifted up into the rafters. When it cleared he was only himself again, on the floor with nine kids and a box of chalk, grinning at the back wall so hard his cheeks ached.
 

@@ -1,6 +1,6 @@
 # Chapter 111: Floe Edge
 
-*Floe edge beyond Tōmi. 9 to 10 July, year three.*
+*Six weeks earlier. Floe edge beyond Tōmi, 9 to 10 July, year three.*
 
 ---
 
@@ -50,9 +50,9 @@ Naruto spat salt. "Joint envoy. Glamorous again."
 
 "That's the division of labor. I invent it."
 
-Sasuke put his back into the next stroke hard enough that Naruto had to match or eat the oar. The skiff jumped. Saeko's mouth flattened in something close to approval, then went flat again.
+Sasuke put his back into the next stroke hard enough that Naruto had to match or eat the oar. The skiff jumped. One corner of Saeko's mouth lifted, then settled.
 
-Toma knocked ice from the boat hook with his knuckle. "How far to walking ice."
+Toma knocked ice from the boat hook with his knuckle. "How far to walking ice?"
 
 "Until the sea stops pretending," Saeko said. "You'll know. The oar finds nothing to push."
 
@@ -140,9 +140,9 @@ Naruto reached for his coin pouch. "For the boat. For this. For you not throwing
 
 Saeko's hand stopped his wrist without looking soft about it. "Put that away. Leaf metal buys chalk in Tōmi. It buys nothing on my tiller."
 
-"Then what do you want."
+"Then what do you want?"
 
-"My dock held. Your war plant when you get back south with a woman who can burn counting houses from the inside."
+"Keep my dock free of chalk. Bring me a woman who can burn counting houses from the inside."
 
 Her eyes cut to Sasuke. "And you keep your fire off my skiff when I head home. I like this hull."
 
@@ -224,7 +224,7 @@ For a moment she looked back at the four of them on the floe edge: sledge packed
 
 "Don't die stupid," she called.
 
-Then she turned the skiff and pulled for home, a dark wedge shrinking into slush and distance. Sasuke kept the special eye shut and watched with the ordinary one until she was only a rumor of motion on black water.
+Then she turned the skiff and pulled for home, a dark wedge shrinking into slush and distance. Sasuke kept his left eye shut and watched with his right until she was only a rumor of motion on black water.
 
 Naruto lifted a hand anyway. "We'll earn the second yes."
 

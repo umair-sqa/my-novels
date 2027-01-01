@@ -20,7 +20,7 @@ Both of them stood at the shelf with one wooden bowl between them.
 
 Daichi held the bowl behind his back. Yuzu reached around him. He turned; she stepped the same way, and their heels knocked together, and they stopped, and grinned at each other with the same crooked lift at the left corner of the mouth.
 
-They had done that since they could walk. Shinjirō had stopped counting how many times a day.
+They had done that since their first supper here. Shinjirō had stopped counting how many times a day.
 
 "Two bowls," he said, without looking up.
 
@@ -122,9 +122,9 @@ Shinjirō sat down across from the clerk.
 
 Okabe opened the case and took out two sheets in his square hand.
 
-"This morning I laid two records side by side. One is the Shiohama packet, the Yuki family pages. The other is the chart Sasuke carried out of Root's rooms under the hill eleven years ago. The one headed with a single letter."
+"This morning I laid two records side by side. One is the Shiohama packet, the Yuki family pages. The other is the chart Sasuke carried out of Root's rooms under the hill that first November. The one headed with a single letter."
 
-Shinjirō's right hand found the spoon on the table and picked it up.
+Shinjirō's right hand found the spoon he'd brought from the pot and picked it up.
 
 "S."
 
@@ -146,7 +146,7 @@ Outside, a log hit the step and somebody swore.
 
 "Nothing with a name," Shinjirō said.
 
-"There is none anywhere. A letter on the chart and a letter on the page, the same house and the same season. I checked it three ways. The checks agree." Okabe laid both sheets face down. "The living count still says *unknown* for that line. I have left it so. The bench hears a man before it writes his name into anything."
+"There is none anywhere. A letter on the chart and a letter on the page, the same house and three seasons between the entries. I checked it three ways. The checks agree." Okabe laid both sheets face down. "The living count still says *unknown* for that line. I have left it so. The bench hears a man before it writes his name into anything."
 
 Shinjirō put the spoon down very carefully, bowl up.
 
@@ -240,7 +240,7 @@ Okabe closed the case.
 
 ---
 
-At the door Okabe turned and bowed, and said he would come again before the next sitting of the bench. Ren stepped out after him into the dusk.
+At the door Okabe turned and bowed, and said he would come again before the next sitting of the bench. Ren stepped out after him into the dark.
 
 On the step Ren stopped and spoke low to the clerk. The door was still open a crack. Shinjirō heard him plainly.
 
@@ -250,7 +250,7 @@ Okabe nodded and went on down the lane with his case under his arm. Ren turned o
 
 Shinjirō shut the door.
 
-He stood with his palm flat on the latch a while after it clicked. Through the boards he could hear the two of them coming back up the lane, still arguing, their steps so close together they sounded like one person with too many feet.
+He stood with his palm flat on the latch a while after it clicked. Through the boards he could hear Daichi and Yuzu coming back up the lane, still arguing, their steps so close together they sounded like one person with too many feet.
 
 He took his hand off the latch and went to lift the lid on the millet.
 
@@ -270,7 +270,7 @@ The empty millet sack lay by the door. A seam had opened along one side. He sat 
 
 *Shiohama.*
 
-The word had followed him home from the table. He knew the places he could name: the hill, the room under it, and later the stone room on the far spit with water coming in twice a day through a slit. Those he could walk back through in his head when he chose. The cellar was only stairs and lamps and a taste.
+The word had followed him home from the cold store. He knew the places he could name: the hill, the room under it, and later the stone room on the far spit with water coming in twice a day through a slit. Those he could walk back through in his head when he chose. The cellar was only stairs and lamps and a taste.
 
 He thought of Suzu at this table on the nights she came. The frost that crept up the side of her cup when she forgot to watch it. The way Hisame tapped the rim to remind her, and Suzu pulled her hand back and wiped the cup on her sleeve, scowling. Her eyes always going to the door.
 
@@ -284,7 +284,7 @@ He tied off the cord, folded the sack, and put on his coat. He owed Hisame a ful
 
 ---
 
-Full dusk had come down over the roofs of Kōgetsu. A last thin band of light lay over the west ridge, and the cold store's high windows showed a faint lamp glow.
+The lane lamps had burned low by the time he reached the cold store. Light still showed in the high windows.
 
 Shinjirō walked the length of its back wall with the sack under his arm and one hand trailing the boards out of old habit.
 

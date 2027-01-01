@@ -1,8 +1,8 @@
 # Chapter 33: The Last Door
 
-*Late January. The Rivers hills, then Kirigakure.*
+*Late January. Southern Fire Country, then Kirigakure.*
 
-In the Rivers hills late January came in gray and windless, and by noon the ravine had filled with snow to the height of a man's knee. The Hyūga had upgraded.
+In southern Fire late January came in gray and windless, and by noon the ravine had filled with snow to the height of a man's knee. The Hyūga had upgraded.
 
 They still sat on the same boulder below the dead waterfall. The flask was gone. In its place stood an iron brazier on three short legs, glowing orange, with a kettle balanced on top. One of them had a book open on his knee. When Sasuke climbed the iced-over stream to the boulder, that one wrote a line in it without lifting his head.
 
@@ -80,7 +80,7 @@ They sat. The lamp burned down a finger's width. The tea cooled. Orochimaru fill
 
 "You could take it out of me," he observed, "before this goes cold. One look would do it. I've kept no locks on my mind against you."
 
-"And then the pair at the gate would write it in their book, and your bench would try you for it, and you'd let them." Sasuke rotated the cup on the wood. "So you'll sit there with my tea going cold, and wait for me."
+"And then the pair at the gate would write it in their book, and your bench would try you for it, and you'd let them." Orochimaru rotated his cup on the wood. "So you'll sit there with my tea going cold, and wait for me."
 
 "Yes."
 

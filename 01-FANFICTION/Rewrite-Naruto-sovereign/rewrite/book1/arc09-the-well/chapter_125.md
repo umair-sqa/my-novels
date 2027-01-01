@@ -20,9 +20,9 @@ Haruka listened to feet. Sasuke's weight struck the ice in short hard sets, the 
 
 "Talk," she said, when the wind dropped enough for words to carry.
 
-Sasuke did not pretend he had missed her. "About what."
+Sasuke did not pretend he had missed her. "About what?"
 
-"The clan before the night," Haruka said. "What is left of the compound. Who cooks. Who lies."
+"The clan before the night," Haruka said. "What is left of the compound. Who cooks? Who lies?"
 
 His boots slowed half a beat. "The compound is ash and rebuild. People cook where they can. Lying is a village sport."
 
@@ -36,7 +36,7 @@ His boots slowed half a beat. "The compound is ash and rebuild. People cook wher
 
 Haruka set both hands flat on her knees and let them stay there. "Itachi."
 
-Sasuke's rope creaked. For a stretch he gave her only the sound of runners. Then: "Dead. By my hand. After a long road."
+Sasuke's rope creaked. For a stretch he gave her only the sound of runners. Then: "Dead. He died in front of me. I spent years trying to kill him."
 
 Naruto made a noise behind them that tried to be a joke and died. Kirie's steps stayed even. Toma watched the ice for cracks and said nothing.
 
@@ -60,13 +60,13 @@ Madara took no watch. He stood farther out on the ice where the wind was honest.
 
 "I know what Root was," Sasuke said.
 
-"You know the name," she said. "You do not know the rooms. They took my children on paper before they took them from my arms. Stillborn, the register said. Twice. Then a third. Then they sent me to Hot Water under a clean cover and lost me on purpose."
+"You know the name," she said. "You do not know the rooms. They took my children on paper before they took them from my arms. Two stillbirths in the register. Three numbers in the file. Then they sent me to Hot Water under a clean cover and lost me on purpose."
 
 Sasuke's silence had edges.
 
-"They recovered me," Haruka went on. "Held me. Wrote deceased in custody nine winters back. The Well bought what Root finished. I counted stairs. I asked for a daughter's name every winter. They smiled with ink on their thumbs."
+"They recovered me," Haruka went on. "Held me. The Well bought me. They showed me my death paper that day. Already stamped deceased in custody. I counted stairs. I asked for a daughter's name every winter. They smiled with ink on their thumbs."
 
-"Akane found the folder," Sasuke said. "Ren read it upside down. Hotaru held her sleeve."
+"Sakura brought Akane the folder," Sasuke said. "Ren read it upside down. Hotaru held her sleeve."
 
 Haruka's breath fogged. She held the names in her mouth until they warmed. "Tell me what Akane looks like."
 
@@ -80,7 +80,7 @@ Naruto rolled over in his coat. "He's terrible at this. Let me."
 
 "You are not quieter," Sasuke said.
 
-"I'm louder and righter," Naruto said. He sat up, hair a pale mess in the fireglow. "Akane's hair is black and she keeps it out of her face when she works. Her eyes go red when she lets them. She walks as if the ground owes her an explanation. She feeds people before she trusts them. She called you teacher once and meant the word as blade and bridge together."
+"I'm louder and righter," Naruto said. He sat up, hair a pale mess in the fireglow. "Akane's hair is black and she keeps it out of her face when she works. Her eyes go red when she lets them. She walks as if the ground owes her an explanation. She feeds people before she trusts them. She cut through his coat once and laughed flat on her back in the frost."
 
 Haruka turned her face toward Naruto's voice. "Better."
 
@@ -94,7 +94,7 @@ Wind found a gap in the ice wall and put out half the fire. Naruto nursed it bac
 
 ---
 
-On the twenty first they moved from first light.
+On the twenty-first they moved from first light.
 
 The ice grew dirtier as they worked south, ash streaks and old sled tracks braided under wind crust. Madara walked apart from the sledge for long stretches, red armor a dark cut against white. He did not take a rope. He did not ask for food. When Naruto tossed him dried fish anyway, he ate it without comment.
 
@@ -110,7 +110,6 @@ Sasuke's breath came sharp. "Do not make him a lesson plan."
 
 "I am making him a fact," Haruka said. "Root used facts as clerks use knives. Your brother was a knife they pointed at the clan. You became the hand that finished what they started and then broke their board. I am trying to hear if Fugaku's boy still thinks blood is a cage."
 
-
 "Blood is people," Sasuke said. "People I failed. People I keep."
 
 Naruto, on the other rope, barked a laugh. "Listen to him. He's almost soft. Don't tell the land."
@@ -121,7 +120,7 @@ Kirie spoke without slowing. "The Voice used blood as a column. Empty circles. N
 
 "We know," Toma said. His voice had gone rough from cold and from too little sleep. "We have the page."
 
-Haruka touched the inner pocket where Toma had pinned the calendar sheet inside her coat. She could not read it. She could feel the stiff fold against her ribs with every jolt of the sledge.
+Haruka touched the inner pocket where Naruto had tucked the calendar sheet inside her coat. She could not read it. She could feel the stiff fold against her ribs with every jolt of the sledge.
 
 "Twelve August," she said, testing the sound on open ice.
 
@@ -139,13 +138,13 @@ At midday they stopped in a shallow bowl where the wind forgot them for a few br
 
 Naruto checked Kirie's hand again. Gold. Wrap. The fingers still refused a fist. Kirie thanked him with a look that belonged to her own blood. Weather had no claim on it. Toma hovered and pretended to mend a strap.
 
-Haruka called Sasuke over by the scrape of his sandals. "Closer."
+Haruka called Sasuke over by the scrape of his boots. "Closer."
 
-He came. She lifted a hand and found his sleeve, then his wrist, then the back of his hand. Old calluses. New burns from black fire. A boy's hand that had ended a war and started a village.
+He came. She lifted a hand and found his sleeve, then his wrist, then the back of his hand. Old calluses. New rope burns. A boy's hand that had survived a war and started a village.
 
 "You walk like Fugaku," she said. "You snap like Mikoto when the rice burned. You carry Itachi in your shoulders whether you want him there or not."
 
-Sasuke did not pull away. "Are you finished."
+Sasuke did not pull away. "Are you finished?"
 
 "Almost." Haruka kept his wrist. "I want to be taken home before my daughter is counted. Home is the land where she sleeps. Home is the yard with the rice pot. Home is a name said out loud by people who are not clerks."
 
@@ -163,13 +162,11 @@ Naruto pointed. "See. He can learn."
 
 Haruka's mouth found a shape that was almost a smile and left it there unfinished. "Good. Keep hearing. When we reach her I will know her by breath and by the silence she makes when she is deciding whether to forgive the world."
 
-
-
 After the midday bowl they took a harder line south, aiming for tracks Saeko's boat folk had cut earlier in the season. The crust broke under Toma once. Naruto yanked him up by the collar before the black water could take a foot. Toma spat ice and nodded thanks with his whole face.
 
 Haruka listened for ragged breath and found only work. Good. Clerks used rush as a tool. Ice had no patience for it.
 
-"Ren," she said later, when Sasuke took the rope nearest her. "What does he sound like."
+"Ren," she said later, when Sasuke took the rope nearest her. "What does he sound like?"
 
 "Flat," Sasuke said. "True. He will tell you your number and wait for you to need it."
 
@@ -181,7 +178,7 @@ Haruka nodded. The motion was small. Enough.
 
 Naruto started a story about a rice pot and a morning yard and a boy with bottle caps. Sasuke told him to keep the caps out of it. Naruto kept them in. Haruka filed every scrap. She would need them when her hands found faces she could not see.
 
-"Does she laugh," Haruka asked.
+"Does she laugh?" Haruka asked.
 
 Naruto's answer came quick. "Rare. Real when it comes. You'll know it."
 
@@ -189,8 +186,7 @@ Sasuke said nothing. The silence agreed hard enough.
 
 She asked for the length of the day once, and Naruto gave her hours by the burn of the sun on his neck. Toma gave her hours by how often he checked Kirie's bandage. Sasuke gave her nothing but the next pull on the rope, which was also an answer.
 
-
-They rose and harnessed again. The sledge took their weight. Runners bit. The white road ran on.
+They leaned harder into the harness. Runners bit. The white road ran on.
 
 Haruka rode with the date against her ribs and the boys' rope-creak in her ears. She counted their breaths as she had once counted stairs. South. South. South.
 
@@ -200,7 +196,7 @@ A smear of open water showed black between plates to the east. Naruto steered th
 
 She asked Naruto how many pulls until open water. He guessed wrong twice and then stopped guessing. Sasuke counted under his breath and kept the number to himself until the runners changed pitch.
 
-She asked once more for the feel of the page against her ribs. Still there. Still stiff. Still circled around a night that would not wait for slow runners.
+She felt once more for the page against her ribs. Still there. Still stiff. Still circled around a night that would not wait for slow runners.
 
 "Twelve August," she said again, louder, so the wind had to carry it.
 

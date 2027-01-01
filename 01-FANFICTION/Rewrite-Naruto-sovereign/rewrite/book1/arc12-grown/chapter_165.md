@@ -10,7 +10,7 @@ She kept her lids shut, bare feet flat on sun-warmed wood. Wind moved the alder 
 
 Hotaru tipped her face into the heat and listened.
 
-Akane's drill started in the yard: poles on wood, breath counted, the fork's small metal note when her thumb found the tine between forms. Ren's steps came neat and even along the porch, a clerk's pace even when he carried no ink. Natsu's sandals scuffed, stopped, scuffed again; he counted under his breath and corrected a number that only he needed.
+Akane's drill started in the yard: poles on wood, breath counted, the fork's small metal note when her thumb found the tine between forms. Ren crossed the porch at a clerk's measured pace. Natsu's sandals scuffed, stopped, scuffed again; he counted under his breath and corrected a number that only he needed.
 
 Kaito crossed the cold-store path with a heavier tread and a pause at every threshold, sleeves brushing his wrists. Shun moved light and stopped without warning when his sense caught something. Hotaru felt the halt as a held breath in the lane.
 
@@ -72,7 +72,7 @@ They sat.
 
 Wind. A fly. The distant knock of poles. Haruka's breath went slow through her nose. Hotaru matched it without meaning to.
 
-Minutes passed that asked for no words. In November of year three they had shared a bench like this, a blind woman and a girl who kept her eyes shut, with Naruto's noise somewhere else and almost nothing said. Eight years had grayed Haruka further and lengthened Hotaru's reach. The quiet had kept its shape.
+Minutes passed that asked for no words. In November of year three they had sat a few paces apart, Haruka on the bench and Hotaru under the alder, with Naruto between them trying to make her eat. Eight years had grayed Haruka further and lengthened Hotaru's reach. The quiet had kept its shape.
 
 Haruka's sleeve brushed Hotaru's sleeve. Knuckles close. Ready hands, door-waiting angle, the mirror Akane carried without knowing.
 
@@ -102,9 +102,9 @@ Haruka's hands stayed folded in her lap. The quiet stretched until Hotaru's shou
 
 A goat complained. The school bell rang twice across the dust and went quiet. Somewhere Kaito set an ice block down with a dull thud and muttered at his sleeve.
 
-Naruto's loud laugh crossed the strip once from the road and faded toward the border stone. Hotaru tipped her head after it and let it go. Loud men were easy to track. Quiet mothers were harder, and Haruka had practiced quiet for eleven years in a well before this step.
+A cart rattled down the road toward the border stone. Hotaru picked out a loose pin by ear and let the sound go. Carts were easy to track. Quiet mothers were harder, and Haruka had practiced quiet for eleven years in a well before this step.
 
-Hotaru rubbed the wood grain under her thigh and mapped the long house by touch: step edge, rail nick, a nail head that always caught her sleeve. She knew this building better than any face. That had been enough for eight years. Haruka's ask pressed on the enough and asked it to stretch.
+Hotaru rubbed the wood grain under her thigh and mapped the long house by touch: step edge, rail nick, a nail head that always caught her sleeve. She knew this building better than any face. That had been enough for eight years. Now she wanted to know how Haruka looked when she laughed.
 
 Somewhere a kettle hissed and someone swore at steam. The smell of scorched rice drifted and faded. It was an ordinary May morning. Hotaru kept her face turned toward Haruka's stillness, which was ordinary in a different register.
 
@@ -114,7 +114,7 @@ Afternoon heat thickened. They moved to the shaded side of the long house where 
 
 Haruka brought a cup. Hotaru smelled mint and a little honey. She drank because Haruka had carried it, and because refusing a cup was a different fight from refusing a surgery.
 
-Akane passed once, fork on her hip, and left them alone. Her steps slowed half a pace at their quiet and then resumed, correct. Ren paused longer; Hotaru heard his breath change when he read a face he could not see. He left without asking.
+Akane passed once, fork on her hip, and left them alone. Her steps slowed half a pace at their quiet and then resumed, correct. Ren paused longer. Hotaru heard the small intake of breath he made before he asked a difficult question. He left without asking.
 
 "Your brother wants numbers for everything," Haruka said.
 
@@ -160,7 +160,7 @@ Roof heat met her palms. She sat where morning had found her, lids shut, face in
 
 From the roof she let their footsteps settle into one familiar hum. Akane struck heel first, never wasting a stride. Ren stopped between turns to read what sat in front of him. Natsu scuffed his left sandal in time with a private tally. Shun's light strides broke short when the wind turned. Kaito walked heavy along the cold-store path, pausing at every doorway.
 
-She knew their faces too. Her fingers had learned them when they were small, in the dark rooms where nobody was allowed a lamp. Akane's hard chin. Ren's narrow nose, always a little cold. The dimple Natsu pretended he didn't have, which showed up every time he tried not to laugh.
+She knew their faces too. Her fingers had learned them in the stable that first winter, long after the lamps went out. Akane's hard chin. Ren's narrow nose, always a little cold. The dimple Natsu pretended he didn't have, which showed up every time he tried not to laugh.
 
 Hotaru lifted a hand and laid it flat against her own cheek, then her brow, then the closed lids.
 

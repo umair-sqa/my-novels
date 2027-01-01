@@ -20,7 +20,7 @@ Naruto was in his shoes before the sentence finished. He pulled his jacket on in
 
 "What happened?"
 
-"I don't know yet." Minato held out his hand. "Hold on. You'll want to shut your eyes the first time."
+"I don't know yet." Minato held out his hand. "Hold on tight."
 
 Naruto took the hand. He kept his eyes wide open.
 
@@ -48,7 +48,7 @@ Then Naruto saw the two strangers.
 
 They were standing at the edge of the lantern light, a little apart from everyone, as if the light might bite. A woman with pale eyes and a bare right hand, and a battered young man in a coat three sizes too wide in the shoulders that Naruto was nearly sure was Kenzō's.
 
-"Who are they?"
+"Those two? From the stone?"
 
 "They crossed," Kenzō said. He had blood dried down one side of his face. "To cover Karin. They didn't have to."
 
@@ -70,7 +70,7 @@ Minato turned back to the porch.
 
 He was gone before Naruto could answer, in a yellow flicker that left the lantern flames bent sideways.
 
-Naruto stood in the dripping yard with his jacket on inside out and his father's hand still warm on his shoulder, and turned his jacket the right way round, slowly, because his hands needed something to do.
+Naruto stood in the dripping yard with his jacket on inside out and the warmth of his father's hand still on his shoulder, and turned his jacket the right way round, slowly, because his hands needed something to do.
 
 ---
 
@@ -84,7 +84,7 @@ The ice woman was gone from Fuyu's, it said. The swordsman had come for her, sho
 
 Naruto read it twice. Somewhere in the middle of the second time his hand closed and crumpled the edge of it.
 
-"Three nights ago," he said. "He sent this three nights ago."
+"He wrote this on the last night of April," he said.
 
 "Rain," Akane said. "The hawks can't fly in that weather."
 
@@ -94,7 +94,7 @@ Naruto read it twice. Somewhere in the middle of the second time his hand closed
 
 Naruto shut his eyes and pulled.
 
-Nature chakra came in through his feet, cold and green and full of the smell of the wet field. The world widened. He could feel the whole land at once now: four hundred small fires asleep in the long houses, the bench in its house by the river, the braziers, the frogs in the ditch. He pushed further. North, along the old road, into the hills.
+Nature chakra came in through his feet, cold and green and full of the smell of the wet field. The world widened. He could feel the whole land at once now: hundreds of small fires asleep in the long houses, the bench in its house by the river, the braziers, the frogs in the ditch. He pushed further. North, along the old road, into the hills.
 
 Nothing.
 
@@ -132,7 +132,7 @@ Kenzō stared at it.
 
 "Huh," Kenzō said.
 
-"Don't tell anyone," Naruto said. "Sasuke'll want one."
+"Don't tell anyone," Naruto said. "Sasuke'll grow a bigger one."
 
 The young man in Kenzō's coat laughed, and then held his side, and then laughed again.
 
@@ -160,7 +160,7 @@ Kurama stirred in him, grumbling, and then let it go: a slow warm tide of orange
 
 Kenzō walked beside Naruto for a while after that, saying nothing, the practice spear on his shoulder.
 
-"The blade," he said finally. "Thirty years I've taught men to meet steel with steel. It went through my chakra as though I had none. What do I tell the next one who has to stand in front of it?"
+"The blade," he said finally. "Thirty years I've taught men to meet steel with steel. I saw what it did to that girl. My spear wouldn't stop it. What do I tell the next one who has to stand in front of it?"
 
 "Get out of the way."
 
@@ -176,9 +176,9 @@ He fell into step beside the woman a little further on, because somebody had to.
 
 "That's what you said at the stone, Karin told me. And at the porch." He kept pace with her easily. "Everyone up here keeps saying later. Later's getting really crowded."
 
-"You're the envoy who signed a treaty with a chair."
+"You're the envoy who sat through a trial with an empty chair."
 
-"The chair was Mist's. Mist wasn't there. We had to put something in its place." He shrugged. "You'd have liked it. Nice chair."
+"The chair was Mist's. Their judge couldn't make it." He shrugged. "You'd have liked it. Nice chair."
 
 The corner of her mouth moved. She caught it and flattened it, but he'd seen.
 

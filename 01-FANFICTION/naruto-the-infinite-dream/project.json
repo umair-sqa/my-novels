@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "projectId": "naruto-the-infinite-dream",
+  "title": "Naruto: The Infinite Dream",
+  "type": "fanfiction",
+  "status": "ARC 1 DRAFTING",
+  "genre": "Naruto AU / dark fantasy / political intrigue",
+  "storage": {
+    "path": "01-FANFICTION/naruto-the-infinite-dream",
+    "chapterDirectory": "07-CHAPTERS"
+  },
+  "legacy": {
+    "folderSlug": "naruto-the-infinite-dream",
+    "storagePath": "naruto-the-infinite-dream",
+    "stateKey": "naruto-the-infinite-dream",
+    "compatibility": "new-project"
+  },
+  "universes": [
+    {
+      "universeId": "naruto",
+      "version": "1.6.0",
+      "relationship": "adapted-franchise"
+    }
+  ],
+  "canonGovernance": {
+    "franchiseSource": "shared-universe-library",
+    "projectOverridesPath": "02-STORY-BOOK.md",
+    "projectOriginals": "project-owned",
+    "proposalsRequireAuthorPromotion": true,
+    "automaticUniverseUpgrade": false
+  },
+  "contentState": {
+    "chaptersCreated": 0,
+    "chapterDraftingAuthorized": true,
+    "scope": "arc01 drafted v4 in 11-REVISION (12 chapters, v4 pending independent review); later arcs planning-only"
+  }
+}

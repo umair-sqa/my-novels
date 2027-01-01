@@ -4,7 +4,7 @@
 
 Naruto ran for two full days without shutting his eyes to sleep.
 
-His father could cross a country in a blink, but only to a blade he had already left there, and there was no blade of his within three days of that field.
+The kunai in his pouch had brought his father to Iron in a blink. There wasn't one waiting for them on that field.
 
 Down the north switchbacks of the Iron pass, sleet stung his cheeks while sage mode burned open behind his lids. Orange pigment ringed both eyes. The whole stone ridge hummed steady up through his soles, and he dragged mountain air into his ribs until snow turned to gray slush and slush broke into spring mud.
 
@@ -24,7 +24,7 @@ The field lay flat below him, snow-crusted and mud-rimmed, a mile past the borde
 
 Westward, Hōjō's sixty formed one tight gray block. No blade had cleared leather yet. Every thumb rested flat on a guard.
 
-Late snow had fallen two nights back, leaving roughly three hundred yards of pale crust spread blank between the lines. The middle held no boot prints at all.
+Late snow had fallen two nights back, leaving roughly sixty yards of pale crust spread blank between the lines. The middle held no boot prints at all.
 
 Naruto wiped his wrist across his split lip, leaving a red smear across the cuff. Inside his coat, stiff paper dug against his ribs: the five-seal envoy letter, Minato's red stamp sitting first at the top. Even his father's seal had failed to keep Tsuneo's desk clean or hold Koharu off Kōgetsu's road.
 
@@ -86,7 +86,7 @@ Naruto was already off the snow.
 
 The gold slammed up through his chest in a roar, flooding bright across his jacket until evening turned sharper than noon. Long golden arms burst out past his ribs and whipped across the open crust, grabbing smoke trails out of the air.
 
-He clamped a fist around each tag before the fuse bit down. Muffled blasts rattled inside palms of light, turning open explosions into dull thumps and black steam. Four. Seven. Ten.
+He clamped a fist around each tag before the fuse bit down. Muffled blasts rattled inside palms of light, turning open explosions into dull thumps and black steam. Four. Seven. Eleven.
 
 The last tag sailed at a Cloud jōnin's brow. The man jerked one forearm up across his eyes; a golden fist slammed shut inches off his wrist, heat scorching his sleeve brown before the blast died flat inside Naruto's palm.
 
@@ -132,7 +132,7 @@ A hawk dropped out of the deepening dusk ten minutes later and caught Hōjō's f
 
 The captain unrolled the paper slip and scanned it once. His face gave away nothing. A second read, and one corner of his mouth shifted sideways.
 
-Alone, Hōjō walked a hundred yards across empty snow and halted ten feet clear of Naruto and the two captives.
+Alone, Hōjō walked across empty snow and halted ten feet clear of Naruto and the two captives.
 
 "From Darui," Hōjō said, lifting the slip between two fingers. "Hold unless fired on."
 
@@ -206,7 +206,7 @@ The gray coat. Had to be.
 
 Naruto forced his palms together, teeth gritting through a flash of bright pain behind his temples, and popped four clones out of the steam. He pushed himself upright one hand at a time while his four copies hit the dark trees at a flat sprint.
 
-Through their eyes and his own sense, he traced the smooth shape pacing steadily south down the wet stones. It kept just far enough ahead through the brush, unhurried, never breaking into a run.
+With his sage senses, he traced the smooth shape pacing steadily south down the wet stones. It kept just far enough ahead through the brush, unhurried, never breaking into a run.
 
 Then the trail stopped dead. It turned, facing back over its shoulder across the dark toward the lit field.
 

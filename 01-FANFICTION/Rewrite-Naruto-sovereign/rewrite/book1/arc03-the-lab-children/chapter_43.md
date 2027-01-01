@@ -32,7 +32,7 @@ She searched the riverbank for Sasuke. Natsu stood where Sasuke had let go of hi
 
 "Stay here," she told Hotaru.
 
-Hotaru caught her sleeve. Akane pulled free, shoved the girl toward the clinic tent, and ran.
+Hotaru caught her sleeve. Akane pulled free, tucked the girl farther under the table, and ran.
 
 ---
 
@@ -62,7 +62,7 @@ One of the men twisted against the roots and reached for a knife at his belt. Sa
 
 "Hands where I can see them."
 
-The man bared his teeth. Sasuke planted a foot on the knife and moved past him. The rest were caught. One had a split lip. Another was trying to wrench his bow arm free and had stopped when the roots tightened.
+The man bared his teeth. Sasuke planted a foot on the knife and moved past him. The rest were caught. One had a split lip. Another tried to wrench his bow arm free and stopped when the roots tightened.
 
 The leader was last, at the highest point, with a short sword drawn and a burn-scarred left hand. His eyes went over the roots holding his men, then over the fifty orange jackets coming up the rise, and settled on Sasuke's dark eyes. He frowned at them a long moment. Then he set the sword down on the rock.
 
@@ -172,7 +172,7 @@ Karin studied him over her glasses. Then she nodded once and turned back to her 
 
 Okabe held court at dusk on the stable step. The new paper said anyone the land held had to be heard by sundown, and the paper was barely a day old.
 
-Twenty-two men in gray jackets sat in the mud of the yard with their hands tied in front. Naruto sat on a rain barrel, eating a rice ball and watching the prisoners. Okabe read the charge: fire on a crowd with intent to harm. The leader with the burned hand answered for all of them.
+Twenty-two men in gray jackets sat in the mud of the yard with their hands tied behind them. Naruto sat on a rain barrel, eating a rice ball and watching the prisoners. Okabe read the charge: fire on a crowd with intent to harm. The leader with the burned hand answered for all of them.
 
 "We were paid. We lost. That was the job."
 
@@ -254,7 +254,7 @@ The note came after dark, folded twice and sealed by both watchers together. The
 
 It was polite. It was very short.
 
-*Today this land raised a barrier its own neighbors would have called impossible a month ago. Ronin and a Grass captain raised it, over a crowd, in a heartbeat. Cloud and Stone do not doubt it saved lives today. We do not doubt what else such a thing could guard.*
+*Today this land raised a barrier its own neighbors would have called impossible a month ago. Two ronin, a Rain speaker and a Grass captain raised it, over a crowd, in a heartbeat. Cloud and Stone do not doubt it saved lives today. We do not doubt what else such a thing could guard.*
 
 *Trained barrier ranks, sworn to a crown and set on Fire Country's border, are a hidden village by another name. Until safeguards are agreed, Cloud and Stone will not recognize the Charter sworn at noon. Our traders will keep off every road into this land.*
 

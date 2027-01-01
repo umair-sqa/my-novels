@@ -24,9 +24,15 @@ Akane sat straight and still against the plank wall.
 
 Later, the stove sank to red dust while the wind tugged at the patched sail outside. Two papers lay across Akane's knees.
 
-The first was a gray folder stamped with the Hokage's seal. Sakura had carried it north on the day she rode back from Fire Country, laid it in Akane's hands with both of hers, and said one line. "He sent it to you. Nobody else has read it."
+The first was a gray folder stamped with the Hokage's seal. Sakura had carried it north on the day she rode back from Fire Country, laid it in Akane's hands with both of hers. "He sent it to you. Nobody else has read it."
 
-The Fourth had spent forty mornings asking for Root's locked rooms to be opened. On the fortieth, somebody finally brought him a key. Akane had kept the folder under her pillow for eight nights without lifting the wax.
+"Forty mornings he went down there," Sakura had said. "The day they let him into the records room he came back with this under his coat. I asked him what was in it."
+
+"What did he say?"
+
+"He asked me if I knew how to get it to you dry."
+
+Akane had kept the folder under her pillow for eight nights without lifting the wax.
 
 The second sheet came from the Lantern. Sasuke had handed it to her that afternoon at the stable door and walked off without a word. Her name sat near the top, with a dead man's letter in red beneath it.
 
@@ -96,7 +102,7 @@ Naruto was quiet. He pried a splinter off the wooden lip, rolled it between thum
 
 Snow creaked at the corner of the stable. One of the Grass men came round it with an armful of firewood, nodded to them both, and went on toward the tents. Sasuke nodded back.
 
-"Someone's going to tell my dad what was in that folder," he said. "He'll sit up reading it every night for a month. I know that face."
+"Someone's going to tell my dad what was in that folder," Naruto said. "He'll sit up reading it every night for a month. I know that face."
 
 "He sent it unopened."
 
@@ -154,7 +160,7 @@ Sasuke lifted his right hand partway toward Natsu's head, stopped, and laid the 
 
 Natsu waited.
 
-"I'm keeping all nine of you here, under my roof," Sasuke said. "Akane, Ren, Hotaru, you, Kaito, Suzu, and the rest when they come home. I'm raising you on this land. Nobody at that fire decides who counts. And I'll tell you the truth about where you came from, every time you ask."
+"I'm keeping all nine of you here, under my roof," Sasuke said. "Akane, Ren, Hotaru, you, Kaito, Shun, Suzu, and the rest when they come home. I'm raising you on this land. Nobody at that fire decides who counts. And I'll tell you the truth about where you came from, every time you ask."
 
 Natsu blinked twice. His eyebrows came down, his lips pressed together, and for a long moment he stared at the front of Sasuke's coat.
 

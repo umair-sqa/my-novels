@@ -32,7 +32,7 @@ Something moved down there anyway.
 
 A soft lap. Then another. Soft, wrong, inside the stone ring.
 
-Kenzō stopped with the lantern high. His spear tip caught a chip of moon and threw it back. He listened until his jaw hurt.
+Kenzō unhooked the lantern and raised it. His spear tip caught a chip of moon and threw it back. He listened until his jaw hurt.
 
 Lap.
 
@@ -72,7 +72,7 @@ Kakashi came to the rim without hurry. He put one hand on the stone and leaned t
 
 "Show me the cover," he said.
 
-Kenzō hauled the wooden half shut until the well was a sealed ring. The rope caught and he freed it and shut the rest. His hands shook once on the latch. He made them stop.
+Kenzō leaned his spear against the rim and hauled the wooden half across. The rope caught and he freed it and shut the rest. His hands shook once on the latch. He made them stop and took up the spear.
 
 Kakashi watched the hands. He always watched hands now. Feet too. Since the war eye went, he had told the bench, he borrowed other people's tells. Kenzō kept his grip high on the spear so the shake would not show in the tip.
 
@@ -90,7 +90,7 @@ Kakashi's mouth creased under the mask. "Heirs get to be greedy about enough. It
 
 "I know." Kakashi tapped the closed cover once with two fingers. "If it was a joke, I'd still be in my bedding wondering why your goats cough."
 
-Kenzō picked his spear up. The dark behind the bench-house felt closer than it had on the road. He wanted the stone. He wanted the spear planted. He wanted Sasuke on the land by morning, which he could not have.
+Kenzō shifted his grip on the spear. The dark behind the bench-house felt closer than it had on the road. He wanted the stone. He wanted the spear planted. He wanted Sasuke on the land by morning, which he could not have.
 
 "Do we open it," he said.
 
@@ -122,7 +122,7 @@ Kenzō's jaw worked. "Was it human."
 
 They passed the clinic. A night lamp burned low in Karin's window. Kenzō almost knocked. Kakashi's fingers flicked once, a small stop. They went on.
 
-At the long house a child coughed and settled. Shun's sensing, if he was awake, would find two shinobi shapes and Kenzō with his chakra pulled in tight. Kenzō pulled it in tighter. He had learned that much from the yard and from nights at the stone: a bright open pulse draws things.
+At the long house a child coughed and settled. Shun's sensing, if he was awake, would find Kakashi and Kenzō with his chakra pulled in tight. Kenzō pulled it in tighter. He had learned that much from the yard and from nights at the stone: a bright open pulse draws things.
 
 Akane's shutters were dark. Good. If she woke she would ask questions with a fork still in her hand from habit, and he would answer, and the whole loft would hear.
 
@@ -138,7 +138,7 @@ Heat climbed Kenzō's neck. He walked.
 
 He told it in order, short, in Okabe's fact voice.
 
-Empty circle chalked on the bench-house door. Tallies up the lane. Rain fisherman's palm. Child Asa. Karin's four threads, all north. Hisame scrubbing wood and going still.
+Empty circle chalked on the bench-house door. Rain fisherman's palm. Tallies spreading up the lane. Child Asa. Karin's four threads, all north. Hisame scrubbing wood and going still.
 
 The toad from Naruto with a name Akane should not have had to hear from him. Kakashi's own lodging marked the morning after he came. Hinata in the clinic with her eyes veined white, saying one thread ran up.
 
@@ -158,7 +158,7 @@ Kenzō thought of the ring on the water. "The water moved. The eye stayed on me.
 
 "Good throw," Kakashi said. "Bad aim for thrift. Fine aim for not being climbed."
 
-They stopped at the wells. Kenzō cranked a bucket up and sniffed the water. It smelled of stone and clean mud. He poured it back.
+They stopped at the wells. At the second well Kenzō cranked a bucket up and sniffed the water. It smelled of stone and clean mud. He poured it back.
 
 "I should post a guard on the cover," he said.
 

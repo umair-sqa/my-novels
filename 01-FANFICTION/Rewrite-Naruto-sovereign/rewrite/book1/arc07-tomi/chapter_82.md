@@ -140,7 +140,7 @@ Sasuke heard the words and felt them land in his ribs.
 
 A shout went up from the shed. The clerk, by the sound of it. Then Naruto's laugh, louder than the rain.
 
-Naruto came over the fence behind them in a scrape and a curse and a thump. He had the transit paper in one hand, slightly singed at the corner, and cabbage on his sleeve.
+Naruto came over the fence by the woodpile in a scrape and a curse and a thump. He jogged up to the tarp. He had the transit paper in one hand, slightly singed at the corner, and cabbage on his sleeve.
 
 "We're cleared," he said. "I may have invented a warrant. Also I may have promised the clerk a letter from Dad that does not exist yet. Hi." He saw Mika and softened his voice without slowing his mouth. "Hey. You selling. We buying. What's safe to eat."
 
@@ -214,11 +214,11 @@ He lengthened his stride. Naruto matched him without asking why.
 
 "I heard her."
 
-"So we get there before the bowls."
+"So he's got four days to get ready for us."
 
-Sasuke wiped rain from his brow and left a smear of blood with it. "We get there before he finishes writing us down."
+Sasuke wiped rain from his brow and left a smear of blood with it. "Let's give him less. We run while there's light."
 
-They passed a fish cart going the other way. The driver tipped his cap to nobody and stared at Sasuke's face too long. Naruto waved. The driver kept both hands on the reins.
+They passed a fish cart going the other way. The driver stared at Sasuke's face too long. Naruto waved. The driver kept both hands on the reins.
 
 "Friendly coast," Naruto said.
 

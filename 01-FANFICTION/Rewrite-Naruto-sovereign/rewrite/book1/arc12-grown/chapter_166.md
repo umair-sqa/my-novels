@@ -12,7 +12,7 @@ Naruto sat in his father's chair with both sleeves rolled and a brush that refus
 
 "Fire border post. Grain tally. Guard rotation for the west road." He tapped the brush on the rim of the water cup. "Easy. Totally easy. Who needs sleep."
 
-The door slid. Hinata came in with their son against her shoulder and a clean cloth over her arm. The baby made a soft wet sound and grabbed a fistful of her collar. His fist stayed shut around the cloth as if it owned the room.
+The door slid. Hinata came in with their son against her shoulder and a clean cloth over her arm. The baby made a soft wet sound and grabbed a fistful of her collar. His fist stayed shut around the collar as if it owned the room.
 
 "You skipped breakfast," Hinata said.
 
@@ -22,7 +22,7 @@ The door slid. Hinata came in with their son against her shoulder and a clean cl
 
 Naruto grinned at her without lifting the brush. "The dog needed it more. Diplomacy."
 
-Hinata set a tray on the clear corner of the desk: tea, two rice balls, a peeled orange cut into segments. The baby reached for the orange. Naruto leaned in and let the small fingers catch his knuckle. The grip was serious. He made a face. The baby blinked, then opened his mouth in a wet almost-laugh.
+Hinata slid a tray off the low shelf and set it on the clear corner of the desk: tea, two rice balls, a peeled orange cut into segments. The baby reached for the orange. Naruto leaned in and let the small fingers catch his knuckle. The grip was serious. Naruto ate one of the rice balls with his free hand. He made a face. The baby blinked, then opened his mouth in a wet almost-laugh.
 
 "See? He gets it. Paperwork is the real enemy."
 
@@ -150,7 +150,7 @@ Naruto's grin flashed. "Theater is free. Paper costs sleep."
 
 ---
 
-That afternoon, Sakura's letter arrived on a toad that smelled of clinic soap and road dust.
+That afternoon, a week after Sakura had gone back to Kōgetsu, her letter arrived on a toad that smelled of clinic soap and road dust.
 
 Naruto met it on the tower steps with ink still under his nails. The toad blinked, spat the scroll into his palm, and demanded a rice cracker with the dignity of a small lord. Naruto paid. He broke the seal with his thumb.
 
@@ -170,7 +170,7 @@ He laughed once, bright and short, and kissed the baby's hair. The baby grabbed 
 
 "Tyrant," Naruto told his son. "Both of you. All of you."
 
-He left orders on Minato's blotter in big letters: river taxes done, clinic rider rule with Homura, gone to the strip, back when Sakura stops writing storm notes. He took the west road bag from the hook. Hinata settled the baby and walked with him as far as the tower doors.
+He left orders on Minato's blotter in big letters: river taxes done, clinic rider rule with Homura, gone to the strip, back when Sakura stops writing storm notes. He took the west road bag from the hook. Hinata settled the baby and walked with him to the head of the tower steps.
 
 Spring heat sat on the stone. The village noise rose around them, ordinary and loud. Naruto rolled his shoulders and felt the road already under his feet.
 
@@ -188,4 +188,4 @@ Naruto's mouth opened on a joke and found nothing funny there. He held Homura's 
 
 "Ask him," Naruto said. "He answers worse questions every week."
 
-He went down the steps toward the west road with Hinata's quiet steps behind him and the baby's fist still closed on her collar. The pale day moon hung over the tower. Naruto kept his eyes on the road.
+He went down the steps toward the west road and heard Hinata stop on the last stair. He looked back. His son still had a fistful of her collar. The pale day moon hung over the tower. Naruto turned back to the road.

@@ -10,7 +10,7 @@ Naruto had one foot on the boards and one still on the dugout lip. Madara's last
 
 The red armor stayed west of them under gray sky and offered nothing else. Naruto shouted once across the gap for spite and got silence back. He left the silence where Madara wanted it and turned to the living problem of loading a boat that smelled of fish and honest work.
 
-Saeko's oilskin sat at the tiller. Ice beaded the wood. The flat stubborn set of her mouth meant she had kept a promise and would bill him for the keeping later. Salt spray hit his face. He grinned hard enough that his cheeks stung.
+Saeko sat at the tiller in her oilskin. Ice beaded the wood. The flat stubborn set of her mouth meant she had kept a promise and would bill him for the keeping later. Salt spray hit his face. He grinned hard enough that his cheeks stung.
 
 "You waited," he called.
 
@@ -60,7 +60,7 @@ They ate dry fish and seal fat at noon under a scrap of canvas. Naruto broke the
 
 Haruka's mouth twitched. "You talk about my daughter as if she sits in your pocket."
 
-"She sits in my village. Close enough."
+"I eat at her table every time I go up to the land. Close enough."
 
 Sasuke's oar missed a beat and found it again. Naruto let that pass. He watched Kirie try to close her burned hand around a cup and fail, then switch to the good hand without asking for help. Toma almost reached. She shook her head once. He put his hand back on the boat hook.
 
@@ -84,7 +84,7 @@ The Matron's eyes stayed mild. "Weird keeps ledgers. You will miss me when the p
 
 ---
 
-Night of the twenty third they tied to a buoy Saeko knew by smell.
+On the night of the twenty-third they tied to a buoy Saeko knew by smell.
 
 The boat rocked. Ice still clung in the seams of the rails where spray had frozen again. Naruto took first watch because sleep felt like cheating after the Well. Gold stayed low under his skin. He watched Haruka's breathing even out and watched Sasuke pretend he was not watching the northern dark for a red shape that would not follow.
 
@@ -98,11 +98,11 @@ The boat rocked. Ice still clung in the seams of the rails where spray had froze
 
 Sasuke's teeth showed. He rolled onto his side and put his back to the mast. Naruto counted the Matron's breaths until they bored him, then counted Kirie's, then counted the slap of water until dawn grayed the east.
 
-On the twenty fourth the coast rose as a dirty smudge. Smoke. Timber roofs. The black rise of Stair House above the fish docks, still standing, windows dark.
+On the twenty-fourth the coast rose as a dirty smudge. Smoke. Timber roofs. The black rise of Stair House above the fish docks, still standing, windows dark.
 
 Tōmi.
 
-Naruto's shoulders loosened and tightened in the same breath. He knew this harbor's smell: pitch, fish guts, money that had gone mean. He also knew what they had left behind when they walked onto ice with a sledge and a date under Haruka's coat.
+Naruto's shoulders loosened and tightened in the same breath. He knew this harbor's smell: pitch, fish guts, money that had gone mean. He also knew who had stayed behind when Saeko took them out to the ice.
 
 Saeko spat over the side. "Home. Or what's left of the word."
 
@@ -122,7 +122,7 @@ Saeko leaned on the tiller for a while. "How many boats?"
 
 "Ask the wives on the crane side," she said. "Half of them lost somebody up that ice. You won't have to ask twice."
 
-Haruka lifted her chin. "Do they wear the empty circle."
+Haruka lifted her chin. "Do they wear the empty circle?"
 
 "They wear steel," Saeko said. "Different stamp. Same appetite."
 
@@ -168,7 +168,7 @@ Naruto's throat worked. He bowed again, smaller. "For the pages. We'll bring bet
 
 "Bring yourselves," she said. "News can wait."
 
-They reached the net shed loft by late afternoon of the twenty fifth. Tar smell. Rope coils. One cracked window facing the harbor. Naruto dropped his pack and went straight to the window because he needed to see who was eating and who was watching.
+They spent the night at Saeko's dock. By late afternoon on the twenty-fifth, after a day finding crews for the lamp children, they had the net shed loft to themselves. Tar smell. Rope coils. One cracked window facing the harbor. Naruto dropped his pack and went straight to the window because he needed to see who was eating and who was watching.
 
 Fishwives still called prices. A salt house smoked. Soldiers in Frost gray walked the main quay in pairs, spears upright, mouths flat. They did not chalk doors. They stopped boats. They asked for papers with a courtesy that had steel under it.
 
@@ -184,9 +184,9 @@ Saeko brought up a bowl of fish stew that tasted of onion and stubbornness. Naru
 
 "I can hear ownership," Haruka said. "Heels are only the shoes."
 
-Night of the twenty fifth they slept in turns. Naruto dreamed of a brass bell that rang without a rope and woke with his hand already gold. The loft was quiet. Sasuke's watch silhouette sat at the window. Outside, a soldier's spear tip caught moon and lost it.
+On the night of the twenty-fifth they slept in turns. Naruto dreamed of a brass bell that rang without a rope and woke with his hand already gold. The loft was quiet. Sasuke's watch silhouette sat at the window. Outside, a soldier's spear tip caught moon and lost it.
 
-On the morning of the twenty sixth Saeko said they would reprovision and leave on the afternoon tide. Naruto agreed too loud. Haruka agreed with a nod. Sasuke agreed by standing up. Kirie wrapped her own bandage with her good hand and refused a second offer of help from Toma without making it a fight.
+On the morning of the twenty-sixth Saeko said they would reprovision and leave on the afternoon tide. Naruto agreed too loud. Haruka agreed with a nod. Sasuke agreed by standing up. Kirie wrapped her own bandage with her good hand and refused a second offer of help from Toma without making it a fight.
 
 They went down to the quay together.
 

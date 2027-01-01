@@ -4,7 +4,7 @@
 
 ---
 
-Haruka's late line still rode the road with them.
+Sasuke could still hear Haruka over the runners.
 
 Twelve August. Already late. The calendar page sat stiff against her ribs under the borrowed coat, and every pull of the sledge seemed to count against that night. Sasuke heard it in the rope creak. He heard it in Naruto's shortened jokes. He heard it in his own breath, cut short on purpose so he would not waste air on anything but south.
 
@@ -32,7 +32,7 @@ They made a short camp in the dugout while Naruto checked the cache and Toma wra
 
 Seal fat. Dry fish. A coil of spare line. A spare coat that still smelled of someone else's smoke. A note in Saeko's hand that said only: tide turns mean after noon. Naruto read it aloud and cursed the noon they had already missed.
 
-Haruka sat with her back to the dugout wall and counted their packing by sound. Fat pot. Line coil. Kirie's bandage tug. Sasuke's sandals on crust. She did not ask for the page. She already wore it. The Matron sat at the back with her cord tied to a cache stake and watched the fish being shared out.
+Haruka sat with her back to the dugout wall and counted their packing by sound. Fat pot. Line coil. Kirie's bandage tug. Sasuke's boots on crust. She did not ask for the page. She already wore it. The Matron sat at the back with her cord tied to a cache stake and watched the fish being shared out.
 
 "We signal," Naruto said. "Smoke. Clone shout. Toad if the toad's still speaking to me."
 
@@ -90,7 +90,7 @@ Sasuke's chakra kicked hot under his skin. "You left us on the plain. You let th
 
 "Call it what you like." Madara's gaze flicked to Sasuke's eyes, to the Rinne Sharingan he wore now without hiding. "You built a yard. You drag children across ice. I walked until the singing thinned."
 
-Sasuke stepped closer. Ice cracked under his heel. "Why alone."
+Sasuke stepped closer. Ice cracked under his heel. "Why alone?"
 
 "Company asks for plans. Plans become banners. Banners become the same war." Madara's face stayed flat. "I have worn enough paint."
 
@@ -138,7 +138,7 @@ Sasuke's fists locked. He wanted the fight again. He wanted a reason louder than
 
 Madara gave him little. "If I go south, I become a story your village must feed. I refuse that feeding."
 
-"Then what."
+"Then what?"
 
 "I remain where the singing is thinnest. When it thickens, I move."
 
@@ -156,7 +156,7 @@ Sasuke kept his eyes on Madara.
 
 "The third eye," he said. "On the plain. You closed it."
 
-"The dream was wrong," Madara said. "A boy grew a forest. I saw a riverbank I had already lost. Ending the world would never return what the world had taken." He paused. "That is more answer than I planned to spend."
+"I remember," Madara said. "A boy grew a forest. For a moment I was back on a riverbank." He paused. "That is more answer than I planned to spend."
 
 Sasuke's throat worked. He kept his face hard. "Spend less next time."
 
@@ -168,7 +168,7 @@ Madara turned fully toward him now. Up close the armor smelled of old metal and 
 
 "She asked."
 
-"Twice." Madara's mouth almost moved toward approval and stopped. "Amaterasu forgives nothing. That is Uchiha arithmetic."
+"More than once." Madara's mouth almost moved toward approval and stopped. "Amaterasu forgives nothing. That is Uchiha arithmetic."
 
 "She walks," Sasuke said.
 
@@ -200,7 +200,7 @@ Sasuke took one step and stopped. "If the husk wakes wrong."
 
 Far down the floe, Naruto had already lit a smoke twist from seal fat and scrap cloth. The column leaned south. A small shape on the water answered with a darker scrap of sail.
 
-Kirie stood at the dugout lip with her ruined hand tucked against her coat. Haruka had risen from the sledge, head tilted toward the slap of oars still too distant to hear cleanly, one palm flat over the date against her ribs. Toma checked the cache line twice and then a third time because his hands needed a job.
+Kirie stood at the dugout lip with her ruined hand tucked against her coat. Haruka had risen from the sledge, head tilted toward the slap of oars still too distant to hear cleanly, one palm flat over the date against her ribs. Toma checked the Matron's line twice and then a third time because his hands needed a job.
 
 Sasuke turned toward them.
 
@@ -220,7 +220,7 @@ He caught the dugout's near wall with one hand. The cache smelled of fat and old
 
 Madara gave no answer from the tongue of floe.
 
-Haruka angled toward the sound of his sandals. "Is he coming."
+Haruka angled toward the sound of his boots. "Is he coming?"
 
 "No," Sasuke said.
 

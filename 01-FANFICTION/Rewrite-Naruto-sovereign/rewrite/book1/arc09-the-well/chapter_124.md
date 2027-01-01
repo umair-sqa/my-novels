@@ -8,7 +8,7 @@ Morning light found the Well broken open.
 
 Naruto stood on the rim with gold already low in his hands and counted the living the only way he trusted: by the tug of nature energy under skin. The ring of black rock held frost in every seam. Smoke rose from a terrace where someone had tried to burn a counting room and failed halfway. The shaft below still breathed cold and wet ink.
 
-Elders were gone. Some had fled on sledges in the night. Some lay bound in their own robes where Sasuke had left them. The branded slept where they had fallen when the hitch went slack, children and grown folk alike, lamps tipped in the snow, poles fallen across doorsteps.
+The elders had scattered. Some had fled on sledges in the night. Some lay bound in their own robes where Sasuke had left them. The branded slept where they had fallen when the hitch went slack, children and grown folk alike, lamps tipped in the snow, poles fallen across doorsteps.
 
 "Hey," Naruto called, soft enough not to start a scramble. "If you can hear me, blink. If you can't, I'll still find you."
 
@@ -58,7 +58,7 @@ Sasuke snorted from two terraces up. "You have never walked away from a fight."
 
 Toma almost smiled. The Matron did not.
 
-Haruka lifted her chin. "Blond one. How many still breathing in the low cells."
+Haruka lifted her chin. "Blond one. How many still breathing in the low cells?"
 
 Naruto sent his sense down the shaft. Cold water. Dead stone. Two faint lives under rubble, still fighting the dark. "Two. I'm going."
 
@@ -70,7 +70,7 @@ Sasuke was already moving toward the stair. Naruto followed, gold brightening, g
 
 The low cells smelled of wet iron and old breath.
 
-Ceiling lower than Sasuke's hair. Naruto ducked and kept talking because silence down here felt like a ledger. They dug with hands and a chakra-boosted shove until a branded guard coughed dust and blinked. A second guard had a broken ankle. Naruto set it. Sasuke cut the thread still twitching in the man's wrist with a black spark so small it barely smoked.
+Ceiling lower than Sasuke's hair. Naruto ducked and kept talking because silence down here felt like a ledger. They dug with hands and a chakra-boosted shove until a branded guard coughed dust and blinked. A second guard had a broken ankle. Naruto set it. Sasuke burned through the iron shackle with a black spark so small it barely smoked. The thread in the wrist lay slack. He left it alone.
 
 "You could warn a guy," Naruto said.
 
@@ -94,7 +94,7 @@ She let him unwrap the bandage. The palm was a map of burned valleys. Gold kept 
 
 "It lives," he said.
 
-"It lives," Kirie agreed. "It will not close. You already said that twice."
+"It lives," Kirie agreed. "It will not close. You already said that three times."
 
 "Fourth time's for me," Naruto said. His throat went tight. He swallowed and put the grin back on. "I'm greedy."
 
@@ -110,7 +110,7 @@ Toma started to answer. He thought better of it, and pulled the blanket up round
 
 ---
 
-He took a second pass along the lower terraces with a ladle and a cracked bowl of melted snow.
+Naruto took a second pass along the lower terraces with a ladle and a cracked bowl of melted snow.
 
 A woman with a brand on her forearm asked if the Voice was dead. Naruto shook his head. "Quieter. Dead is a big word. Drink."
 
@@ -118,7 +118,7 @@ She drank. Her eyes stayed on Kirie across the ring. "She burned her hitch."
 
 "She asked for the burn," Naruto said. "We do what people ask when the ask is that clear."
 
-Sasuke dropped from a roof ledge without sound. Dust smoked off his sandals. "Two elders tried the east stair. They're tied to the lamp rack."
+Sasuke dropped from a roof ledge without sound. Dust smoked off his boots. "Two elders tried the east stair. They're tied to the lamp rack."
 
 "You could smile when you bring good news," Naruto said.
 
@@ -140,15 +140,15 @@ Naruto bumped her good shoulder with his fist, light. "Always."
 
 A lamp child brought him a cup of melted snow and waited until he drank. He drank. He winked. The child did not wink back, but the cup came empty, which counted.
 
-He wrote a toad letter on his knee while the gold cooled in his wrists: Well open. Ledger gone into stone. Zetsu. Madara on the rim. Haruka alive. Kirie's hand burned free. Coming south.
+He wrote a report on his knee while the gold cooled in his wrists: Well open. Ledger gone into stone. Zetsu. Madara on the rim. Haruka alive. Kirie's hand burned free. Coming south.
 
-He left the date line blank on purpose. He did not have the date yet. He sealed the scroll anyway and told the toad to wait for a second scrap.
+He left the date line blank on purpose. He did not have the date yet. He sealed the report for his own pack and set aside a scrap for the toad to carry from the floe edge.
 
-"Home gets this?" Sasuke asked, watching the toad blink.
+"What goes home?" Sasuke asked, watching the toad blink.
 
 "Home gets what we know," Naruto said. "We are about to know more."
 
-Haruka listened to the scroll case click shut. "Tell them my name when you know the night. Tell them I am walking."
+Haruka listened to the scroll case click shut. "When you get home, tell them I walked."
 
 "I will," Naruto said.
 
@@ -180,7 +180,7 @@ Sasuke's jaw flexed. "Read the bottom of the box."
 
 Toma dug. His fingers found a sheet stiffer than the others, edges dark with handling. He unfolded it and frowned.
 
-"What," Haruka said.
+"What?" Haruka said.
 
 "Calendar," Toma said. "Moon marks. Counting nights. There's a circle around a date."
 
@@ -196,7 +196,7 @@ The Matron's thumb went still on the cord.
 
 Naruto's gold flickered without leave. "Twelfth of August."
 
-"Twelve August," Haruka said, tasting the numbers. "How many days."
+"Twelve August," Haruka said, tasting the numbers. "How many days?"
 
 Sasuke counted under his breath, eyes on the white road south. "Three weeks and change if we move. Less if the ice fights us."
 
@@ -214,8 +214,8 @@ Madara, from the rim, spoke without coming closer. "The husk dreamed of that nig
 
 Naruto stood. Gold climbed his arms and then settled. "Then we finish here fast. Prisoners. Papers. Kirie's hand. South before the ice decides to keep us."
 
-Haruka lifted her open hand. Toma set the sheet across her fingers. She could not read the ink. She held it anyway until the paper warmed.
+Haruka lifted her open hand. Sasuke set the sheet across her fingers. She could not read the ink. She held it anyway until the paper warmed.
 
-Naruto took the page back long enough to copy the circled night onto the toad scrap, blew the ink dry, and pressed the stiff calendar sheet into Haruka's coat himself so the fold sat against her ribs.
+Naruto took the page back long enough to write one line on the toad scrap, *Twelfth of August, at night. All the marked ones. Get them off the stone.* He blew the ink dry, rolled up the scrap, and pressed the stiff calendar sheet into Haruka's coat himself so the fold sat against her ribs.
 
 Twelve August, the Matron's hand had written, and every brand in the land would answer at once.

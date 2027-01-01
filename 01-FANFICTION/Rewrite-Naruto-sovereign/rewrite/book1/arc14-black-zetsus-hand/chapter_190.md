@@ -88,7 +88,7 @@ Snow ticked against the window.
 
 ---
 
-The first report came back two evenings later.
+Okabe sent a hawk ahead of the riders. The first report came back two evenings later.
 
 A hawk from Rice landed at the roost bench just after the evening bell. Its tube carried the district magistrate's seal and a strip of brown cord.
 
@@ -122,7 +122,7 @@ Natsu found the last paragraph. "One hand's width from the outer edge. White cha
 
 Natsu wrote the entry.
 
-Okabe opened the register to the Yorikawa page and laid the report beside it. The household's last letter was dated the twenty-third of November. He drew a small line under the date.
+Okabe opened the register to the Yorikawa page and laid the report beside it. The household's last letter had arrived on the twenty-third of November. He drew a small line under the date.
 
 "Do not erase the return."
 
@@ -160,7 +160,7 @@ Okabe set the sheet beside the Yorikawa report.
 
 "Different."
 
-"Same well?"
+"Same mark on the well?"
 
 "According to the officer, yes."
 
@@ -238,7 +238,7 @@ Cloud came the following noon: a household on a highland road, gone between two 
 
 Mist came the next morning: a fishing settlement, an empty house, a meal on the table, a ring around the collar stone.
 
-Every one of the five villages had now sent word.
+Four villages had reported empty houses. Sand had sent a list of guarded wells and no missing names.
 
 The table filled with paper.
 
@@ -260,7 +260,7 @@ Kirie's eyes went over the papers. "How many?"
 
 "From where?"
 
-"All five villages. Rice sent the first three."
+"Three from Rice. One each from Leaf, Stone, Cloud and Mist."
 
 She pulled off her glove and set the book on the table. "Show me."
 
@@ -316,7 +316,7 @@ Natsu brought the register closer. "So the families are going in the order they 
 
 Kirie kept her fingers on the old roll.
 
-"That's what the numbers say."
+"That's the order the reports came in. I want the last day each family was seen."
 
 The room held the faint scrape of snow on the shutters and the small crackle of the lamp wick.
 
@@ -332,7 +332,7 @@ The order held.
 
 The second time, he used the working register. He set the reports aside, opened the register at each missing household and compared release dates, settlement records and family references.
 
-The order held again.
+The last sightings the riders had collected ran in the same order, two of them on the same day. He marked those two with a bracket.
 
 For the third, he set the names aside and used only the numbers. He copied each onto a clean sheet. Natsu read them aloud while Kirie followed the references in the old roll.
 
@@ -346,7 +346,7 @@ Natsu stood beside the table, both hands flat on its edge. The bottle cap had be
 
 "Are you sure?" he asked.
 
-"I have checked the numbers against the old rolls, the register and the dates of the letters. The order holds every time."
+"I have checked the numbers against the old rolls, the register and the dates of the letters. I can put five in order. Those two could have gone either way."
 
 "Could the old clerk have made a mistake?"
 
@@ -406,7 +406,7 @@ Natsu tied the first packet with the land's cord and pressed the clerk's seal in
 
 Okabe checked both addresses, both seals, and the list against the register once more.
 
-"Take these to the roost. The first bird leaves for Sasuke at dawn."
+"Take these to the watch. Find Sasuke on the eastern line. Put the other in Kenzō's hand."
 
 "Will you keep going tonight?"
 
@@ -443,5 +443,7 @@ Natsu read the line, and his hand closed over the bottle cap.
 "Kaito."
 
 Okabe shut the old roll.
+
+"Wake Akane," Okabe said. "Give her both pages. I'll tie a warning with his name to each packet before they go."
 
 The next name in the order lived in Kōgetsu.

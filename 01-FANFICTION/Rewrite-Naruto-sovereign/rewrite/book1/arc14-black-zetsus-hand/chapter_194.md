@@ -6,7 +6,7 @@
 
 Sleet ticked against the clinic windows, and the short gray daylight barely reached the far end of the treatment room. Sakura stood by the stove, testing the water in a metal basin with the back of her wrist.
 
-A messenger had come before breakfast. The Yorikawa boy was on his way from Rice country under guard, two riders and a village medic with him.
+A messenger had come before breakfast. The Yorikawa boy was on the last stretch of the road from Rice country, two riders and a village medic with him. His grandmother rode in the cart.
 
 Sakura had made up the cot in the inner room. She checked the sheets, laid out the bandages and set a tray of instruments beside the pillow. The stove wanted wood. She fed it two pieces and turned toward the door.
 
@@ -34,7 +34,7 @@ The clinic door opened. A White stepped in with sleet melting on his shoulders.
 
 "They're here."
 
-"Bring him straight through. His people wait outside until I've looked at him."
+"Bring him straight through. Find his grandmother a warm seat outside. I want the riders and the medic with me."
 
 ---
 
@@ -50,7 +50,7 @@ The riders set him down with care.
 
 "Who found him?"
 
-"His village guard," the older rider said. "Beside the well at dawn. His grandmother says he walked home yesterday afternoon."
+"Neighbors," the older rider said. "The village guard took him off the snow beside the well. His grandmother says he walked home the afternoon before the hawk went up."
 
 "Has he spoken?"
 
@@ -58,7 +58,7 @@ The riders set him down with care.
 
 "Eaten? Drunk anything?"
 
-"Nothing since we found him."
+"The medic got water into him on the road. No food."
 
 "Name?"
 
@@ -80,11 +80,11 @@ Under her small lamp, his pupils answered the light. His gaze slid back toward t
 
 "His grandmother saw him walk in?"
 
-"She heard the gate. He came across the yard of his own house. It's been empty since November."
+"She heard the gate. He came across the yard of his own house. Nobody knows how long it stood empty."
 
 "From the road?"
 
-"From the well."
+"From the lane. Straight to the well."
 
 Sakura lowered the lamp.
 
@@ -114,7 +114,7 @@ His cot moved.
 
 One wooden leg scraped across the boards. Sakura caught the frame before it went farther.
 
-The cot had shifted several inches toward the east wall. Beyond the partition stood the clinic's water room and the sealed well under it.
+The cot had shifted several inches toward the east wall. Beyond the partition stood the clinic's water room. Beyond that, down the lane, lay two of the sealed wells.
 
 "Is the floor wet?"
 
@@ -158,7 +158,7 @@ Hotaru shifted to the other side of the bed. The boy's eyes followed the sound o
 
 "Down through the ground," she said. "There's a road under the clinic."
 
-"The water room well?"
+"One of the lane wells?"
 
 "I can't tell from here."
 
@@ -168,7 +168,7 @@ Hotaru's fingers closed on the edge of her coat.
 
 "Some of it. Down first. Then north."
 
-Karin looked up from her sheet. "Toward the eastern hills?"
+Karin looked up from her sheet. "Does it bend back east?"
 
 "Past the settlement. It keeps going."
 
@@ -198,7 +198,7 @@ The boy's eyes moved toward his voice.
 
 Sasuke stood at the foot of the cot. "Show me."
 
-Hotaru came forward and pointed at the boy's neck.
+Hotaru pulled her chair close and pointed at the boy's neck.
 
 "It starts here. Down, then north. I followed it as far as I could."
 
@@ -266,7 +266,7 @@ Hotaru came to her feet. "It's going farther north now."
 
 Hotaru didn't.
 
-Sasuke pinched the thread between his fingers and leaned his sight into it.
+Sasuke followed the thread down past the boy's shoulder, well clear of the mark. A hair of black fire took shape between his fingers.
 
 His left eye began to bleed. A red line ran down his cheek.
 
@@ -284,13 +284,13 @@ The mark at his neck faded from black to a dull brown. Its hooked lines broke ap
 
 "The thread's gone," Hotaru said.
 
-Sasuke blinked. His left eye stayed open, and it had stopped looking at anything. His head swung toward the wall.
+Sasuke blinked blood from his left eye. His weight pitched toward the wall.
 
 Sakura took his arm. "Sit."
 
 "I'm fine."
 
-He stood and walked his knee straight into the cot frame. Naruto caught him under the shoulder.
+He stood too fast. His knee buckled against the cot frame. Naruto caught him under the shoulder.
 
 "Very convincing."
 
@@ -300,27 +300,23 @@ He stood and walked his knee straight into the cot frame. Naruto caught him unde
 
 Sakura took his other arm and steered him to the chair.
 
-"Both eyes?"
+"Double?"
 
-"The right works."
+"One lamp. One dent in the rim. You did that last week."
 
-"The left?"
+She moved it from side to side. Both eyes tracked it. Blood welled again at the corner of the left.
 
-"Dark."
+"The thread?"
 
-She held the lamp close. His right eye tracked it. The left showed nothing.
-
-"Movement? Shapes? Light?"
-
-He shut the left eye. "Nothing."
+"I lost the bend north. Can't pick it up again."
 
 Sakura set the lamp down.
 
-"Two days at least. You know the price."
+"Two days off the threads at least. You know the price."
 
 He wiped the blood off his cheek with the side of his hand. "I know."
 
-"That's twice this month."
+"You're shaking all the way to your elbows."
 
 "The boy was tied to the water."
 
@@ -486,7 +482,7 @@ The boy's fingers closed around his grandmother's hand.
 
 "One name. Over and over."
 
-Naruto came away from the window. "Which name?"
+Naruto came around the stove. "Which name?"
 
 Hiro's eyes stayed open on the ceiling.
 

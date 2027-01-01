@@ -54,13 +54,13 @@ Madara stood at the crest with red armor dull under December light, black hair l
 
 "You are loud on purpose," Madara said.
 
-"I am loud because quiet people leave made beds and expect the world to shrug," Naruto said. He planted himself a spear-length off, hands empty, fox warm and watched. "You got the list. Three people. Then you walked."
+"I am loud because quiet people leave made beds and expect the world to shrug," Naruto said. He planted himself a spear-length off, hands empty, the fox stirring under his ribs. "You got the list. Three people. Then you walked."
 
 Madara's mouth tipped. "Walking is older than your list."
 
 "Stay on it anyway." Naruto's voice came raw from cold and from the thing he had carried since the stone talk. "When that hold on the moon cracks, you come to us first. You do not get to know what sleeps up there and then vanish so Sasuke and I hold it alone while villages invent knives."
 
-Wind moved snow across the ridge in a thin sheet. Madara watched it pass his boots and said nothing long enough that Naruto's fists curled.
+Wind moved snow across the ridge in a thin sheet. Madara watched it pass his sandals and said nothing long enough that Naruto's fists curled.
 
 Below them the pines bent once under a fresh gust and snapped upright, spilling white powder into the draw. Madara's breath left his mouth in steady pale plumes. His hands hung loose at his sides, clear of every strap and pouch, yet the gravel around his heels sat packed harder than frost explained.
 
@@ -88,7 +88,7 @@ They stood until Naruto's ears burned and his voice found a steadier shape.
 
 Madara turned his face north again. "The husk dreams quieter when I move. Your strip is a loud bed. I slept there because the climb woke it. I left because staying would teach every hawk on your fence a shape they should not memorize."
 
-"So you protect us by ghosting," Naruto said.
+"So you protect us by sneaking out before breakfast," Naruto said.
 
 "I protect the silence you asked for," Madara said. "Three mouths. Three is already a crowd. A fourth is a village."
 
@@ -100,11 +100,11 @@ Madara was quiet. Snow gathered on his armor and did not melt fast. When he spok
 
 "I heard you, Uzumaki," he said. "Loudly. On purpose. The debt is noted."
 
-Naruto blinked. "That is almost nice. Are you dying."
+Naruto blinked. "That is almost nice. Are you dying?"
 
 "I am leaving," Madara said. "Do not follow past the next field. Roads I open are not roads you close."
 
-"What does that mean."
+"What does that mean?"
 
 Madara started down the north face of the ridge without answering. His tracks cut clean again. Naruto swore, then followed at a distance that kept him polite and still close enough to shout.
 
@@ -128,7 +128,7 @@ Madara stopped.
 
 Naruto nearly ran into his back and caught himself a pace short. Madara looked over one plated shoulder.
 
-"Cowardice would be staying to be useful for your nerves," Madara said. Soft. Exact. "Your loud teeth keep my former student from climbing alone. They serve a purpose. Do not waste them chasing me into doors you cannot name."
+"Cowardice would be staying to be useful for your nerves," Madara said. Soft. Exact. "That mouth of yours might yet keep the Uchiha boy from climbing alone. Save your breath for him."
 
 Naruto opened his mouth. Closed it. Opened it again.
 
@@ -140,7 +140,7 @@ Naruto stayed planted for three breaths with his jaw set on a sharper parting sh
 
 ---
 
-The field took him in twenty more strides.
+Twenty strides farther on, Madara was gone.
 
 Naruto followed the prints with his eyes and then with his feet, breath hard, fox ready for a fight that refused to arrive. The tracks stayed even. Same depth. Same length. A man walking on ordinary snow toward ordinary pines.
 
@@ -152,7 +152,7 @@ Naruto stopped so hard he slid a half step and windmilled once for balance. He c
 
 "Oh, come on," he said to the blank snow.
 
-He walked a slow circle around the last print. He cast sage sense wide once. Field mice. Far chimney smoke from the land. Beyond the final heel mark, nothing breathed and nothing lifted into the trees.
+He walked a slow circle around the last print. He cast sage sense wide once. Field mice. Familiar chakra far behind him on the land. Beyond the final heel mark, nothing breathed and nothing lifted into the trees.
 
 He cupped his hands around his mouth anyway. "Come back when it pulls," he shouted. "That's the deal. You heard it."
 

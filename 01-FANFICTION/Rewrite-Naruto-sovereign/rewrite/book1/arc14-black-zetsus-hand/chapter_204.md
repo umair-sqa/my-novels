@@ -4,9 +4,9 @@
 
 ---
 
-In the hard rain she had swallowed the ring on the porch steps, between the fourth step and the fifth.
+Haruka swallowed the ring on the fourth step of the long-house porch.
 
-It went down hard, a cold smooth weight with no edge anywhere on it, and sat under her breastbone for a while, deciding. Then it went on down. Haruka set her cane on the fifth step and breathed through her nose until her throat stopped trying to bring it back.
+It went down hard, a cold smooth weight with no edge anywhere on it, and sat under her breastbone for a while, deciding. Then it went on down. She set her cane on the fifth step and breathed through her nose until her throat stopped trying to bring it back.
 
 Behind her, on the porch, two sets of feet had stopped where she told them to stop. Nanami breathed fast through her mouth. Daisuke's spear shaft creaked in his grip. Neither of them came down.
 
@@ -25,7 +25,7 @@ Tidy things could be predicted. That was the only gift a tidy enemy ever gave yo
 
 Twenty paces from the last step to the long-house well. She had walked it a hundred times since the snow went, with Akane's arm under hers and then without. She knew it by the slope, which ran a little left, and by the flat stone at eleven that rocked if you stepped on its near edge.
 
-She stepped on the far edge.
+She would take the far edge tonight.
 
 The rain was loud on her shawl and loud on the mud. Under it the yard was full of sounds she sorted without trying: Reds breathing hard in the line, rope pulled tight, a sleeping woman somewhere to her right murmuring in a Rice accent. Kenzō's spear butt grinding into the stone. Kaito's breath, shorter than the others, and the faint wet click of bone sliding home in steel.
 
@@ -35,7 +35,7 @@ She had not heard it with her ears in nearly nine years. She heard it now. Low, 
 
 It knew her.
 
-She counted. Twelve. Thirteen.
+At eleven she stepped on the far edge. Twelve. Thirteen.
 
 "Mother!"
 
@@ -67,7 +67,7 @@ She counted.
 
 On her left shoulder, under the three layers of wool, the old brand woke.
 
-She felt it the way she had felt it on the first day, twenty winters ago and more: a line of cold under the skin, reaching. It went down from her shoulder toward her heart, looking for something to hold.
+She felt it the way she had felt it on the first day, nearly twenty winters ago: a line of cold under the skin, reaching. It went down from her shoulder toward her heart, looking for something to hold.
 
 It reached her breastbone and stopped.
 
@@ -142,9 +142,9 @@ She got up.
 
 She had no cane, and the floor was uneven. Something took her elbow, not a hand exactly, cold and narrow, and drew her forward. She let it. She walked as she had walked for eleven years on the stairs of the Well: small steps, weight on the back foot until the front foot had found the ground, chin up so the sound came to her ears level.
 
-The tunnel ran down. She counted the steps. At thirty-one it turned right, she felt the cold air shift from her left cheek to her face, and the echo of her feet changed from close to wide. A chamber. The fast drip fell behind and was lost. The slow drip grew.
+The tunnel ran down. She counted the steps. At thirty-one it turned right. She stopped. She felt the cold air shift from her left cheek to her face, and the echo of her feet changed from close to wide. A chamber. The fast drip fell behind and was lost. The slow drip grew.
 
-At sixty-four a second tunnel opened on her left. She heard it as a cold draft and a hollow sound, a mouth in the wall breathing out. Air coming from somewhere higher. She filed it.
+At sixty-four a second tunnel opened on her left. She stopped again. She heard it as a cold draft and a hollow sound, a mouth in the wall breathing out. Air coming from somewhere higher. She filed it.
 
 At seventy-eight she put her hand out to the right wall, as if for balance, and let her fingers trail along it for four steps. Wet stone. Then a seam, straight and deep, a mason's joint. Then dry stone again. She took her hand back before the cold thing at her elbow could wonder why.
 
@@ -170,4 +170,4 @@ The girl would remember. Her mother had taught her to.
 
 Haruka set her foot down, found the ground, shifted her weight.
 
-She began to count.
+She began the next count.
