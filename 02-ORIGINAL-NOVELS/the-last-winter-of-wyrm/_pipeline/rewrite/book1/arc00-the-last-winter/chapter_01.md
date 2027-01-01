@@ -38,7 +38,7 @@ The mouth was black. Snow fell into it and did not lie.
 
 "That's her." He did not raise his voice. "Stone doesn't breathe."
 
-Ilse took the spyglass from her belt and found the cave mouth. It took her a while to see what he meant. Steam came out of the dark, a thin gray breath, and it rose, and then it stopped. She counted. Eleven. Twelve. Thirteen. The steam came again, slow and long, and thinned, and stopped.
+Ilse took the spyglass from her belt and found the cave mouth. It took her a while to see what he meant. Steam left the dark, a thin gray breath, and it rose, and then it stopped. She counted. Eleven. Twelve. Thirteen. The steam came again, slow and long, and thinned, and stopped.
 
 She lowered the glass. Her fingers had gone stiff around it.
 

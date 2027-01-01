@@ -1,217 +1,201 @@
-# Chapter 55: First Glide
+# Chapter 55: Corrick's Camp
 
-*The bird cliffs above the Greywater valley. Late Thaw, CR 618.*
+*The Cinderfall rift camp, then the ridge above the upper Greywater valley. Late Thaw into Highsun, CR 618.*
 
-The wind came up the cliff face with the smell of wet stone and old feathers.
+Varro came into the record tent without waiting to be asked.
 
-Kesh stood over the drop with her claws spread on a narrow shelf. Below her the rock fell away in broken steps to a long gray fan of scree, and below that a strip of old snow, and below that the green-gray folds of the valley.
+She did not take off her gloves. She stood over the table and read the new entry from the first line to the last, and then her eyes went to the empty countersign line under it, and then to the bolt head on its cloth beside the lamp.
 
-The wind pressed against her chest.
+"Who found it?"
 
-She opened her wings.
+"Corrick."
 
-The skin pulled tight between the long bones. Her left wing caught the air first, and her right followed, trembling at the tips. The pressure pushed at her shoulders and lifted the loose scales along her crest.
+"Where?"
 
-She rose a little. Her hind claws scraped. She leaned into the air and let it press harder, and then she folded her wings and dropped onto the shelf, and the stone clicked under her feet.
+"A rock shelter under the crag."
 
-She did it again.
+Varro picked up the iron by its broken end. The lamp flame trembled. She turned it once in the light, looking at the marks along it, and put it down again.
 
-The air came in pulses. Some lifted her. Some struck her from the side and made her claws bite into the rock. Over the bright time she found the place where it ran strongest, a clean stream that rose straight up the face from the valley and struck just below the shelf.
+She did not ask why Corrick had brought it here.
 
-She opened her wings into it, and her body went light. Her forefeet hardly touched the stone. Then the gust thinned, and she settled.
+"Your entry stands," she said.
 
----
+She folded the cloth over the iron and took it up under her arm.
 
-She came the next bright time, and the one after.
+"The dam may live. Then the licence has work left in it." She said it as if she were reading off a tally. "I wrote to Hearthmere before the last search. I've sent to Stonewake for a cage, a wagon and a crew. Corrick will make a high camp on the ridges, and Lieutenant Brisk will go with him."
 
-The shelf smelled of droppings and old blood, and black feathers were caught in the cracks along its rim. The birds nested below it, on ledges too narrow for her, and their cries broke apart in the wind. After a while they stopped screaming at her and only watched with their heads turned sideways.
+"And me?"
 
-Each time she let the wind take a little more of her.
+"The March's officer needs a recorder whose entries he signs." Varro went to the flap and stopped with her hand on the canvas. "You have a habit of writing down what you see, Marr. Keep it. It's a useful habit." She looked at Edda. "As long as you remember who reads the book."
 
-She learned to shift her hind feet, lifting one claw and then the other. Once the ledge dropped away under her by the length of a claw, and she hung there with her wings spread and her tail low, until a gust struck her left side and rolled her, and she slapped her forefeet down on the rock and caught it. Her claws left white lines on the stone.
+Then she was gone, and the lamp flame steadied.
 
-The next time the air held her for three breaths.
-
-She learned to wait for the rise, and to spread her wings before it reached her. When it came weakly, she folded them and waited. When it came hard, she let it lift her and did not fight.
-
-She did not go off the drop.
+Edda sat with both hands flat on the table. The cloth where the iron had lain was stained dark. She could still feel its tremor in her fingertips.
 
 ---
 
-On the third bright time Rook came and watched.
+By Highsun the high camp stood on the ridge above the upper Greywater valley.
 
-He stood behind her on the shelf, broad and low, his stiff foreleg set carefully on the rock. The wind flattened the scales along his sides.
+Two canvas shelters sat in the lee of a broad rock that broke the north wind, though it did nothing against the cold that came off the snowfields after sundown. A shallow fire pit lay between them, and past it three mules stood at a rope picket.
 
-Kesh opened her wings. The air took her. Her forefeet rose, and she hung above the stone with her tail swinging slowly until the gust weakened, and then she settled on all four feet.
+From the camp Edda could see the whole valley: its long floor of grass, the meltwater stream, the narrow gully at its lower end where the valley pinched shut. The far ridge rose beyond, broken by dark shelves and scars of old snow. To the east stood the bird cliffs, their faces lined with ledges.
 
-Rook came forward beside her and spread his wings. They were shorter than hers and thick at the roots, and one tip was torn from an old scrape.
+Corrick had chosen the ground. They could see the valley from it without standing in the open.
 
-The wind struck.
+The nights stayed hard. Frost grew on the inside of the canvas, and the fire sank to coals by midnight. By day the sun struck the snowfields so hard that water ran down every channel in the rock, and the grass in the valley grew thicker every week.
 
-Rook leaned into it. He lifted, and he beat his wings once, hard and uneven, and the gust caught all that broad surface and rolled him over sideways.
+Corrick spent the mornings on the ridge with his glass, and the afternoons walking the slopes below. Sometimes he returned with a feather or a bone or a broken branch, and said little about it.
 
-His short hind leg hit the rock first. He came down with a heavy crack, scraping along the shelf and one wing folded under him.
+Brisk kept the licence in its leather case under his bedding and read Edda's entries every evening before he signed them. Hask mended tack and stacked wood. The two guards took turns watching the lower approach.
 
-He dragged the wing free and stood and shook himself. A low sound rose from him.
-
-He looked at the drop. He looked at his hind leg. Then he turned and walked away toward the pines, and he did not come to the drop again.
-
-Later Wisp went past below, down the cliff face along the narrow ledges, setting her crooked forefoot carefully. She took a bird from a nest and climbed with it held crosswise in her jaws.
-
-The wind lifted one of Kesh's wings. She let it.
+Edda wrote.
 
 ---
 
-That evening Mother came to the cliff.
+The gully lay in shadow the morning Corrick took them down into it.
 
-She walked slowly. The wound had closed along its edges, but the skin around it was thick and dark, and she favored the left foreleg where the ground sloped down. Kesh moved aside for her.
+The stream ran clear and shallow over pale stones between the rock walls. Brisk came behind Corrick with his writing board. Edda came last, keeping her right foot off the loose stones.
 
-Mother stood at the drop facing the valley. She lifted her good wing, and then the torn one, as far as it would go. The torn one did not open true. Its outer bones were bent wrong, and the skin between them hung slack in one place.
+Corrick stopped by the water.
 
-The wind ran under both.
+"Here."
 
-Mother rose. She leaned forward with her claws gripping the rock, and the wind filled the skin of her wings with a low shudder, and her eyes half closed.
+What was left of a red deer hind lay half in the stream. The bones stood bare. The skull had been dragged against a rock, and one hind leg hung by a strip of hide. Birds had picked the joints white.
 
-She stood like that for a long time, open to the air.
+"Wolves?" said Brisk.
 
-She could not fly. Kesh smelled it in the torn wing, the old hurt under the cold smell of the wind. That wing would not hold her.
+"Wolves came after. They didn't make the kill." Corrick pointed with his stick at a set of deep marks in the mud by the left bank. "Four. You can see the dam's. The young are near her size now, but she sets her feet wider."
 
-At last Mother lowered it.
+He walked along the gully wall.
 
-She stayed at the drop, looking down over the valley. Kesh opened her own wings beside her, and the wind pressed under them both.
+"See the stones scraped here, and here. The herd came through fast. They were driven down from the top of the valley." He nodded up toward the far end. "The dam showed herself upwind, and they ran from her into this pinch."
 
----
+He stopped at a low shelf of rock behind a patch of grass.
 
-The gale came up out of the valley before the first light reached the high rocks.
+"The young lay up here, waiting. Two of them. The small one was up on the wall."
 
-It roared up the face and struck the cliff hard enough to tear feathers out of the nests. Grit skipped across the shelf. Kesh felt it against her chest before she opened her eyes.
+Edda looked. The grass behind the shelf was pressed flat in two long shapes.
 
-She went to the drop.
+Corrick went to the stream and pointed at churned mud where the stones had been scoured clean. A deep groove ran from it toward the bank.
 
-The valley lay far below, pale with scree and old snow, and the far ridges were dark under a low bank of cloud. The birds clung to their ledges with their heads tucked down. Mother and Rook and Wisp were behind her on the ridge.
+"She went down there. They pulled her down in the water. Somebody had her by the leg." He moved on a few paces, to where the stones had been shoved aside in a wide, deep trampling, with a smear of dried blood on a shelf of rock. "And here an antlered stag stood over something and fought it. There's a lot of weight gone into these stones."
 
-Kesh spread her wings.
+"One of the young was hurt?" said Brisk.
 
-The wind struck under them. Her forefeet lifted. She leaned out, and the pressure grew under her belly, and her hind claws dragged across the stone, and then they left it.
+"Couldn't say. They all walked out."
 
-The cliff fell away.
+Corrick straightened and looked up the valley.
 
-She was over the drop.
+"They hunt together now," he said. "The dam drives. She's walking."
 
-For a breath her whole body hung above the valley, held up by the air. The rock face slid past on her left. A black bird burst off its nest, and three more with it, wings beating wildly away from the shape above them.
+Brisk wrote it down in his narrow upright hand, every letter pressed hard into the page.
 
-The wind pressed up under her wings like water carrying her. It ran along her scales and pushed under her chest and tugged at the long edges of her wings. Her tail swung.
+Edda stayed by the water after the others had moved on. She looked at the shape of the gully, the fallen slab, the low rock where the young had lain, the bend of the stream. That evening, in the shelter, she drew it in the brown book.
 
-She held her wings wide.
-
-The cliff drew away. The birds became dark flecks on the pale rock. The valley turned slowly beneath her as the wind carried her out.
-
-Her left wing dipped.
-
-The world tilted.
-
-Her body slid sideways, and the wind hit the top of her right wing, and her tail whipped round. The drop opened under her, wider than it had ever looked from the shelf.
-
-She spread her left wing farther. The air caught it, and she rolled level, and then she tipped the other way. The low wing had gone too low. The pressure went out from under it all at once, and she slid toward the valley with her shoulder twisted.
-
-A rough call tore out of her throat.
-
-She beat her wings.
-
-The first stroke struck the air unevenly and rocked her. The second came too late and drove her down. Her hind legs kicked at nothing.
-
-The ground came up.
-
-She could see the scree fan now, a broad gray slope running out from the foot of the cliff toward the snow, littered with stones as small as her claws and as big as her head.
-
-She beat again. Her wings shook, and she twisted, and she lost more height.
-
-She spread them wide and held them.
-
-The air pushed up under them.
-
-She stopped beating, and the wings held. Her fall slowed. The valley floor still came toward her, but the rushing air no longer struck her from every side. Her tail swung beneath her and pulled her straight. She lifted one wing a little, then the other, and felt the turn answer.
-
-The scree grew large. She could see single stones.
-
-She tried one hard beat. Her body lurched, and the ground jumped closer.
-
-She spread her wings again, and the wind held her for one more breath.
-
-Then the slope hit her.
-
-Her hind feet struck first and tore through the loose stones, and her body pitched forward, and her chest slammed into the scree. One wing folded under her, and its bones scraped hard on the rock.
-
-Stones burst up around her.
-
-She rolled. Her tail struck the ground. Her shoulder hit a buried rock. The folded wing dragged and caught and pulled her sideways, and she slid down a long run of loose scree, stones pouring with her, until the slope flattened into a drift of old snow.
-
-The snow swallowed her head.
-
-She lay still, with her left wing bent under her.
+The Company book had the account. The brown book had the place.
 
 ---
 
-The wind moved over the drift. Stones clicked down the slope and settled against her flank. Her chest heaved, and each breath scraped in her throat.
+The weeks went by in the tally.
 
-She pulled her head out of the snow.
+The grass reached the lower stones, and the old snow drew off the upper slopes. Edda found and recorded three more kills along the valley's lower edge: a red deer, a mountain goat, and one too scattered to name beyond its size.
 
-The air smelled of cold stone and bird nests, and her own blood. It ran warm under the scales of her shoulder, and she tasted it.
+Corrick found fresh digs among the boulders where marmot burrows had been torn open. Rain softened the tracks, and dry wind filled them with dust. Some weeks the family passed along the far ridge and never came down at all.
 
-She tried to rise. Her forelegs shook. The bent wing dragged against the ground, and she pulled it free with a short cry and pushed herself up.
+Edda wrote each one down. The place, the remains, the number of tracks, the direction they led. Brisk signed. A courier took copies down to Varro.
 
-Her legs trembled. She stood.
+One afternoon a shepherd boy came up from the Ashbarrow side with a folded scrap of paper.
 
-She opened the wing. It hurt, but it opened. The long bones moved, and the skin stretched without tearing. She folded it against her side and took one step on the shifting scree, and another.
+Edda knew the hand before she opened it. Rafe's writing leaned hard to the right, and the words crowded together with no room between the lines.
 
-Then she lifted her head.
+*Ashbarrow has lost no sheep yet this year. High pastures open in a month. Keep your ankle out of the holes.*
 
-The cliff rose over her, a great dark wall. The shelf where she had stood was a small notch far up near the sky, and three small shapes stood on its rim.
+No greeting. No name at the bottom.
 
-Mother. Rook. Wisp.
-
-Kesh opened her jaws.
-
-*Here.*
-
-Her call went up the cliff face, thinned by the wind, and broke against the rock.
-
-A sound answered.
-
-*Here.*
-
-Mother's call was faint, almost nothing, a thin shiver in the air. But it came.
+She read it twice and folded it into her brown book, and did not show it to anyone.
 
 ---
 
-The gully beside the cliffs still held the last of the winter snow, and Kesh started up it as the light went.
+The fire burned low under the ridge rock.
 
-The slope was steep, but the stones were big enough to grip. She climbed on all four feet with her sore wing pressed tight to her side. The wind was weaker in the gully. She passed under the first bird ledges, and the birds had gone quiet in the dusk. Their warm smell came out of the rock, and her belly pulled tight, and she kept climbing.
+Corrick sat beside it with a length of tarred rope across his knees, working the strands apart, passing them through a loop, and drawing them tight. A broad net was growing between his hands. Hask held the far edge.
 
-A slab blocked the gully halfway up. She went along its lower edge until she found a crack and hauled herself over it. Her claws slipped twice, and twice she caught the rock before she fell.
+"Keep that side straight," said Corrick.
 
-At a shelf where meltwater ran under a crust of ice, she drank, and rested against the stone.
+"It is straight."
 
-She climbed through the dim time. Once loose scree slid away under her hind feet, and she hung by her foreclaws from the wall until the stones had finished falling below her.
+"Then stop pulling it crooked."
 
-Near the top the wind returned. It smelled of Mother and Rook and Wisp.
+Brisk sat across the fire with the licence open on his knees. The firelight moved over the ink and the wax of the seal. He had read it three times since supper.
 
-The first light was reaching the ridge when she found the last slope. Her legs had gone stiff. Her claws were worn with grit. The bent wing pulled every time she lifted her body.
+The mules shifted at the picket, and their harness rings clicked. Beyond the firelight the valley was a dark trough under the stars.
 
-She reached the rim and dragged herself over it.
+"One year from Fenn's signature," said Brisk, to nobody. "It runs out at midsummer."
 
-Mother was there.
+The rope drew tight through Corrick's hands. "Then she'll want it renewed."
 
-She stood on the far side of the ridge with her head raised and her nostrils open. Rook crouched on the stone behind her. Wisp stood up on a higher rock with her narrow head lifted.
+"That's for the warden."
 
-Mother did not turn to Kesh.
+"Aye."
 
-The wind had changed in the night. It came over the ridge now from the next valley, and under the cold it was warm, and it carried a smell Kesh had not found in the high country since they left the mountain.
+"The licence was granted to kill her in the mine. She isn't in the mine."
 
-Warm hide. Wet breath. Grass torn and chewed. Many bodies, moving together.
+"No," said Corrick. "She walked out."
 
-Big grazers.
+Brisk folded the licence and put it in its case and buckled the strap.
 
-Mother's nostrils widened.
+Edda looked at Corrick across the coals. "What will you do if it isn't renewed?"
 
-Kesh stood beside her with her sore wing pressed against her ribs and breathed it in, the warm living smell of the herd, coming up the far side of the ridge.
+He kept working. "Go home to Stonewake. I've a roof there. A bit of ground. A few goats."
+
+"You could have gone home already."
+
+He pulled a knot tight and tested it with his thumb.
+
+"Not while she's still up there," he said.
+
+He said it the way a man says the weather will turn tomorrow, and did not look up. Edda watched the rope going through his fingers. The net was broad enough to cover a big animal, and its edges were doubled with thicker strands, and loops ran along one side, each tied to a short line.
+
+"That's a holding net," she said.
+
+"It's a net."
+
+"For holding what?"
+
+"Something that needs it."
+
+He did not look at her again. The fire sank lower.
+
+---
+
+Edda woke at dawn to a hand on her arm.
+
+Corrick was crouched beside her bedding, dark against the pale canvas.
+
+"Up. Bring your coat."
+
+He put his glass into her hands. It was heavy brass with a scratched barrel and a leather strap, cold from the night.
+
+"Look across."
+
+She crawled out of the shelter into a hard wind off the valley. The sun had just reached the far ridge. The valley below was still in shadow, but the upper rocks across the way shone pale gold, and the grass moved in long ripples.
+
+She raised the glass.
+
+At first there was only stone.
+
+Then a dark shape slid along the far ridge, just above the rocks.
+
+Its wings were spread wide and still. Its body followed the line of the slope as if it were sliding down a rope. It dipped once, caught the rising air, and went on along the ridge without a single beat of those wings.
+
+Edda turned the glass to follow it. The wings tilted. The body swung sideways, and for a moment it hung over the rock face, holding there.
+
+Then it dropped out of sight behind the ridge.
+
+Edda lowered the glass.
+
+Corrick was standing beside her with his eyes on the place where it had gone.
+
+"That's the dark one," he said, and took the glass out of her hands.
+
+"She's flying."

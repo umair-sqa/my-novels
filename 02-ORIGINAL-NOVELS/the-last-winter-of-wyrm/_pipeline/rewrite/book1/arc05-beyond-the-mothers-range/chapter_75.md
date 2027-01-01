@@ -1,175 +1,257 @@
-# Chapter 75: The Last Den
+# Chapter 75: The Ledger
 
-*The old gallery and the high country. Longcold, CR 619 to CR 620.*
+*The western ridges, then the rift camp. Thaw, CR 620.*
 
-Once, while Mother lay by the black water after the fight, fire-cages came into the gallery again. Kesh got up. But the humans did not come in.
+Col was waiting at the bottom of the grazing track before it was light, sitting on a stone with his staff across his knees.
 
-They went quietly to the places where their dead lay and took them up and carried them away, and one of them stayed a long time at the wall where the iron had stuck, striking at the rock with something that rang, until the iron came away in its hands. Then they went. After that, nobody came.
+He was the oldest of Rafe's shepherds, narrow and bent, with a face like a walnut and a strip of gray wool knotted round his neck against the wind.
 
-After the first long sleep, Mother left the black water and dragged herself to the warm seam.
+He had sat up on the high grazing every dark night of the summer before with Rafe and the dogs. Fenn had taken him on as the March's guide for the mountain because nobody living knew the high ground better, and because Rafe had asked.
 
-It took her most of a waking. She went a few lengths at a time, on three legs, with her left wing dragging behind her over the stone.
+"You've the compass?" he said.
 
-It was torn through now from the edge almost to the shoulder, and in the tear Kesh could see the thin pale bones that should have held it open. The old seam in her shoulder had opened again too. Every time she stopped, a little dark blood ran down onto the floor.
+Edda touched it. Pell's brass compass hung on a cord inside her coat, against the brown book. The March record was in her pack, wrapped in oilcloth, under Fenn's seal.
 
-At the warm seam she lay down and did not get up.
+"And the glass?"
 
-Wisp lay against her. Kesh lay along her, where the heat from the wall came through.
+She had that too. Corrick's spyglass, in its worn leather case. It had been on her table the morning after he left, with no note.
 
-Mother tried to rise once more, when the deep was quiet. Her right foreleg pushed. Her left folded under her, and she came down on the stone with a sound that went round the gallery. She breathed out roughly.
+"Then we'll go up by the east shelf and take the high ridge west from the split peaks," said Col. "Slab by noon if the snow's off the saddle. The edge by the middle of the afternoon. Back by dark, if your leg holds."
 
-She lowered her muzzle.
+"It'll hold."
 
-*Stay.*
+He looked at her, and then got up.
 
-Kesh stayed.
-
-No feet came into the galleries. No fire-cages. The deep made only its own sounds, water and stone and, far away, the creak of the timbers over the black water when the mountain shifted. And Mother, slow, with the catch in the sound of her.
-
-When Mother slept, Kesh got up and went to the chimney. Mother could not hunt. The meat had to come from somewhere.
+Behind them the rift camp lay small and quiet in the gray. Most of the shelters were down. The forge was cold. A single March guard sat by a lantern at the rope across the adit, and lifted his hand as they went by.
 
 ---
 
-The first climb took a long time.
+The snow had gone off the lower slopes in the last ten days.
 
-Her claws knew the chimney but she was bigger than the last time she had climbed it alone, and the squeeze where the slab had been pressed her on both sides. The cold came down to meet her, and then the smell of snow, and then light.
+Water ran everywhere, in the gullies and across the track and under the stones, loud in the still air. The grass along the path was coming up green through last year's brown. In the shelter of the rocks there were small white flowers that Edda did not know the name of. Col did, and told her, and she wrote it in the margin of her field notes.
 
-She pushed out through the hole under the crag.
+He did not hurry, and he did not stop. He knew where the old sheep paths ran under the rock, and where the loose stone lay on the safe ground and where it lay on the dangerous ground, and he took the forks without looking. Edda kept behind him with her stick.
 
-The world was white.
+At the top of the first rise he stopped and pointed east with his staff.
 
-Snow lay deep on the shelf and filled the cracks between the stones. It lay on the slope below, over the bent iron bars, so that they were only a long low shape under the white. The sky was pale and hard, and the sun was low over the eastern cliffs and gave no warmth.
+"Hollin."
 
-Kesh opened her wings and went off the shelf.
+She looked. Far down, under the north crags, the widow's holding lay small and gray among its stone walls. The pen was gone. The Company's timber was gone. A thin smoke went up from the hut.
 
-The cold air dropped her, and then the wind coming up the face of the crag caught her and lifted her, and she went up over the crag and turned. The old mountain lay under her, all white, with the black slash of the rift. The valley below it. The gray river with ice at its edges.
+"Her nephew took her the March's paper," said Col. "Company men pulled the pens down a week after. She's got her sheep back on it. Twelve of the Company's forty, too. Nobody came for them, and the March let her keep them against the rent."
 
-She went up into the moving air over the cliffs and let it carry her out over the high country.
+"Twelve were never found."
 
----
-
-The tall grazers were in a hollow under the eastern ridge, where the wind had blown the snow thin over the grass.
-
-There were five. They dug at the snow with their forefeet and pushed their noses down to the brown grass under it. Steam went up from them in clouds.
-
-Kesh came at them along the ridge with the sun behind her.
-
-The nearest raised its head when her shadow crossed it. They ran. They ran badly in the snow, plunging, their legs going in to the knee, and one of them, a young male with short points on its head, went sideways off the hard ground into a drift and floundered.
-
-Kesh came down on it.
-
-It kicked. A hoof struck her side and threw her off into the snow. She rolled and came up and went at it again, and got its neck in her jaws, and held on while it fought, and held on, until it stopped.
-
-It was too heavy to lift.
-
-She tore the meat off it in pieces, the shoulder, the haunch, and dragged them to bare rock where she could take off, and carried them to the crag one at a time. The light was going by the last one.
-
-She went down the chimney with it clamped tight, backward, slowly, a long way, into the cold below.
+"Well," said Col. "They're found now."
 
 ---
 
-Mother smelled it before Kesh came into the gallery. Her head was up.
+They came to the ridge with the split peaks a little before noon.
 
-Kesh laid the meat between her forefeet.
+The two summits stood up on either side of a deep cleft, and the wind came through the cleft so hard that Edda had to lean on her stick. On the far side, out of it, Col sat down on a rock and took out bread.
 
-Mother ate slowly. She took a small piece and chewed it a long time and swallowed and rested. Then another. Wisp sat close and watched each mouthful go. When Mother pushed a piece toward her, Wisp took it and went a little way off and ate it facing away from them.
+Edda took out Corrick's glass.
 
-Kesh lay down and watched Mother's torn wing.
+She turned east with it, back the way they had come, over the long ridges to the old mountain. She found the rift, a dark slash low on its face. She went up from it to the great crag.
 
-It would not fold. It lay out along the floor beside her, open, the torn halves lying apart. The pale bones showed in the tear.
+The glass shook. She set it on a rock to steady it, and looked again.
 
-Mother ate four pieces. Then she lowered her muzzle to the stone.
+Under the overhang of the crag, at the mouth of the hole, there was something lying in the sun.
 
----
+Long. Dark. Its head up.
 
-Sleeps went by.
+One wing lay out on the rock beside it, open, and would not close. Even from the split peaks, Edda could see that it was torn, and how it hung.
 
-Kesh learned the chimney until she could go up it without thinking where her feet went. She learned to stop at the top and smell before she pushed out, and to wait on the shelf until the wind came up the face of the crag, so that she could step off into it.
+Against its side lay a smaller shape, narrow and pale.
 
-Every waking she went out. Every waking she returned with something, or tried to.
+The big one turned its head slowly toward the sun. The pale one shifted against it.
 
-She learned the high country under snow.
+Edda stayed bent over the glass until her eye watered.
 
-Goats lived on the cliffs, on ledges so narrow they were only lines of white on the black rock. She could not take them by climbing. She took them from the air.
+"What is it?" said Col.
 
-She came along the face and they ran from her shadow, and when one jumped a gap she was there in the gap. Some she missed. Some went off the cliff with her and she caught them as they fell.
+"The dam."
 
-The whistling animals slept under the snow, in round holes in the drifts against rocks, frost whitening the holes. She dug them out and caught them as they came.
+He came and stood beside her and shaded his eyes. He could not have seen anything at that distance. He looked anyway.
 
-Once, on a bright waking, she found a tall grazer lying on its side under a leaning rock, snow up to its sides, unable to rise. She did not have to fight that one.
+"Lived through it, then."
 
----
+"Yes."
 
-The snow got deeper.
+"Huh," said Col, and went back to his bread.
 
-Some wakings the hole under the crag was blocked, and she had to force a way out through a drift. Some wakings the wind was so hard that she stayed in the chimney and did not go. On those wakings Wisp hunted.
+Edda wrote it down. *From the split peaks, at noon, by glass: the dam alive at the mouth of the wind hole under the crag above the rift, lying in the sun. Left wing open and hanging. The pale young one beside her.*
 
-Wisp went up the cracks in the gallery roof and came down with bats. She went to the black water and lay flat on the cold rock and hooked out the pale things with her crooked foot. She brought them to Mother one at a time and laid them down by her.
-
-And Wisp kept Mother warm. She lay curled under Mother through every sleep, against the side where the shoulder was opened, and Mother's warmth went over her.
+She did not write the dark one. The dark one was not there.
 
 ---
 
-Once, coming home over the crag with a goat's leg clamped tight, Kesh smelled the human camp.
+The slab stood on the high bare ridge beyond the saddle, where Corrick had said it would be, where his pencil had marked it on the plan.
 
-It came up from far below on the cold air. Smoke, cooked food, mules.
+Col saw it first and stopped.
 
-She put the meat down on a shelf and went down the face of the mountain until she could see it, in the rift below, where the humans had always been.
+It was taller than Edda had thought. A single dark stone, standing on end, leaning a little toward the west, alone on the bare top of the ridge with nothing round it but wind and short grass and the sky. On one side it was black, burned, the rock cracked and flaked as if a fire had been held against it a long time.
 
-It was smaller.
+Across its face ran the grooves.
 
-Many of its shelters were gone. Black squares lay in the snow where they had stood. Smoke came up from only a few fires. Two humans walked between the shelters that were left with their fire-cages, slowly, and went inside, and nothing else moved.
+The highest were very old. Rain had smoothed their edges until they looked almost like something water had made. But they were too deep and too straight and too evenly spaced for water. Four of them together, and then four more beside, dragged down the stone from higher than Edda could reach with her arm up.
 
-Kesh watched until the light went.
+Below those, a second set, lower and younger. Rough-edged still, the stone in them paler. A broad heavy hand had made them, and made them hard, in one long pull.
 
-Nothing came up the slope toward the mountain.
+*The male,* Corrick had said, at the stores hut, with the bolt in his hands. *Went west. Last fall.*
 
-She returned for the meat.
+And below that, low on the stone, at the height of Edda's waist, three small scratches.
 
----
+They were shallow, and the edges of them had weathered a little. A season. Perhaps two.
 
-Through the deep cold, Mother got a little stronger.
+She crouched in front of them.
 
-She could get up onto her forelegs now without falling. She could stand for a while, with her weight on her right side and the torn wing hanging open. The black seam on her shoulder closed again and stopped running. She drank from the stream that ran down the warm wall, by herself, and returned.
+"Same animal?" said Col, behind her.
 
-She did not walk far. She went from the warm seam to the stream and returned.
+"No. Three animals." She touched the paper of her notes with her pencil. "Three different times."
 
-Kesh went far.
+She took out the brown book and drew it. The outline of the stone. The burned side. The old grooves at the top, then the heavy ones, then the three small ones low down. She measured the spaces between them with her hand and wrote the measures beside the drawing, and the bearing the face of the stone was turned to.
 
-She went out over the whole high country now, from the bird cliffs in the east to the long ridges in the west where the old male's slab stood. She knew where the wind would carry her and where it would drop her.
+Col waited, with his back to the wind.
 
-She knew which slopes held tall grazers in the deep cold and which held nothing. She returned with snow frozen in the scales of her belly and meat clamped tight, and Mother raised her muzzle each time.
-
-Sometimes, on the long ridges, Kesh smelled Rook. Faint, old, on the wind from farther west.
-
-She did not follow it. Mother and Wisp were still in the den, and the meat still had to come down the chimney.
+When she had finished, he said, "The edge is that way. An hour, easy going."
 
 ---
 
-The last hard wind of the deep cold came down the chimney for three sleeps and kept her in.
+The ridge went on from the slab, climbing a little, and then it stopped.
 
-When it stopped, she climbed out into a world scoured clean, with the snow blown into long ridges and bare black rock between, and the sky a very pale blue.
+Edda came up the last rise behind Col and saw why he had slowed.
 
-The air smelled different. Under the cold, very faint, something wet. Something like earth.
+There was nothing past it.
 
-She found goats on the eastern cliffs, under an overhang where the wind had not reached. She took one on the ledge and brought it home in pieces through the bright time.
+The ground went out a few lengths, bare rock with grass in the cracks, and ended, and beyond the end the whole range fell away. It went down in walls and ledges and long gray slopes of scree, down and down, farther than she could judge, to a country she had never seen on any map.
 
-Mother was awake when she came in with the last piece.
+Rivers. Many, wide and slow, shining. Forest dark along them, and over the low hills between. Lakes. Mist lying in the hollows, thin, catching the afternoon sun. And beyond all of it, so far away that she could not tell where the land ended and the sky began, a line of other mountains, pale as smoke.
 
-Wisp lay against her with one forefoot over Mother. Mother had her head up. She was watching the gallery, as she had through the whole waking.
+The wind came up the face of the escarpment.
 
-Kesh laid the meat down.
+It was warm. It came up over the edge with a sound like breathing and pressed against Edda's coat and lifted her hair off her forehead. It smelled of water and new leaves.
 
-Mother ate. Slowly, as always, but more than before, and she did not stop to rest between pieces.
+Col stood well back from the edge, leaning on his staff.
 
-When there was only one piece left, Kesh picked it up and held it out in her jaws, close, the way Mother had held meat out to her when she was small, to take from her teeth.
+"Never been this far," he said. "Not in sixty years."
 
-Mother looked at her.
+Edda went forward to the edge.
 
-Then she took it.
+At the very lip of the rock, where it broke off into air, there were claw marks.
 
-She took it from Kesh's jaws and ate it, while Kesh's muzzle stayed close to hers, close enough to feel the heat of her.
+Scrapes, short and deep, made by something that had stood here with its weight on its toes and pushed off. The rock was gouged pale. A few chips still lay loose in the scrapes.
 
-When she had swallowed it, she put her muzzle against the side of Kesh's head.
+Beside them the grass was flattened in a long oval, pressed down into the thin soil. Something heavy had lain here. For a night, perhaps. The grass was only beginning to lift again.
 
-And pushed it away, slowly, until Kesh's crest had gone aside and the last of the space between them was Mother's.
+On the rock beside the flattened grass, at the height of a lying animal's head, there was a dark smear. Dried. Rubbed across the stone, as if something had pressed its head there and dragged it, once. In the smear, caught in a crack, there was a single scale, small and dark.
+
+Edda knelt and looked at it.
+
+She did not take it.
+
+Beyond the claw marks, on the rock, in the grass, on the scree slopes below, there was nothing at all.
+
+"Did it go down?" said Col.
+
+"It didn't go down."
+
+He looked at her, and then out over the lowland, where the warm wind was coming up.
+
+"I've seen the big birds go up off a face like this," he said slowly. "On a hot day. Never move a feather. Straight up, like a leaf off a bonfire."
+
+Edda took out Pell's compass.
+
+She opened it and held it flat on her palm on the very edge of the rock, and waited while the needle swung and slowed and settled. She took the bearing from the claw marks out over the drop. She took it twice. Then she wrote it in the brown book under the drawing of the slab.
+
+West. A little north of west. Toward the pale mountains.
+
+---
+
+They came down to the rift camp after dark, by lantern, with Col's knees going stiff on the last mile and Edda's leg aching from hip to heel.
+
+The March guard got up from the rope at the adit when he saw their light.
+
+"All well?"
+
+"All well," said Edda.
+
+A rider's horse stood tied at the stores hut, still steaming. The clerk from Hearthmere was inside with a fresh packet, the wax already broken. He held the paper out to her without getting up.
+
+"From Stonewake, by way of the March," he said. "Came up this afternoon. The Warden wants it entered."
+
+Edda read it by the guard's lantern.
+
+The Company had written to the crown's officers at Auren. A young dragon with a notched crest had been seen in the air over the Greywater, and later west of the March roads. The King of Ordel kept a lion in a golden cage in his garden, and the letter asked what the crown would give for a live dragon, young enough to be taught. Until an answer came, the March was to watch the western roads.
+
+She folded the paper and gave it back.
+
+"Enter it," she said. "Word for word."
+
+In her tent she lit the lamp and unwrapped the March record and laid it on the table.
+
+The March's book came first. That was the order she had set herself, and she kept to it.
+
+She wrote the date and the hour they had left and the hour they had come back. The names of the two who had gone. The route, ridge by ridge, with the bearings. The dam alive at the crag above the rift, by glass, with her left wing open and hanging, and the pale young one with her.
+
+The slab on the western ridge, and its three sets of marks, measured. The escarpment. The scrapes at the lip. The flattened grass. The smear, and the scale, which she had left where it was. No track beyond. The bearing.
+
+Then the Stonewake letter, word for word, as the clerk had given it to her.
+
+She read it through twice against her field notes. She found one distance wrong and corrected it, and initialed the correction.
+
+When the ink was dry she closed the book and tied it and put it in the March's case and locked it with the key Fenn had left her.
+
+---
+
+Col was outside the stores hut in the dark, mending a strap on his pack by the light from the guard's lantern.
+
+Edda stood beside him.
+
+"You're going down in the morning?"
+
+"After I've had my porridge. There's the lambing shed to clear out. Rafe wants straw up from Brackenford."
+
+"I'll come with you."
+
+Col's hands stopped on the strap.
+
+"To Ashbarrow?"
+
+"For the lambing."
+
+He looked up at her for a moment. Then he went back to the strap.
+
+"Bring your boots. The track's wet below the ford." He pulled a stitch tight. "Your mam'll have the bed aired. She's aired it every week since Longcold."
+
+Edda looked up at the mountain.
+
+It was only a darker shape against the stars now. The crag. The rift. She could not see the hole from here. She had never been able to see it from the camp.
+
+"I'll bring my boots," she said.
+
+---
+
+In the tent, alone, she took out the brown book.
+
+She opened it to the drawing of the slab. Then the next page, the escarpment, its outline, the bearing. Then the next, which was clean.
+
+She turned the lamp up.
+
+She wrote the date.
+
+She wrote the dam at the crag, in the sun, with her wing open, and the pale one against her side. She wrote the slab, and the three marks, the old one and the male and the small ones low down.
+
+She wrote the lip of the range and the warm wind coming up over it, and the claw marks at the lip, and the smear on the stone with the scale in it, that she had left there.
+
+Under that she wrote the Stonewake letter, and the crown's cage at Auren, and the order to watch the western roads.
+
+She wrote nothing about what it meant. She had never written that.
+
+She sat with the pen over the page a long time, while the lamp hissed and the wind moved the canvas and, outside, the guard set down his lantern and sat.
+
+She turned back, before the last line, to the page from the spring before. *Hollin leased by the Company.* Under it, small, in the space she had left there a year ago, she wrote: *Rafe not told. My doing.*
+
+Then she turned forward again, and wrote the last line, and blotted it, and left the book open on the table to dry.
+
+*The young one went west.*

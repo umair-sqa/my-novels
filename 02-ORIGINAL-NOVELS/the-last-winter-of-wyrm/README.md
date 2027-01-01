@@ -6,7 +6,7 @@
 >
 > **REVISION:** [PR #19](https://github.com/umair-sqa/my-novels/pull/19) merged on 2026-12-12. Its revised Chapters 21–34 passages received a focused manual regression against the integrated audit and governing canon references. Chapters 21–34 remain quarantined continuation drafts, not canon; the merge does not promote them. See the [revision log](11-REVISION/ALL-34-CHAPTER-REVISION-LOG.md).
 >
-> **CURRENT PLAN:** the full rewrite, in [`_pipeline/rewrite/`](_pipeline/rewrite/ARC-PLAN.md) (Book 1, chapters 1–80, drafted).
+> **CURRENT PLAN:** the full rewrite, in [`_pipeline/rewrite/`](_pipeline/rewrite/ARC-PLAN-REVISED.md) (Book 1, chapters 1–75, restructured Jan 1, 2027). `ARC-PLAN.md` is kept as the earlier plan.
 >
 > **EARLIER ROADMAP (superseded, for reference):** [Provisional Full-Series Arc Plan](11-REVISION/FULL-SERIES-ARC-PLAN.md). It maps the multi-millennial story into 11 flexible sagas and includes a proposed launch/release workflow. It is a planning proposal, not new canon; later arcs and exact ages remain subject to author approval and unresolved biology.
 >

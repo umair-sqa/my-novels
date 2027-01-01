@@ -64,7 +64,7 @@ Rook dove straight into it. He went in snout first, and the sound of his feeding
 
 Kesh went in beside him.
 
-The meat was soft. It came apart under her. It was warm all the way through, warmer than the grit, and it went down in lumps and sat in her belly like a hot stone, and she bit again before it had stopped going down.
+The meat was soft. It came apart in her teeth. It was warm all the way through, warmer than the grit, and it went down her throat in lumps and sat in her belly like a hot stone, and she bit again before it had stopped going down.
 
 Rook shoved her. She shoved without lifting her snout. They fed side by side with their faces buried in the animal, pushing and gulping and growling at each other, and neither of them gave up a bite.
 

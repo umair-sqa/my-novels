@@ -1,157 +1,163 @@
-# Chapter 24: The Wolf Ring
+# Chapter 24: Thirty Men and a Lift
 
-*The foot of the north slope, at the edge of the pines. Deep Longcold, CR 613, past midnight.*
+*The rift camp, the north slope of the Cinderfall Basin. Early Thaw, CR 614.*
 
-The howl stopped all at once, the way a stone stops when it hits the ground, and the gray animals came in.
+The lift was finished on the ninth day, and on the tenth, Ines Varro rode up the slope to look at it, and Edda Marr watched the Factor's face and learned what money looked like when it was pleased.
 
-The grazers came straight. Rook came straight. These came sideways, in a long loose curve across the snow, trotting, with their heads low and their eyes on her, and with every step the curve bent a little further around, until the curve closed.
+It stood over the opening of the rift like a gallows. Four great timbers, dragged up from the pines on sledges, braced together over the hole with iron pins as long as Edda's arm.
 
-It was a ring. And she was in it.
+A wheel at the top, bigger than a cartwheel. A cage of iron straps hanging from the wheel on a chain, big enough for six men, and a winch beside it with four long spokes that took two men each to turn.
 
-Mother was in it too. She stood over the elk with her forefeet on the carcass and her wings half spread, and the moonlight lay on her and on the red snow around her, and the ring closed around them both. Kesh was three lengths from her. Three lengths of open snow.
+"It'll take a mule," said the wardsmith. "With its pack. Or a man in full harness and his dogs."
 
-The pale one with the dark mask stopped in front of Mother, just out of reach. It sat down in the snow.
+His name was Corvin Ashe and he had come from Stonewake with Varro, and he was the first person Edda had ever met who wore iron rings. They were plain iron rings, each one scratched with marks she could not read, and when he moved near the lamps, the rings ticked and hummed faintly, like a hive.
 
-The others kept moving.
+"Good," said Varro. She walked once all the way around the lift with her arms folded, watching the wheel. "Good. Captain?"
 
-Mother's head turned. Her eyes found Kesh across the three lengths of snow, and the short low note that climbed at the end rose from her.
+Pell stood a little apart, by the cairn.
 
-*Come.*
+He had built it himself last Thaw, the morning after the funeral, with Hask and Tobin and the stones of the slope. It stood where Jory had lain. Somebody had tied a strip of Jory's shirt to a stick at the top, and the winter had bleached it to the color of bone.
 
-Kesh went.
+"It's a good lift," Pell said.
 
-She got one length. Then a gray shape was in front of her, low, sliding across the snow between her and Mother as smoothly as water, and its head was down and the pale of its gums showed, and it did not close. It only stood there.
+"And?"
 
-She swerved left. Another one was there. She swerved right, and a third came across the snow to fill the gap, and the three of them stood in a line, pressed close, facing her, between her and Mother and the elk.
+"And she can hear it." Pell did not look away from the cairn. "Every pin we drove. Every time the winch turned. Ten days of hammering on the roof of her house, Ines. She's down there now, listening."
 
-Behind them, Mother took a step toward her. One forefoot came off the elk.
+"Then she knows we mean to stay," Varro said. "A quiet hole would have been a lie."
 
-At once, the pale one stood up. Two gray shapes came in from the far side, low, fast, straight for the carcass. Mother swung to it with a roar, and they veered off.
-
-Mother put her foot on the elk again.
-
-She watched Kesh again. Her crest was all the way up. The glow in her throat had come, faint, orange, and she did not take another step.
-
-She could not hold the elk and come for Kesh. The gray animals knew it. They had known it before the howl.
-
+Pell turned from the cairn. "A lie would have been kinder to the men."
 
 ---
 
-Kesh felt them behind her before she saw them.
+They were thirty, not counting the Factor or the dogs.
 
-A shift in the snow. A breath. She spun, and there were two of them there, close, much closer than she had thought, crouched low with the pale of their gums showing. They were as big as she was. Bigger, maybe, where the fur stood up in a stiff gray ruff.
+Edda had counted them on the road from Brackenford, because counting things was what she did now. Twenty Company delvers in leather and canvas, with picks and lamps and pikes. Four rope men, Hask and Tobin among them, Tobin's arm long healed but stiff.
 
-One of them lunged.
+Corvin Ashe the wardsmith, and his two apprentices, boys younger than Edda who carried his boxes and did not speak. Pell. Edda. And Dace Holloway, the hound master, with his twelve dogs.
 
-It came at her hindquarters, low, fast, and she twisted, and the bite snapped shut on air a hair's breadth from her tail. She lunged at it. It was already gone, springing sideways out of reach, and as she turned after it the second one came in from the other side and bit.
+The dogs were the worst.
 
-The bite went into the root of her tail.
+Edda liked dogs. She had grown up with sheepdogs on the farm at Ashbarrow, quick black-and-white things that lived in the barn and slept on the hearth when her father was not watching. These were another kind of dog altogether.
 
-The pain was white and enormous. Kesh screamed. She whipped around and the gray animal let go before she could reach it and leaped away, and she closed on a tuft of fur, and then it was out of reach again, standing in the snow with its tongue out, watching her.
+They were tall and gray and rough-coated, deep-chested, long in the muzzle, and they did not bark. They lay in the snow by the lift in a silent row, chained to a stake, and watched the hole in the mountain.
 
-The first one came in again from behind.
+"Wolfhounds," Holloway had said, the first night, when he saw her watching. He was a small, bent man with a voice like a creaking gate, and his skin was scarred all over, white seams across the brown. "Out of the Rhyven border kennels. Bred to course wolves on the open steppe. Two of them'll pull down a grown wolf. Four'll pull down a bear."
 
-She understood it then, in her body. They wanted her to turn. The killing would come later. Every time she turned to face one, another one came in from behind.
+"And a dragon?"
 
-Every time she turned to face that one, the first one came again. And every time, they bit a little. Her tail. Her hindleg. The meat of her thigh. And they danced away, and waited, and came again.
+Holloway had watched her for a while, the way the hounds watched the hole.
 
-They were wearing her down. Like water on rock.
-
-She could hear Mother roaring. She could not see her. She could not take her eyes off the gray shapes long enough to look.
-
-If she kept turning, they would have her. The snow behind her was open. Open snow was theirs.
+"That's what we're going to find out, miss," he said.
 
 ---
 
-The ground behind her went up.
+At dusk, Varro called them all together by the lift.
 
-She felt it when she backed away from a lunge. Her hindfeet found a slope under the snow, and something hard. A rock. A big one, buried in the drift, its top sticking out like a gray hump.
+She stood on an upturned crate so that the men at the rear could see her, with her gray coat buttoned high and her breath smoking. She did not shout. She did not need to. When she spoke, the delvers stopped stamping their feet and the rope men stopped coiling, and even Holloway's hounds turned their long heads toward her.
 
-She backed up against it.
+"Tomorrow we go down," she said. "Here's how. Captain Pell and twelve delvers take the gallery and hold it. Master Ashe sets his wards behind them. Then the mapping crew goes in behind the wards with Marr. Hounds go first, every time, into every passage. Nobody goes where a hound hasn't been."
 
-The rock was cold and solid against her haunches. Her tail was pressed against it, bleeding. She set her hindfeet in the snow on either side of it and spread her wings.
+She scanned the line of faces. "We don't hunt her. Understand? We map. We sample. We learn where she goes and when. If she comes, we fall in behind the wards and let them do their work, and we come up the lift in good order. Nobody plays at being a hero for the songs."
 
-She did it without thinking. She had seen Mother do it on the first day of her life, when the pale long-snout stood in the seam-light: lift the wings away from the body, half open, so that everything you were looked twice as big.
+Somebody laughed. Varro let it go.
 
-Her wings were not big. But they were dark, and they stretched out wide on both sides of her like two walls, and the moonlight came through the thin membranes and made them glow red with the blood in them.
+"Questions."
 
-The two gray animals stopped.
+A big delver at the rear lifted an arm. "And if we find the young ones, Factor?"
 
-They stood in front of her, side by side now, because there was no behind anymore. The rock was behind. They could only come from the front.
+Varro did not smile. "Then Master Holloway's hounds will hold one for me," she said. "Alive. And unhurt, if they can manage it. There's a bonus in it. A large one. For every man on the slope."
 
-One came. Kesh met it.
+The line of men stilled in a different way.
 
-She held her ground and waited, the way Mother waited, as she had waited for the young grazer, and when it came in low for her foreleg she dropped under the lunge and bit it on the leg, hard, just above the foot, and felt the thin bones there move in the bite.
+Pell had been standing at the end of the line with his arms folded. He unfolded them.
 
-It screamed. It was a high thin yelp, like the small quick things, and it pulled away so hard that it tore free. It ran off across the snow on three legs, yelping.
+"Ines."
 
-The other one did not come.
+"Captain."
 
-Kesh stayed against the rock. The open snow had been their ground. This was hers.
+"A word."
 
----
+They went off together behind the lift, out of the firelight. Edda could not hear what they said. She could see them, two shapes against the snow, Pell's broad and still, Varro's thin and still. It went on for a long time. Once, Pell's arm went out toward the hole in the mountain, and stayed there, pointing.
 
-Now she could see Mother.
+When they returned, Varro got up on her crate again.
 
-Mother was standing over the elk, and there were gray animals all around her. Five, six. They were doing to her what they had done to Kesh, darting in from behind and biting and darting away, at her tail, at her hindlegs.
+"The Captain reminds me," she said, "that a dam will kill to keep her young, and that a man holding a young dragon is a man she'll come for. He's right. So." She scanned the line. "Nobody touches a young one unless the dam is gone from the gallery. That's an order. Breaking it costs your wages and your place."
 
-Mother was turning and turning. Every time she turned, two of them went past her, low, to the elk, and tore at it, and darted away with meat.
+Some of the men dipped their heads. Some of them glanced at each other.
 
-The pale one with the mask was still sitting in the snow in front of her. It had not moved at all.
-
-As Kesh watched, a gray animal came in at Mother's hindleg, and Mother did not turn. She swung her tail.
-
-It was the first time Kesh had seen her use it. The tail came around low and flat across the snow, as thick as a tree trunk and as long as Mother's body, and it hit the gray animal across the middle.
-
-Kesh heard the sound from where she stood. It was like a branch breaking. The gray animal flew through the air and landed in the snow ten lengths away and did not get up.
-
-The others stopped.
-
-For a breath, nothing moved. The gray animals stood in their ring with their heads low and their eyes on the one in the snow. Mother stood over the elk with her tail still swinging, slowly, and the blood from the cut dripping into the snow, and her breath smoking in long white clouds.
-
-The pale one stood up.
-
-It watched Mother. It watched the elk, half torn open now, the guts strung out across the snow. It watched the one that did not move, ten lengths away. It watched Kesh, against her rock, with her wings spread.
-
-Then it turned to Mother again, and did a strange thing.
-
-It lay down.
-
-It lay down in the snow, just out of reach, with its head on its forelegs, the way Mother lay down to watch. And one by one, around the ring, the others lay down too.
-
-They were waiting.
+Pell did not. He went to the end of the line and folded his arms again, and he did not meet Varro's eyes for the rest of the night.
 
 ---
 
-Mother watched the pale one, and kept watching.
+That night, there was a fire, a big one, because Varro said fires were cheap now.
 
-Then she bent her head to the elk, and took the whole of one hindquarter, and pulled. Kesh heard the joint go. Mother tore the leg free of the body, the hip and the thigh and the long thin shank with its sharp hoof, and lifted it, and turned her tail on the rest.
+Edda sat at the edge of it with her little brown book on her knee. She had written very little in it over the winter. A drawing of the lampmoss, done from her pressed sprig. A list of the questions she had: *What does she eat in winter? Where does she go? Does she sleep?* And the stories from Ashbarrow.
 
-She walked toward Kesh. The gray animals did not get up.
+The stories had started in Fall. She had heard them first from her father, when she went home with the Company's wages at the end of Highsun.
 
-Mother came past Kesh's rock without stopping and went on up the slope, toward the rift, with the elk's leg held high. Kesh folded her wings and went after her. She went with her bleeding tail held high off the snow and her eyes on the ring behind her, and the gray animals lay where they were and watched her go.
+"Lost four ewes on the high pasture," he had said, over supper, not watching her. "Gone in the night. No tracks. No blood. Just gone. And old Hesk lost six." He had chewed for a while. "Hesk says it's wolves. Hesk is a fool."
 
-When she was halfway up the slope, she heard them get up. She heard the snapping and the snarling and the tearing as they fell on what was left of the elk.
+Through the winter, it got worse. The letters from home came once a month with the Company's carrier, in her brother Rafe's careful, crooked writing. *Hesk lost his whole flock fold. Ten. Something tore the roof off the fold.*
 
-She did not turn.
+And then: *Father and Hesk and the Brune boys set the old harvest blades in the pass above the high pasture, the way grandfather used to for bears. Hesk found one sprung this morning. There was blood on it all the way down the pass. Black blood. Hesk says it smelled like a forge.*
 
-Her tail hurt with every step. Her hindleg hurt where the second bite had gone in, and the meat of her thigh, and a place on her flank she had not felt bitten at all.
+And then, near the end of Longcold: *They went up with torches after the snow. Found the wolves on a kill at the foot of the north slope, a big elk, half eaten. Killed three. The rest ran.
 
-The cold had gotten into the bites and made them burn. When she glanced down, there was a trail of dark spots behind her in the snow, one for every stride, all the way to the rock.
+But Father says the elk's hind leg was torn off at the hip. Torn off, Edda, not chewed. And there were tracks in the snow going up toward your mountain. Big ones. And small ones with them.*
 
-Ahead of her, Mother was leaving one too. The long straight gash along her flank had opened again in the fight. The blood ran out of it slowly and froze on her scales in a dark crust, and she walked as if she did not feel it, with the elk's leg held high.
+Edda had read that letter many times.
 
+Now she turned the pages of her little book to the end, where she had copied it out, and read it again by the firelight, and then she watched the dark shape of the lift against the stars, and the black hole underneath it.
+
+*Small ones*, she thought. *With her.*
 
 ---
 
-At the top of the slope, by the opening of the rift, Mother stopped and set the elk's leg down in the snow.
+Pell sat down beside her. He had a cup of something hot for each of them, and he gave her one.
 
-She stood with her crest raised, smelling. The wind had changed again. It came up out of the valley now, from the south, from the far side of the trees, and it carried smells Kesh knew from the ledge in Highsun. Wool. Dung. Smoke. The pale animals and the low quick thing and the humans.
+"You should sleep," he said.
 
-There was another smell in it too. Sharp. Iron. The same iron that had been in the straight clean gash along Mother's flank.
+"So should you."
 
-Mother's scales wrinkled along her snout.
+He grunted and drank.
 
-Down in the valley, far below the trees, a light came out. Then another beside it. They were yellow, and they flickered, like the fire in the iron cage that the humans had carried into the gallery. There were five. Then ten. They were moving.
+They sat for a while without talking. Across the fire, Varro was going over the map with Corvin Ashe, Edda's map from last Thaw, inked over clean onto a big sheet of vellum. Ashe was making marks on it with a silver pencil. Small circles. One at the bottom of the stair. One at the gallery's far wall. One at the opening where the cave boar had fled.
 
-They were moving in a line, up through the snow, toward the trees where the wolves were feeding.
+"Wards," said Pell. "He'll set them in the morning. Three lines of them. Once they're up, nothing bigger than a dog walks past them without getting stung."
+
+"Stung?"
+
+"That's what he calls it." Pell turned the cup. "I've seen one work, once. In the Stonewake deeps. A cave bear walked into a line of them and went over like it had been kicked by a horse. Got up and ran. It doesn't kill. It hurts. Bad enough that the animal remembers."
+
+"Will it work on her?"
+
+Pell did not answer for a long time.
+
+"Ashe says it will," he said finally. "Ashe also says he's set wards in eleven deep sites and never lost a man. That's a thing a man says before he loses one." He watched her.
+
+"Stay behind the hounds tomorrow. Stay behind the wards. Stay behind me. If I say go up, you go up. You don't stop for your book, you don't stop for your lamp, you don't stop to look at anything."
+
+"Yes, Captain."
+
+"I mean it, Marr."
+
+"I know you do."
+
+He watched her a while longer. Then he got up and went to check the winch, and Edda sat by the fire and listened to the hounds.
+
+They had started whining. All twelve of them, low, one after another, a thin steady keening that went along the row and returned. They were standing up on their chains. Their noses were pointed at the hole in the mountain.
+
+Holloway left his tent with a lamp and stood among them, talking to them in his creaking voice. They did not stop.
+
+Then, from deep under the slope, so deep that Edda felt it through the seat of her trousers before she heard it, came a sound.
+
+It was a long, low, grinding roar. It went on and on. It shook the snow off the lift timbers in little falling clouds. And when it stopped, the hounds did not whine anymore.
+
+They had all lain down flat in the snow, with their ears flat and their eyes on the hole.
+
+Holloway crouched among them. "They will not stand in that hole, Factor," he said.
+
+Pell came from the winch. "If they lie down like that tomorrow, we come up."
+
+Varro stood by the crate, watching the hole. "They go first, the way I ordered, and we go down at first light."

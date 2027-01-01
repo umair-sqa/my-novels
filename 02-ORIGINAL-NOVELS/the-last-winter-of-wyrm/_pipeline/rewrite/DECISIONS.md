@@ -17,13 +17,13 @@
 - Prologue (chapter 1) opens on the last hunt, then chapter 2 is the hatching.
 - The Marr Ledger: Edda Marr, a CSDC survey apprentice, meets Kesh in Arc 2 and is spared; she starts the Ledger;
   her line keeps it for 3,000 years.
-- Human chapters about one in five (the world files said "rare").
+- Human chapters about one in five (the world files said "rare"). Superseded Jan 1, 2027: see the WebNovel note below.
 - Crown: a stolen egg (Arc 15) hatches in the Ordel menagerie; dies after Kesh frees him (Arc 20).
 - Deaths: one of Kesh's young (Arc 16, wild cause), Rook (Arc 24, age), Mother (Arc 26, age).
 - Old chapters 21 to 34 are dropped from the rewrite; old chapters 1 to 20 are source material only.
 - Surveyors enter Cinderfall at the end of Arc 1 (CR 613). This fits the CR 571 Crownspine-wide survey charter and
-  the CR 611 instability; the Cinderfall operating charter follows in Arc 3.
-- Length: about 600 chapters, 8 books, 36 arcs, about 2,000 words each.
+  the CR 611 instability; the Cinderfall operating charter follows in Arc 3. Superseded for the first arrival: see the WebNovel note below.
+- Length: about 600 chapters, 8 books, 36 arcs, about 2,000 words each. Book 1 of the rewrite is 75 chapters after the Jan 1, 2027 restructure.
 
 ## World-building points to talk through first (NOT used until Umair agrees)
 1. Dragon life stages: young to ~80, breeding from ~150, prime 300 to 1,500, elder 1,500 to 2,500, ancient after.
@@ -34,7 +34,7 @@
 6. Dragon numbers in Avarn: a few dozen, each with a range of many valleys (currently OPEN).
 7. Dragon eggs: the most valuable object a king can own; a human-raised dragon can't live wild.
 
-Book 1 (chapters 1 to 80) uses none of these. Calls in Book 1 stay inside current canon: short calls rendered as
+Book 1 uses none of these. After the Jan 1, 2027 restructure, Book 1 is chapters 1 to 75. Calls in Book 1 stay inside current canon: short calls rendered as
 one-to-four-word italic meanings, with posture and scent on the page.
 
 ## Story decisions made while writing (Dec 20)
@@ -47,7 +47,7 @@ one-to-four-word italic meanings, with posture and scent on the page.
   in ch 8). Humans name the grazers "cave boar" and the glowing growth "lampmoss" (human words only; Kesh never uses
   them). The plated pool beast lost an eye to Mother's fire (ch 10) and still lives in the pool tunnel.
 - Kesh's fire glands: a warm ache under the jaw from ch 10, growing with effort. No flame from her in Book 1 before
-  Arc 4.
+  Arc 4. Superseded Jan 1, 2027: spark in ch 21, small flame in ch 30, true flame still at the grate.
 - Rook: a short hind leg from the pale thing (ch 8), crossbow graze on the shoulder (ch 17).
 - Wisp: split claws on a forefoot from the quake (ch 13).
 
@@ -106,3 +106,19 @@ one-to-four-word italic meanings, with posture and scent on the page.
 - Fenn suspended deep work, ordered Hollin surrendered, ruled the charter gives no right to hunt in the workings (Pell's first plan marked the old gallery "Den, occupied"), and Varro was recalled to Stonewake. Corrick went home on foot and gave Edda the bolt with the rag of wing. Fenn made Edda keeper of a March record of the mountain under his seal (76).
 - Thaw CR 620: Mother drove Kesh off (77), walked her to the western escarpment and turned her back (78). Kesh crossed above a storm and found an older dragon's mark far to the west (79).
 - Book 1 ends with the dam alive at the crag with Wisp, Edda going home to Ashbarrow for the lambing, and her entry: "The young one went west." (80)
+
+## WebNovel paid readiness (Jan 1, 2027)
+
+Umair delegated the open structural choices. These decisions override the older lines above wherever they conflict. They were made for WebNovel paid readiness on Jan 1, 2027.
+
+- Human chapters: about one in three across Arc 1, then about one in four for the rest of Book 1.
+- Edda's survey party reaches the mountain in chapter 7, with real scenes and dialogue. A near-miss and a glimpse of the dragons happen in Arc 1. The sparing and the start of the Ledger stay in Arc 2, chapters 28 and 29.
+- Chapter 9 is Edda's chapter. Brannick still dies. Edda sees it from the rise.
+- Arc 1 ends on the dawn fight and a face-to-face look between Kesh and Edda. No sparing yet.
+- Fire: first spark in chapter 21, small controlled flame in chapter 30, true breath at the grate in chapter 48.
+- Glide: underground first glide in chapter 33, across the drained shaft. The exit stays chapter 49. Open-sky flight is chapter 52.
+- Chapter 43, The Long Cold, compresses the sealed winters into one, Longcold CR 615 to Thaw CR 616. Later Arc 3 dates move back one year. Arc 4 keeps its later calendar where the chapters already sit in CR 618 and after.
+- The far-ridge male stays unnamed in Book 1. He can be named in Book 2.
+- The locked numbering is the 75-chapter map in `ARC-PLAN-REVISED.md` and the Book 1 README.
+- The crown letter in chapter 75 (old chapter 80) is a story beat only. It is logged here. The world files are unchanged.
+- Old chapter 7 is folded into chapter 8 so Rook's wander and the crack stay on the page.

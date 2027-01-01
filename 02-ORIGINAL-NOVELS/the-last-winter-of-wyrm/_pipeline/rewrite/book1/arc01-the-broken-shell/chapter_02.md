@@ -62,7 +62,7 @@ This was Rook. He did not know Kesh. His nostrils worked at her, and the warmest
 
 His bite closed on the front of her crest.
 
-It was soft still, and the bite went through it. Kesh shrieked. She twisted sideways and felt the edge tear, and then Mother's heat came down on both of them like a falling wall, and Mother made a sound.
+It was soft still, and his teeth went through it. Kesh shrieked. She twisted sideways and felt the edge tear, and then Mother's heat came down on both of them like a falling wall, and Mother made a sound.
 
 It was short. It was low. It rolled through the bowl and through the stone under it and through Kesh's bones.
 
@@ -84,7 +84,7 @@ Kesh pressed her belly to the stone. It was so warm it almost hummed. Her torn c
 
 By the time Kesh's legs stopped shaking, the orange seams in the walls had dimmed and brightened once, the way they did when the mountain breathed. The last egg rocked.
 
-It lay in the warmest part of the bowl, where Mother pressed close. Something inside it struck the shell. Then nothing. Then it struck again, weaker.
+It lay in the warmest part of the bowl, where Mother's chest pressed close. Something inside it struck the shell. Then nothing. Then it struck again, weaker.
 
 Kesh crawled to the rim of the bowl and lay with her snout on the warm grit, watching. Her limbs shook. Her belly felt hollow and sore.
 

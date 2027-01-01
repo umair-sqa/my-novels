@@ -1,197 +1,267 @@
-# Chapter 45: Breach
+# Chapter 45: The Inquiry
 
-*Cinderfall Wild Dungeon, the deep gallery. Thaw, CR 617.*
+*The Cinderfall rift camp. Highsun, CR 616, a month after the breach.*
 
-The orange light trembled in the crack above the long passage.
+The two graves stood on the slope below the rift, beside the old stone cairn.
 
-Kesh crouched behind Mother with dust settling along her scales and the floor still shivering from the last blow. Through the crack came the smell of fresh-cut rock, oil, sweat, and human skin.
+Edda knelt in the dry grass with the Company book open across her knees. The stones had been gathered from the slope and stacked over one body and one empty grave. One grave was narrow and even, its top packed with care. The other had taken more work. The men had built it higher, with bigger stones jammed into the gaps, as if they wanted weight on it.
 
-Mother turned from the passage opening and went across the gallery, slow and heavy, pushing the young ahead of her. Kesh went. Rook limped close behind. Wisp ran along the wall and dropped to the floor on the far side.
+A small board stood at the head of each. TEAGUE MALLON. OSK BRAY.
 
-The cold crack lay past the old hollow where they had slept when they were small. A thin stream of air came from the mountain. Mother pressed the three of them against the wall beside it.
+"Teague Mallon," Edda read, and wrote. "Delver, Crownspine Survey and Delvers' Company. Died in the Cinderfall deep gallery." She turned the page. "Osk Bray. Delver. Died in the Cinderfall deep gallery."
 
-*Stay.*
+She checked the spelling against the boards and added the date and the place.
 
-Then she lay down on the stone in front of them.
+Pell stood beside her with his hat held low. Behind him the men stood in a loose line. The wind moved over the grass, and that was all.
 
-Her belly went flat to the floor. Her legs folded under her, and she sank low and went still.
+Teague Mallon had been dragged out through the breach with his neck already broken against the gallery wall, and Edda had watched them carry him down the stair, wrapped in canvas on a hurdle.
 
-Kesh knew that shape. Mother had held it beside the pool long ago, with the steam drifting over her and her muzzle on her forelimbs, before the plated swimmer came up for Rook. Nothing had moved on her then but her nostrils. Then she had been in the water.
+Osk Bray had stayed in the gallery. The dam had killed him before the timbers went in, and the men behind the wood had heard what she did with him after. Under the second cairn lay his spare coat and his cap and a board with his name burned into it.
 
-The gallery held that same stillness now.
+The four men who had worked his shift stood a little apart from the rest now. One stared at his boots. One kept his face turned toward the camp the whole time.
 
-Kesh lay down beside Rook. His stiff foreleg stuck out along the stone, slower than the men would be. She stayed where Mother had put her. Wisp went up into a narrow crack above them until only her eyes showed.
+Their faces stayed on the grass.
 
-Beyond the passage, the humans struck again.
+"That's the record," said Edda, and closed the book.
 
-A deep crack ran through the stone. A piece broke from above the opening and shattered on the floor. More blows followed. A hammer, a pause, a scrape, a hammer. The orange line widened, and a human shadow passed across it, and something scraped and fell.
+Pell nodded.
 
-The blows went on.
-
-Then one end of the crack split, and a slab shifted outward and hung, and dropped. The shock rolled through the floor under Kesh. Dust filled the air so thick that the opening was gone in it.
-
-One more blow, and the stone gave.
-
-A hole opened through the wall, and lamplight poured into the deep.
+The wind came over the grass with the smell of dust from the rift. Jory's stones had settled into the slope over the years, and grass had grown up between them. Now there were three.
 
 ---
 
-Humans came through.
+The warden came before noon.
 
-Four men with picks and short iron bars. A man behind them with a lamp hung high on a long pole, so that its light swung out across the floor and up the walls. Last came a boy, carrying a box hugged close. He smelled of ink, stone dust, and the bitter oil of the humans' scratched stones.
+Aldous Fenn rode up from Hearthmere with two clerks and four garrison men, as the charter let him after a death below ground. He was the same thin gray man Edda remembered from the hall, ink still dark on his right cuff, the same tired fur collar. He studied the rift a long while before he turned to Varro.
 
-They stopped just inside the hole.
+"Two dead."
 
-Their voices went quick and high. One pointed at the ridged black floor. Another lifted his lamp toward the orange seams running through the walls, some thin as a claw, some as wide as a pick-head. The man with the pole raised it higher, and the light reached the roof, and the seams glowed all over the dark.
+"Two," said Varro. "One apprentice hurt, and mending. The dam is still in the deep gallery."
 
-Kesh watched their faces from the shadow. They had never seen it before, any of them.
+"Then let me hear it."
 
-They came onto the floor. Their boots scraped on the ridges.
+He held his inquiry in the map tent. He sat at the head of the table with a clerk on either side. Varro stood by the map. Pell took a stool near the door. Edda sat at the foot of the table with the book.
 
-One of them crouched at the old hollow and moved his lamp over the place where the family used to sleep. Bones lay scattered in it, dry and old. Grazers. Small things Mother had brought.
+The map showed the old pool bed, the bridge at the black water, the new gallery, and a fresh red line where it broke through into the deep.
 
-A few with the marks of small teeth. He picked one up and turned it and called to the others, and another came and bent over it with him, and their voices got louder.
+Varro tapped the red line.
 
-The boy set his box down near the hole. He opened it and took out small scratched stones, and knelt, and began laying them in a curve across the floor. One touched another. A low hum went between them, into Kesh's scales.
+"The dam killed two Company men in the breach. She attacked the party when they were well into the chamber. The wardsmith's apprentice saw her eat one of the dead after the others got out."
 
-The humans spread out. One walked toward the far wall, where the stone rose in ridges. One went toward the side passage that led deeper still. The man with the lamp stood in the middle of the floor with his face turned up to the seams.
+One of the clerks sat up. "Eat him."
 
-Mother did not move.
+"Yes." Varro said it as she would read out a tally. "The men were working under Company orders. The breach was necessary to reach the source of the mountain's warm air. While she is in that gallery, it cannot be worked, and we have now buried two men to learn it."
 
-The boy laid another stone, and another. The curve reached only a little way across the floor. The hum grew with each one.
+"You want to kill her," said Fenn.
 
-The nearest man had turned from the hole now. His lamp was low, and he was bent over the old hollow.
+"I want a licence to destroy the dam under the charter's defense-of-life provision. The dam alone."
 
-The humans were well out on the open floor. The four with picks were far apart. The boy was bent over his stones.
+"And the young?"
 
-Mother's crest rose.
+"To be taken alive. They are breeding stock. Their study falls inside the Company's work under the charter. We have no wish to destroy them."
 
-Her claws found the floor.
-
----
-
-She came low and fast from the shadow.
-
-The nearest man heard her claws too late. He was still turning when her jaws reached him. She took him across the middle at a run and carried him off his feet, and his pick flew free and rang on the stone, and she came down on top of him and drove on.
-
-Her tail swept across the floor.
-
-It caught a second man at the hip and threw him sideways into the gallery wall. He hit the stone with a dull crack and slid down it. His lamp rolled away, spinning orange light across the ridges.
-
-A crossbow snapped.
-
-The bolt struck Mother's shoulder and skipped off her scales and hit the floor beyond her, leaving a small bright scar on the stone.
-
-The humans were shouting. One ran for the hole. Another tripped over the scattered tools and went down. The man with the pole swung it at Mother's face, and then dropped it and ran.
-
-The boy stood frozen beside his box.
-
-Mother bit down once more on the man under her, and he stopped moving. She rose off him.
-
-They were all running now. One reached the hole and squeezed through. Another followed and struck the broken stone as he went. The boy stumbled away, and his box tipped, and the scratched stones spilled across the floor.
-
-They rolled everywhere. Each one hummed as it went, the sound breaking into separate notes and joining again wherever two of them touched. One rolled under Mother's foreleg. One spun across a ridge toward Kesh and stopped, humming, a body length from her nose.
-
-Two men had the one from the wall by his arms. He hung between them, boots trailing over the ridges, and they hauled him into the hole ahead of them. A third man grabbed the boy by the coat and dragged him after, and the boy's head struck the broken rim of the hole as he went through.
-
-Mother turned.
-
-*Stay.*
-
-Kesh stayed.
-
-Rook did not.
-
-He went past her in heavy strides, his stiff foreleg landing hard, and he did not slow. A man was crawling into the hole. Rook caught the coat in his jaws and pulled, and the man came onto the stone and kicked and struck Rook's muzzle, and the cloth tore.
-
-Mother made a hard sound.
-
-*Back.*
-
-Rook let go.
-
-The man scrambled into the hole and was gone, and left a strip of cloth hanging in Rook's jaws. Rook stood with the cloth still hanging and his stiff foreleg shaking under him.
+Fenn studied the red line. "Bring your witnesses."
 
 ---
 
-The last of them went through. The boy's feet scraped on the rock as he was dragged out. The lamplight in the hole narrowed as something moved across it, and the humans began shouting on the other side.
+The apprentice came first. He was young enough that his boots still looked new. He kept wiping his palms on his coat.
 
-Then the hole filled with wood.
+"She came from the dark," he said. His voice caught, and he swallowed. "She hit the men. I dropped my box. The stones went everywhere. She had one man down and the others ran."
 
-A timber struck the rim of it. Another was shoved in from beyond. Their voices ran over each other, and the wood scraped and jammed against the broken stone, a third length, a fourth.
+"Did she come at them before they came near her?"
 
-Mother went to it.
+The boy glanced at Varro, then at the table. "She waited till we were all the way in."
 
-She lowered her muzzle and smelled the new-cut timber, and the sweat and grease of the humans on it, and beyond it, sweat and blood. She took the nearest timber in her jaws and pulled. It shifted. Something struck it from the far side and drove it in.
+"And you saw her eat."
 
-She braced her forefeet and pulled again, and it came free with a crack, and she flung it across the floor.
+"After. Through a gap between the timbers. I saw her drag him off, and then I heard it."
 
-Then the hum rose.
+Fenn let him go.
 
-A new line of stones had been set beyond the opening. Its sound came through the broken rock and up out of the floor and climbed Kesh's legs, stronger than the scattered stones near the box, far stronger.
+Ashe came next, in his leather apron with the awl still hanging from its loop. He sat without waiting to be asked.
 
-Mother put her muzzle into the gap.
+"Will your lines hold her?" said Fenn.
 
-The sting hit her full in the face.
+"They held the breach. They burned her muzzle to the meat, and she pulled the first timber anyway. A line stings by weight, Warden. A beast that size, hungry enough, walks through the sting. I can hold a door. I can't hold a starving dragon."
 
-She snapped away. A sharp cry broke out of her, and she staggered from the hole. Smoke curled from her muzzle. The scales there had gone dark, and the skin under them shone wet. She shook, and her eyes streamed, and the smell of burned flesh spread through the gallery.
+"Then what can you do?"
 
-Kesh went toward her.
+"Iron I've sung over goes in and keeps singing. Put it inside her, and it doesn't stop."
 
-Mother turned aside and kept herself between the young and the hole. Her breath came in rough bursts. She rubbed her muzzle on the stone, and stopped when the raw skin touched it.
+Edda wrote it down. Varro kept her eyes on the map.
 
-The hum went on beyond the timbers.
+Corrick came in on a stick, his bad leg stiff. The bandages were off his forearm, and a long pale ridge ran across it. He stood without being asked.
 
-The way was shut.
+"You've studied this animal's sign for two years," said Fenn.
+
+"Two years, Warden. Two summers on the high slope and the winters between."
+
+"Tell me her condition."
+
+"Lean." Corrick kept his eyes on the map. "Her range is gone. The Company's work has emptied the upper galleries of anything she can eat and taken the mules out of the pool bed. Whatever she's been living on down there is running out."
+
+"Does that make her more dangerous?"
+
+"A starving animal is the most dangerous kind there is."
+
+"Did she attack those men because they went into her ground?"
+
+"She attacked them because they went into her dark," said Corrick.
+
+"Is that a difference?"
+
+"It is to her."
+
+He answered what he was asked and left the rest. The young one that had taken his leg stayed out of it, and so did the side of the lamp she had come from. Edda wrote *a starving animal is the most dangerous kind there is* exactly as he said it, and underlined nothing.
+
+Then Fenn turned to her.
+
+"Recorder Marr. You keep the Company's breeding-chamber records."
+
+"Yes, Warden."
+
+"Was the deep gallery marked as a breeding chamber?"
+
+"No."
+
+"Why not?"
+
+"I never found it. I didn't know where it was or how big it was. The Company broke into it while I was in Brackenford."
+
+"Did you know the dragons were alive?"
+
+"I knew they were alive. I didn't know where they were living."
+
+Fenn's pen paused over his own notes. "There's a correction in your survey of the high ground. A spring vent, struck out and re-marked as an opening."
+
+"Yes."
+
+"Tell me."
+
+Varro was watching her from beside the map. Edda kept her eyes on the warden.
+
+"I found an opening under the crag above the rift, and the young ones' tracks going into it. I marked it as a spring and a fox. I didn't want the Company to find it."
+
+The clerk's pen stopped.
+
+"Was that a true record?"
+
+"No, Warden."
+
+"Is it true now?"
+
+"Yes."
+
+Fenn turned to Varro. "Does the Company dispute any of that?"
+
+"No," said Varro.
+
+Fenn wrote something on his own sheet before he spoke again.
+
+"You hold the recorder's place by the Company's appointment, Miss Marr. This record goes to Hearthmere under the March's seal. From today, every entry you make below ground is countersigned by the March's officer before it leaves this mountain." He set his pen down. "If I find one more false line in it, you'll answer for it in Hearthmere, and not to the Factor."
+
+"Yes, Warden."
+
+Edda went to her book. Her face was hot. The pencil stayed even on the page.
 
 ---
 
-Mother dragged the dead man off the open floor.
+Fenn took the afternoon with the charter and the statements.
 
-He lay where she had brought him down, near the old hollow, in the spreading dark of his own blood. His clothes smelled of sweat and lamp oil and the bitter leather the humans wore.
+He took Rafe too. Her brother had come up the slope at midday with his hat crushed against his coat and two Ashbarrow neighbors behind him, and he stood in the door of the tent while Fenn read the charge for the drain fire.
 
-She took him by the coat and pulled, and he scraped over the ridges, and she brought him behind a raised shelf near the cold crack where the light from the hole could not reach.
+Rafe kept his eyes on Fenn. Fenn fined him forty silver and bound every man of Ashbarrow under bond to keep off Company ground.
 
-She ate.
+Edda wrote the sum into the book.
 
-She had grown thin through the two winters. The humans had taken the grazers, and moved the mules, and pushed their lamps deeper and deeper into the mountain, and she had brought less from every hunt.
+Rafe heard it out. "Kill that thing," he said, "and I'll pay it twice."
 
-Now she ate.
+"Pay it once," said Fenn, "and go home."
 
-The young came close. Rook went to the body first and smelled along the torn coat and took a piece. Wisp waited until Mother moved aside.
+Rafe studied the map on the table, the red line through to the deep. His eyes passed over Edda's pen and went on. Then he went. When the light began to soften, Fenn called them in again and stood behind the table with the charter open in front of him.
 
-Kesh stepped in.
+"The charter allows the Company to defend its workers against immediate danger to life. The deaths in the deep gallery show the dam is that danger to any party going into her chamber. The witnesses agree. The record supports three young."
 
-The taste reached her before her teeth closed. Salt and iron. The leather was the bitter leather of the human on the high slope, and the taste was his again, the grease on him, the smoke in his clothes, the blood she had left on him. She took a bite and swallowed. Warmth spread through her.
+He turned a page.
 
-Mother ate until she slowed. Then she lay down by the cold crack with her burned muzzle turned from the hole. Rook lay near her. Wisp went up to her ledge.
+"I grant a licence to destroy the dam. It runs for one year from today. It is to be carried out by a named party under the Company's responsibility, with an officer of the March present. It does not extend to the young. They are not to be destroyed. Any attempt to take them is to be made under the charter and under the March's eye."
 
-Kesh stayed awake.
+He faced Varro across the table. "The charter is silent on taking. I won't pretend it forbids what it doesn't mention, Factor. But a taking done out of my officer's sight is a breach of this licence, and I will treat it as one."
 
-The new stones hummed beyond the timbers, low and steady through the floor. The orange seams glowed around the gallery. The humans' lamps were hidden now, but she could smell their oil through the wood.
+"Understood," said Varro.
 
-The mountain had grown smaller.
+Edda wrote it down word for word. When he had finished, she read the licence to him. He changed one word, and she changed it. He signed. Varro took the licence and put it in a leather folder.
+
+That was all.
+
+Edda closed the book and carried it out behind the stores, where two stacks of timber made a strip of shade that nobody used. She stood there with the book shut and held flat against her, the leather of its cover pressed close. Out in the camp a cart rattled, and somewhere down at the drain station a hammer was going.
+
+She stayed there until the light was gone off the rift.
 
 ---
 
-Much later, the hum changed.
+Pell found her at evening by the cairns.
 
-The stones beyond the hole fell still for a while. Kesh lay listening. Mother slept. Rook's sides worked in rough pulls. Wisp was a curled shape on her ledge.
+The wind had cooled the slope. She was standing at Jory's stones, facing the two new boards, when he came along the track with his hat under his arm.
 
-A voice came through the plugged hole.
+"You're still out here."
 
-It was low and steady. The same small sounds came again and again, spaced out with care. A pause. The same sounds once more. It did not rise the way the others had risen when Mother struck. It had nothing of the hammer in it.
+"Checking the boards."
 
-Kesh rose.
+"Names right?"
 
-She knew it. The high slope. The net falling. The fire-cage rolling over the stones. The rope loop tightening on Rook. That voice going on and on over every moment of it, slow, like a tongue on a hurt.
+"Yes."
 
-She got up and turned toward the timbers. Her claws pressed into the ridged floor. Beyond the wood and the humming stones there was a faint thread of grease and smoke.
+He faced the graves. His face had the hard settled lines it wore when he gave orders. He glanced once at the mountain, then away.
 
-Mother opened one eye.
+"I'm leaving at the end of the season," he said.
 
-The voice came again.
+Edda turned.
 
-It was the same slow voice from the high slope, the one that had gone on over the net and the fire-cage, close enough now that the grease of him still hung in the air beyond the wood.
+"My sister's in Reedwater. She has a forge and needs a second pair of hands. I can work a bellows and mend a hinge. That'll do."
 
-He was there.
+"You could stay till the work's done."
+
+"I've buried enough people under this mountain."
+
+His voice was flat and tired. He reached into his coat and brought out something wrapped in a piece of cloth, and unwrapped it, and held it out.
+
+A survey compass. The brass case was scratched along every edge. There was a small crack in the glass near the rim, and the needle still swung free. She knew it. He had carried it the first time they went down the stair, before the drain, before any of it.
+
+"You should keep it."
+
+"I've used it long enough. Take it, Marr."
+
+She took it.
+
+He watched her a moment. "Varro will get what she wants. She always does. She finds the one line that lets her reach it, and she stands on it till everyone else steps aside."
+
+He put his hat on.
+
+"Decide now which side of that book you're going to be on when she does."
+
+He went toward the camp. Edda watched him until the dark took him, and the needle in the compass trembled and settled, and pointed north up the mountain.
+
+---
+
+After dark the camp settled.
+
+Edda sat in the map tent going over the day's entries against the inquiry record. The licence lay in its folder on Varro's end of the table, with the copy for Hearthmere beside it.
+
+Voices came through the canvas. Varro and Corrick, by the side wall outside. Low.
+
+She put her pencil down.
+
+"How do you mean to do it?" said Varro.
+
+Corrick took his time. Edda heard the scrape of his stick on the stones.
+
+"You don't go in after a dragon in her own dark," he said. "You make her come out. You give her something she can't say no to, when she's hungriest, in a place where you've already got the ground. And you put iron on it that Ashe has sung over."
+
+The compass was in Edda's pocket. She closed around it through the cloth.
+
+Varro waited.
+
+"When?"
+
+"Longcold."

@@ -10,6 +10,7 @@ open world-building points are in `DECISIONS.md`.
   "gold" or "beautiful". She is clever and plans like the dragons of legend, but her mind runs through her body.
 - **Human chapters (about one in five):** close third person on one human (Edda Marr, a delver, a king's keeper,
   later Ilse Marr). Never inside Kesh's head. Section breaks `---` when the POV changes.
+- **Jan 1, 2027, WebNovel paid readiness:** human chapters are about one in three across Arc 1, then about one in four for the rest of Book 1. This overrides the one-in-five line above.
 - **Time jumps** open a chapter or a section, land on something the reader can see changed (a scar, a town, a size),
   and never hide a big event.
 

@@ -1,167 +1,143 @@
-# Chapter 31: Hammers
+# Chapter 31: The Night Camp
 
-*Cinderfall Wild Dungeon, the nest, the right-hand passage and the pool. Mid Thaw, CR 614, the two weeks after the hounds.*
+*Cinderfall Wild Dungeon, the empty pool and the drain gallery, then the lower slope of the Cinderfall. Mid Thaw, CR 614, the night after the swimmer.*
 
-The hammering never stopped for long.
+Mother went to look at the hole in the far wall when the seams were at their dimmest, and she took Rook with her.
 
-It went on through every bright time. It rang through the rock of the nest, through the bowl, through the floor of the domed room, a ring and a pause and a ring, until Kesh heard it in her sleep and woke with her crest twitching. When the seams dimmed it stopped. Then, just as Kesh's crest began to settle, it started again.
+She did not take Kesh. Kesh had risen to follow, and Mother had turned in the passage and looked at her and made the *Stay* sound, low and short, and Kesh had sat down where she was. Wisp was already in the domed room, up in her seam near the roof. Kesh went to the bowl and lay down in it with her snout on the cold rim.
 
-It moved. That was the worst of it. At first it had been above them, over the fork, where the small one had been. Then it went quiet there and began again somewhere else, lower down, off to the side, under the right-hand opening of the nest. Each bright time it was a little closer to the pool.
+She lay there while the sound of Mother's feet went away down the right-hand passage. Slow and heavy, with a scrape on every third step where the bitten foreleg dragged. Rook's feet beside them, quick and skipping.
 
-Mother lay in the bowl facing the right-hand opening and listened to it.
-
-She had not gone out since the barking animals. The flap of her jaw had begun to knit, gray and puckered along the edges, and the punctures on her forelegs had closed. But the torn wing still hung loose from her side, and when she stood she stood slowly, like the old elk in the snow.
-
-She hunted nothing. She ate what was left of the barking animal. Then she ate nothing.
-
-Kesh and Rook and Wisp went down the left-hand opening to the room of hanging teeth and caught the small quick things that lived there, and the pale blind crawlers along the dark water beyond it.
-
-It was not enough. Kesh's sides began to show the bones. Rook's temper went short and he snapped at Wisp over a crawler and Wisp went up the wall and would not come down.
-
-And the hammers came closer.
+Then she got up and went after them.
 
 ---
 
-On the fourth day after the small one left, Kesh went down the right-hand opening alone.
+The pool was gone.
 
-The steam met her at the second turn, as it always had. Wet heat on her face. The orange seams thick along the walls. The passage dropping and twisting, the floor slick under her feet.
+Where it had been there was a deep bowl of black rock, wet and shining, with puddles in the low places and white salt crust along the old waterline high on the walls. The swimmer's body lay where Mother had left it in the passage above, half eaten. The human it had dragged into the shallows lay at the foot of Kesh's old drinking ledge, face down, very still.
 
-But something was different. She stopped at the third turn and lifted her nose.
+The hole in the far wall was bigger than it had been. The water had done that. Where the humans had cut a narrow square passage through the rock, propped with timbers, the rush of the pool had torn the timbers out and broken the edges, and now the hole was as high as Mother's shoulder and as wide.
 
-The steam was thinner.
+Cold air came through it. It smelled of mud and smoke and mules.
 
-She went on down. The heat was there, but less of it. The air did not press on her face. When she reached the ledge above the pool, she could see across it, all the way to the far wall, which she had never been able to see before through the haze.
+Kesh crossed the pool bed low and slow, along the rough rock, and came to the hole and put her face into it.
 
-The pool lay under her, black and steaming. The hammering was very close now. It came from somewhere beyond the far wall, from the rock below the waterline. Ring. Pause. Ring.
+It was a straight passage. She had never seen a straight passage. The walls were flat and marked all over with the bites of the humans' iron, and broken timbers lay along the floor in a tangle, and there was mud, and the stink of humans everywhere, old and new. Far down it, at the end, there was a small square of gray.
 
-Kesh looked down at the water. She looked at the rock beside the ledge where she had always slid in to drink.
+Not the green gray of the seams. A different gray. Paler. Wider.
 
-There was a band of wet dark stone along the wall, as wide as her foot. Above it the rock was dry and pale and furred with old salt. Below it was the water.
+Mother's shape went across it, dark, and then Rook's.
 
-The water had gone down.
-
----
-
-She came every bright time after that, and the band kept widening.
-
-The ledge where she had slid in to drink stood high and dry above the water now, and the salt-crusted rock under it was full of small holes and cracks that had always been under the surface, and the crunching things that had lived in them lay in the cracks, dead and white.
-
-The steam was nearly gone. The air in the passage was only warm, then barely warm. In the nest, the floor of the bowl, which had always held a faint heat from below, went cool under Kesh in the night.
-
-Mother noticed it before Kesh did. She got up out of the bowl in the dim time and went and lay pressed to the floor of the right-hand passage, where it was still warm, and she would not leave it.
-
-On the eighth day, Kesh saw the plated swimmer.
-
-It was lying in the shallows at the near edge of the pool, where the water had pulled away from a long slope of black rock. Most of its plated hide was out of the water. Kesh had never seen that hide before. It was broad and ridged and plated like the floor of the slope, gray-green and scarred, longer than Mother from nose to tail.
-
-Its head was turned toward the far wall. Toward the hammering.
-
-Its one eye was open. The other side of its head was a puckered pit, healed over, where the eye had burst in Mother's fire a long time ago.
-
-It lay still. Kesh lay flat on the ledge and watched it until the seams dimmed, and it never moved.
+Kesh went down the passage after them.
 
 ---
 
-The hammers broke through on the tenth day.
+It was night outside.
 
-Kesh was on the ledge. She heard the last ring of iron, sharper than the others, and then a crack, and then a sound she had never heard. A deep gulping roar from under the far wall, like stone drinking.
+Kesh stepped from the end of the straight passage onto a slope of mud and broken rock, and stopped, and crouched, and looked up.
 
-The pool began to move.
+The sky was there, as it had been on the nights in the snow. She had not seen it since the wolves.
 
-It went toward the far wall. All of it, all at once, in a long slow slide. A line of foam spread across the black water. The surface tilted and dimpled and began to turn, slowly, in a great circle, and in the middle of the circle a hole opened in the water, a spinning hollow, and the roar came up out of it louder and louder.
+It went up and up over her, black, and it was full of small cold lights, more than she could look at, and a thin pale curve of a bigger light low over the rise of the mountain.
 
-And from beyond the far wall, very faint, human voices. Shouting.
+The wind came across the slope. It was cold and it smelled of snow and of a hundred things she had no kinds for.
 
-The plated swimmer moved.
-
-It came off the black slope in a single surge, faster than anything that big should have moved, and went into the turning water and was gone.
-
-The roar went on. The pool went down and down. The black slope grew, and the far wall grew, and the hollow in the middle of the water widened until Kesh could see the bottom of it, a dark ragged hole low in the far wall with the water pouring into it.
-
-And lights.
-
-Human lights, beyond the hole. Orange. Swinging.
-
-Then the screaming started.
+Below her, down the slope, there was fire.
 
 ---
 
-It came through the hole in the far wall with the roar of the water. It was the screaming from the slope at dawn, the screaming of the human Mother had caught, but many of them, and it went on, and under it there was another sound.
+It was a human camp. Smaller than the one at the top of the slope. Kesh could see that one too, high above, on the rise of the mountain, a cluster of tiny lights around the black frame of the cage lift.
 
-A wet heavy crunching.
+But this one was close. A few hundred lengths down the slope, on a flat place by a stream, there were three fires burning low, and shapes of tents around them, and a line of big animals tied to a rope between two posts.
 
-The water went down to the level of the hole and stopped pouring. In the sudden quiet the screaming was very loud. A light spilled from the hole, swinging, and fell into the shallows and hissed and went out.
+Kesh knew the smell. It had been on the humans for two Thaws now, on their clothes and their boxes and the floor of the cage. Now she had the shape to go with it. Big. Long ears. Many of them, standing in a row with their heads down.
 
-Then a human crawled after it, on its belly in the wet, and got up, and ran along the black slope of the pool bed toward Kesh's ledge, slipping and falling and getting up.
+Mother was already among the rocks above the camp. Kesh could see her only because she knew where to look. A long low shape, flat to the slope, darker than the dark. Rook lay a body length behind her.
 
-The plated swimmer followed it out of the hole.
+Kesh went down to them slowly, on her belly, as Mother had taught her to go down on the grazers. She stopped a little way behind Rook and lay still.
 
-It came low and open, and there was something pale hanging from it, and it dropped that thing and went after the running human across the rock.
-
-The human reached the foot of Kesh's ledge. It looked up and saw her. It made a high thin sound.
-
-The swimmer took it by the legs and dragged it down into the shallows.
-
-Kesh did not wait to see the rest. She ran.
+Mother knew she was there. Her head did not turn. But her tail moved once along the ground, and lay still, and did not send her away.
 
 ---
 
-She ran up the right-hand passage with the screaming behind her, and Mother was already in the passage, coming down.
+They waited a long time.
 
-Mother had heard. She came down the slope at a heavy shambling run with her torn wing dragging and her face low, and she went past Kesh without a look. Kesh flattened against the wall and Mother's flank went by in a rush of heat, and Kesh turned and went after her.
+The fires burned down. The humans in the tents stopped making sounds, one by one. One human sat by the middle fire with a long stick across its knees, and its head went down slowly onto its chest, and came up, and went down again.
 
-They met the swimmer at the second turn.
+The mules shifted on their rope. One of them lifted its head and blew through its nose, hard, and stamped. Then another.
 
-It was coming up. It had left the human somewhere below, and the water was gone, and the steam was gone, and it was coming up the passage toward the warmth and the smell of the nest, slow and heavy, its belly scraping on the wet stone. Dark wet stained its face. Its one eye caught the orange light of the seams.
+They had smelled Mother.
 
-It saw Mother. It stopped.
+High above, at the camp on the mountain's rise, a barking animal began to bark. It was a single barking animal, and the bark was thin and far away, and it went on and on, and then a human voice up there shouted once and the barking stopped.
 
-Mother stopped.
+Nobody in the near camp woke. The human by the fire lifted its head and watched the slope toward the sound for a while. Then it put another stick on the fire and sat down again.
 
-They faced each other down the length of the passage. Neither of them moved. The swimmer gaped, slowly, wide, wider than Kesh's whole body, and a long low hiss rose from it, and its plated hide swelled.
+Kesh's belly was so empty it hurt. The smell of the mules came up the slope to her, warm and thick and close, and her jaws were wet, and every muscle along her sides wanted to go. She pressed her face to the cold mud and stayed. Rook lay in front of her with his tail stiff and his hindquarters bunched, and he stayed too.
 
-Mother's crest came up. Heat rose in her. Kesh smelled the hot smell rising, the smell from the pool, from the passage full of burning barking animals.
+Mother went.
 
-The fire did not come.
+She went down the last of the slope in a long low run, not fast, not slow, and the mules all lifted their heads at once and began to scream and pull at their rope. The human by the fire jerked upright. Its stick came up.
 
-Mother coughed. A short hoarse sound, with no light in it, and a puff of gray smoke curled from her and nothing else.
+Mother hit the mule line from the side.
 
-The swimmer came at her.
+She took the nearest one high and lifted it off its feet. The rope snapped. The whole line of mules broke apart and went in every direction, screaming, kicking, crashing through the tents. The fires scattered. Sparks went up.
 
----
+Humans spilled from the tents. They were shouting. Some of them had lights. Some of them had sticks like the one by the fire, bent, with a string across them, like the one Kesh had seen on the slope at dawn the day Mother caught the human on the slope and left it lying there.
 
-It came low and fast with its jaws wide, and it took Mother's foreleg. Kesh heard the scales crack. Mother screamed and threw her weight down on it and it held, and it began to roll.
+Mother did not drop the mule. She turned with it hanging from her jaws, kicking, and started up the slope.
 
-It rolled as it had rolled at the pool, the first time, when Mother had held its foreleg and it had spun her under. But there was no water now. There was only stone. It rolled and Mother went over with it, and her torn wing hit the wall of the passage and folded under her, and she screamed again.
+The human from the fire stood up and put its stick to its shoulder. It pointed the stick at Mother, at the place between her wings, as the thin one on the slope at dawn had pointed his at her head.
 
-Then she was on top.
-
-She had let it roll her all the way around, and she came over on top of it as it went over, so that it lay belly-up under her, and it still held her foreleg but its underside was pale and soft between the plates.
-
-She did not try to pull the leg free. She bit into the side of it, behind the plates, where the hide ended.
-
-The swimmer thrashed. It thrashed so hard that Mother was thrown against the wall and off it, and off it again, and its tail lashed the passage floor and cracked the stone. She held on. She held on with her eyes shut, as Rook had held the barking animal. She worked deeper.
-
-The swimmer opened. Mother's foreleg came free.
-
-She kept her grip.
-
-It took a long time. Kesh lay pressed against the passage wall and watched all of it. The thrashing slowed, and slowed, and turned into a long shuddering. Then the tail went still. Then the swimmer closed, slowly, on nothing.
-
-Mother let go. She stood over it with her sides heaving and her foreleg held up off the floor, dripping.
-
-Then she tore open its belly and began to eat.
+Below Kesh in the rocks, Rook's head came up. He had been at the rift top beside her that dawn. He had watched that stick snap.
 
 ---
 
-She ate a great deal. When she had finished, she called the young down, and they ate too, and the meat was rich and pale and tasted of the pool.
+Rook hit it.
 
-Kesh lay afterward against Mother's side in the passage, full, with the cold coming up from the floor.
+Kesh never saw him go. One moment he was lying in the rocks below her. The next he was in the firelight, low and fast, in his straight blind charge with his short leg skipping, and he hit the human behind the knees with his whole body.
 
-The air was moving. It had never moved down here before. It came up the passage from the empty pool in a long steady draft, cold and thin, and it smelled of the hole in the far wall, and of the dead human on the black slope, and of wet earth, and of something Kesh had not smelled since the slope in the snow.
+The human went down. The stick went off. It made its hard snap and something went whining away, high, nowhere near Mother.
 
-Sky.
+Rook was on top of the human. He had its arm in his jaws. It was screaming and hitting at his head with its other fist, and he held on, shaking, with his eyes shut.
 
-The hole in the far wall went all the way through. All the way out.
+Another human came running with a light. It saw Rook and stopped. It had a stick too.
 
-And on the draft, faint and far away, came the sound of hammers starting again.
+Kesh was moving before she knew it. She came down the slope from the rocks and into the firelight with her crest up and her wings half open, and she made the loudest sound she had. It was a hiss, a long tearing hiss, the sound the plated swimmer had made at Mother in the passage, and the human with the light swung toward her.
+
+It saw her. It stopped.
+
+From up the slope, out of the dark, Mother called.
+
+*Come.*
+
+Rook let go of the arm. He backed off the screaming human, and turned, and ran. Kesh ran beside him. They went up the slope together with the shouting behind them and the snap of the sticks, one, two, three, and the whine of things going past, and one of them struck rock beside Kesh and sent chips stinging into her face.
+
+They did not stop until they reached the straight passage.
+
+---
+
+Mother was inside, just past the opening, with the mule on the floor in front of her.
+
+She was standing very still. Her face was low over the mule. Something stuck out of her shoulder, high up, just in front of the torn wing. It was a short thin stick with a stiff tail of feathers on the end, and it had gone in deep, and blood ran down from it in a line along her side.
+
+She looked at Rook. She smelled him, all over, as she had smelled Kesh's face in the domed room, and she found the human's blood on his jaws.
+
+Then she lowered her head and licked his face clean. Slowly. All of it.
+
+Kesh stood at the opening of the passage and waited for her turn.
+
+Mother watched her. Then she bent and pulled at the stick in her shoulder with her teeth, and it came out with a wet sound, and she spat it on the floor and turned and began to drag the mule up the passage toward the pool.
+
+Kesh did not follow at once.
+
+She stood in the opening of the straight passage and looked down the slope at the camp. The fires were scattered and burning in the wrong places. Humans ran among them with lights. A mule was still screaming somewhere off the slope.
+
+And above them, higher up, at the rim of the light from the big camp on the mountain's rise, one small figure stood alone.
+
+It was not running. It was leaning on a stick, a long one, under one arm. It held a light in its other hand.
+
+The wind came down the mountain from it, and on the wind, faint, under the smoke and the snow, Kesh caught the dry dust smell.
+
+The small one was looking down the slope. At the passage. At Kesh.
+
+Kesh held still in the opening and did not go in. The lamp shook a little in the small one's hand. The dry dust smell came down the wind, and neither of them moved.

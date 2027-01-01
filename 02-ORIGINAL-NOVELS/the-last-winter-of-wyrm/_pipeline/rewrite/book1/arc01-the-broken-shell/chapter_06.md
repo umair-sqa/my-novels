@@ -10,9 +10,9 @@ The pale thing stood just inside the dark gap. Kesh could see its long snout, sw
 
 Mother walked toward it.
 
-She did not roar this time. She walked, slowly, with her crest up and her wings lifted a little away from her sides so that she looked twice her size, and with every step the heat came off her in a shimmer. The pale thing's snout stopped swinging. It pointed at her.
+She did not roar this time. She walked, slowly, with her crest up and her wings lifted a little away from her sides so that she looked twice her size, and with every step the heat came off her throat in a shimmer. The pale thing's snout stopped swinging. It pointed at her.
 
-Mother kept walking. When she was three of her own lengths from the gap, she stopped and opened her jaws, and the orange glow in front of her flared bright enough to throw her shadow on the wall behind her.
+Mother kept walking. When she was three of her own lengths from the gap, she stopped and opened her jaws, and the orange glow in her throat flared bright enough to throw her shadow on the wall behind her.
 
 The pale thing backed into the passage. Its claws tapped, faster now. Then they were gone.
 
@@ -46,7 +46,7 @@ The young grew.
 
 Kesh felt it more than saw it. Her body was heavier on her legs. She could climb the slope of Mother's forelimb now without falling off. The plates along her sides had hardened, and her wings had grown long enough that she tripped on the ends of them when she ran.
 
-The notch in her crest had scaled over. A dull pressure sat in her snout all the time and made her want to bite things, and she bit everything.
+The notch in her crest had scaled over. Her teeth ached all the time, a dull pressure in the jaw that made her want to bite things, and she bit everything.
 
 Rook was still bigger. Wisp was still smaller. But the difference was less than it had been.
 
@@ -84,17 +84,17 @@ Kesh jumped.
 
 She landed on it with her forefeet, badly, half on its hide and half on the stone. It squealed and twisted under her, just as it had under Rook. Its bite came around at her face. She saw the yellow curved teeth, very sharp, and she pulled away and they snapped on air.
 
-Then she bit it in the soft place under the head.
+Then she bit it on the throat.
 
-She bit the way Mother had bitten. She found the soft place and pushed her teeth into it and closed, and the fur filled her snout, and the animal's whole body went wild under her.
+She bit the way Mother had bitten. She found the soft place under the jaw and pushed her teeth into it and closed, and the fur filled her snout, and the animal's whole body went wild under her.
 
-Its legs raked her belly. Its claws were small, but they were hard, and they found the soft scales there and dug in. Its bite came around again and caught the side of her snout and held.
+Its legs raked her belly. Its claws were small, but they were hard, and they found the soft scales there and dug in. Its bite came around again and caught the side of her jaw and held.
 
 It hurt. It hurt so much that her eyes ran.
 
 Kesh held on.
 
-She held on while the animal kicked and twisted and bit her snout. She held on while its claws raked her belly raw. She held on with her eyes shut and her whole body shaking, and she could hear her own heart and the animal's heart, both of them fast, so fast they ran together, and then the animal's heart stumbled.
+She held on while the animal kicked and twisted and bit her jaw. She held on while its claws raked her belly raw. She held on with her eyes shut and her whole body shaking, and she could hear her own heart and the animal's heart, both of them fast, so fast they ran together, and then the animal's heart stumbled.
 
 It slowed. It stumbled again.
 
@@ -102,7 +102,7 @@ It stopped.
 
 Kesh did not let go. She held on until there was nothing left in the body under her but warmth. Mother had held the grazer until the eye went dull. Kesh held the same way.
 
-When she finally let go, the animal lay limp on the stone. Fur and blood filled her snout. The blood was the animal's, and some of it was her own, from the bite on her face. Her belly stung. Her legs would not stop shaking.
+When she finally let go, the animal lay limp on the stone. Fur and blood filled her snout. The blood was the animal's, and some of it was her own, from the bite on her jaw. Her belly stung. Her legs would not stop shaking.
 
 She looked across the chamber.
 
@@ -122,13 +122,13 @@ She went after him.
 
 She caught him at the rim of the bowl and bit his tail. He dropped the animal and turned on her, and she bit his face, right on the swollen snout, and he screamed and bit her.
 
-They fought over the dead thing in a rolling, snarling, scrabbling tangle, and she was smaller, and her snout was hurt, and her belly was raw, and he was winning.
+They fought over the dead thing in a rolling, snarling, scrabbling tangle, and she was smaller, and her jaw was hurt, and her belly was raw, and he was winning.
 
 Mother's *Stop* came down on them like falling rock.
 
 They broke apart. Rook backed off with his crest up and his snout bleeding again. Kesh stood over the dead animal with her legs braced and her whole body shaking.
 
-Mother got up. She walked over to them, unhurried, and lowered her muzzle between them. She sniffed the dead animal. She sniffed Kesh's bitten snout, and her raked belly. She sniffed Rook's snout.
+Mother got up. She walked over to them, unhurried, and lowered her muzzle between them. She sniffed the dead animal. She sniffed Kesh's bitten jaw, and her raked belly. She sniffed Rook's snout.
 
 Then she picked the dead animal up, carried it into the bowl, and set it down in front of Wisp.
 

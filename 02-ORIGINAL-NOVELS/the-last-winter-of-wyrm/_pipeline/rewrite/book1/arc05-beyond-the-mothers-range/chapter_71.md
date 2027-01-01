@@ -1,191 +1,229 @@
-# Chapter 71: The Old Gallery
+# Chapter 71: The Warden
 
-*The deep of the old mountain. Longcold, CR 619.*
+*The Cinderfall rift camp. Late Longcold, CR 620.*
 
-The chimney let them out onto the old ledge above the black water, and Kesh stopped there with her claws on the stone.
+Warden Aldous Fenn rode into the rift camp a little before noon, twenty-two days after the fight in the deep, with two clerks and six riders of the March behind him.
 
-The deep smelled wrong.
+The track up from Brackenford was still frozen in the shade and running with meltwater where the sun reached it. His horse was splashed to the girth. He got down by the mess tent without help, slowly, a thin gray man in a heavy coat, and handed his reins to the nearest rider and stood looking up at the black opening of the rift.
 
-Old stone lay under everything, damp and cold, the smell she had known before she knew anything else. But other smells cut across it. Burned oil from fire-cages. Iron that had been hot. Human sweat soaked into wood. And dust, fresh dust, pale and dry, the smell of rock broken open where no water had ever touched it.
+"Is the deep closed, Lieutenant?"
 
-Mother lowered her muzzle and smelled the ledge.
+Brisk came forward. "Since the morning after, Warden. A rope across the adit and a guard on it. Nobody has been below."
 
-A long crack ran across it where the path had always been smooth. Chips of pale rock lay in the crack, sharp-edged. Farther along, the wall was white where something had bitten into the mountain again and again in straight lines.
+"Good." Fenn pulled off his riding glove. The fingers of his right hand were stained dark with ink to the second knuckle. "Then let us not keep anyone waiting."
 
-Kesh touched one of the chips with her tongue. It tasted of nothing. Dust.
+Edda stood by the stores hut with the Company book under her arm and the brown book inside her coat.
 
-*Close.* Mother's call, low.
-
-Wisp went under her belly. Kesh came behind. They went along the ledge toward the galleries.
+The camp had been waiting for him for three weeks. The Company letter from Stonewake had come up the road nine days ago, addressed to Varro, and she had read it at her table and put it away in her case without a word. Since then she had worked as she always worked. Half the shelters had come down. The forge was cold. Most of the delvers had gone home.
 
 ---
 
-The first gallery had been made wider.
+The hearing sat in the mess tent, at the long table.
 
-Kesh remembered it low and dark, with a narrow turn where the roof pressed down on her folded wings when she was small. The turn was gone.
+Fenn took the end of it with his clerks behind him. One opened a fresh ledger. The other laid out the March seal on a square of cloth, and wax, and a stack of blank notices. Brisk stood at Fenn's right with his leather case open. Varro sat on the long side, alone, with her gloves on the table in front of her.
 
-The wall had been cut in long straight grooves, and the floor was covered with chips that rolled under her feet. Openings no taller than a human had been cut into the sides of it, and they went into the rock and stopped.
+Edda sat at the table's end with the Company book.
 
-Small sharp dents covered the floor where it had been leveled, thousands of them, the marks of iron striking stone. Some were old and dark with damp. Some were sharp and pale. The newest still had dust lying in them.
+Brisk read his report. He read it as he had read it to Varro, in the same voice, without leaving out a word. The cave at Hollin on the boundary of the lease, no stock under attack. The dogs and the springald above the pen and beyond the lease. The party sent into the deep, under a reading of the charter the Warden had never made.
 
-On a flat shelf of rock by the wall, the stone was black and greasy, and the burned smell lay thickest there. Fire-cages had stood on it, many times, for a long time.
+Fenn listened with his ink-stained hand flat on the table and did not interrupt.
 
-Mother passed it without stopping.
+"The count," he said, when Brisk had finished. "Recorder."
 
-At the next bend the passage opened over the black water, and there was the thing across it.
+Edda rose and read it.
 
-Two long timbers lay across the gap from one ledge to the other, with planks laid over them and ropes running along both sides, tied to iron rings driven into the rock. It sagged in the middle. When the cold air moved up from the water, it creaked.
+"Four men dead. Dace Holloway, dog master. Will Harrow and Davy Pask, of Ashbarrow. Orrin Teal, Company guard. Pask fell into the water under the old gallery. His body was not recovered." She turned the page.
 
-Beside the near end, a row of stones lay on the ledge.
+"Rafe Marr, captain of the hill parties, burned on the left arm, wrist to elbow. Nine others hurt. Five hounds dead in the gallery, three lost in the deep. The springald burned and destroyed below."
 
-Kesh knew them. She had felt their hum through her claws when she was small, a pressure that pushed her away, every time, from this crossing. Now they lay scattered and split, some rolled into the crack at the lip of the ledge. She put one foot among them.
+"Thank you."
 
-Nothing. They were only stones.
+She sat.
 
-Mother touched Kesh with her muzzle and turned her away.
+Fenn turned to Varro.
 
----
+"Factor. Your reading of the charter."
 
-They found the old gallery after many turns, deeper, where the humans' cuts did not go.
+Varro sat straight. "The charter gives the Company the deep to work. It binds the Company to keep its workings safe for the men in them. Three dragons had entered the workings. One had killed delvers in those galleries before. I defended the Company's people on the Company's ground."
 
-Its roof went up out of sight. Water had worn shallow channels down its walls. At the deep end, a seam of warm rock ran through the wall from somewhere much deeper in the mountain, and the stone round it was always warm to lie on.
+"Were any of the Company's people in the galleries when you sent the party?"
 
-Kesh knew the smell before she reached it.
+"No. Because the animals were."
 
-The hollow under the warm seam. The floor worn smooth by Mother's body over more sleeps than Kesh could count. In the dust at the far wall, the old shell pieces, gray now and thin as dead leaves.
+"And had the animals come into the workings?" Fenn's voice was quiet. "Or had the workings come to the animals?"
 
-No human smell had come this far.
+Varro did not answer at once.
 
-Mother went across the gallery and lay down in the hollow with a long breath. Her left foreleg went out stiff in front of her. The old seam on her shoulder was black with dried blood.
+"The old gallery was their den before the Company cut a gallery in that mountain," said Fenn. "I have Pell's first plan. The one he filed with the March when the charter was sealed, before the Company's copies were drawn. It is marked there, in his hand. *Den, occupied.* The Company's copies do not carry the note."
 
-Wisp turned once and lay down against Mother.
+"Yes," said Varro.
 
-Kesh walked the gallery from end to end, smelling it. Then she came and lay down against Mother's side on the warm stone.
+The clerk wrote.
 
-The mountain made its sounds round them. Water dripping into pools far off. A tick in the rock overhead. Once, very deep, a low sound that came up through the floor and went away again.
-
-Mother slept.
+Varro looked at the table. She did not ask who had drawn the Company's copies.
 
 ---
 
-When Kesh woke, the bats were moving.
+He gave his ruling before the afternoon meal.
 
-She heard them in a crack high in the gallery wall, a dry rustle and then their thin quick cries, too high to be anything but a prickle in her ears.
+He gave it sitting down, reading from a sheet he had written in the night at Brackenford, and stopped twice to correct a word in it with his pen.
 
-She climbed. The wall had holds, and she knew them still. She got her muzzle into the crack and the bats came past her in a rush, and she snapped and caught one and crushed it.
+All work in the deep at Cinderfall was suspended until the March's inquiry was done. No Company man or hired man was to go below the black water, cut stone, or set a lamp in the old galleries without his leave in writing.
 
-Wisp was on a shelf below, crouched flat. A bat came close past her and she struck it down with her good forefoot and caught it before it hit the floor.
+The Hollin lease was to be surrendered within thirty days, the sheep and pens and every piece of Company property taken off the ground, and the holding returned to the widow with a year's rent paid as damage.
 
-They carried them to Mother.
+The Company's charter gave it the right to work its surveyed ground. It gave it no right to hunt in its workings, and no right to call a den in the deep its own because a gallery had been cut beside it. A man might defend himself when he was attacked. He might not go looking for the attack.
 
-Mother opened one eye and took Kesh's bat, and ate it, and took Wisp's. Then she settled again.
+The Company's surface works in the rift, its roads and its other charters in the March were not touched by this order. The deep was.
 
----
+One half of the Company's bond lodged at Hearthmere was forfeit to the March, to be paid out to the households of the four dead and to Ashbarrow for its sheep. Lieutenant Brisk would ride to Hearthmere with the Warden and give his evidence to the inquiry in person.
 
-The black water was colder than Kesh remembered.
+"The March will write to the Company's board," said Fenn, "about four men dead and the ruling at Hearthmere set aside." He looked at Varro. "I understand the Company has already written to you."
 
-She went down to it on the next waking, by the ledge path that sloped to the water, where the rock was always wet. Wisp came behind her, close to the wall.
+"It has recalled me to Stonewake."
 
-Kesh put her muzzle near the surface.
+"Then we are agreed on something."
 
-Something moved in it. A pale shape, long and narrow, with no color in it at all, turning slowly under the water a little below her nose. It had no eyes she could see.
+Varro inclined her head.
 
-She struck.
-
-Water burst up over the ledge. Her jaws closed on nothing. The pale thing was gone.
-
-She waited. Another came, slow, along the rock where it went down under the water. She did not strike this time. She waited until it had come all the way to her, and then she put her muzzle in fast and closed her teeth, and came up with it twisting.
-
-It was cold and soft and tasted of the deep.
-
-Wisp lay flat on the rock beside her and watched. When the next one came along, she let it pass under her and then reached down with her crooked forefoot and hooked it out onto the ledge.
-
-They hunted until the water went still. They carried what they had up to the gallery.
-
-Mother ate. Then she got up, and walked once round the gallery on all four feet, slowly, and lay down again.
-
-Her left foreleg took her weight a little more than it had.
+The clerk sanded the page, and the other clerk took up the seal.
 
 ---
 
-Sleeps went by.
+Varro stayed at the table after the others had gone.
 
-Kesh learned the deep again. She learned it differently now. She went where she had never been allowed to go when she was small, up the cracks and along the high ledges and out over the black water on her wings, low, in the cold air that rose off it.
+Edda came in again for her ink, and found her there, alone, sitting with her gloves still off and her case shut in front of her.
 
-She found more bat cracks. She found the shallow pockets at the water where the pale things gathered thickest.
+The gloves lay on the table in front of her. Side by side, pointing the same way.
 
-Wisp came with her where the way was wide, and went ahead where it was narrow, and twice found holes that Kesh could not get into and came with something held in her forefeet.
+She looked at them a moment longer. Then she put them on, slowly, and rose.
 
-Mother's wound stopped bleeding. The black seam dried, and then the edges of it began to pull together.
+"Marr."
 
-But the human smells did not go.
+"Factor."
 
-They were in every gallery near the crossing. On the timbers. On the ropes. On a strip of cloth caught on a sharp stone, which smelled of sweat and smoke and hot iron, and which Kesh smelled once and left.
+"You'll have two books to keep, after I go."
 
-And they went on, past the galleries, into the new cuts.
+"I'll keep them."
 
----
+"Keep them apart." Varro picked up her case. "One of them is the Company's."
 
-Kesh followed the newest cut on a waking when Mother slept and Wisp was curled against her.
+She went to the flap and stopped there, as she had stopped at the flap of the record tent two springs ago with the bolt head wrapped under her arm.
 
-It went up through the rock in a long straight slope. Its walls had marks running across them, rows and rows, all the same. The chips on the floor rolled under her feet. The burned smell grew stronger and then fainter, and there was a crack in the roof where cold air came down, and under the crack the smell was nearly gone.
+"Your entries were always accurate," she said. "I read every one."
 
-The cut opened into the room of hanging teeth.
+Then she went out.
 
-Kesh knew it. Stone points came down from the roof in rows, pale and wet, some short, some so long they nearly touched the floor. Pools lay between them, flat and still. When she was small she had come here with Mother and Rook and Wisp and lain in the pools in the hottest bright times, when even the deep was warm.
-
-On the far side, where there had been a wall, there was a hole.
-
-Its edges were pale and raw. It went into the rock and down, a cut tunnel, square, as tall as a human with its arms up.
-
-Kesh crouched at the opening of it.
-
-Cold air came out. It smelled of dust and old burned oil. No sweat. No breath. No sound.
-
-She went in.
-
-It went straight for a while, then bent. At the bend a flat stone had been dragged aside, leaving a groove in the floor. Beyond it the tunnel went on a little way and stopped against a wall of rock that had not been cut.
-
-A piece of iron lay on the floor at the end, a bar with a flat blade at one end, its edge chipped.
-
-Kesh touched it with one claw.
-
-It shifted and fell over with a clang that went along the tunnel and out into the room of hanging teeth and round all the pools.
-
-She stood very still.
-
-Nothing came. Nothing moved anywhere.
-
-She turned and went to the warm gallery.
+She rode down for Stonewake at first light the next morning, with two Company men and a pack mule. Edda watched her go from the stores hut. She sat her horse very straight, the reins easy, and she did not turn toward the rift. At the first bend of the track she was gone.
 
 ---
 
-Mother was standing when she came in.
+Corrick left two days after her.
 
-She stood by the warm seam with her left foreleg set under her, and when Kesh came close she put her nose to Kesh's muzzle and smelled the dust there, and the old burned oil, and the iron.
+He had no stick. He walked with a pine pole he had cut and peeled himself, worn smooth already at the top. He had his pack on and a coil of rope over one shoulder and nothing else.
 
-Her nostrils went wide. She looked past Kesh, at the gallery opening.
+Edda found him at the bottom of the camp, by the stores, buckling the pack straps.
 
-Then she lay down again, facing it.
+"Stonewake?"
 
-Kesh lay down beside her, facing it too.
+"On foot. It's a good road in the thaw." He finished the strap. "Wanted to give you something, recorder. Before I went."
+
+He took a long bundle out from under the rope, wrapped in sacking, and unwrapped it.
+
+The springald bolt.
+
+Its iron head was black and scarred where the stone had broken round it. Near the head, caught on the barb, a rag of dark skin hung, dry and stiff and as long as a span, with three dark scales still set in it.
+
+"Cut it out of the gallery wall," said Corrick. "The morning after, before the Lieutenant put the rope up. Took me an hour with a chisel."
+
+He held it out.
+
+She took it. It was heavier than it looked. The head was silent now.
+
+"She'll put the dark one off when the thaw comes," said Corrick. "Drive her out. They do, the big ones, when the young are grown. She'll go west, the dark one. Same as the male." He looked up at the mountain. "She knows the whole range now. I've watched her cross it all winter."
+
+"Will she come back?"
+
+"Don't know." He shifted his grip on the pole. "Nobody knows what they do after. Nobody's ever followed one."
+
+He started down the track.
+
+"Corrick."
+
+He stopped.
+
+"In the gallery. Why did you put your stick down?"
+
+He thought about it, looking at the ground.
+
+"She was looking at me," he said. "And I'd nothing else to say to her."
+
+He went on down the road, and the pole went tap on the frozen ruts, and then on the wet ones, until the bend took him.
 
 ---
 
-Two sleeps later, the floor shook.
+Rafe was sitting on the steps of the stores hut that evening when she came out.
 
-It was very small. Kesh felt it in the claws of her forefeet, where they rested on the stone, more than she heard it. She went still.
+His left arm was strapped across him. The new skin showed pink and shiny at the edges of the dressing. He was looking down the track toward Brackenford, where the light was going.
 
-Wisp went still. Mother did not move, but her eyes were open.
+Edda sat on the step above him with the brown book inside her coat.
 
-It came again. With it, so faint it was almost nothing, a sound came up from far below, through the rock. A creak. Wood taking weight.
+The wind came off the mountain, cold. Below them the empty pens creaked.
 
-Kesh got up and went to the gallery opening.
+Neither of them said anything for a long time.
 
-From there, the passage went down in its long turns toward the crossing. She could not see it. But the cold air came up from the black water, and it carried rope and wet timber, and under them, thin and fresh, the smell of burning oil.
+"Does it hurt?" said Edda.
 
-She went down the passage, quietly, keeping to the wall, to the last turn above the water. There was a crack in the rock there, low, that looked down on the crossing from above.
+"When I move it."
 
-She put her eye to it.
+"Then don't move it."
 
-Far below, a light was moving out along the timbers over the black water.
+He made a sound that was almost a laugh.
+
+A mule called from the picket line. Somebody shouted at it.
+
+"Will's mother sent me a letter," said Rafe. "Thanking me for writing her. About it being quick."
+
+Edda looked at his head.
+
+"I told her you saw," he said.
+
+She did not say anything.
+
+He turned round on the step, carefully, with the arm, until he could see her. The white scar along his jaw was very pale in the cold.
+
+"Come home for the lambing," he said. "Mam's asked twice. There's a bed."
+
+Edda looked at the mountain.
+
+He waited. When she did not answer, he nodded, as if she had, and got up, slowly, using the wall, and went in.
+
+---
+
+Fenn sent for her before the evening meal.
+
+He was alone in the mess tent with one clerk. The lantern was lit. On the table lay a fresh book, bound in plain brown leather like her own, but new, and beside it the seal of the March on its cloth.
+
+"Miss Marr."
+
+"Warden."
+
+"You have kept two records at this camp. The Company's, which you were paid for." He looked at her coat, where the brown book made its square shape. "And another one."
+
+"Yes."
+
+"I have read the Company's. I have read the Lieutenant's reports. And I have read Pell's plans, which you copied." He laid the new book open. "The inquiry will take a year at least.
+
+The Company will send its own men. Ashbarrow will send its own. Someone has to keep the March's record of the mountain while that goes on. What was done here, and what is seen. Kept apart from both."
+
+Edda looked at the new book.
+
+She took the bolt out from under her arm, where she had carried it all afternoon, and laid it on the table beside the book. The rag of skin moved a little in the lantern's warmth.
+
+Fenn looked at it without speaking.
+
+"Enter that first," he said. "My clerk will keep the second copy beside you, in his own hand, and both of you will sign every page. Your brother captained the hill parties, Miss Marr. I know it. Two hands are better than one."
+
+He took up the seal, warmed the wax at the lantern, and pressed it onto the first page of the new book.
+
+Fenn said, "Under my seal."

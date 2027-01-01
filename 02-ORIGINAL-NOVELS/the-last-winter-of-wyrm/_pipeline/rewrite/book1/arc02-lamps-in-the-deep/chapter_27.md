@@ -1,149 +1,205 @@
-# Chapter 27: The Hounds
+# Chapter 27: The Fork
 
-*Cinderfall Wild Dungeon, the grazing gallery and the middle passage. Early Thaw, CR 614, the same night.*
+*The Cinderfall rift camp, then the middle passage below the gallery. Early Thaw, CR 614, the morning after the hounds.*
 
-Wisp went up the wall above the humming line before the cage had reached the bottom of the stair, and Kesh went after her along the crack, the prickle of the stones singing along her scales.
+Four hounds came up the stair at dawn.
 
-It was a hard climb. The holds Wisp found were small, and Kesh was heavier than her, and twice her hindfeet slipped and she hung by her foreclaws over the opening with the sting of the line rising up at her belly like heat off a fire.
+Edda was at the winch when the cage rose out of the dark, and she saw them before anyone else did. They lay in the bottom of the cage in a tangle with Holloway kneeling among them. One had no hair left along its hide, only red wet skin that smoked a little in the cold.
 
-Wisp did not turn. She went sideways along the crack above the opening, flat to the rock, her tail out stiff behind her for balance, and dropped down on the far side, past the last of the pale stones, onto the floor of the passage.
+One held a foreleg off the floor. The other two were whole, and they would not stand up, and when the cage door swung open they did not move until Holloway lifted them out one at a time and set them on the snow.
 
-Kesh dropped after her. She landed hard and rolled and came up with her crest flat and her heart going.
+He did not say anything. He took the burned one in his arms and carried it into his tent, and a little later the camp heard one sharp crack from inside, and then nothing.
 
-Behind them, in the gallery, the cage clanked against the bottom of the stair.
+He came out without it. He sat down on a box at the tent door and stayed there while the camp ate, and while it packed, and nobody went near him.
 
-This time there was no light. The fire-cages stayed above. Only the clank, and the creak of the side of the cage swinging open, and then a sound Kesh had never heard.
+"Eight," said Hask, at the cookfire. He said it quietly, to his bowl. "She killed eight of them."
 
-It was a voice. The creaking voice of the bent human. It said one short sharp word, low.
+"She was meant to be asleep," said one of the delvers.
 
-Then the claws spilled from the cage. Many claws, on stone, all at once.
+Edda had heard it too, the night before, through the canvas of her tent. Varro's voice, low and even, by the winch. *Dogs down at midnight, while the dam sleeps. Flush one of the young out past the line and we have it in a net by dawn.* And Holloway's, cracked and stubborn. *They lay down flat, Factor. They're not ready.* And then the winch turning anyway.
 
----
+"She killed some of them," said Pell. "Some of them will be lying down there for another reason. She burned the passage. That's what the stink was, on the wind at midnight." He turned to the delvers. "You heard Master Holloway's horn. You heard what answered it. Think on that before anyone tells you this is a cave like the Stonewake deeps."
 
-Kesh and Wisp ran.
+Varro stepped from her tent with the vellum map rolled under her arm.
 
-They ran down the passage toward the fork, toward the nest, toward the low gap where the domed room was, and behind them in the gallery the claws spread out. Kesh could hear them. They were fast and light and they did not stop and start the way the gray animals of the snow had. They ran in a steady long-legged lope, all together, across the gallery floor.
-
-To the near opening. To the humming line.
-
-They kept running.
-
-Kesh heard them go over it. There was a faint crackle, like fat dropped on coals, and a yelp, one, high and short, and then the claws were in the passage behind her and coming fast.
-
-The line had not stopped them. It stopped things bigger than they were. It had stung one, and the others had gone through.
-
-And they had her smell. Hers and Wisp's. Fresh, on the floor of the passage, where she had dropped from the wall.
-
-Ahead, around the bend, the sound came again. *Come.* Closer. Mother.
-
-Kesh ran harder.
+"It's a cave like any cave," she said. "With a wounded animal in it. Bring your packs, Captain."
 
 ---
 
-She came around the last bend before the fork and Mother was there, filling the passage, with Rook pressed against her side.
+They went down in the middle of the morning, in three loads, with the lamps lit before the cage left the light.
 
-Mother's crest was up. Her wings were half open. She faced past Kesh, down the passage, at the dark and the coming claws. She did not look at Kesh at all. She made a short hard sound, the one from the top of the stair, the one that meant flat, down, still, and swung once toward the low gap of the domed room.
+Edda went in the second load with Ashe and his two boys and their boxes. The cage swayed and turned on its rope. The rock went by, wet and black and scored with old claw marks, and then the walls opened out and the lamplight fell away into the gallery.
 
-Kesh went into the gap. Wisp went in ahead of her. Rook went in after, shoved by Mother's snout.
+It was cold. Colder than yesterday. The seams in the walls gave their dim green glow, and the lampmoss lay pale on the floor in the trampled patches, and the air smelled of burning.
 
-Then Mother turned around in the passage, slowly, until her tail was to the gap and her face was to the bend, and she lay down across the opening like a stone rolled across a door.
+The three ward lines were still in place. Edda saw the little stones as she stepped out, set in their rows across the gallery's far openings, each one with its scratched circle and its dull gray shine. Ashe went to the first line and knelt and laid his ringed palm flat on the rock near it, and held it there.
 
-Kesh crawled up beside her, inside the gap, where she could see past.
+"Still holding," he said.
 
-The claws came around the bend.
+"Did they stop her?" said Varro.
 
----
+"She never came to them." Ashe stood up and wiped his coat. "She held the passage beyond. She let the hounds come to her."
 
-There were twelve of them. She saw them come, gray and long and low, around the bend in a single rush, and the passage was full of them, the way the gallery had been full of humans.
+"The hounds went straight through your line," said Pell. "I heard one yelp, and that was all."
 
-They saw Mother. They did not stop.
+"A line bites by weight. A hound feels a wasp. A cave bear feels a kicked horse." Ashe closed his box. "She would feel a branding iron. It was never set for dogs, Captain. Dace drove them through it, and they went."
 
-The first two went for her face. They came in from either side, low, and leaped, and they were fast, faster than the gray animals of the snow. Mother came around and took one of them out of the air. Her jaws closed on it and she threw it. Kesh heard bone go.
+"Then we'll go to her. Open it."
 
-The second one got her by the side of the jaw. It hung there, sunk in, its long body swinging, its legs scrabbling.
+Ashe lifted three stones out of the middle line with a pair of iron tongs, one after another, and laid them in a lined box. The hum in Edda's teeth, which she had not noticed until then, dropped away. There was a gap in the line now, an arm's length wide.
 
-Mother slammed against the wall of the passage. The barking animal let go. It fell. It did not get up.
-
-The rest held off at first.
-
-Four of them stopped just out of reach and stood there in a row across the passage, barking, a deep hammering bark that filled the stone and never stopped. Every time Mother swung toward them they jumped away. Every time she swung aside they came in again, barking, a little closer.
-
-And while she was on them, the others came in low along the walls.
-
-They hit her all at once, everywhere. On her forelegs. High on her sides. Two of them hanging. On her wing where it lay along her side, and Kesh heard the membrane tear. They were biting and letting go and biting again, the way the gray animals had bitten Kesh, but faster, harder, and there were so many that Mother could not turn to all of them.
-
-There was no room to turn in the passage. She lay where she was across the gap and fought with her forefeet and her weight. She came down on a barking animal and threw it. Her forefoot came down on another. She swung into the wall again and crushed one against the rock.
-
-They kept coming.
-
-One got past.
-
-It came low along the wall, under Mother's forelimb, through the narrow space between her and the gap, and it was inside.
+They went through it in single file. Pell first, with a lamp and a boar spear. Then four delvers with crossbows. Then Ashe and the boys. Then Edda, with her book in her coat and her lamp held high, and Varro behind her, and the rest behind Varro.
 
 ---
 
-It was bigger than Kesh. Taller and longer in the leg. It came into the domed room low and went straight for Wisp, because Wisp was the smallest.
+The passage beyond the middle opening ran down and to the left. Edda had mapped the first two hundred paces of it last Thaw, from the gallery, by lamplight and guesswork. She had it wrong.
 
-Wisp went up. She went up the side of the domed room like a lizard up a tree, finding holds in the old dark seams that nobody else could see, and the barking animal leaped after her and closed on her hindleg and pulled her down.
+It was wider than she had drawn. The roof was higher. The floor was rough, broken in places by old cracks running across it, and the walls were scored with marks that went higher than her head.
 
-Kesh hit it in the side.
+There was a dead hound sixty paces in. It lay on its side against the wall, broken, and it did not move. The second was ten paces beyond, crushed flat at the hips. Then two together, stiff and open.
 
-She hit it low, the way she had hit the young grazer, and it went over, and Wisp's leg came free. It rolled. It came up at once, faster than anything Kesh had fought, and turned on her.
+Then the black.
 
-Rook hit it from the other side.
+The walls were black. The roof was black. The floor was black, a slick greasy black that came up on Edda's boots. And in the middle of it, piled where they had fallen, were three more of Holloway's hounds, and they had become shapes. They had burned to the bone on the side that had faced the fire.
 
-He came across the domed room in his straight blind charge with his short leg skipping, and he took it by the throat.
+One of the delvers turned around and was sick against the wall.
 
-It shook him hard from side to side. But he held. He held with his eyes shut and his whole body flapping off the barking animal like a rag.
+Nobody said anything to him.
 
-Kesh got its foreleg.
+Edda stopped short of the black and studied the floor. There was blood on it, under the soot. A great deal of blood, dark, in a wide smear across the passage. It went away down the passage in a trail of round drops, each one the size of her palm, toward a fork ahead.
 
-She bit down above the foot, as she had bitten the wolf, and felt the bones move, and held. The barking animal went down on that side. It went down with Rook on it and Kesh on its leg, and it fought, and they held it, and Wisp came down off the wall and bit it on the nose, and it screamed.
+"Hers," said Pell.
 
-It was a long time before it stopped.
+"How much?" said Varro.
 
----
+Pell knelt and touched one of the drops and rubbed the smear away. "Enough to slow her. She'll live." He stood up. "She's lying up. Close. With whatever's left of her young."
 
-When Kesh let go, the passage outside was full of light.
-
-It was orange. It was coming from the gap, from the place where Mother lay, and it was too bright to look at, and there was a sound with it like the roar of the mountain when the quake came, but short, a great hoarse cough of fire.
-
-Then a stink, of burned hair and burned flesh, rolling in through the gap in a black cloud.
-
-Then the screaming of the barking animals, and their claws, many of them, going away down the passage, fast. Yelping. Fading.
-
-Then nothing.
+"Then we've got her," said Varro.
 
 ---
 
-Mother came into the domed room a long while later, when the smoke had thinned to a gray haze along the roof and the passage outside had gone quiet.
+Ashe set the new line across the fork.
 
-She came in slowly. She had to turn to fit through the gap, and when she did, Kesh saw the side of her jaw. The skin there hung open in a flap the size of Kesh's head, and under it was pale bone, and blood ran from it in a steady thin line.
+The passage split there into two ways, a wide one going on down to the right and a low one breaking off to the left. The blood trail went to the left, toward a gap in the wall so low that a man would have to crawl.
 
-There were punctures along both forelegs, rows of them, small and deep. The wing that had lain along her side was torn from the trailing edge almost to the second finger, and she held it half open, away from her, so it would not drag.
+Ashe knelt at it with his palm flat on the rock. Then he took eleven stones out of his boxes, one by one, and set them in a curve across the left way, a pace from the gap. He worked slowly.
 
-She did not lie down at once. She stood over the three of them and smelled each one. Rook first, where the barking animal had shaken him. Then Wisp, longer, at the hindleg.
+He scratched each circle fresh with an iron awl and blew on it before he set it down. When the last stone touched the rock, the hum came up through the floor into Edda's boots, low and steady, and every lamp flame in the passage leaned away from the gap.
 
-The barking animal had gone in above the hock and come out again, and the leg bled, but it held Wisp's weight. Mother licked it. She licked it slowly, until the bleeding slowed.
+"There," said Ashe. "She comes from there, she comes hurting."
 
-Then Kesh. Mother's nostrils went over her face, her crest, the old notch. She found nothing new, and a long low rumble went out of her, and she lay down.
+"And if she doesn't come?" said Pell.
 
-She lay down on her good side with the torn wing folded loose over the three of them, and the dead barking animal beside them, and she did not get up. The smoke still hung in the gap. None of them moved.
+"Then she starves in there," said Varro. "Or we go in when she's weak enough. Either way, we know where she is."
+
+Edda wasn't listening. She had gone along the left wall a little way, past the end of Ashe's curve, where the floor rose in a shelf. There were marks on the shelf. Small ones, in the soot that had settled there, much too small to be the dam's.
+
+Three toes in front and one behind, each with a hooked claw. A drag mark between them, where a tail had lain. And beside them another set, narrower, with longer toes.
+
+Two young. Fresh, laid down since the soot settled. They had come this way in the night, running, toward the low gap.
+
+She crouched down with her lamp beside her and opened her book on her knee. She drew the tracks. She drew them as her father had shown her to draw sheep tracks for the reeve, with a line for scale and the depth marked. She counted the toe pads. She measured the stride against her thumb.
+
+A grain of grit ticked onto the page. Then another. She brushed them off and glanced at the roof. There was a crack above the shelf, thin and pale, and a fine dust was sifting out of it and drifting down through her lamplight.
+
+There was a crack in the shelf too, under her knee, running toward the wall. The soot along its edges was clean. It was new.
+
+She noted it in the margin, as she noted everything, and went on with the tracks.
+
+She was drawing the third track when the floor moved.
 
 ---
 
-They ate the barking animal before the bright time.
+It was small at first. A shiver. The lamp flame jumped, and a trickle of grit came down from the roof onto the page, and somewhere along the passage a delver said, "Hey."
 
-Mother opened it. She held it down with a forefoot and tore the belly in one pull, and pushed it toward them with her snout, and they went in under her and fed.
+Then the mountain spoke.
 
-It was neither elk nor the gray animals of the snow, though it smelled close to them. It was lean and dark and tasted of the human places, of smoke and of the iron of the cage and of something salty and sour that Kesh had smelled on the small human.
+It was the sound from last night, the long grinding roar from deep under the slope, but closer now, all around her, in the rock under her knees. The floor tilted. Edda slapped the stone to stop herself sliding and the shelf under her cracked across with a sound like a branch breaking.
 
-Kesh ate until she hurt, and then lay with her crest on Mother's foreleg and listened to Mother's heart. It was slow. Slower than it should have been. And between the beats, every so often, the blood from Mother's jaw dripped onto the stone with a small soft sound, and did not stop.
+She heard Pell shout her name.
 
-Far off, down in the gallery, a horn blew. It blew three times, high and thin. Then a voice. The creaking voice of the bent human. It was calling. It called one sound, over and over, and then another, and another.
+The shelf went.
 
-Kesh listened. The sounds meant nothing to her. But she knew the shape of them. It was the shape Wisp's thin piping had made, when the mountain fell. It was the shape of the *Come* sound.
+It went all at once, the whole slab of it, and Edda went with it into a gap that had not been there a moment before. She fell against rock and off rock and against rock again.
 
-He was calling them by name. And most of them were not coming.
+Her lamp went somewhere below her, a spinning point of light that hit something and went out. Her book left her. She clawed at the walls going down and they tore her nails.
 
-Down the passage the cracked voice called again, waiting on the stone: "Come on."
+Then her right foot hit stone and the rest of her came down on top of it.
+
+She heard the bone go before she felt it. A dull snap, inside her boot.
+
+Then she felt it.
+
+---
+
+Edda lay still for a while and did not do anything but wait.
+
+She was on a slope of loose rock, head lower than her feet. Things were still falling around her. Pebbles. Grit. A slab the size of a table came down somewhere near her and broke, and the dust of it filled the air.
+
+Then the falling stopped, and there was only the dust settling.
+
+"Marr!"
+
+It came from above. Far above. Muffled, as if through a wall.
+
+"Marr! Edda!"
+
+"Here!" She meant to shout it. It came out as a croak. She coughed the dust out and tried again. "Here! I'm here!"
+
+"Are you hurt?"
+
+"My foot. My ankle. I think it's broken." She turned her head. Above her, high up, there was a crack of dim light, lamplight, a crooked thread of it. It looked impossibly far away. "I can see your light."
+
+"Don't move. We'll get a rope down to you. Don't move."
+
+She heard them working. Voices, Pell's and Hask's and Ashe's. The scrape of rock. Someone said, "It won't take a man, Captain, it's too narrow," and Pell said something short and hard, and the scraping went on.
+
+The floor shook again.
+
+It was a smaller shake this time. Only a tremor. But Edda felt the rock under her shift, and heard, high above, a long slithering rush, like gravel poured from a sack.
+
+The crooked thread of light went out.
+
+"Captain?"
+
+Nothing.
+
+"Captain Pell!"
+
+She heard voices. Very faint. Shouting. Then they went away from her, toward the gallery, fading, until she could not hear them at all.
+
+---
+
+It was a long time before she moved.
+
+When she did, she felt along herself slowly. Her coat was torn. There was blood on her face from a cut over one eye, and her palms were raw, and her nails were broken to the quick.
+
+Her right boot was tight. It was very tight, and getting tighter, and when she tried to move the foot inside it the dark went white for a moment and she heard herself make a sound.
+
+She lay still until it passed.
+
+Then she sat up, carefully, using her arms. There was light down here. She had not seen it at first. It was faint and green, coming from the walls, from thin seams in the rock like the ones in the gallery, and from a pale fuzz along the floor at the bottom of the slope where she lay.
+
+Lampmoss. Enough to show her the shape of things. A crack, long and narrow, high-walled, running away in both directions.
+
+She felt at her belt.
+
+Her knife was there. Her water skin was there, full. The canvas pouch that Pell had made every member of the party carry, with a day's food in it, was there. Two rounds of the honey bread they had brought from Brackenford, wrapped in a cloth. A piece of hard cheese.
+
+Her book was gone.
+
+She sat in the green dark and thought about the book for longer than she thought about her foot.
+
+Then she stopped thinking about it, because she heard something.
+
+It came from along the crack, from the left, from beyond the lampmoss. A sound so small she almost missed it. A click, on stone. Then a slow pull of air, in, through a nose, testing.
+
+Edda held still.
+
+The smell came to her before anything else. Smoke. Old blood. And under them a dry hot smell, like a forge with the fire banked, that she had smelled once before, a year ago, in a gap in the rubble at the bottom of the stair.
+
+Something was coming along the crack toward her. Low to the ground. Slow.
+
+Edda drew the knife and held it out into the green dark.
+
+"Stay back."

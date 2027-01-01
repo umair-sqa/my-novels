@@ -88,15 +88,15 @@ From one of the dark gaps came a sound. It was a long way off. It was a soft, we
 
 Nothing came from the dark.
 
-She returned to the warm stone. Rook was in the warmest part again, by Mother, and he showed her the white points along his snout.
+She returned to the warm stone. Rook was in the warmest part again, by Mother, and he showed her his teeth.
 
 Kesh did not go around him. The warm place was the only heat that stayed, and Rook was in it.
 
-She walked straight at him. When he lunged she ducked under his snout and shoved into him. It was a clumsy shove. He was heavier, and he did not fall. But he rocked, and his hindfoot slid on the grit, and for one beat of her heart the warm place was open.
+She walked straight at him. When he lunged she ducked under his jaw and shoved her shoulder into his chest. It was a clumsy shove. He was heavier, and he did not fall. But he rocked, and his hindfoot slid on the grit, and for one beat of her heart the warm place was open.
 
 She pushed into it.
 
-Rook bit her on the tail. She bit him on the foot. They rolled together against Mother in a hissing, scrabbling knot of wet wings and needle points, and the grit sprayed out of the bowl, and Mother slept on. Her eye did not open.
+Rook bit her on the tail. She bit him on the foot. They rolled together against Mother in a hissing, scrabbling knot of wet wings and needle teeth, and the grit sprayed out of the bowl, and Mother slept on. Her eye did not open.
 
 Mother had heard every hiss of it. She left this to them.
 
@@ -114,7 +114,7 @@ Mother looked down at him.
 
 He squealed again. His crest was up. He squealed until his whole body shook with it.
 
-Kesh found that she was squealing too. She had not decided to. The hunger had made the sound, and now it would not stop.
+Kesh found that she was squealing too. She had not decided to. The hunger had made the sound in her throat, and now it would not stop.
 
 On the other side of the nest Wisp joined it, a weak piping sound like wind through a crack.
 

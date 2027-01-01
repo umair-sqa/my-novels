@@ -1,143 +1,177 @@
-# Chapter 7: When the Mother Leaves
+# Chapter 7: The Survey Camp
 
-*Cinderfall Wild Dungeon, the nesting chamber. Highsun, CR 612.*
+*The south wet crawls of the Cinderfall Basin, above Reedwater. Highsun, CR 612.*
 
-On the fourth bright time without Mother, Rook went out across the floor.
+The marsh steamed in the morning, and Edda Marr wrote the temperature of the first crawl with her boots in the warm mud.
 
-Kesh watched him from the warm middle of the bowl. He walked to the rim and stood on it, his blunt snout toward the middle gap where Mother's smell was strongest. His sides were thinner than they had been.
+She was sixteen, eleven weeks an apprentice, and Captain Pell had given her the book because her figures were neat and because nobody else wanted the wet work. The water left the rock hot enough to sting. It ran down through the reeds toward Reedwater, and the reeds stayed green while the rest of the basin went brown.
 
-All their sides were thinner. The last thing Mother had brought them was a blind cave fish, and that was four sleeps ago, and there was nothing left of it but a smear on the grit that they had licked until it shone.
+"Again," said Pell.
 
-Rook stepped off the rim.
+Edda dipped the glass and waited. "Same as yesterday. Hot as a bath. The air still comes out warm, on and off."
 
-He went fast. His claws clicked on the bare rock, his wings held tight to his sides. He reached the middle gap, stood in it a heartbeat, a small dark shape against a bigger darkness, and the cold draft ruffled the edges of his wings.
+Pell stood with his map on a flat stone. He was a broad man with a gray beard cut square, and he did not look at the crawl. He looked at the cliff above it.
 
-Then he went in.
+"Brannick's on the third crawl," he said. "Eleven days. He says the mountain breathes."
 
-Kesh got up.
+"Does it?"
 
----
+"Mountains don't breathe, Marr. Dungeons do. Write the wind."
 
-Wisp had not moved much in the last two sleeps. She lay in the warm middle of the bowl with her snout on her forefeet, and when Kesh pressed against her she did not press in return. Her heart had gone a little way down the well again.
+Jory came up the sheep track with a pike on his shoulder and mud to the knee. "Tobin says the mule won't drink. Keeps looking at the reeds."
 
-Wisp lifted her narrow head as Kesh passed. Her eyes followed Kesh to the rim of the bowl, and stayed on her.
+"Mules look at everything," said Pell. "Tell Tobin to hobble her higher."
 
-Kesh stood where Rook had stood. The cold from the three gaps slid over her feet. It was colder than it had been when Mother was here, or else she was hungrier. She could not tell the difference anymore. Hunger had gotten into everything, into the cold and the drip of the water, until it was all one hollow ache.
+Edda wrote the wind. Then she wrote what the old woman in Reedwater had told them when they bought eggs. *The crawls are for winter. Things come out.*
 
-Mother's scent came from the middle gap. It was days old, and thin. It was still the best thing Kesh had ever smelled.
+Pell read it over her shoulder. "Old women say that about every hole that steams. Doesn't make it a dragon."
 
-She stepped off the rim.
+"What would make it a dragon?"
 
-The floor of the chamber was rough under her feet and cold as water. She crossed it fast, low, belly close to the stone. At the middle gap she looked toward the nest.
-
-The nest looked small from here. It was a pale bowl of grit in a ring of orange light, with the dark walls rising all around it, and in the middle of it lay Wisp, a thin gray shape, watching.
-
-Kesh went into the passage.
+"Tracks. A kill. Something that looks back at you." He folded the map. "We don't have any of those. We have hot water and a scout who is bored."
 
 ---
 
-The passage was narrow, and it went down.
+They walked the line of crawls before noon.
 
-It was dim, though. The orange seams ran along the walls here too, thinner and fainter, like veins under skin. They gave just enough light to show the floor, which was smooth and worn into a shallow trough down the middle. Mother's trough. Mother had walked here so many times that the rock had worn away under her feet.
+There were seven openings, low and black, each with warm water pouring out. At the fifth, Edda found a print in the mud that was not a boot and not a sheep. Four long toes. A claw mark at the end of each. The print was bigger than her two hands together.
 
-Kesh followed it. The cold grew. The smells changed. There was water somewhere ahead, running water, and the musk of the thick-hided grazers, and something green and wet that she did not know, and many small smells, quick and sharp, that came and went.
+She crouched over it. The mud was still soft. Whatever had stood there had stood there after the last rain.
 
-Rook's smell was strong on the floor. She followed that too.
+"Pell," she said.
 
-Partway down, the passage widened into a low room where the ceiling came down in hanging teeth of stone, and the floor was littered with broken rock. Kesh stopped at the rim of it. Something had moved among the rocks.
+He came and looked. He did not touch it. He measured it with the span of his hand and said nothing for a while.
 
-She held still. Her nostrils worked. The small quick smell was there, very close, the smell of the long-tailed things that had stolen the eggshells. It came from under a flat stone a few lengths away.
+"Cave boar don't leave that," said Jory.
 
-Kesh went low.
+"No," said Pell. "They don't."
 
-She did it the way she had done it with the brown animal, belly to the rock, slow, every foot set down without a sound. The flat stone was tilted on a smaller one, and under its rim there was a gap as wide as her snout, and in the gap, something small and fast. She could hear it. Fast, tiny stirrings. Two hearts, or three, beating like rain.
+Edda drew the print in the book, with the measure beside it. Her pencil shook once, and she pressed harder until it stopped.
 
-She pushed her snout into the gap.
+"Could be an old bear," Jory said.
 
-The hearts exploded. Small bodies burst from the far side of the stone and scattered across the room, squeaking. Kesh pulled free and spun. Most of them were already gone, into cracks and under rocks. One ran straight past her nose.
+"Bears don't come to the crawls in Highsun," said Pell. "Write it as found. Don't write what you think it is."
 
-She snapped and caught it.
-
-It was tiny. It was barely a scrap. It wriggled once and she bit down and it stopped, and she swallowed it whole, fur and tail and all, and it went down in a warm lump and was gone.
-
-Her belly clenched around it and asked for more.
-
-She stood in the room of hanging teeth, and looked at the cracks where the others had gone. There was no getting into them. They were too narrow even for her snout. From inside one of them, very faintly, came a small furious chittering, as if something were complaining about her.
-
-The taste stayed on her tongue. She went on down the passage, following Rook's smell, and the taste stayed with her all the way to the fork.
-
-She found him where the passage split. He was standing at the fork with his snout going from one opening to the other, and when he heard her claws he spun around. Then he saw who it was. His crest came down.
-
-Mother's smell went into the right-hand opening. It was faint there, and old.
-
-The other opening sent out cold air and the smell of water, and from it came a faint sound, a rushing, like wind.
-
-Rook went toward the water.
-
-Kesh caught his tail. He spun and snapped at her, and she let go, and they stood face to face in the dim orange light with their crests half up.
-
-She only knew that the water smell was strong and the Mother smell was weak, and that Mother had not returned. The water would not bring Mother home. Wisp was still in the bowl.
-
-Somewhere behind them, up the passage the way they had come, a small sound carried down through the rock. It was thin and high and far away.
-
-It was Wisp.
+Edda wrote: *Print, fifth crawl, four toes, clawed. Fresh.*
 
 ---
 
-Kesh ran.
+In the afternoon a rider came down from Brackenford with a letter for Pell.
 
-She ran up the worn trough with her wings knocking against the walls and her claws skidding on the smooth rock. She heard Rook behind her, his sides working in harsh grunts. The passage was longer going up than it had been going down. The light grew so slowly that it seemed never to grow at all.
+Pell read it twice and put it inside his coat. "Company wants the crawls finished before the rains. Brannick stays on the third. We camp on the rise tonight, where we can see his fire."
 
-Wisp's cry came again. Then it stopped.
+"And if the mountain keeps breathing?" Edda asked.
 
-Kesh burst from the middle gap into the chamber and the smell hit her before anything else did.
+"Then we write that too." He looked at her book. "You keep the hours. If anything comes out of that water, you don't go down to look. You call me."
 
-Old stone. Wet skin. Something sour.
+"Yes, Captain."
 
-The pale thing was in the chamber.
+Jory grinned at her. "Scared, Marr?"
 
-It stood on the floor between the left-hand gap and the nest, long and low and pale as a root dug out of the ground. It was bigger than Kesh remembered. Its body was as long as Mother from crest to wing-root. Its narrow snout swung from side to side over the floor, close to the stone, tasting, and its claws made the soft tapping sound with every slow step.
+"I'm writing," she said.
 
-It was going toward the bowl.
+They made the camp on the rise above the third crawl, where the reeds opened and the cliff stood black behind Brannick's tent. His fire was a small yellow point. The mule, Tansy, stood tied by the alder, ears turning.
 
-Wisp was not in the bowl.
+Edda sat with the book on her knee and watched the crawl.
 
-Kesh's eyes found her and lost her and found her again. She was against the wall to the left of the nest, pressed flat in the shadow where the orange light did not reach, and she was so still that she might have been a stone. Her narrow head was turned toward the pale thing. Her eyes were very wide.
+The water ran. The steam lifted and thinned. Every so often the dark of the opening pushed out a warmer breath, and the reeds leaned away from it, and leaned back.
 
-Beside her, in the wall two lengths to the left of the nest's rim, there was a crack.
+"It's doing it again," she said.
 
-Kesh had never noticed it. It was a dark seam in the rock, low down, no higher than Mother's knee and barely as wide as Rook's body. Wisp lay right beside it. Her flank was half inside it. She had found it, the way she found things, by looking.
+Pell did not look up. "Count the breaths. That's your work tonight."
 
-The pale thing's snout swung toward the wall.
+She counted. The breaths were slow. Slower than a horse. Slower than a man asleep.
 
-Kesh did not decide anything. Wisp was too small to outrun it, and the bowl was empty, and the pale thing was already turning. She went.
+Down by the fire, Brannick stood up and looked at the water, then sat again. He was too far to hear. He lifted a hand once, toward their camp, and went back to his book.
 
-She went across the floor of the chamber, low and fast, and the pale thing's head came around toward the sound of her claws. It had no eyes.
+Edda wrote the hour. She wrote the count. She did not write that the print in the mud had looked, to her, like the start of something that could climb.
 
-Where its eyes should have been there were only two smooth pale bumps under the skin. Its snout opened, and inside it the points were small and many and close together, like the bristles of a root.
+The crawl breathed again.
 
-Kesh reached Wisp and shoved her into the crack.
+She kept her eyes on the dark, and waited for whatever the old woman had meant.
 
-Wisp went in snout first, scrabbling. The crack was tight. Her wings scraped the rock. Kesh shoved her again, hard, and she slid in to her hips, then to her tail, then she was gone.
+---
 
-Kesh went in after her.
+Morning brought rain, thin and cold, and the prints at the fifth crawl washed to shapeless holes.
 
-The crack was tighter for her than for Wisp. It closed on her and held. She pushed, and her wings bent against her sides, and the rock scraped the scales off her in a long burning line. She kicked with her hind feet and felt nothing under them but air.
+Pell walked the line again anyway. He made Edda pace each crawl and write the width of the opening. Jory complained that the work was for clerks. Pell told him clerks at least stayed dry.
 
-Behind her, the tapping came fast.
+"If the print was real," Edda said, when they reached the fifth crawl, "the rain took it."
 
-She kicked again and her claws found the rim of the crack and pushed, and she slid in, all at once, into cold and the smell of Wisp. Her tail was still outside. She dragged it in after her.
+"Then we write that the rain took it," said Pell. "A lost print is still a print we saw."
 
-Something hit the rock where her tail had been.
+She wrote that. She also wrote that Brannick had not come up to the rise for his supper, and that his fire had burned low, and that Tansy had stood all night with her ears toward the reeds.
 
-The whole crack shook. Grit rained down on Kesh. She pressed herself against Wisp, who was jammed into the narrow end of the crack against the stone, and the two of them lay shaking against each other.
+At noon they went down to his camp with bread and a dry shirt. Brannick took the shirt and did not thank them. He looked older than he had at Brackenford.
 
-Outside the crack, Rook screamed.
+"Anything?" Pell asked.
 
-It was the scream he had made when the brown animal bit his snout, but louder, and it went on. Then it stopped. Then came the sound of claws on stone, scrabbling, running, coming closer, and something slammed into the crack beside Kesh's head, and it was Rook's blunt snout, jammed into the opening as far as it would go, and his eyes rolling white.
+"Water. Steam. The mule hates it here." Brannick rubbed his face. "I keep thinking something is standing behind me. Then I turn, and it's reeds."
 
-He was too big. He could not get in.
+"You want relief?"
 
-Behind him, the pale thing's claws tapped closer.
+"I want the eleven days finished." He looked at Edda. "You the apprentice?"
 
-Kesh lunged past his face and caught the loose hide at the scruff in her bite, the way Mother carried them, and pulled.
+"Yes."
+
+"Then write this. Crawl three. Nothing seen. Nothing caught. One mule with more sense than the Company." He almost smiled. "And tell your captain the mountain breathed again at dawn."
+
+Edda wrote it.
+
+They climbed back to the rise. The rain stopped. The basin shone. Far off, Reedwater's roofs smoked, and the crawls steamed, and nothing moved on the water but the current.
+
+Pell sat on the flat stone and sharpened his knife. "Tomorrow we finish the measures and go home. If the Company wants a dungeon, they can send a charter and more men."
+
+"And if Brannick is right?" Edda asked.
+
+"Then we will have been lucky to leave." He sheathed the knife. "Keep the night watch with me. Two sets of eyes. If the water moves wrong, we both see it."
+
+Edda nodded. She checked the lamp oil, and the pencil, and the page where the lost print had been.
+
+The crawl below them breathed, slow and warm, and the reeds leaned, and leaned back.
+
+---
+
+The last day of the measures was clear.
+
+Edda paced the seventh crawl while Jory held the line and Tobin wrote the depths Pell called. The water was hot enough to redden her wrists. She kept her sleeves rolled and her eyes on the opening, because Pell had told her twice that a surveyor who looks at her feet misses the thing that matters.
+
+"Width?" said Pell.
+
+"Two spans and a hand. No dry passage above the water."
+
+"Depth?"
+
+Tobin read the marked pole. "Past the third knot. Then rock."
+
+Pell nodded. "Same as Brannick's book. The south side is a drain, not a door."
+
+They ate on the rise at noon. Bread, hard cheese, and the last of the Reedwater apples. Jory talked about a girl in Brackenford. Tobin talked about his boots. Edda wrote the noon hour and the wind, which had swung north and smelled of pine.
+
+"You always writing?" Jory asked.
+
+"That's the job."
+
+"The job is not getting eaten by whatever made that print."
+
+"We didn't see it again," said Tobin.
+
+"We didn't see it the first time either," said Jory. "The mud saw it."
+
+Pell looked at the third crawl. Brannick's tent stood small and ordinary in the sun. "Finish the line. We leave at dawn tomorrow. Brannick comes with us, finished or not."
+
+Edda closed the book. For a moment the basin looked like any other wet country, reeds and steam and a scout's fire. Then the crawl breathed, and the ordinary look went out of it.
+
+She took the night watch with Pell, as he had said. They sat with the lamp hooded and the book between them. Nothing came out. The water ran. Once, far down in the reeds, something heavy moved and was still.
+
+"Write that," said Pell.
+
+She wrote: *Night. Heavy movement in the reeds. Not seen.*
+
+When the watch changed, she lay down and did not sleep for a long time. She kept hearing the old woman. *Things come out.*
+
+In the morning she would learn what that meant. She did not know it yet.
+
+"Still counting?" Pell asked from the dark.
+
+"Still counting," Edda said.

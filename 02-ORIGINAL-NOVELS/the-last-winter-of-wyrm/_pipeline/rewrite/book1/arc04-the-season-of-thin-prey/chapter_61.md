@@ -1,181 +1,219 @@
-# Chapter 61: The Carcass
+# Chapter 61: Rook Goes
 
-*A snowbound gully below the crag. Deep Longcold, CR 619.*
+*The crag and the western ridges. Fall, CR 619.*
 
-Rook stood over the dead grazer.
+The burns on Rook healed as the light shortened.
 
-The carcass lay half out of the snowbank, hide glazed in ice, one broken antler resting against the gully wall. Dark meat showed where Mother and Kesh had dug through the crust.
+At first the skin stayed black and tight, and Kesh could smell the dead flesh in it when he moved, a sharp burnt smell under his own. The black patches cracked when he walked and fell away in pieces on the cave floor.
 
-Rook's crest stood high.
+New scales grew under them, pale at first and then darkening. The skin pulled when he stretched his wings, and sometimes he twisted round to bite at a place he could not reach. The rope had left a scar all the way round his neck, a narrow ring of bare ridged skin under his jaw.
 
-He had grown until his body was nearly Mother's length, and heavier than Kesh. His wings were lifted halfway from his sides so he looked broader than he was.
+The rest of him grew stronger.
 
-He stretched low over the carcass, muzzle turned toward Mother. The burns showed, pale crooked scales round his nostrils. His stiff foreleg was planted beside the grazer.
+He began to leave the cave.
 
-Mother stopped.
+At first he went down the eastern slope and returned before dark, with the smell of old grazer paths and the wet earth by a stream on him. Then he went west, past the ridge where the wind split round the two stone peaks, and he was gone one sleep. Then two.
 
-Snow slid off the ledge above her and broke across her hide. Her nostrils widened. She drew in the carcass, and Rook, and the space between them.
+When he returned, he smelled of a valley Kesh had never crossed. There was red soil packed in his claws, and a small bird's blood on his muzzle.
 
-This was the first big meal in many sleeps. The smell of it filled the gully. Rook had reached it first, and he was not giving it up.
+Mother watched him come in and said nothing.
 
-Then Mother rose.
+He ate what was left of Mother's kill, drank at the meltwater hollow, and slept by the entrance. At the next bright time, he was gone again.
 
-She came up to her full height. Her good wing opened wide, and the torn one dragged out as far as its bent bones would let it. A sound gathered in her, low, too deep to be a call, and the snow under her forefeet trembled with it.
+Kesh followed him once. He crossed a high shelf and climbed through a field of broken stone and went down the far side without waiting. She glided after him, but when she landed he was already over the next ridge.
 
-The gully walls held the sound in. There was nowhere in that cut of stone for Rook to step aside without leaving the meat.
+*Here.*
 
-Kesh went flat in the snow.
+He looked round. His head turned just long enough for her to see the ring of scar under his jaw. Then he went on down the slope, and she returned to the cave alone.
 
-She had heard that sound once before, in the nest, when Rook had taken meat from Wisp and would not drop it. Getting between them then had cost a bite. She stayed down.
-
-Wisp went lower beside her, belly pressed to the ground, her crooked forefoot tucked under her. Neither of them moved.
-
-Rook's wings stayed up. His crest stayed high. He did not yield the carcass.
-
-Mother took one step.
-
-Rook held his place. A rough growl started in him and caught. He bared his teeth.
-
-Kesh's claws dug into the crust.
+Mother let him go and let him return. She never called after him.
 
 ---
 
-Mother came in fast and low, level with him.
+The times he was away grew longer.
 
-Rook lunged to meet her. They struck with a heavy crack that threw snow against both walls of the gully.
+The family hunted the slopes round the crag. Mother took the big prey when she found it. Wisp climbed the cliffs and brought birds and eggs. Kesh flew farther every bright time, riding the warm air over the valleys.
 
-They reared together.
+Rook's smell came and went.
 
-Mother snapped at the side of him. Rook twisted and caught the old scar, and his foreclaws raked her. Their wings beat against the narrow walls and scraped the stone and brought down showers of ice. The walls were too close for either of them to break off clean.
-
-Mother shoved. Rook braced and drove into her. For a breath they stood locked upright, swaying, working at each other's hide, steam pouring off both of them.
-
-Then Rook's stiff foreleg folded.
-
-The old wire cut had never taken his full weight in a rear. His weight dropped on that side. Mother turned into the drop, drove under him, and shoved.
-
-Rook went over.
-
-He hit the snow, and white burst up all round him. His hind legs kicked once and threw loose snow into Kesh's face.
-
-Mother came down on him.
-
-Her forefeet planted on either side of him, and she held him there. The snow packed under his wings. He could not get a foot under himself.
-
-Rook's claws scraped at the frozen ground. Mother put her weight down. She held the thick hide under his muzzle and did not go through it. The gully filled with their harsh wet breathing, and the steam of it rolled between the walls.
-
-Rook twisted.
-
-Mother tightened her hold and pressed him down.
-
-His stiff foreleg scraped uselessly at the snow. One wing beat against the ground and then folded under him.
-
-Mother held. She had him, and the carcass was still behind her, and she did not let go while he still fought.
-
-A call rose in Kesh. It did not come out. Mother had him, and a call now would only pull Mother off the pin.
-
-Rook shuddered. His hind legs drew in. Then he stopped.
-
-He turned his muzzle away from Mother and went still under her. A thin rough sound left him, the sound he had made when he was small and Mother had held him still in the nest.
-
-Mother kept her hold one breath longer.
-
-Then another.
-
-She let go and stepped off him.
+Sometimes it reached the cave before he did. Sometimes he came up the ridge after dark, low against the rock, his eyes catching the last light. He ate apart, and slept by the entrance, and went again.
 
 ---
 
-Rook stayed where he had fallen. Snow clung to his belly and the undersides of his wings. A thin line of blood showed where Mother had pressed.
+One evening he returned with blood on his flank.
 
-Mother's crest went down. Her wings folded to her sides. A dark wetness ran from the rake of his claws, and the old scar was bleeding where his teeth had been, a slow thin trickle. She paid it no attention.
+Kesh smelled him coming through the black pines, and with his smell came the musk of another animal, heavy and sharp and close to the ground. Claw marks ran across his side from shoulder to hip.
 
-She turned to the grazer and tore into it.
+Some had opened the scales, and blood had dried in the furrows. He was limping on his short hind leg, and his stiff foreleg struck the stones harder than it should. Twice on the climb he stopped until he could go on.
 
-Kesh stayed flat until the sound came.
+He went past Kesh and lay down just inside the entrance with his torn side toward the stone.
 
-*Come.*
+The other animal's smell came off him in waves. A broad hunter with heavy claws, one that had come close enough to rake him.
 
-It was for her and for Wisp. Kesh got up and crossed the snow, and Wisp came at her flank.
+Wisp came forward and smelled the wounds. Rook showed his teeth, and she stopped, and went round to his other side.
 
-Mother ate first. She tore a strip from the belly and swallowed it, and broke open the frozen meat. When she shifted, Kesh took a piece from the other side. Wisp fed at the hindquarters.
+Kesh looked at the meat by her forefeet.
 
-Rook lay a few body lengths away with his head on the snow. His eyes followed them. When Kesh looked at him, he turned his muzzle to the gully wall.
+She had brought down a young grazer on the slope earlier and eaten her share there and dragged the rest up to the cave. There was a hindquarter left. She took it in her jaws and pulled it over to Rook.
 
-Mother opened the carcass farther, down to the warmer meat under the frozen hide. Kesh fed until she was heavy and lay down. Wisp ate slowly, picking at the soft parts.
+He watched her come.
 
-When they had eaten enough, Mother moved them away from the carcass with a low sound, and they stood by the gully wall with their muzzles wet and dark.
+She dropped it by his muzzle.
 
-Only then did Rook get up.
+For a moment he did not move. Then he ate.
 
-He stood unsteadily. His stiff foreleg trembled before he put weight on it. He came to the carcass with his head low and ate what was left, and did not look at Mother once.
+Kesh lay down a little way off. He tore the meat carefully, keeping his torn flank against the wall, and stopped every few mouthfuls.
 
-Mother watched him from beside the wall until he had finished.
+Wisp settled against his other side. Her narrow body touched his shoulder. He shifted once, and then let her stay.
 
----
+From the dry chamber Mother watched, muzzle on her forelegs, eyes open.
 
-The cave held the cold of the whole bright time when they returned.
+Rook finished the meat and laid his head down. Kesh listened to the slow sweep of his tail on the floor.
 
-Snow had blown in across the entrance and lay in a white ridge on the floor. The deep chamber was still dry. Mother went to it and settled with her torn wing against the stone, and licked once at the bleeding scar, and lay down. Wisp curled against her belly.
-
-Kesh lay farther forward, watching the entrance.
-
-Rook stayed outside. His shape moved across the snow beyond the entrance and went away. The dry chamber still smelled of Mother, and he did not go to it.
-
-He came in after the light had gone. He walked past them all and lay down at the entrance, where the wind pushed loose snow over his forefeet. His body faced out. His head stayed low. From there he could leave without crossing her.
-
-The cave smelled of the grazer's blood and frozen meat and the family's warmth, and under all of it Rook's smell, sharp with the blood on him.
-
-Kesh got up and went toward him.
-
-He heard her. His head came round, and he bared his front teeth. The pale burned skin round his muzzle tightened. A low growl moved in him.
-
-Kesh stopped.
-
-She went low and stepped away. His teeth stayed bare until she turned.
-
-She lay down a little way from him, close enough to smell the old smoke still caught in the scales of his muzzle. Snow blew against his forefeet. He did not move deeper into the cave.
-
-In the dry chamber, Mother stirred.
-
-Her eyes went from Rook to Kesh and stayed on Kesh for several breaths. Then she settled again.
+That night he slept inside the cave.
 
 ---
 
-Wisp slept.
+The first frost lay on the ledges in the morning.
 
-The wind came through the narrow entrance in gusts, and each gust pushed a thin veil of snow across the stone. Kesh tucked her feet under her and shut her eyes.
+The stone outside had gone white. Thin ice held in the cracks, and the grass along the ridge bent under the weight of it. The air smelled clean and hard.
 
-Rook did not sleep.
+Rook stood at the entrance facing west.
 
-She heard him through the night. Sometimes his claws scraped the floor. Once his wings shifted and brushed the rock. He gave no call.
+Mother got up and came and stood beside him. Her head rose above his. The torn wing hung close to her body, its edge stiff with cold.
 
-She slept in short pieces. The cold settled round her, and the wind kept finding the gap under her wing, and each time she woke she listened. Mother in the dry chamber, slow. Wisp against her. Rook at the entrance, awake.
+They looked out over the valleys together.
+
+Kesh watched from the floor of the cave. Wisp lay behind her, half asleep.
+
+Mother and Rook stood without moving. The wind went between them and brought the smells of the slopes below, and somewhere far off a grazer called once, faint in the cold.
+
+Mother turned and put her nose against Rook's neck, where the rope scar went round under his jaw. She held it there for a breath.
+
+Rook did not turn toward her.
+
+Mother drew away. She went inside and lay down beside Wisp.
+
+The light came over the ridge. Rook stepped out onto the frost and began to walk west.
+
+Kesh followed.
 
 ---
 
-Near dawn the cave entrance went pale.
+He went along the ridge at a steady pace, his stiff foreleg landing with its small hitch and his short hind leg pushing him on unevenly, and he did not stop.
 
-Kesh woke to a fresh current of air on her nostrils. The wind had changed in the night. It came in through the entrance in a steady stream, cold and clean.
+The path crossed a narrow shelf between two drops. Loose stone rolled under his feet, and he picked his way over it close to the rock. Then the ridge opened, and the western slope fell away to a valley of gray grass and scattered black pines, and he went down into it.
 
-Rook was standing there.
+He did not look round.
 
-He was dark against the whitening sky. His crest was up. One wing hung a little lower than the other, and his stiff foreleg rested out in front of him.
+Kesh spread her wings and glided out ahead of him. She caught the warm air off a sunlit rock face and climbed and came down on a flat shelf high above his path. He went by under her ledge without lifting his head.
 
-He was looking west.
+*Here.*
 
-Past the crag, the far ridges rose one behind another with their tops buried in snow. They ran on past every valley Kesh knew, past the high slopes where the sheep had stood, past the black pines and the bird cliffs, past the farthest place the wind had ever carried her.
+The call went down the slope. Rook kept walking.
 
-And the land went on beyond them.
+She pushed off again and flew on west, past the ridge with the split peaks, to the bare ridge where the old dragon had marked the slab. She got there first.
 
-Rook did not turn when Kesh stirred.
+She landed beside the tall stone. The old grooves ran deep and weathered across its face. Her own three small scratches sat low down on it, half filled with dust.
 
-The wind came from there. It carried cold and stone, and a thin smell that went away before Kesh could find its shape.
+She turned east and watched for him.
 
-There was nothing in it she knew.
+He came up the last slope slowly. He stopped once to rest his stiff foreleg. Then he reached the top and came to the slab.
 
-The cave still smelled of Mother. West, the wind carried nothing of her.
+Kesh stood aside.
 
-Kesh stayed where she lay. If she went to him now he would bare his teeth again.
+Rook smelled the old marks. His nostrils went over the deep grooves and along the black patch where the other dragon had burned the stone. He breathed it in for a long time, rising slowly to the height of the grooves.
 
-Rook stood in the entrance of the cave and faced into it.
+Then he set his forefeet against the slab.
+
+His claws reached higher than hers. He dragged them down through the stone in one long hard scrape, and pale dust showered over his forelegs.
+
+His marks sat well above Kesh's three. They sat far below the old ones.
+
+He stepped away and smelled the fresh cuts.
+
+Kesh came close and pushed her head in under his jaw.
+
+In the den, when they were small, the warm stone by Mother's belly had never been wide enough for three. Rook had always taken the middle, and when Kesh pushed in under his jaw he had always shoved her out with his shoulder.
+
+He did not shove her now. He stood still, and warmth went down over her crest, three times.
+
+Then he stepped away from her.
+
+Then he turned to the west, where the ridge dropped into a narrow valley and the slope beyond it rose toward a line of bare peaks. No smell came from there that any of them knew. The wind came up through the valley and lifted the dust round his feet.
+
+Rook went down.
+
+Kesh went to the drop.
+
+He did not wait for her.
+
+---
+
+The valley below was wide and full of stones.
+
+Rook crossed it, threading between the boulders. His dark body stood out against the pale grass. The stiff foreleg made his stride uneven, and his short hind leg drove hard where the ground rose.
+
+Kesh watched him from the ridge.
+
+He reached the far slope and began to climb, and he grew smaller as he went. Once he stopped beside a dark outcrop and lifted his muzzle into the wind. Then he went on.
+
+The ridge took him.
+
+For a moment his crest showed above the stone.
+
+Then it was gone.
+
+Kesh stayed where she was.
+
+The old dragon's smell moved round the slab. Rook's new marks lay beside the weathered grooves, and his smell was already spreading thin along the western wind.
+
+The far slope was empty.
+
+*Here.*
+
+Her call went out over the ridge and fell into the valley.
+
+No answer came.
+
+She waited until the wind had carried the call away. Then she turned east, opened her wings, and jumped.
+
+---
+
+The evening air was cold.
+
+She found a current over the valley and rode it toward the mountains she knew. The sun had gone behind the western peaks. Shadow filled the gullies, and the snow on the high ridges held a faint blue light.
+
+She flew alone.
+
+She crossed the ridge with the split peaks and the long valley beyond it. Near the home crag the air weakened, and she had to beat her wings twice to reach the ledge, and she came down hard with her claws scraping over the stone.
+
+Mother was outside the cave.
+
+She stood at the drop of the crag in the dusk, turned toward the north slope, toward the stone hut under the north crags and the sheep. Her torn wing hung at her side. She had not moved when Kesh landed.
+
+Kesh came and stood beside her.
+
+The wind came up from below.
+
+First it carried sheep, and grass, and the damp earth round the poor stone hut. Then it carried humans. Many of them. Sweat and leather and cooked food, and the stale smell of animals kept close together.
+
+Barking animals. Many.
+
+Their voices came up faint from the lower slope and broke against the rock. Under them lay fresh iron and grease and the sharp smell of fire, and smoke came up in thick slow layers.
+
+Kesh drew it in, and drew it in again.
+
+The smell covered the whole slope. More humans than she had ever smelled in one place. More barking animals. More iron than the hidden ring under the sheep had ever held. The wind brought the sound of hammers, and fresh timber, and tar, and the hot iron of a fire-cage being opened.
+
+Mother did not go inside.
+
+She stood at the drop of the crag and watched the north slope, with Kesh beside her.
+
+The fires down there did not go out.
+
+They were not leaving.
+
+Late in the dark, one small light came away from the others and started up the slope toward the crags, slow and low, the way a human walks with a fire-cage held near the ground.
+
+A second light followed it. Then a third. The lamps kept climbing toward the rock, and more came off the fires behind them.

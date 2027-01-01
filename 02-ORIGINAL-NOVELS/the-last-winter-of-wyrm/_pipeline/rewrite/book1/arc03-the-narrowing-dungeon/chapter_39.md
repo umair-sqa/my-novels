@@ -1,225 +1,191 @@
-# Chapter 39: The Recorder
+# Chapter 39: The High Country
 
-*Brackenford, the Company field office, then the high slope above the Cinderfall rift. Thaw, CR 615, nine months after the grass fire.*
+*The high slopes and crags above the Cinderfall rift. Highsun, CR 615, a year after the smoke.*
 
-The ink froze at the tip of Edda's pen.
+Warmth lingered in the stone under the crag. The last light lay across the high slopes and turned the old snowfields gold. At the foot of the crag the wind chimney opened in its narrow black seam, and cool air breathed out of it, carrying the deep smell of the mountain.
 
-She held it over the page until the warmth loosened the black bead, then finished the figure and sanded the line. Outside the records-room window a wagon creaked down the main street, its wheels cutting through the dirty snow along the gutters.
+Kesh stood beside the hole and stretched.
 
-Brackenford had grown.
+Her claws scraped the stone. Her shoulders had grown thick, and her body hung lower over the ledge than it had a year ago. Her crest had hardened into a row of sharp solid points, and when she turned, the old notch in it caught the sun.
 
-There was a new inn across from the bridge, three stories of fresh timber with a painted sign of a white mule. Beyond it stood a rope walk, a long narrow shed with its doors open at both ends and men walking backward down it, twisting hemp.
+She spread her wings.
 
-The mule yards had spread along the eastern road, and wagons waited there in lines, each with covered barrels of ember salt for the bridge and the road south.
+The skin pulled tight between the long bones. She beat them once, twice, and dust rolled off the ledge. Her claws stayed where they were. She leaned forward and struck the air again, and the wind caught under her wings and tugged at her shoulders and slid away. She did not rise.
 
-The town smelled of wet wool, dung, smoke, and the sharp mineral dust that came off the Company's loads.
+Rook watched from a higher shelf. He had grown broader and heavier than Kesh now, and his short hind leg still came down stiff when he ran.
 
-She was eighteen now. Her ankle had healed through the summer and the fall, and she walked without the stick. It still ached in the cold, worst in the mornings, and she kept that foot close to the little iron stove under the desk.
+Wisp went along the crag wall above them. Her right forefoot had healed crooked, the claws turned out, and she set it down carefully before she trusted it. She reached the shelf and looked down at Kesh.
 
-The desk was hers. So were the shelves behind it, the locked cabinet of survey records, and the brass plate on the door. EDDA MARR, RECORDER. She had a wage on the first of every month, a room above the office, and a place at the Company's table. Her writing was in the water books, the extraction reports, the casualty records, and the monthly chamber surveys.
+*Up.*
 
-Some days she wrote for six hours without leaving the chair. She had become good at it.
+Kesh looked at the open sky. The air smelled of warm stone, old snow, and the sharp green things that grew in the cracks of the high country. She folded her wings.
 
----
+Rook scraped a claw across the ledge. He wanted to go.
 
-The smoke had changed the work at Cinderfall.
-
-The nets Varro ordered had been strung across every known opening by noon the day after the fire. They caught nothing. The guards checked them morning and evening for weeks, then less often, and in the end the Company took most of them down.
-
-No dragon had been seen since Highsun. The Company's books said the dam was dead or deep, and the young with her, and nobody had found a body.
-
-Three galleries were worked now. The old pool chamber gave salt and heat stone, the lower eastern gallery gave lampmoss, and the timbered passages beyond the rift gave rope-grade fiber. A stone shelter had replaced the tents at the drain, and the water readings went into the book every day.
-
-The March had finished its inquiry into Joss Garrow's death before Fall. Wyck had acted in defense of life when Garrow attacked Captain Pell with a burning pole. Wyck still worked for the Company, up at the rift camp now, where nobody from Ashbarrow had to look at him.
-
-Ashbarrow would not sell the Company so much as a cheese.
-
-Her father had written once, in the autumn, in his careful script on a single sheet folded twice. He asked whether her wage was enough, whether she had a warm room, whether the Company had given her proper boots for the winter.
-
-The west pasture had been mended. Two of the breeding ewes had lambed late. At the bottom he had written: *Your mother asks whether you are eating. I told her you would say so if you wished.*
-
-There was nothing about Rafe. There was no blame in it anywhere, and no forgiveness either.
-
-Rafe had not spoken to her since the night of the fire.
-
-She kept the letter inside the cover of her small brown book. She opened the book now, past the first page, *It did not kill me*, to the latest map. Her lines ran from the nest down the way on the left through the room of hanging teeth to the black water, and stopped. She had left them that way for nine months.
+They waited until the light thinned and the shadows filled the gullies.
 
 ---
 
-The monthly breeding-chamber report was due before midday.
+Mother stayed deep.
 
-She checked the chamber numbers against last month's survey and entered the status of each one. The old nest came last.
+She hunted the dark places where the humans did not go at night: the old galleries around the black water, and the banks where the pale fish came close. Sometimes Kesh heard her far below, a heavy scrape, the low grind of stone under her weight.
 
-*Chamber 4B. Breeding chamber. Breeding use documented, CR 612 to 614. Retained under the charter's breeding provision. Entry restricted pending the next breeding period.*
+She had grown leaner. When she turned, the hard lines of her ribs showed under her scales, and the scar along her jaw had faded to the gray of old ash. She still filled the passage when she came through it.
 
-She read it twice. Then she signed it.
+The three young went out by the chimney when the heat of the bright time faded. They hunted along the high shelves and over the ridges, and came down before the sun cleared the far peaks.
 
-The chamber was empty. She knew that. The dam and the young had gone down the way on the left before the fire, and nobody had found a fresh track in the nest since.
-
-The door opened, and Varro came in with a thin folder under her arm. She had been in Brackenford three days, going over the winter accounts. She came around the desk and read the report standing up, and her eyes stopped where Edda had known they would.
-
-"Four B. Still a breeding chamber."
-
-"Yes, Factor."
-
-"There's no animal in it."
-
-"There's no animal in it now."
-
-"There's been no animal in it for nine months." Varro set the folder down. "Explain the entry."
-
-Edda kept still at the desk. "The charter protects chambers in documented breeding periods. The dam bred there. I documented the young there. Nothing in the charter says a chamber loses its mark when the animals leave it. Dragons come back to their nest sites."
-
-"Do they."
-
-"Yes."
-
-"Have you seen that?"
-
-"I've seen her leave that nest and come to it again, more than once. Bring food to it. Keep the young in it."
-
-"Before the smoke."
-
-"Yes."
-
-Varro moved down the page. "And the way on the left beyond it?"
-
-"It's the nest's access. It's on the map."
-
-Varro looked at the map. The line went down to the black water and ended in blank vellum.
-
-"Your map is incomplete, Marr."
-
-"Yes."
-
-"Convenient."
-
-Edda kept still.
-
-Varro picked up the pen and signed. She pressed hard enough to dent the sheet underneath. "Four B stays closed." She laid the pen beside the ink bottle. "You understand I could send another surveyor."
-
-"Yes."
-
-"And that he might see it differently."
-
-"Then the Company would have two reports."
-
-Varro held her eyes a moment longer. Her face did not change, but she let Edda see her looking, the way she would let a seller see her counting the coins twice. Then she gathered her folder.
-
-"Pack your field kit. We're going up tomorrow."
+Goats left their smell on every narrow path, warm and sharp under the dust. Kesh had learned which ledges held loose stone, and where the snow stayed deep enough to swallow a foot.
 
 ---
 
-The high slope was white with old snow.
+The goats were above a steep fall, moving along a narrow shelf where the cliff broke into steps. Their hooves clicked on the stone. Their smell came down in a thick trail of dung and crushed leaves.
 
-Edda climbed behind Hask and a young delver named Corrie in the cold dawn, on the narrow path above the rift. The sky was clear. The wind came down off the crags in steady gusts and carried the smell of wet stone and, under it, the thin green smell of grass starting under the snow.
+There were six. Two big ones in front, with horns sweeping from their heads. The smallest stumbled where the ledge narrowed and pressed close to its mother.
 
-The Company wanted to know where the mountain's air went out. The drain drew air in all year. Ashe had felt the lines shift around the rift in ways that meant the air was moving somewhere above. Varro wanted a ventilation shaft, and a shaft needed a place.
+Rook saw them first. He crouched with his tail stiff and crept along the shelf. Loose stones rolled under his claws, and the goats kept their heads down, picking their way.
 
-Hask went first, with a coil of line and a short iron bar at his belt. Corrie carried the measuring poles and a pack of stakes. Edda had the map case.
+Kesh watched from above. Wisp had gone out of sight along the cliff face, through cracks and shelves too narrow for Rook.
 
-They passed the last timbered Company works and climbed through broken stone. Snow lay in shallow patches between the rocks, with dark scree showing where the wind had scoured it.
+One goat lifted its muzzle. Then all of them scattered along the ledge, hooves striking sparks, and Rook charged.
 
-"How much farther?" said Corrie.
+His first strides ate the shelf. The goats leaped away from him across a break in the cliff where the rock fell into open air, one after another, their bodies stretched over nothing. Rook went two steps after them, and the stone crumbled under his front claws.
 
-"Till we find something worth drawing," said Hask.
+He hit the stone with his chest. His hindquarters swung out over the drop. One foreclaw caught a crack and the other scraped at the cliff face, and gravel went rattling away under him.
 
-"That's helpful."
+Kesh sprang down to the shelf beside him and caught the thick scales at the back of his neck in her jaws and pulled. Rook heaved. His chest dragged up over the edge and his hind legs slammed back onto the shelf, and he rolled onto his side, breathing hard.
 
-"Keep climbing."
+Above them, a goat cried out.
 
-Edda stopped once to ease the strap of the map case. Her ankle had started to ache, and she pressed her boot flat against a stone until the joint settled.
+Wisp stood on a narrow ridge of rock high on the cliff. She had climbed above the herd while the others fled, and a young goat had turned toward the upper shelf. It saw her and leaped down to a lower ledge, and she went after it along the cliff, where the goat could go and Rook never could.
 
-Hask looked round. "Need help, Marr?"
+The young goat came along a narrow shelf, looking for a way down. The cliff above it rose in broken steps. Kesh was on one of those steps, higher than the goat, behind a jut of stone.
 
-"I'm fine."
+She lowered her belly and waited until its hooves were on the shelf below her.
 
----
-
-The path narrowed under a crag. Its face rose in dark shelves with snow caught in the cracks, and as they came round under it the wind dropped away, and the morning went still.
-
-Edda saw it then. A thin thread of steam lifting from a patch of snow among the boulders below the crag. It rose a little way, bent in the still air, and was gone, and rose again.
-
-Hask and Corrie were farther along the ridge, kneeling over a line of broken rock.
-
-"I'll check this," she called.
-
-She left the path. The crusted snow broke under her boots with small cracks. The stones around the steam were dark and wet. Warm air was coming out of the mountain into the cold.
-
-She crouched.
-
-There were tracks in the crust. Small ones. Three toes in front and one behind, each ending in a hooked claw, and a narrow tail drag between them. Two sets, crossing near the boulders, old enough that a skin of ice had formed in them.
-
-One set was narrow and light-stepped. In it, every right forefoot print had its claws splayed wrong, turned out, two of them split.
-
-She did not touch them.
-
-The tracks ended at a gap between the stones. A hole as wide as a cart and low as a hay rack, narrowing as it went in, with warm air breathing out of it and stirring the loose snow at its rim. When she leaned close she smelled hot stone, and something bitter under it.
-
-She looked up at the crag above the hole, the ledges, the ice. Then at the tracks.
-
-Two of the young, at least. Out here, under the sky, above the rift and all the Company's nets. And in again.
-
-Boots crunched behind her.
-
-"What've you got?" said Hask.
-
-Edda stood and stepped away from the hole. "Warm air. Spring vent, I think."
-
-Hask crouched over the stones. "Feels warm."
-
-"There's fox sign too."
-
-"Fox?"
-
-"Small prints. Tail mark between them."
-
-Hask looked at the snow, and spat beside it, and watched the spit darken the crust. "Plenty of foxes in these rocks." He looked up at the thin plume. "Company won't want a shaft up here. Too much broken ground, and the snow'll bury the works every winter."
-
-"That's what I thought."
-
-"Get the crag on the map. Weather won't hold." He went toward Corrie.
-
-Edda waited until he was past the next boulder. Then she opened the map case.
-
-She drew the crag, its shelves, and the snow patch, and marked the spring vents along the ridge with the Company's standard sign. The hole between the boulders got no mark at all.
-
-She rolled the map and put it away. Then she took out her small brown book.
-
-She drew it all again, properly. The crag. The boulders. The hole. The two sets of tracks and the turned-out foot. An arrow for the warm air coming out. At the bottom, small:
-
-*Two young. One with a crooked right forefoot. A way out above the rift.*
-
-She looked at the hole a moment longer, and wrote one more line.
-
-*The Company does not know.*
+Then she pushed off.
 
 ---
 
-The light had gone gold by the time they came down into the rift camp.
+She hit the goat and both of them went over the drop.
 
-Her ankle had stiffened inside her boot. She sat at the survey table by the main tent while Corrie stacked the poles and Hask gave the map case to the clerk.
+The stone fell away.
 
-"Three warm vents on the eastern face," said Hask. "Two too narrow for anything. Third wants a proper look."
+Kesh's wings opened without her opening them.
 
-Varro stepped from the command tent and opened the map on the table. She looked over the crag drawing, the shelves, the vent signs.
+The skin caught the air with a hard pull that dragged at her shoulders and twisted her sideways. The goat kicked against her belly. A hoof struck her side. The cliff went rushing past. Her wings shook at their tips. She could not turn them to climb. She could only hold them wide and let the air drag at the fall.
 
-"Nothing on the high ground?"
+For a few breaths, the air held.
 
-"Rock and snow," said Edda.
+Then the ground came up in a steep fan of loose stone, and they hit it together. Kesh landed on her shoulder and rolled, claws tearing furrows down the scree. The goat bounced once and slid away from her. Stones broke loose above and poured down around them both.
 
-"Animal sign?"
+She stopped against a big rock.
 
-"A fox, by one of the vents."
+Her wings lay half open, one of them scraped along the scree. She pulled them in. There was blood on her tongue from the hoof. Her side hurt when she breathed deep. Her legs held.
 
-"Foxes." Varro rolled the map and slid it into the case. "That's all, then."
+She had come down a long way. Farther than she had ever fallen. She had come down it slower than a falling stone.
 
-Edda reached for her brown book.
+The goat was trying to rise. Its hindquarters dragged. One leg was bent under it, and a thin broken sound came from it.
 
-Varro pulled on her gloves.
+Kesh crossed the stones and took it by the throat. The kicking slowed. Its smell changed as the life went out of it.
 
-"A man is coming from Stonewake when the passes open," she said. "A trapper. Corrick. He once brought a live cave bear cub up out of the Stonewake deeps for a duke's menagerie."
+---
 
-Hask looked round. "Live?"
+Rook came down the scree, slipping twice and catching himself. He smelled the dead goat, and then Kesh's scraped shoulder, and pressed too close, and she snapped at him. He pulled away and began to eat.
 
-"Alive and in a cage when it reached the duke." Varro turned toward the tent. "Corrick finds animals in places men have no business looking. He reads a slope the way you read a page."
+Wisp reached them by the cliff cracks and touched her nose to the cut on Kesh. Then she took the soft meat, with her crooked foot resting on a flat stone while she fed.
+
+They dragged what was left up to a shelf and ate on the crag after dark.
+
+The wind went over the ridge in long cool breaths. Kesh lay with her belly on the stone and her wings folded tight, and her shoulder throbbed whenever she shifted. Below them the basin was black, except where the human lights marked the mountain.
+
+The human place at the rift had grown. More fires burned around its hides of cloth. Where the water ran out of the mountain, a cluster of steady lamps burned near the foot of the slope. And beyond it a new line of lights ran along the mountain's flank, where the ground had been beaten flat. The mules' smell came up off it when the wind turned.
+
+There was another light, too.
+
+It burned high on the slope, far from the others, a small yellow point under a jutting rock where nothing had burned before. It did not move with the other lights. It was alone.
+
+Kesh watched it. It was too far to smell.
+
+Wisp kept watching it with her. They watched it until it went dark.
+
+---
+
+The next night they crossed the high slope, and the smell reached Kesh before the path turned.
+
+She stopped on a shelf above a narrow goat track. The wind came uphill, carrying a trail that did not belong to the camps below. Bear grease, thick and rancid. Old cold smoke. A tangle of animal smells, some she knew and some she did not. And under all of it, hard and thin, iron.
+
+The trail crossed the goat path between two rocks and followed it through every place where the stone narrowed and the scrub grew thick.
+
+Rook pushed past her with his nose on the ground, following the goats that had crossed earlier. Wisp kept above them along the wall.
+
+Something thin stretched across the path ahead. It caught a little starlight and was gone against the dark stone. A loop, hung between two rocks at the height of a goat's head, with its end running down to a short peg in the ground.
+
+The iron smell came off it.
+
+Rook's nose was down, and he went straight for it along the goat smell.
+
+Kesh lunged and struck his shoulder. He stumbled sideways and snapped at her, and the loop trembled between the rocks.
+
+*Back.*
+
+He looked at her, and at the loop. His nostrils flared. The goat smell was stronger on the other side of it. He stepped around the loop, wide, toward the rocks, and put his foreleg down.
+
+The ground bit him.
+
+A second loop, buried, snapped up out of the dirt with a hard jerk of iron and closed on his foreleg above the foot. Rook reared and dragged the wire with him, and it tightened. Somewhere under the dirt, its stake held.
+
+Rook roared.
+
+He threw himself away from it. The wire bit deeper. He kicked at it with his other foreleg and lurched sideways, and the loop pulled tight again.
+
+Kesh took the wire in her jaws. The iron scraped her teeth. She pulled until the line shuddered, and the stake stayed in the ground, and Rook twisted and hit the slope and sent stones rattling.
+
+Wisp came down off the wall to the stake and clawed at the dirt around it. Kesh let go of the wire and dug beside her. The earth was hard and dry on top and full of roots underneath. Rook thrashed again and the wire sang.
+
+They dug faster. Kesh drove her foreclaws in and flung the dirt. Wisp worked from the other side, her crooked foot turned out, scraping with the good claws. The stake shifted. Kesh felt it move through the wire.
+
+She seized the line and pulled.
+
+The stake tore free of the ground all at once, and Rook went over.
+
+He got up on three legs. The wire was still wrapped tight around his foreleg, and the stake hung off it. The skin under the wire had split, and a dark line ran down toward his foot. When Kesh put her nose to it he snapped at her. She bit at the loop, and the iron would not give, and every pull made him jerk his foot away.
+
+They could not free it there. The hanging loop was still open between the rocks, waiting.
+
+Kesh turned toward the chimney.
+
+Rook came after her on three legs with the stake bumping and scratching on the stones. Wisp stayed on his hurt side and went ahead at the bad places to find a way round. Kesh came last, watching the dark between the rocks.
+
+The iron smell followed them all the way.
+
+---
+
+The sky had begun to pale when they reached the crag.
+
+The chimney was breathing its cold air. The old snow beside the hole still held their tracks from the night before. Kesh climbed up onto the shelf and stopped.
+
+A new smell lay across the snow.
+
+Human. Fresh enough that the cold had not dulled it. Smoke and bear grease, pressed into the stone. Leather. Sweat. Iron. The tangle of many animals.
+
+The human had stood beside the hole.
+
+Boot marks crossed the snow. Two deep prints faced the opening with their edges still sharp. Another pair led away toward the high slope. He had come close enough to look down the hole.
+
+Kesh went around the marks with her claws off the snow.
+
+Something stood beside the hole.
+
+A short stick, peeled clean of its bark, its pale wood bright against the gray stone. One end had been pushed upright into the snow, firm enough to stand in the wind.
+
+It had not been there when they went out.
+
+Kesh lowered her muzzle until her nostrils almost touched it. His smell was on it. Under that, fainter, the smell of his skin, the grease and smoke worked into it.
+
+The boot marks pointed at the hole. The stick stood beside the place where the mountain breathed out.
+
+Kesh looked down the hole. The cold air touched her muzzle and brought up the smells of home: Mother, the black water, the old stone. Down there the passage narrowed to a place only their bodies could pass.
+
+The human's smell lay over the opening, fresh and strong.
+
+He had found the way out. The peeled stick stood in the snow beside the hole, and his boot marks still faced the dark, and the cold air that rose past Kesh's muzzle carried his grease and his iron down toward Mother.

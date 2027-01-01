@@ -6,7 +6,7 @@ The seams went dark red soon after Mother left, and the cold came into the nest 
 
 It came slowly. First the rim of the bowl lost its warmth, then the slope inside the rim, then the grit a little farther in. Kesh felt it on her tail before she felt it anywhere else. She pulled her tail in under her body. A while later she felt it on her hindfeet, and pulled those in too.
 
-The middle of the bowl stayed warm longest. That was where the stone was thickest over the deep heat of the mountain, where Mother had pressed for all the time the eggs had lain there.
+The middle of the bowl stayed warm longest. That was where the stone was thickest over the deep heat of the mountain, where Mother's chest had pressed for all the time the eggs had lain there.
 
 Rook was in the middle. He lay curled tight with his blunt snout under his wing and his tail wrapped twice around his body, and when Kesh pressed in beside him he growled without waking.
 
@@ -44,7 +44,7 @@ She slid down the slope a body length and lay there.
 
 Kesh went after her. She shoved her up the slope. Rook shoved her away again, harder, and this time he followed through with his snout open, and Kesh got between them, and the bite closed on the edge of Kesh's left wing.
 
-It hurt more than the crest had. The membrane was thin as the skin of water and full of small vessels, and the bite went through it in two places. Kesh screamed. She did not leave the warm grit. She set her feet with Wisp's cold body pressed behind her legs and her torn wing half open, and she showed Rook the points in her snout.
+It hurt more than the crest had. The membrane was thin as the skin of water and full of small vessels, and the bite went through it in two places. Kesh screamed. She did not leave the warm grit. She set her feet with Wisp's cold body pressed behind her legs and her torn wing half open, and she showed Rook her teeth.
 
 Rook let go of her wing. He stood with his crest up, and he growled. The growl was small. The two of them were small. But the growl went on, and Kesh answered it, and neither of them moved.
 
@@ -106,7 +106,7 @@ He burst from the pile in one scrabbling leap and went over the rim of the bowl 
 
 He snapped at one and caught nothing. He snapped at another and caught its tail, and it shrieked, and twisted, and the tail came away, and the rest of the small thing vanished into a gap.
 
-Rook stood on the cold floor with the tail held tight. It was the length of his own foot. He chewed it twice and swallowed it.
+Rook stood on the cold floor with the tail in his jaws. It was the length of his own foot. He chewed it twice and swallowed it.
 
 Then he stood there, outside the bowl, in the cold, and squealed into the gaps for more.
 

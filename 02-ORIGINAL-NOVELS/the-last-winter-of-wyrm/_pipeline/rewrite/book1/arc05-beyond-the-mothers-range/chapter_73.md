@@ -1,243 +1,191 @@
-# Chapter 73: The Fight in the Dark
+# Chapter 73: The Escarpment
 
-*The old gallery, the deep of the old mountain. Longcold, CR 619.*
+*The western ridges and the escarpment. Thaw, CR 620.*
 
-Mother heard them before Kesh did.
+Kesh slept outside now, on the ledges under the crag.
 
-Kesh woke because Mother's head had come up off the warm stone above her, and stayed up, turned toward the far end of the gallery where the passage came in. Kesh could not see it. She could feel it. Mother had gone still and hard, the way she went still over a carcass when something moved in the trees.
+There was a hollow under a jutting rock a little way along from the hole, where the rain did not reach and the stone kept some of the bright time's warmth after the light went. She lay there with her wings folded and her muzzle on her forefeet, turned toward the hole.
 
-Then Kesh heard it too. Far off, down the passage, a scrape. A clink. Then many feet, and under them, faint, panting.
+The cut on her crest dried and closed. It itched. She rubbed it on the rock until it bled again, and then left it alone.
 
-The smell came after. Burned oil. Sweat. Wet fur.
+She did not go down.
 
-Mother got up.
+In the bright times she hunted. The snow was going fast now, into the hollows and the north faces of the ridges, and the slopes under it were brown and then, in places, green. The whistling animals were everywhere. The goats came down off the high ledges to the new grass. She caught what she wanted and ate where she caught it.
 
-She got up slowly, with her left foreleg last, and stood with her torn wing pressed along her side. She breathed in once, long.
+In the dim times she came to the hollow by the hole.
 
-Wisp was already going. Kesh heard her claws on the wall behind the warm seam, and then higher, and then up in the roof, where cracks ran across the stone and ledges hung out over the floor. Then Wisp's sound stopped, and she was only a smell up there in the black.
+Mother's smell came up out of it, and Wisp's beside it. Sometimes a scrape came up too, or a long slow sound. Once, a call, short and low, that was Mother calling Wisp to the warm seam.
 
-Mother turned her head to Kesh.
-
-*Low.*
-
-Kesh went down behind a fallen slab by the left wall and pressed herself flat.
-
-From there she knew the gallery without seeing it. The long floor, wide in the middle, scattered with broken rock at both sides. The warm seam at the deep wall. On the right, near the opening, a shelf ran along the wall at the height of a human's head.
-
-In the middle of the floor, toward the right, the crack: a split in the stone as wide as Mother was long, where the black water ran deep underneath the gallery with a cold breath coming up out of it. A spur of rock stuck out over the crack like a tongue.
-
-Mother went away on the left side, and Kesh could not hear her go.
+Nobody called Kesh.
 
 ---
 
-Light came into the gallery opening.
+The rain stopped. The wind went round into the west and stayed there.
 
-It came round the rock yellow and moving, and the walls jumped up, and the hanging rock in the roof, and the scattered stones. A fire-cage, then another behind it. Humans came in along the right wall in a line, slowly, holding the fire-cages high and long iron-tipped poles low.
+Kesh woke on the sixth gray dawn to the sound of claws in the hole.
 
-The barking animals came in among their legs, on lines.
+Her crest came up.
 
-Then a voice went out sharp, and the lines dropped, and the barking animals came forward into the gallery all at once.
+Something was coming up the last of the chimney, slowly, heavily, filling it. A scrape, and a long pause, and a slow sound, and another scrape. Then a muzzle showed in the hole, in the gray light. Then a head, scarred and broad, with the old burn marks pale across it. Then a bulk that scraped both sides of the hole at once.
 
-They did not bark. They ran with their noses down, spreading out, across the open floor, toward the warm seam where the smell of Mother was thickest.
+Mother pulled herself out onto the shelf.
 
-Two of them came to the broken rocks on the left side, near Kesh. The rocks lay close there, with a narrow way between them that a body could only go through straight.
+She lay there a while on her belly with her sides going in and out. Then she got up.
 
-The first went into it.
+She had not been out of the mountain since before the deep cold. In the daylight she looked smaller than she did below, and older. Her scales had gone dull.
 
-Mother came from the far side of it with her jaws open, and took it, and shook it once, and laid it down.
+The seam on her left shoulder was a thick dark ridge. Her left wing followed her out of the hole last, dragging, and lay along the stone, the torn halves of it open, the thin bones showing in the tear.
 
-The second ran into the gap after the sound. It could not turn there. Mother's forefoot came down on it. Kesh heard its ribs go.
+Wisp came up behind her and stopped in the hole, with only her head and her crooked forefoot out.
 
-Then Mother was gone again, and the barking started out on the floor, high and wild.
+Mother did not look at Kesh.
 
----
-
-The fire-cages swung to the left. The humans shouted to each other and their voices came off the roof in pieces.
-
-On the shelf on the right wall, a human had climbed up with a fire-cage held out at arm's length over the floor. Its light went out across the gallery to where the barking animals had died. It did not reach behind the shelf.
-
-Mother was under the shelf, flat against the wall, where its light could not fall.
-
-Her tail came round out of the dark and swept along the top of it.
-
-The fire-cage went off the shelf. It turned over once in the air and burst on the floor, and the burning stuff in it ran over the stone and went black and out. The human on the shelf fell after it onto its hands and knees.
-
-Half the gallery went dark.
-
-Mother was at the narrow rocks again. Another barking animal had gone in after the smell of its dead, and another after that. They did not come out.
-
-Kesh lay flat behind her slab and watched the fire-cages swing round and round and find nothing but stone.
+She stood on the shelf and smelled the west wind. Then she turned into it and started along the ridge.
 
 ---
 
-At the gallery opening, behind the line of iron-tipped poles, the humans were putting the iron that throws together.
+She went slowly.
 
-Kesh heard it before she saw it. Iron on iron, a pin being driven, a rope drawn tight with a creak. Then the hum, faint, out of the long bolt as they lifted it into place.
+She went on three good legs and one that she placed with care, muzzle low, her torn wing dragging a line through the wet grit behind her. Every few lengths she stopped and stood, and then went on.
 
-They set it at the gallery opening on the right side, behind the line of poles, with the crack in the floor between it and the far wall where Mother was, and fire-cages on the floor round it, low. Its two arms stood out to either side, drawn. Its long trough pointed into the gallery.
+Kesh watched her go.
 
-The human with the barking animals' smell all over it stood beside it with its last four animals on short lines. They would not go forward now. They pressed against its legs.
+Then she went off the ledge and flew after her, low along the ridge, and passed her, and came down on a rock a long way ahead, and waited.
 
-A human with a fire-cage went out from the line toward the crack in the floor.
+Mother came along the ridge toward her and went past her rock without turning her head.
 
-It went carefully, onto the spur of rock that stuck out over the black water. It held the fire-cage out over the gap and looked down. The light went down the walls of the crack a long way.
+Kesh went up again, and passed her, and came down, and waited.
 
-Then it turned, holding the light toward the left wall, toward where Mother was.
-
-Mother came straight at it.
-
-She did not go onto the spur. She stood up at the root of it and struck it with her chest, and the whole tongue of rock shook, and the human went off the end of it. Its fire-cage went down into the crack ahead of it, turning, lighting the wet walls as it fell.
-
-It struck the black water far below. The light went out.
-
-Something else struck the water after it.
+When Kesh looked from the second rock, the crag was small behind them. Wisp was still in the hole, a pale mark on the dark stone. Then the ridge bent, and the crag was gone.
 
 ---
 
-Mother was in the light now.
+The bright time came up gray and then pale gold.
 
-She stood at the crack, huge and dark and wet, with the fire-cages all turned on her and her torn wing half open along her side for balance. The iron-tipped poles came up in a line at the gallery opening. Humans shouted.
+They went west along the top of the range. Kesh knew all of it now from the air. She had never walked it.
 
-The iron that throws hummed louder.
+They crossed the shoulder above the long valley, where the river shone far down. They went past the place where the ridge narrowed between two drops, and Mother went across it with her claws gripping the stone and her torn wing hanging out over the empty air on one side, and did not stop until she was over.
 
-Kesh heard it change. She had heard it change on the slope under the crags.
+At the ridge with the split peaks, the wind came through the cleft between the two summits hard enough to push Mother sideways. She leaned into it and went through.
 
-Mother heard it too. She turned toward it.
+On the far side she lay down on her belly in the grass, in the sun, and rested until the shadow of the peaks reached her.
 
-The crack of it went round the gallery like the roof breaking.
+Kesh caught a whistling animal on the slope below and brought it up and put it down by Mother's head.
 
-The bolt came across the floor too fast to see, singing high, and went through Mother's left wing where it lay half open, through the skin and through the long bone near the shoulder, and struck the wall beyond her. It drove into the rock there and stayed.
+Mother did not eat it. She got up and went on.
 
-Mother was jerked sideways against the wall by her wing.
-
-She roared. It went up into the roof and came down on all of them, and the barking animals at the gallery opening threw themselves flat.
-
-She pulled. The bolt held. Her wing stretched between her shoulder and the rock, the old torn skin pulled tight as the skin of a carcass dried across the rocks, with the iron through the bone, humming.
-
-Kesh came up off the floor.
+Kesh ate it herself.
 
 ---
 
-She went down the length of the gallery with her wings open and her belly a claw's breadth off the stones.
+The sun was past the top of the sky when they came to the slab.
 
-The fire-cages went past her. A pole came up in front of her and she went over it. The gallery opening came at her, the line of poles, the iron that throws behind it with humans bent over it pulling its arms again.
+It stood on the bare high ridge where it always stood, a tall dark stone tilted toward the west, with the deep old grooves across its face and the black scorched patch on its side. Kesh had been here many times through the deep cold, from the air. She had never brought anyone.
 
-The heat came up from her belly.
+Mother went up to it and put her nose to the old grooves.
 
-She opened her jaws and breathed it out over the iron that throws in one short burst.
+She smelled them for a long time, from top to bottom, slowly, as she had smelled the air at the hole.
 
-Fire went over the frame and the humans behind it. One threw its arms up. The rope on the arms caught and burned.
+Then she went lower. To Rook's marks, below the deep grooves and above the small ones. The long hard scrapes Rook had dragged down the stone the morning he went. His smell was in them still, faint, under the rain.
 
-She turned hard against the right wall, her wingtip scraping stone, and came round.
+Mother breathed over them. Her breath made the grit in them move.
 
-Her throat was tearing. She breathed again.
+Then she went lower again.
 
-The second burst went into the base of the frame and the humans crouched there. Fire ran up the wood. A human ran from it burning, and the others pulled away from it in a crowd.
+Three small scratches, low on the stone, shallow, half filled with dust.
 
-She went up into the roof and turned and came down a third time, and the third burst went the whole length of the thing.
+Mother put her muzzle against them and closed her eyes.
 
-It caught everywhere at once. Fire climbed the arms. The ropes went. The iron on it glowed dull red, and the long irons laid ready beside it began to hum, all together, a high sound that went up and up in the heat.
+The wind came across the high ridge and over the slab and away down the western side. Kesh stood a little behind her. The light moved on the stone.
 
-Kesh climbed away into the roof.
+Mother did not move while the shadow of the slab crept a little way over the grass.
 
-Something tore in her throat on the last breath. When she breathed in, it was like breathing sand.
-
----
-
-Up in the roof, Wisp moved.
-
-Kesh saw her pale shape go along a ledge above the gallery opening, quick and low, to where a slab of rock hung out loose from the wall. Wisp set herself against the wall and her feet against the slab and pushed.
-
-It went.
-
-It came down onto the line of poles in a crash of stone and dust. Poles broke under it. Fire-cages went over. A human went down and did not get up.
-
-Wisp went along to the next crack and pushed the loose stones out of it with her good forefoot, and they came down after the slab in a rattling stream.
-
-The line of poles broke.
+Then she opened her eyes and went on west.
 
 ---
 
-The human with the barking animals' smell came out of the dust.
+The ridge went on, and climbed a little, and then it ended.
 
-It came with its last barking animal held by the strap in one hand and a long thin iron in the other, straight across the gallery floor, toward the wall where Mother hung pinned by her wing. It was saying something to the animal, low, over and over.
+Kesh came up over the last rise behind Mother, and there was no more mountain.
 
-Mother saw it coming.
+The ground went out flat for a few lengths, bare rock with grass in its cracks, and then it stopped. Beyond the brink there was air. The whole range ended there in a wall of dark rock that dropped away farther than anything Kesh had ever seen, down and down, past ledges and slopes of scree and cliffs below the cliffs, to the lowland.
 
-She waited until it was close. Then she threw herself forward as far as the bolt would let her, and her wing stretched out behind her and the iron screamed in the rock.
+The lowland went on to the end of the world.
 
-Her jaws closed on the barking animal.
+Rivers ran across it, many, wide and slow, shining where the sun caught them. Forest lay dark along the rivers and over the low hills between. There were lakes, flat and gray. There was mist lying in the valleys. And far, far off, at the very rim of what she could see, so pale that they were nearly the color of the sky, there were other mountains.
 
-She took it out of the human's hand, and the human did not let go of the strap, and she swung with the animal in her jaws and the human on the end of it. It struck the wall beside her.
+The wind came up the face of the escarpment.
 
-It slid down the rock and lay at its foot.
+It came hard and steady, warm from the lowland, smelling of water and wet trees and new leaves and animals Kesh did not know. It came up over the brink and pressed against her and lifted the scales along her crest.
 
-Its hand was still closed on the strap.
+She opened her wings without meaning to, and it lifted her.
 
----
+She went up off the brink without a single beat, straight up, the way a dead leaf goes up off a fire, and hung there in the rising air over the drop, with the lowland spread out under her and the range behind.
 
-A human stood in front of the others in the middle of the floor.
+She hung there, turning slowly.
 
-It had a crook. It held it out in front of it in both hands across its body, and behind it the other humans were dragging their hurt toward the gallery opening. It smelled of sheep, and of the small one with the limp.
+Then she let the air go, and came down beside Mother.
 
-Kesh came down out of the roof at it.
+Mother stood at the very brink, with her claws on the broken rock and her torn wing lying behind her on the stone. She was looking out at the lowland.
 
-She had no fire left. Something came anyway, a short ragged spit of flame, half of it smoke, and blood came up with it. It caught the human across one arm and went out.
+Kesh stood beside her and looked too.
 
-The cloth over its arm burned. It beat at it with its other hand. The crook fell and rolled under a rock.
-
-It did not run. It stood there, with its burning arm held close, between Kesh and the others, until the fire on it was out.
-
-Kesh turned away.
+The sun went down toward the far pale mountains. The rivers went gold, and then gray. Shadows rose out of the forests and filled the valleys.
 
 ---
 
-The human with the stick was by the fallen rocks on the left, where the barking animals had died.
+Mother stepped from the brink.
 
-The light of the burning iron that throws lay on its narrow face. It held its stick in one hand. It was looking at her.
+She turned round, slowly, on the bare rock, with the torn wing dragging round after her, until she faced east. Along the ridge. Toward the slab, and the split peaks, and the long way home.
 
-Kesh stood on the floor of the gallery with her wings half open and her throat full of blood, and looked at it.
+She started home.
 
-She knew its smell. Greased leather, and the old bitten leg, and the net, and the high slope in the dark.
+Kesh went after her.
 
-It bent down slowly and laid its stick on the floor in front of it.
+She had gone three steps when Mother stopped.
 
-Then it straightened up with nothing in its hands.
+Mother turned her head. Then her body. She came round in the dusk, muzzle low, crest stretched out, as she had come round on the ledge at the cave, as she had come round on the barking animals in the narrow rocks.
 
-It stepped away. Then again. Then it turned and went after the others, limping, toward the gallery opening.
+She roared.
 
-They were all going now. Dragging their hurt. Leaving the fire-cages where they had fallen. Their voices went away into the passage and grew small and stopped.
+It went across the bare ridge and out over the drop and rang off nothing.
+
+Kesh did not move.
+
+Mother came at her.
+
+She came heavily, unevenly, on her bad leg, with her wing dragging, but she came fast, and her jaws were open. Kesh went sideways. Mother turned with her and struck her with the side of her head and knocked her toward the drop. Loose stones went out from under Kesh's feet and over the brink, and Kesh heard them fall a long way and stop.
+
+*Go.*
+
+Mother came on. Her teeth closed in the air in front of Kesh's face, once, twice, so close that Kesh felt the wind of them.
+
+Kesh went away. And away. Until her hind feet were on the brink and the rising air was pushing at her folded wings from behind.
+
+Mother stopped.
+
+She stood between Kesh and the ridge, between Kesh and the slab and the crag and the hole and the warm seam. Her sides heaved. Her jaws were open and her teeth showed in the last light.
+
+Kesh lowered her head to the ground.
+
+Mother looked at her for a long breath.
+
+Then she turned round, and went.
 
 ---
 
-The iron that throws fell in on itself with a long crack, and one of its iron pieces rolled across the floor and over the crack and was gone. Its hum went down into the black water after it, and stopped.
+Kesh stayed at the brink.
 
-The only light left came from the burning wood.
+She watched Mother go along the ridge in the dusk. Slowly. The bad leg. The wing dragging a pale line behind her in the grit. She went up over the first rise and down out of sight, and came up again, smaller, on the next, a dark shape against a sky going from gold to gray.
 
-Kesh went to Mother.
+Once she stopped there, on the top of the rise.
 
-Mother turned along her own body, and her jaws closed on the shaft of the bolt where it went through her wing. She pulled. It did not move.
+She stood with her muzzle up toward the east, toward the old mountain.
 
-She set her forefeet against the wall and pulled again. The black seam on her shoulder opened. Blood ran down her foreleg in a sheet.
+Then she went on.
 
-Kesh pressed against her side.
+She went down the far side of the rise, and the ridge took her, and Kesh could not see her.
 
-Mother let go of the shaft.
+Kesh stood at the brink with the warm wind coming up behind her out of the dusk, pressing at her wings.
 
-Then she threw her whole body away from the wall.
-
-The wing tore. Kesh heard it go, a long ripping sound, skin and the thin bones inside it, and the bolt stayed in the wall with a rag of Mother hanging from it.
-
-Mother fell on her side on the floor.
-
-Wisp came down out of the roof. She went to Mother and put her nose against her muzzle.
-
-Mother got her legs under her. She got halfway up. She went three steps, toward the crack, toward the cold air coming up from the black water, and lay down at the edge of it with her chin on the stone.
-
-Kesh lay down against her neck.
-
-Mother's breath went out over her. It came back in.
-
-It caught, halfway in, with a wet sound, and stopped, and went on.
-
-Kesh lay still and listened to it, and it was wrong.
+She watched the place where Mother had gone, until the stars came out over it.

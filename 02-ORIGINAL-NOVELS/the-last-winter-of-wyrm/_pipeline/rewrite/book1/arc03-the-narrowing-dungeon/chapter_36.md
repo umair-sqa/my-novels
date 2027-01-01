@@ -1,315 +1,225 @@
-# Chapter 36: The Drain Mouth
+# Chapter 36: Under the Smoke
 
-*The Company drain camp on the lower slope of the Cinderfall. Early Highsun, CR 614, the night of the grass fire.*
+*Cinderfall Wild Dungeon, from the nest down to the deep gallery. Early Highsun, CR 614, the night of the grass fire and the day after.*
 
-The lamp flame leaned toward the mountain.
+The smoke went down.
 
-Edda watched it while she wrote. The little brass lamp stood on the recorder's table, between her ink pot and the day's water sheets. Its flame bent steadily toward the open flap of the tent, though the wind outside came down the slope.
+Kesh stood at the top of the slope on the left with her belly low and her crest turned toward the dark. The smoke flowed past her along the stone and over the drop, thick against the roof. The draft pulled at her crest. It carried the bitter smell of burning grass and the sharp stink of the humans' things.
 
-The draft had been there since the drain opened. It pulled at loose canvas and made the lamp smoke trail toward the mountain.
+Below, the mountain was breathing in.
 
-*Reedwater, lower stream,* she wrote. *Early Highsun, day twelve.*
+She went after it.
 
-The charter required a daily record of the water. The morning sample had been warm. The evening one had been cooler, with a faint yellow tinge at the bottom of the glass.
-
-She entered the figures.
-
-Outside, men moved between the tents with blankets and water buckets. The mules stamped in their pens. A stack of fresh-cut support beams stood beside the tool shelter under canvas.
-
-Beyond it, the drain mouth opened in the mountain, square-cut and timbered, wide enough for two loaded mules. Its black inside swallowed the light from the nearest lantern.
-
-Captain Doran Pell commanded the lower camp. He had kept Edda down here since the hearing, on the water records, because of her bad leg.
-
-Her right ankle still stiffened by evening. She sat with the stick across her knees and the foot up on a folded blanket.
-
-She reached for the next sheet.
-
-"Fire!"
-
-Her pen stopped.
-
-Another voice answered, closer. "Below the pens!"
+The slope fell away under her claws. She ran low, close to the wall, and the smoke rolled ahead of her. It gathered in the bends and streamed through the narrow places, always going down.
 
 ---
 
-The lower slope was red.
+The room of hanging teeth opened in front of her.
 
-A ragged line of fire was climbing through the dry heather below the camp, driven uphill by a hard wind from the Ashbarrow side. Smoke rolled above it in low sheets.
+Long stone points hung from the roof in thousands, pale in the dim light of the seams. Water dripped from their tips and broke into little splashes between the rocks. The small quick things scattered from her feet into cracks and under stones, their claws scratching.
 
-"Water!" Pell shouted from somewhere near the pens. "Get the wet sacks out!"
+The smoke had filled the top of the room. It lay among the hanging stone, and the draft pulled it on.
 
-Men were already running. Two guards dragged a water barrel toward the timber stack. A delver threw a wet blanket over the nearest brush.
+Then the roof moved.
 
-Edda stepped down from the tent. Her stick sank into the soft earth. She put her weight through her left leg and went toward the open ground, where she could see the whole slope.
+A dry rustling came first, above the dripping. Kesh went still.
 
-Then she turned toward the drain mouth, and stopped.
+The bats poured out.
 
-Four pale shapes stood in the cleared ground in front of it.
+They came from the cracks overhead in a roaring cloud, hundreds of dark bodies beating their wings against one another. They swept past her crest and over her. One brushed her ear. Another hit the wall and tumbled, caught itself, and flew on after the rest.
 
-Four ewes, each tied to a stake. Their ropes ran taut as they pulled away from the climbing fire. They had not been there at dusk.
-
-Around them, the turf had been cut. Fresh cuts, square and narrow, with the grass laid over turned earth. Even through the smoke she could see the dark lines of the seams.
-
-Her father had taught her to know a blade-set before she was tall enough to carry a lamb.
-
-"Captain!"
-
-Pell was at the mule fence with a wet sack.
-
-"Captain Pell! The ewes! The ground around them!"
-
-"What?"
-
-"Harvest blades. They've buried blades under the turf. Look at the cuts!"
-
-Pell stared past her. Then he dropped the sack.
-
-"Keep away from those sheep!" he shouted. "Nobody goes near them!"
-
-A horn sounded above the drain.
+Kesh flattened herself against the stone and waited until the last of them had gone by. Then she followed the smoke.
 
 ---
 
-Torches were coming down from the rocks.
+The black water ran across the passage below the hanging stone.
 
-Men appeared between the boulders, black against the firelit sky, carrying long poles with curved blades fixed to their ends. They came down in a loose line with the torches held high.
+It came from the right, fast and deep, through its cut in the rock, and its noise filled everything. Pale foam rode along the current where it broke on the stones.
 
-The man at the front was broad. A white scar ran along one side of his face.
+Mother had crossed here with them. Rook had gone in after her and nearly been carried off. Wisp had gone over the roof of the cut, upside down, clinging.
 
-"Rafe," Edda said.
+Kesh stood at the cut alone.
 
-Her brother came down with his cap pulled low and a blade pole. Behind him came men she knew from Ashbarrow, men who had worked her father's fields and helped bring in the hay.
+The smoke lay flat across the water in a thin gray sheet, tearing wherever the current struck a rock. Under it, the water smelled cold and clean.
 
-Something moved at the drain mouth.
+She went in.
 
-A dark, low shape, close to the ground. Two eyes caught the torchlight. For a heartbeat she saw the outline of a long body and the ridge of a crest.
+The current hit her belly and pushed at her legs. She leaned into it and stepped where Mother had stepped, feeling for the stones under the black water. The first few held.
 
-Then it was gone inside.
+Then the current caught her hindquarters.
 
-"There!" someone shouted.
+Her feet went out from under her. The water rolled over her, cold in her eyes and nostrils. She struck the bottom and scraped along it. She came up once, gasping, and the smoke dragged across her face, and she swallowed water.
 
-A torch spun through the air and struck the stone just inside the entrance. Another hit the timber frame and broke apart in a spray of sparks.
+Her claws struck stone. She caught a ridge with her forefeet, and the water dragged at her belly and pulled her downstream. Her hind claws scraped and found nothing.
 
-The ewes pulled harder. One stake tilted, and the nearest ewe tore free and bolted across the cleared ground with its rope trailing.
+She dug in harder. One claw broke on the rock. Another caught in a crack and held.
 
-The blade came up out of the turf with a sharp wooden crack and swept across its legs. The ewe went over and rolled, kicking. A curved iron edge stood quivering above it.
+She pulled. She dragged one foreleg over the cut, then the other, and hauled herself up until her belly scraped onto the stone, and lay there with the water running off her crest and the current roaring below.
 
-Rafe reached the drain mouth. He looked into the passage, then at the burning slope.
-
-"Bring it up!" he called.
-
-Two men dragged a bundle of burning heather toward him and threw it into the opening. Then another. The draft took the smoke off it and pulled it straight in, a thick white rope of it.
-
-"Rafe!"
-
-He heard her. He turned a fraction. Then he looked at the drain again.
+Then she got up and followed the smoke.
 
 ---
 
-Pell came running from the mule pens with four guards behind him. He had lost his coat somewhere. There was mud down one side of his face. He had a short sword.
+Beyond the water the passage went down steeply, in long crooked stretches with narrow turns.
 
-The guards spread out across the cleared ground. Two carried crossbows.
+The seams changed as she went. Green faded behind her. Yellow came next, then deep orange, dull and steady under the stone. The air grew hotter. It dried the water on her scales and made the smoke cling in her nostrils, and she stopped against the wall and coughed until the sting eased.
 
-Rafe's men stopped at the opening, with the burning heather between them and the tunnel.
+The smoke ran along the roof the whole way, pulled deeper by the draft. At every bend the air ahead tasted worse.
 
-"By authority of the Rhyven March and the charter granted at Hearthmere," said Pell, "you are ordered off Company ground."
+The ache in her throat had come back. It sat low under her jaw, where the warmth had been since the snow, and it rose with each breath into a dull pressure in her chest.
 
-Rafe turned. "Company ground."
-
-"The lower slope is inside the charter bounds. You know that."
-
-"The paper doesn't feed my ewes."
-
-"Take your men home."
-
-"Home?" Rafe pointed his blade pole at the burning hillside. "While that thing comes down the mountain and takes another winter of stock?" He swung the pole toward the staked ewes and the cut turf around them.
-
-"Smoke goes in. The beast comes out for the sheep, and the blades take its legs. Then we finish it. That's the whole plan, Captain, and it's more than your paper ever did for Ashbarrow."
-
-"You've no right to attack a Company station."
-
-"Stand clear of the drain."
-
-"Then move your men."
-
-The guards behind Pell shifted their feet. One of them, a young man Edda knew as Wyck, had his crossbow at the ready. The stock kept twitching against his coat.
-
-Edda stepped forward on her stick.
-
-"Rafe, listen to me."
-
-He looked past her.
-
-"The animal's gone inside. The smoke is going in after it. You don't know where it goes."
-
-"We know where it goes."
-
-"You don't. The passage runs right through to the pool chamber. There's a draft through the whole mountain."
-
-"Your map," he said.
-
-"Yes."
-
-He turned then. For a moment his eyes met hers across the burning brush. The firelight caught the scar and a line of soot across his face.
-
-She held the stick. "Rafe. Please."
-
-He looked away. "Bring the rest up," he said.
-
-"I'll have you arrested," said Pell.
-
-"Try." Rafe's pole lowered toward the ground. "Your charter says you can take the mountain. It says you can cut your timber and dig your holes. Show me the line that says you can take our sheep."
-
-"Move that fire."
-
-Rafe turned to the man beside him. "Get the last bundle."
-
-The man stepped toward the burning brush. Pell's sword came up.
-
-"Stop there."
+She swallowed. It stayed.
 
 ---
 
-Joss Garrow came from behind the burning pile with a pole.
+The passage opened into the deep gallery.
 
-Edda knew him. He had worked with Rafe since they were boys. His father had once brought a lame foal to the Marr barn in the middle of a winter storm and stayed the night to help.
+Kesh came in low, with water still dripping from her belly and tail. The black ridged floor stretched away beyond her sight, folded like something poured out hot and frozen, and deep orange seams glowed through it.
 
-His face was black with soot. He swung the pole, and the burning end made a long red arc through the air toward Pell.
+The small vents in the floor breathed hot bitter gusts. Their smell mixed with the smoke.
 
-Pell stepped aside. One of the guards shouted.
+The smoke had gathered under the roof in a thick gray layer. It hid the far walls. Along the sides it was coming down, slow and heavy.
 
-Wyck fired.
+Mother stood in the hollow against the near wall with her crest up. Her nostrils opened and closed, testing. Her crooked wing hung against her side, and the old scar along her jaw shone dull orange in the light of the seams.
 
-The crossbow string snapped with a flat crack.
+Rook lay on the floor in front of her. His chest heaved with each cough. He coughed again, a rough sound that shook his whole body, and a dark wet stain lay beside his forefeet.
 
-Joss stopped. His arms stayed raised. The pole slipped and hit the ground, and sparks scattered around his boots. He took one step.
+Wisp clung to her seam on the wall above them, flat to the stone. She hung there coughing, pressed to the rock.
 
-Then his knees folded.
+Mother turned toward her.
 
-The bolt stood out of his chest.
+*Down.*
 
-Nobody moved.
+Wisp came down the wall in short careful steps, her claws scraping. When she reached the floor she stumbled and caught herself against Mother's foreleg.
 
-Edda gripped the stick until the wood bit.
+Kesh came into the hollow.
 
-Wyck stood with the crossbow still raised. His face had gone slack. He reached for the bolt case at his belt and stopped, as if he had forgotten what the case was for.
+Mother came to her at once. She smelled Kesh from crest to tail, her nostrils moving over the wet scales. The scrape on Kesh's foreleg. The smoke caught between her scales. The burned slope. Humans.
 
-One of the Ashbarrow men started forward. Rafe caught his arm.
+She pressed her nose against Kesh. Then she turned toward the passage, and a low sound rolled out of her.
 
-For several breaths, the only sound was the fire.
-
-Then Rafe let go of the man and dropped his blade pole and knelt beside Joss. He turned him over. Joss's head rolled against Rafe's sleeve.
-
-"Joss," Rafe said.
-
-He felt for a pulse under Joss's ear and kept still.
-
-The others gathered around. One crouched beside Joss. Another picked up the fallen pole and carried it away from the body.
-
-Rafe looked up at Pell.
-
-Pell's sword hung at his side. Behind him, Wyck's crossbow had dropped to point at the ground. The stock knocked once against his thigh.
-
-"Take him," Rafe said.
-
-Two men brought a blanket. They lifted Joss, one at the top and one under the knees. His right arm hung down until Rafe caught it and laid it across him.
-
-They carried him down the slope, away from the drain, toward the dark ground below the burned heather.
-
-Rafe followed. At the cleared strip he stopped and looked over Pell, and the guards, and the burning brush, and the ewes still tied to their stakes.
-
-Then he came to Edda.
-
-He started to speak. Nothing came.
-
-He turned and went down after the others.
+*Here.*
 
 ---
 
-"Hooks," said Pell. "Get that brush out."
+The smoke kept coming down, and Mother pushed them lower.
 
-Two delvers brought iron hooks from the tool shelter. They dragged the burning brush out onto the open ground a branch at a time. A guard threw water over each clump as it came, and steam went up hissing.
+She moved out of the hollow onto the open floor and lowered herself and stretched her body across the three of them, with the warm rock under them and her muzzle toward the gallery. Her crooked wing lay over Rook. Kesh pressed her belly to the stone. Wisp tucked herself in against Mother's hind leg.
 
-It took a long while. The smoke thinned. It still went in.
+Down by the floor the air was clearer, though every breath still tasted bitter.
 
-Edda stood beside the timber frame.
+They breathed short.
 
-"Where does the draft go?" said Pell.
+Kesh drew what she could through her nostrils. When she rose too high, the smoke stung her eyes and a cough came up from her chest. She settled again on the stone.
 
-"Through the straight gallery into the old pool bed. Then the passage on the right, up to the nest."
+Mother's breathing stayed slow against the floor. Her nostrils never stopped working. She tested the smoke above, and the air along the floor, and the spaces between the vents.
 
-"The breeding chamber."
+Rook coughed again. He drew his forelegs up under him and pushed his snout against Mother's side, and a small sound rose from him.
 
-"Yes."
+Mother lowered herself over him.
 
-"And beyond that?"
+*Stay.*
 
-The inward pull of the air moved against her ankles, strong enough to stir the hem of her trousers. Deep in the tunnel, where there had only ever been the smell of wet rock, she could smell smoke.
+Under Kesh's jaw the warmth rose. It started as a small hot place and spread down into her chest and pressed there. She breathed out, and her throat tightened, and she coughed until her forelegs shook.
 
-"The way on the left goes down from the nest," she said. "Through the room of hanging teeth. To a stream."
+Mother's nose touched Kesh. She breathed in, long. Then she settled over Kesh.
 
-"And past the stream?"
-
-"I don't know. I stood at the stream once with a lamp. I never crossed."
-
-Pell wiped the mud from his face. "Nobody goes past the pool until we know what's happening down there."
-
-She touched the timber frame. The wood was warm.
+The warmth stayed.
 
 ---
 
-Dawn came slowly over the lower slope.
+The seams dimmed, and brightened, and dimmed again.
 
-The fire had burned itself out below the camp. A black strip ran across the hillside, and smoke still rose here and there where the roots held heat. The mule pens had survived.
+Mother did not sleep. Her eyes stayed open, and she turned whenever the air changed. Sometimes she rose onto her forelegs and put her nose up into the smoke, and then lowered herself again and drew the young under her.
 
-Three ewes still stood at their stakes. The fourth lay on its side with its legs out, breathing in short jerks.
+Kesh slept in short pieces. She woke with her throat aching. She woke with smoke in her nose. She woke when Rook coughed, and when Wisp shifted her claws against the floor.
 
-Edda had spent the rest of the night at the recorder's table. She had written down the fire, the blade-set, the death of Joss Garrow, and Wyck's name beside the crossbow. Pell had read it and signed it without a word.
+Then Mother went still.
 
-A horse came down the upper track, picking its way between the burned patches.
+Her nostrils opened wide. She turned toward the far side of the gallery, where the black floor rose against a wall none of them had ever gone near. She breathed in again, long and slow.
 
-Varro dismounted beside the timber stack and handed the reins to the nearest guard.
+Kesh rose a little from the stone and breathed in too.
 
-She stood and watched the drain mouth. At the entrance, the draft still pulled the last thin smoke off the slope and into the tunnel.
+Cold.
 
-"How much went in?" she said.
+---
 
-"We don't know," said Pell. "Most of a night's worth. One Ashbarrow man dead. Joss Garrow. Wyck fired when Garrow swung a burning pole at me."
+Mother went across the gallery with her belly low, and they went with her. Rook coughing as he walked. Wisp close at Mother's hind leg. Kesh last, her wet scales dragging on the stone.
 
-"And Marr's brother?"
+The smoke moved in long folds under the roof. Mother kept to the clear air along the floor and stopped whenever the bitter smell grew stronger.
 
-"Carried him home."
+The far wall rose out of the dark. Its black stone was split by deep ridges, with orange seams running up through them. Mother went along its foot with her nose to every crack.
 
-Varro's eyes moved to Edda. "Your map."
+She stopped at a narrow opening.
 
-Edda brought the vellum sheet out and spread it on the table outside the tent, with a stone on each corner. Varro bent over it.
+Cold air fell out of it.
 
-"How many mouths do we know?"
+The crack ran up into darkness, much too narrow for Mother's shoulders. The air came down it steadily, and it carried a smell Kesh knew from the winter slope.
 
-"Three," said Edda. "The drain. The rift. And the narrow opening above the eastern ledges, where the shepherd saw the small one."
+Snow. Cold rock. Sky.
 
-Varro straightened and looked at Pell.
+The smoke rolled along the roof of the gallery above them, and none of it went into the crack. The cold air pushed it away. It fell out against the stone and spread across the floor around their feet.
 
-"Nets at every one of them by noon. Full crews. The rift first." She said it quietly, the way she said everything. "If the young come out choking, Captain, you take them alive."
+Mother put her nose into the opening and breathed. Then she stepped away and lay down across the foot of it, facing the gallery.
 
-Pell said, "Alive."
+The others lay down against her.
 
-"That is what I said."
+The cold moved over Kesh's crest, sharp enough to make the wet scales tighten. She breathed it in. It went down deep, and it tasted of nothing burning, and for a while the warmth under her jaw eased.
 
-She bent to the map again and traced the line from the drain to the pool, then up to the nest, then down the way on the left to the black water, where Edda's ink stopped.
+---
 
-"Where else does the air go out?" said Varro.
+The smoke thinned as the bright time went on.
 
-"I don't know."
+The gray layer under the roof grew ragged. Kesh slept on the stone, and when she woke she could see more of the gallery wall than before, and the orange seams beyond the hollow.
 
-"It goes somewhere. Air doesn't go into a mountain all night and stay there." Varro looked at her. "So there's a mouth you haven't found."
+Rook slept beside her. His breathing was rough at first, then deeper. He lay against Mother and his forefeet twitched on the floor.
 
-Edda looked down at the map.
+Wisp was awake.
 
-Her lines ended at the black water. Beyond them the vellum was pale and empty, and somewhere under it the mountain went on, full of passages she had never entered.
+She sat at the foot of the crack with her face tilted up into the cold air. Her nostrils worked at it. She climbed a little way up the wall, found a hold, and stretched toward the dark.
 
-The smoke had gone through all of them.
+Mother rose.
 
-Varro folded her gloves together and waited.
+*Down.*
 
-"Where does it come out, Marr?"
+Wisp came down and lay beside Mother. Her eyes stayed on the opening.
+
+Kesh closed hers. The cold air moved over her face, smelling of rain and wind and grass, of the slope in the snow before the fire, when the stones were white and the gray animals were howling on the ridge.
+
+She slept.
+
+---
+
+She woke to a gap in the warmth.
+
+Wisp's place against Mother's side was empty. The stone where she had lain was cold. Her smell was still there, sharp and fresh, mixed with the cold of the crack, and there were small scratches on the wall below the opening where her claws had found holds.
+
+Mother was standing at the foot of the crack with her crest high against the orange light.
+
+She called up into it.
+
+*Come.*
+
+Rook pushed himself up onto his forelegs and coughed once.
+
+Mother called again.
+
+*Come.*
+
+For a while there was only the cold air falling.
+
+Then, from far up the stone, so thin that Kesh almost lost it under the far roar of the black water, something answered. A small call, high and clear.
+
+*Here.*
+
+It came again.
+
+Then it changed. It broke in the middle and went up into a high thin cry, and Kesh knew it. She had heard it the day the mountain fell, when the roof came down and the stone closed over Wisp, and her cry had risen through the dust from under the rock.
+
+Above them, it came again.
+
+High. Broken.
+
+Wisp did not come down.
+
+The cold air kept falling. Mother called once more into the crack, and the broken cry answered from far up the stone, and Kesh stood under it with the last of the smoke still bitter in her nose, waiting for a shape that did not appear.

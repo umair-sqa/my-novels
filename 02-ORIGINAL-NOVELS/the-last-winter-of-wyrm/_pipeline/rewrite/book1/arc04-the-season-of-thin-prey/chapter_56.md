@@ -1,215 +1,173 @@
-# Chapter 56: The Gully Herd
+# Chapter 56: Ashbarrow
 
-*The upper Greywater valley. Early Highsun, CR 618.*
+*The high grazing above Ashbarrow. Fall, CR 618.*
 
-The herd fed along the meltwater stream while the first sun touched the ridge.
+The tall grazers had gone down out of the high valleys.
 
-Kesh smelled them before she saw them. Warm hide, damp hair, old dung, crushed grass. The smell filled the valley and came up the slope to the ridge in a thin steady current.
+Kesh found their old tracks under a scatter of yellow leaves. Their droppings had dried hard, and the feeding places stood empty. The ground smelled of dry grass and cold stone and the last wetness of the warm season.
 
-Forty or more tall grazers moved along the stream. The females and their young fed together on the new grass. The antlered ones kept apart, scattered across the open ground, and lifted their heads whenever anything moved.
+Far behind the family, smoke rose from the ridge above Greywater. The humans had made a camp of cloth there, and on some winds its smell came across the mountain: smoke, iron, pack animals, many bodies sleeping close together. Mother kept them away from it. For many sleeps they had circled the high slopes away from that smoke, following the wind and the thinning prey.
 
-The valley ran long between two ridges of broken mountain. Grass covered its floor between shallow pools and patches of low willow. The stream came down from the upper end, bent round a broad shelf of pale stone, and ran toward a narrow rocky gully at the lower end, where the valley pinched shut. Past the gully the land dropped away toward the lower valley.
+Kesh had grown heavier. Her wings reached farther now, and she could cross a narrow break between two ridges without touching the ground between. She still landed badly when the wind changed under her. Her claws struck the stone too hard, and once she rolled down a short slope and fetched up against a pine. Mother had watched that landing without moving.
 
-Kesh lay behind the ridge stones and watched.
+Mother was strong again. The seam on her shoulder had flattened under dark scales, and she walked with only a small hitch in that foreleg. The torn wing stayed crooked against her side. It never opened.
 
-Her wing had healed enough to open, though the bruised shoulder still pulled when she stretched it. Rook lay beside her, broad and low. Wisp was farther along the ridge, flat on the dark rock. Mother stood over them with her nostrils working.
-
-The wound on her shoulder had closed into a dark seam through the scales. She put more weight on that side now.
-
-Mother started down.
-
-She went down the side of the ridge where the wind carried their smell away from the herd, belly low, every foot set on ground that would not roll. Kesh put her feet where Mother's had been. Rook came behind, and his claws scraped loose stone once, and he froze, and went on. Wisp moved above them along the broken rock.
-
-The herd kept feeding.
+Rook's foreleg had stayed stiff, and a thick ridge of scar crossed his shoulder where the antlered one had caught him. Wisp had grown narrow and quick, and she went up rock that Kesh had to walk round.
 
 ---
 
-At the head of the gully Mother stopped.
+At dim time Mother led them over to the far side of the mountain.
 
-The walls rose on both sides there, broken by shelves and cracks. The stream ran along the floor, slid under a fallen slab, and came out again near the gully's lower opening. The stones were cold in the shade.
+They crossed a saddle between two ridges, and the wind came up from below with damp earth in it and the warmth of many animals.
 
-Mother looked at Kesh. Then at Rook.
+Kesh knew that smell from the cliff path long ago, before the iron and the black water, before the humans came into the mountain.
 
-*Down.*
+Sheep. Many of them.
 
-Kesh went in first. She followed the gully past the fallen slab and lay down behind a low ridge of stone where the stream bent round a pool. Rook lay beside her, pressed to the ground, his tail curled tight against his hind legs.
+Mother stopped.
 
-Wisp climbed the rocks above them, finding holds with her crooked forefoot that Kesh could never have used, and disappeared behind a ledge, and looked out again higher up, through a gap in the stone.
+Below them a broad slope of short grass ran down between stone walls that crossed the ground in broken lines. Near the bottom, under a shelf of rock, stood a low stone hut with smoke rising from its roof. Four barking animals moved around it. Past them the sheep lay bunched on the slope, and their breath rose pale in the cold.
 
-Mother went away up the slope. Kesh heard her claws fading. She was climbing round the high side of the valley, to the upper grass, where the wind came down off the ridge across the herd.
+Mother lay down along the ridge and watched.
 
-Kesh waited.
+She watched all that night. Three humans moved around a fire inside the hut, and twice they came out with fire-cages and walked along the walls, and one of them touched the ground with a long pole where the sheep had pressed through the grass.
 
-The sun reached the upper rocks, and warmth spread across the stone behind her. Small winged things crawled in the cracks. One settled on her foreclaw and opened and closed its wings and lifted away. The stream talked under the fallen slab.
+The barking animals slept against the outer wall of the hut, except one, which got up every so often and walked round the flock with its nose low and returned.
 
-The herd's smell gathered in the gully. Warm breath, grass, dung, the sharp smell of old hide. Their own smell went the other way, down the gully floor and out behind them, where nothing grazed.
-
-Rook shifted. His claws scraped the stone.
-
-Kesh turned. He held still.
+Mother watched where each of them lay. She did not move when the wind shifted. Her breath came slowly through her nostrils until the sky grayed, and then she took them over the saddle to sleep in the rocks.
 
 ---
 
-The wind moved across Kesh's face, and it carried Mother.
+The next night she went down.
 
-Kesh raised her head just enough to see over the gully wall.
+She went on the side where the wind took their smell away from the hut, down a strip of rough ground between two walls, belly close to the earth. Kesh followed in her prints. Rook came behind. Wisp went along the broken tops of the walls above them.
 
-Mother stood on the open slope at the upper end of the valley, upwind of the herd, a dark shape against the pale grass with her crooked wing hanging along her flank. She did not hide.
+At the lower wall Mother stopped at a gap and waited for the wind. Then she went through.
 
-One of the tall grazers lifted its head. Its nostrils widened. Another turned, and another.
+The nearest sheep stirred. The flock pressed together, and one of them cried out.
 
-A bark of alarm cracked across the valley.
+Mother struck.
 
-The herd went up all at once. The young pressed in against the females, and the antlered ones threw their heads up and wheeled, and hooves struck the ground, and the whole herd ran down the valley away from Mother.
+She took the first and pulled it down, and the rest surged away from her with their hooves drumming the slope. The flock split round a stone outcrop, some toward the hut, some up toward the top wall. Rook came round the outside of the wall and cut off the lower side, and the sheep crowded against the stones, pushing and turning.
 
-Mother ran behind them. Her stride was uneven with the old wound, and she ran high and loud, where they could see her. She did not try to catch the last of them. She drove them.
+Mother dragged the first one uphill and dropped it and went for a second.
 
-The herd poured down the valley toward the gully.
+The barking animals woke.
 
-Kesh lowered her head behind the rock.
+Their voices broke out by the hut. One came along the lower wall at a run, low, teeth showing, straight for Mother.
 
-The first of them came in between the walls. Tall legs, dark flanks, swinging heads. Hooves struck stones and sent them skittering into the stream. They crowded together where the ground narrowed, splashing through the shallows, one leaping the fallen slab, another striking it and stumbling and coming up again.
+Rook met it.
 
-Kesh watched them come.
+He hit it with his chest and rolled it against the stones, and it came up snapping, and he caught it by the neck and shook it, and it went limp. A second one came in behind him and seized his stiff foreleg, right on the old wire scar. Rook roared and swung round, and the animal held on.
 
-She saw the old female. She ran on the left side of the herd, close to the gully wall, and one hind leg did not come down clean. Her stride shortened every time that hoof struck. A young one ran at her flank.
+Kesh went in.
 
-Rook went.
+She crossed the open ground with her wings tight to her sides and struck the second animal with her forefeet and knocked it off Rook. She caught the scruff. It twisted and snapped at her muzzle, and she threw it against the wall. It hit hard and yelped and scrambled away along the stones.
 
-He came out from behind the stone too soon, before the herd was fully into the narrow ground, and his roar filled the gully.
+The other two came running from the hut, barking together.
 
-The front of the herd broke sideways.
+Mother stood over the second sheep.
 
-They swerved toward the stream. Bodies slammed into each other. A young one went down and scrambled up again under the legs.
+Her body filled the space between the wall and the slope. The barking animals stopped short. One took a step and turned sideways and barked from where it was.
 
-An antlered male wheeled toward Rook and dropped its head.
+The humans burst from the hut with their fire-cages. One held a long pole out in front of it. Their voices went up high across the slope, and the light swung over the stones.
 
-Rook tried to turn, and his short hind leg slid on the wet stone. The antlers caught him across the shoulder and lifted him off his feet and threw him. He hit the gully wall and rolled once and came down beside the stream.
+Mother turned toward them.
 
-The male stamped toward him.
+They stopped.
 
-Kesh went for the old female.
+She showed them her teeth. Then she took the second sheep and pulled it uphill. Kesh caught the first by a leg. Wisp came down off the wall and took hold of the loose hide, and they dragged the two bodies up to the top wall while Rook limped after them with blood running down his foreleg.
 
----
+The barking animals followed at a distance and did not come close again. The humans stayed by the hut.
 
-The female had broken away from the herd and was trying to climb the left bank. Kesh crossed the stream bed low and fast and lunged and caught her by the hind leg above the hoof.
-
-The female screamed.
-
-She lurched forward and dragged Kesh through the stream, and water broke over Kesh, and stones tore at her forefeet.
-
-The female kicked.
-
-A hoof caught Kesh under the ribs and lifted her off the ground. Her grip came open, and the leg slid free, and she hit the stream bed on her side.
-
-She came up and lunged again.
-
-This time she caught higher, where the leg met the body, and her teeth went through hide and into muscle. The female kicked and struck her, and her head snapped sideways, and pain ran down her foreleg.
-
-She held.
-
-The female dragged her round in a half circle with her hooves churning the shallows. Kesh's claws cut grooves through the mud. The bad hind leg buckled, and the female's quarters dropped against the bank.
-
-Wisp fell on her from above.
-
-She landed across the female and dug in her claws, and her weight drove the animal sideways off the bank. The female lost her feet and went down into the stream.
-
-Water burst over the stones.
-
-Kesh let go of the leg and scrambled forward as the female tried to rise. One foreleg pushed against the stream bed. The other folded under her.
-
-Kesh reached the throat.
-
-She clamped down behind the jaw, where the hide was thin. The female threw her head and struck Kesh with it, and Kesh's grip slid, and her hind claws scraped for a hold.
-
-She bit down harder.
-
-Wisp went up the female, biting and pulling sideways. The female's legs thrashed through the water. A hoof struck Kesh's flank. She held on, and dragged the head down toward the stream.
-
-The tall grazer's body shuddered. The kicks slowed.
-
-Kesh kept her jaws shut until the weight under them stopped fighting.
+At the ridge Mother turned once and looked down at the fire-cages. Then she went over into the rocks, and the young went after her with the sheep.
 
 ---
 
-Rook was up.
+Dawn found them on a high shelf above the slope.
 
-The antlered male stood over him with its head down and its points toward him. Rook's shoulder was laid open, and blood ran down his foreleg and dripped from his claws.
+They had dragged the sheep into the lee of two rocks away from the open drop. Rook lay on his side licking his foreleg. The bite had opened the old scar, and when he shifted his weight he stopped licking and lay still, and then began again.
 
-He roared.
+Kesh ate from the shoulder of the first sheep. The meat was still warm under the hide. Wisp had opened the belly of the second and worked at the soft parts, pausing now and then to look down the slope.
 
-The male stamped, and its hooves struck the stones beside his head. Rook lunged. His hind leg slipped again, but he drove forward, and an antler passed close to his eye and scraped the scales. He snapped at the male's nose, and the male jumped away and swung its head round.
+Mother ate last. She stood over the bodies facing down toward the hut, and the morning light lay on the scar on her shoulder, and her nostrils worked.
 
-Mother came into the gully.
+Far below, the humans came out.
 
-She came down the slope with her head low and her wings spread as far as the torn one would go, and her roar went through the narrow rocks and struck the male from behind.
+They moved among the sheep. One walked along the lower wall. Another bent over the barking animal Rook had shaken, which had not got up, and touched it, and stood. The others gathered round.
 
-It turned.
+Then one of them ran. It ran down the slope along the wall, growing smaller and smaller, until it went over the next rise and was gone.
 
-Mother came on.
-
-The male's head lifted. It looked at her, and at Rook, and out at the open valley, where the rest of the herd had scattered across the lower slope and their hoofbeats were fading.
-
-Mother took another step.
-
-The male turned and ran.
-
-Rook stood in the stream with his bloodied shoulder raised and shook the water from his nose. Mother came to him and smelled the wound, and he held still while she touched the torn scales with her nose.
-
-Then she came to Kesh.
-
-Kesh stood by the fallen female with water running off her. Her ribs ached where the hoof had caught her, and her shoulder burned under the bruised scales. Mother smelled her from crest to tail.
-
-Wisp was already up on the carcass with her feet planted across it and her jaws dark with blood.
-
-Mother lowered her head and bit into the flank.
+The family ate until the bones showed. The birds came when the sun was high and circled over the shelf, waiting. Mother smelled Rook's bite, touching the torn skin with her nose while he held still, and then she moved off along the ridge, and he followed on his stiff leg.
 
 ---
 
-The sun was high over the valley when they ate.
+Two nights later the humans came up from below.
 
-They dragged the carcass out of the deep water onto a shelf of grass and pale stones beside the stream. Kesh tore at the opened belly. Warm meat filled her, and she swallowed, and tore again, and the ache eased as her belly filled.
+Kesh smelled them before she saw their fire-cages. Many of them, climbing. Sweat, leather, grease, smoke. And under those, the smell of sharpened iron.
 
-Rook ate on the other side, keeping his torn shoulder turned away. When he bent too far, the skin pulled, and he lifted his head with a low growl, and bent again.
+She knew that smell too.
 
-Mother ate beside them.
+It had lain under the cut turf by the drain the night of the grass fire. She remembered the curved iron coming up out of the ground on its bent wood and sweeping across the sheep's legs, and the sheep going down on its chest, and the iron standing over it, wet to the wood.
 
-She tore long strips from the flank and swallowed them without stopping. She stripped the meat close to the bone and moved on and broke the bones with a heavy crunch. The seam on her shoulder stretched as she leaned in. She ate until there was nothing left on them.
+The family lay high in the rocks. Mother crouched behind a broken ridge of stone. Rook lay beside her with his bad leg tucked under. Wisp was above them on a narrow shelf.
 
-Kesh had not seen her eat like that since the pool, when the young were small.
+The humans came up the slope in a loose line. Some carried fire-cages. Some carried long poles. Several carried the curved iron. Their feet sent small stones rolling.
 
-Wisp sat on the carcass, pulling meat from a tear near the hide, and looked up whenever the wind moved.
+One walked near the front.
 
-The birds came first. Black shapes circled over the gully and called, and a pair dropped onto the rocks across the stream and waited.
+It was broad through the shoulders, and a pale line ran along its jaw. It carried a pole in one hand and a fire-cage in the other.
 
-Then the gray animals came.
+Kesh knew it. It was the one from the drain, the one that had thrown fire at her in the smoke when she was small.
 
-There were three, on the far slope beyond the stream, lean and long-legged with pale coats along their sides. They kept their heads low and came no closer. Mother raised her head at them, and they stopped. One sat down. Another moved sideways through the grass with its body turned toward the carcass, watching.
+It stopped by the lower wall and looked up at the ridge.
+
+Kesh went low against the stone.
+
+The humans spread out below. Two went up to the hut. Others followed the wall where the sheep had been taken. The broad one walked along the slope looking at the ground, and stopped where the family had dragged the sheep up toward the top wall, and bent and touched the grass. Then it looked straight up at the high rocks.
+
+Mother's tail moved once.
+
+Rook shifted his forefeet, and his claws scraped the stone.
+
+Mother turned to him.
+
+*Stay.*
+
+Rook went still.
+
+The broad human called to the others. They came along the slope, but none of them climbed the steep rock. They walked the lower ground, and one of them knelt and cut the turf with a blade and set something into it, and covered it again. The smell of grease and iron came up from the place.
+
+Mother rose.
+
+She did not go down. She went along the ridge, away from them, toward the far side of the mountain. Kesh followed. Rook came last, placing his bad leg with care. Wisp crossed above them from rock to rock.
 
 ---
 
-Kesh's belly was round and heavy.
+The wind grew stronger on the crest.
 
-She lay in the grass beside the stream with her bruised side against the warm stones and her wings spread loosely to let the sun under them. The air smelled of blood and wet grass and the stream. Rook lay watching the gray animals. Wisp licked her crooked forefoot.
+It came up the slope behind them and brought the broad human's smell with it in a long warm thread: iron and grease and smoke, leather and sweat.
 
-Mother lay beside the carcass with her eyes half shut and her breath slow.
+Kesh stopped and turned into it.
 
-For a long time the valley held only the sound of water and the birds.
+Under those smells there was another one. Faint. Buried under the smoke and the iron, so faint she almost lost it.
 
-Then the wind turned.
+She knew it.
 
-It came up from the lower valley, past the gully's lower opening, and it carried a smell that cut through the grass and the blood.
+Ink. Dry paper. A small human with a lamp, on the far bank of the black water, with the light in its hands and its face turned toward Kesh.
 
-Humans.
+Kesh drew it in again, slow, nostrils open.
 
-Woodsmoke.
+It was the same. Under everything else, the broad human and the small one carried one smell between them, the way Rook and Wisp and Kesh carried Mother's.
 
-Iron.
+Kesh stood on the crest with the wind in her face and tasted it a third time.
 
-Kesh lifted her head.
+The thread held. Iron and grease on the outside, and under them the ink and the dry paper, the same as the small human on the black water. Two bodies, one smell, the way the young carried Mother after a night in the nest.
 
-The next gust brought it stronger. Hot metal and worked stone, and skin under cloth. Far below, past the end of the valley, something heavy was moving.
+Down on the slope the fire-cages still moved along the walls. The broad human stood among them with its pole, and the shared smell came off it on every gust.
 
-A faint bray came up through the air.
+Mother called from the rocks on the far side, low.
 
-The heavy-backed animals were climbing toward them.
+*Here.*
+
+Kesh stayed until the wind thinned the thread. Then she turned after the family, and the shared smell went with her over the crest.

@@ -10,7 +10,7 @@ The ridge between. Then, at the front of it, two bumps rose out of the water, an
 
 The rest of the skull stayed under.
 
-A sound tore out of her, one short hard burst, the loudest she had ever made. It bounced off the low roof and the steaming water and the walls and came at her from every side.
+A sound tore up her throat, one short hard burst, the loudest she had ever made. It bounced off the low roof and the steaming water and the walls and came at her from every side.
 
 Rook's eyes flew open.
 
@@ -40,7 +40,7 @@ The plated thing turned after him. It turned the way a fish turns, its whole len
 
 Mother hit it from the side.
 
-She hit it with her whole weight, and the two of them went under together in a boil of water and steam and red light. The pool heaved. A wave came up over the ledge where Kesh stood and soaked her and dragged at her feet. Wisp was pressed flat against the wall.
+She hit it with her whole weight, chest first, and the two of them went under together in a boil of water and steam and red light. The pool heaved. A wave came up over the ledge where Kesh stood and soaked her and dragged at her feet. Wisp was pressed flat against the wall.
 
 The water churned. Something huge rolled under it. A wing broke the surface, black and wet, and slapped down. A tail, plated, rose and lashed and sank.
 
@@ -66,7 +66,7 @@ It boiled. It went on boiling. A long time passed, longer than Kesh could hold h
 
 Mother came up again.
 
-She came up gasping, empty. She drew in a great roaring breath, and blood ran from her into the water and spread out red in the red light. The plated thing had her. It had closed on her from below, where her wing joined her side, and it was pulling her down.
+She came up gasping, with her jaws empty. She drew in a great roaring breath, and blood ran from her into the water and spread out red in the red light. The plated thing had her. It had closed on her from below, where her wing joined her shoulder, and it was pulling her down.
 
 She went under again.
 
@@ -80,7 +80,7 @@ Mother came up right in front of her.
 
 ---
 
-Mother's skull and wings were clear of the water. Her half-spread wings lay flat on the surface on either side of her, holding her up. The plated thing still had her, its long skull pressed up under hers, the bite sunk in where the wing joined, and it was trying to roll again.
+Mother's skull and wings were clear of the water. Her half-spread wings lay flat on the surface on either side of her, holding her up. The plated thing still had her, its long skull pressed up under her jaw, the bite sunk in where the wing joined her shoulder, and it was trying to roll again.
 
 Kesh could feel it gathering through the water. And in Mother, deep in her throat, the orange glow was building. It was brighter than Kesh had ever seen it. It was too bright to look at.
 
@@ -130,7 +130,7 @@ Rook slept against Mother. Wisp slept against Rook.
 
 Kesh did not sleep much. She lay against Mother's warmth, watching the right-hand passage, the one that led down to the pool. Every sound that came from it made her crest lift. The plated thing had gone into that tunnel. Mother had bled. Kesh stayed awake because the smell of the wound was still sharp, and because the pool was still down there.
 
-Somewhere in that long watch, she noticed a small warm ache under the plates of her snout. It felt warm. When she breathed hard, it grew warmer, and when she swallowed, it pressed. She had felt it first in the water, she thought, when she swam toward the place where Mother had gone down.
+Somewhere in that long watch, she noticed a small warm ache under her jaw. When she breathed hard, it grew warmer, and when she swallowed, it pressed. She had felt it first in the water, she thought, when she swam toward the place where Mother had gone down.
 
 She swallowed again, and it stayed.
 

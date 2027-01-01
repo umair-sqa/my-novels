@@ -1,143 +1,193 @@
-# Chapter 32: The Night Camp
+# Chapter 32: The Charter
 
-*Cinderfall Wild Dungeon, the empty pool and the drain gallery, then the lower slope of the Cinderfall. Mid Thaw, CR 614, the night after the swimmer.*
+*Hearthmere, seat of the Rhyven March. The assembly hall of the warden's keep. Late Thaw, CR 614, a month after the night camp.*
 
-Mother went to look at the hole in the far wall when the seams were at their dimmest, and she took Rook with her.
+The assembly hall in Hearthmere had been built for a hundred people, and on the morning of the charter hearing there were nearly three hundred in it.
 
-She did not take Kesh. Kesh had risen to follow, and Mother had turned in the passage and looked at her and made the *Stay* sound, low and short, and Kesh had sat down where she was. Wisp was already in the domed room, up in her seam near the roof. Kesh went to the bowl and lay down in it with her snout on the cold rim.
+Edda came in late, on her crutch, with her leg in its splint and her book under her arm, and had to stand at the rear. Every bench was full. People stood along the walls under the tall narrow windows, and in the doorways, and on the gallery stair.
 
-She lay there while the sound of Mother's feet went away down the right-hand passage. Slow and heavy, with a scrape on every third step where the bitten foreleg dragged. Rook's feet beside them, quick and skipping.
+The air was thick with wet wool and pipe smoke and the smell of the rushes on the floor. It had rained all the way from Brackenford, and it was still raining, a steady gray drumming on the slates high overhead.
 
-Then she got up and went after them.
+She knew some of the faces. Brackenford merchants in good coats, sitting together near the front. Rope makers, timber men, the woman who kept the big inn on the Bracken bridge. Company men from the field office. Delvers she had been down the stair with.
 
----
+And on the left side of the hall, in a dense dark block, the hill people. Shepherds and farmers from the high pastures. Charcoal burners. Men from Reedwater with their sleeves rolled. Men from Ashbarrow.
 
-The pool was gone.
-
-Where it had been there was a deep bowl of black rock, wet and shining, with puddles in the low places and white salt crust along the old waterline high on the walls. The swimmer's body lay where Mother had left it in the passage above, half eaten. The human it had dragged into the shallows lay at the foot of Kesh's old drinking ledge, face down, very still.
-
-The hole in the far wall was bigger than it had been. The water had done that. Where the humans had cut a narrow square passage through the rock, propped with timbers, the rush of the pool had torn the timbers out and broken the edges, and now the hole was as high as Mother and as wide.
-
-Cold air came through it. It smelled of mud and smoke and mules.
-
-Kesh crossed the pool bed low and slow, along the rough rock, and came to the hole and put her face into it.
-
-It was a straight passage. She had never seen a straight passage. The walls were flat and marked all over with the bites of the humans' iron, and broken timbers lay along the floor in a tangle, and there was mud, and the stink of humans everywhere, old and new. Far down it, at the end, there was a small square of gray.
-
-Not the green gray of the seams. A different gray. Paler. Wider.
-
-Mother's shape went across it, dark, and then Rook's.
-
-Kesh went down the passage after them.
+Her brother Rafe was among them. He saw her and turned away.
 
 ---
 
-It was night outside.
+The warden sat at a long table on a low platform at the end of the hall. He was a thin gray man named Aldous Fenn, with ink stains on the fingers of his right hand and a fur collar on his coat that had seen better winters.
 
-Kesh stepped from the end of the straight passage onto a slope of mud and broken rock, and stopped, and crouched, and looked up.
+The Lord of the March was in Auren for the season. Fenn spoke for him in Hearthmere, and in the matter of the Cinderfall, he would decide.
 
-The sky was there, as it had been on the nights in the snow. She had not seen it since the wolves.
+Two clerks sat beside him. One of them had Edda's map spread out on the table, the big vellum copy Varro had made from it, weighted at the corners with stones.
 
-It went up and up over her, black, and it was full of small cold lights, more than she could look at, and a thin pale curve of a bigger light low over the rise of the mountain.
+Varro stood in front of the table. She wore dark gray, plain, well cut. She had no notes. She did not need them.
 
-The wind came across the slope. It was cold and it smelled of snow and of a hundred things she had no kinds for.
+"The Company has done everything the law asks," she said. "We have mapped the site. We have drained its lower pool by an old dry watercourse we found under it, which took ten days and not ten months.
 
-Below her, down the slope, there was fire.
+We have identified its hazards. We have shown that it holds a resource worth extracting. Ember salt in the lower seams. Lampmoss in quantity. Heat stone. Rope-grade fiber in the dry galleries. The assays are with your clerk."
 
----
+She turned a little, so the hall could see her face. "And we have done it at a cost. Two men dead before this year. Four in this one. Nine hounds. A great deal of Company coin. We ask for a twelve-year operating charter on the usual terms."
 
-It was a human camp. Smaller than the one at the top of the slope. Kesh could see that one too, high above, on the rise of the mountain, a cluster of tiny lights around the black frame of the cage lift.
+"And the animal," said Fenn.
 
-But this one was close. A few hundred lengths down the slope, on a flat place by a stream, there were three fires burning low, and shapes of tents around them, and a line of big animals tied to a rope between two posts.
+"Is wounded," said Varro. "Badly. Its den is mapped. Its ways in and out are mapped. My wardsmith has set lines across all but one of them. With a charter, we can finish the work safely and quickly, and the basin will be safer for it than it has been in living memory."
 
-Kesh knew the smell. It had been on the humans for two Thaws now, on their clothes and their boxes and the floor of the cage. Now she had the shape to go with it. Big. Long ears. Many of them, standing in a row with their heads down.
+The merchants murmured. Somebody near the front said, "Hear, hear."
 
-Mother was already among the rocks above the camp. Kesh could see her only because she knew where to look. A long low shape, flat to the slope, darker than the dark. Rook lay a body length behind her.
-
-Kesh went down to them slowly, on her belly, as Mother had taught her to go down on the grazers. She stopped a little way behind Rook and lay still.
-
-Mother knew she was there. Her head did not turn. But her tail moved once along the ground, and lay still, and did not send her away.
+Fenn wrote something. "Reedwater," he said.
 
 ---
 
-They waited a long time.
+A broad man in a leather apron stood up on the left side of the hall.
 
-The fires burned down. The humans in the tents stopped making sounds, one by one. One human sat by the middle fire with a long stick across its knees, and its head went down slowly, and came up, and went down again.
+"Gareth Holm. I keep the mill on the lower stream." His voice was rough and too loud for the hall. "A month ago my millpond went hot. Hot. You could put your hand in and pull it out red. Then it went white, like milk, and stank of eggs, and every fish in it came up dead.
 
-The mules shifted on their rope. One of them lifted its head and blew through its nose, hard, and stamped. Then another.
+Three days it ran like that. My neighbors' wells went bad too. Two of them are still bad." He pointed at Varro. "That was her drain. She let a hot lake out of the mountain into our water and never sent a man to say she was sorry."
 
-They had smelled Mother.
+"The Company will review any proven damage," said Varro.
 
-High above, at the camp on the mountain's rise, a barking animal began to bark. It was a single barking animal, and the bark was thin and far away, and it went on and on, and then a human voice up there shouted once and the barking stopped.
+"Proven." Holm said it as if it tasted bad. "Come and drink from my well."
 
-Nobody in the near camp woke. The human by the fire lifted its head and watched the slope toward the sound for a while. Then it put another stick on the fire and sat down again.
+Fenn wrote. "Ashbarrow."
 
-Kesh's belly was so empty it hurt. The smell of the mules came up the slope to her, warm and thick and close, and wet gathered along her snout, and every muscle along her sides wanted to go. She pressed her face to the cold mud and stayed. Rook lay in front of her with his tail stiff and his hindquarters bunched, and he stayed too.
+Rafe stood up.
 
-Mother went.
+He had grown over the winter. He was broader now, and there was a scar along his face that had not been there at harvest. He held his cap in both hands.
 
-She went down the last of the slope in a long low run, not fast, not slow, and the mules all lifted their heads at once and began to scream and pull at their rope. The human by the fire jerked upright. Its stick came up.
+"Rafe Marr. Ashbarrow." He did not turn toward Edda. "We lost forty-one sheep this past winter to the dragon and her young. Forty-one. And two cows. We set blades for her on the old track, and she walked through them, and she's still walking."
 
-Mother hit the mule line from the side.
+He turned the cap in his hands. "We don't want a charter. We don't want the Company in our water and on our pastures for twelve years. We want her dead. Her and her young. Kill them now, while she's hurt, and be done."
 
-She took the nearest one high and lifted it off its feet. The rope snapped. The whole line of mules broke apart and went in every direction, screaming, kicking, crashing through the tents. The fires scattered. Sparks went up.
+The left side of the hall stamped its feet on the boards. It went on a long time. Fenn waited until it stopped.
 
-Humans spilled from the tents. They were shouting. Some of them had lights. Some of them had sticks like the one by the fire, bent, with a string across them, like the one Kesh had seen on the slope at dawn the day Mother caught the human on the slope and left it lying there.
+"The Company," he said, "is not asking to kill the animal."
 
-Mother did not drop the mule. She turned with it hanging from her, kicking, and started up the slope.
+"The Company," said Varro, "is asking to operate the site. What becomes of the animal is a matter of safety." She paused. "We would prefer not to destroy something so valuable. But we will not risk men for sentiment."
 
-The human from the fire stood up and put its stick to its arm. It pointed the stick at Mother, at the place between her wings, as the thin one on the slope at dawn had pointed his at her head.
+Fenn studied her. Then he bent to the map, and to his notes.
 
-Below Kesh in the rocks, Rook's head came up. He had been at the rift top beside her that dawn. He had watched that stick snap.
-
----
-
-Rook hit it.
-
-Kesh never saw him go. One moment he was lying in the rocks below her. The next he was in the firelight, low and fast, in his straight blind charge with his short leg skipping, and he hit the human behind the knees with his whole body.
-
-The human went down. The stick went off. It made its hard snap and something went whining away, high, nowhere near Mother.
-
-Rook was on top of the human. He had its arm. It was screaming and hitting at his head with its other fist, and he held on, shaking, with his eyes shut.
-
-Another human came running with a light. It saw Rook and stopped. It had a stick too.
-
-Kesh was moving before she knew it. She came down the slope from the rocks and into the firelight with her crest up and her wings half open, and she made the loudest sound she had. It was a hiss, a long tearing hiss, the sound the plated swimmer had made at Mother in the passage, and the human with the light swung toward her.
-
-It saw her. It stopped.
-
-From up the slope, out of the dark, Mother called.
-
-*Come.*
-
-Rook let go of the arm. He backed off the screaming human, and turned, and ran. Kesh ran beside him. They went up the slope together with the shouting behind them and the snap of the sticks, one, two, three, and the whine of things going past, and one of them struck rock beside Kesh and sent chips stinging into her face.
-
-They did not stop until they reached the straight passage.
+"There is a surveyor," he said. "Marr. Edda Marr. Is she here?"
 
 ---
 
-Mother was inside, just past the opening, with the mule on the floor in front of her.
+Edda went up the hall on her crutch with three hundred people watching her.
 
-She was standing very still. Her face was low over the mule. Something stuck out of her hide, high up, just in front of the torn wing. It was a short thin stick with a stiff tail of feathers on the end, and it had gone in deep, and blood ran down from it in a line along her side.
+It was a long way. The boards were wet from boots. Her crutch slipped once and a delver on the end of a bench put out a hand and steadied her elbow. She reached the front and stood beside Varro, a little apart, and Fenn peered at her over the table.
 
-She looked at Rook. She smelled him, all over, as she had smelled Kesh's face in the domed room, and she found the human's blood on him.
+"This is your map."
 
-Then she lowered her head and licked his face clean. Slowly. All of it.
+"Yes, Warden."
 
-Kesh stood at the opening of the passage and waited for her turn.
+"You've been down there. Twice."
 
-Mother watched her. Then she bent and pulled at the stick in her hide, and it came out with a wet sound, and she spat it on the floor and turned and began to drag the mule up the passage toward the pool.
+"Three times, Warden. The last time I came up in a blanket."
 
-Kesh did not follow at once.
+Somebody laughed. Fenn did not.
 
-She stood in the opening of the straight passage and looked down the slope at the camp. The fires were scattered and burning in the wrong places. Humans ran among them with lights. A mule was still screaming somewhere off the slope.
+"Tell me about the animals," he said. "What you saw with your own eyes."
 
-And above them, higher up, at the rim of the light from the big camp on the mountain's rise, one small figure stood alone.
+Edda opened her book.
 
-It was not running. It was leaning on a stick, a long one, under one arm. It held a light in its other hand.
+She had been awake most of the night in the inn, thinking about what she would say. She had thought about Jory on the slope. About the eight hounds in the black passage. About her brother's forty-one sheep. She had decided to read from the book and say nothing else, because the book was what she had seen.
 
-The wind came down the mountain from it, and on the wind, faint, under the smoke and the snow, Kesh caught the dry dust smell.
+"One dam," she read. "Full grown. Length from nose to tail about the length of three hay wagons. A wound on the flank, old, healed, from blades. A wound on the jaw and the forelegs from the hounds this Thaw. A torn wing.
 
-The small one was looking down the slope. At the passage. At Kesh.
+Three young. Hatched in Highsun of CR 612, as near as I can tell. Two years old this summer. The largest about the size of one of Master Holloway's hounds, longer but lower. One with a short hind leg. One small and narrow. One with a notch in the crest."
 
-Kesh held still in the opening and did not go in. The lamp shook a little in the small one's hand. The dry dust smell came down the wind, and neither of them moved.
+She turned the page.
+
+"The dam keeps them in a chamber off the nest. A bowl in the floor, warm from below, until the drain. She does not leave them for long. When she hunts, I think she takes one with her and leaves the others hidden. I think she teaches them. She brings live things into the nest and lets them catch them."
+
+"You saw that."
+
+"No, Warden. I saw the tracks, and small bones in the bowl with the marks of small teeth on them. The rest is my guess. On the slope last Thaw, I saw her with all three in the open. That I saw."
+
+Fenn wrote.
+
+"And the young," he said. "You were alone with one of them."
+
+The hall went quiet.
+
+"Yes," said Edda.
+
+"Tell it."
+
+She told it. She told it plainly, as she had written it, with her eyes on the book. The crack. The dark. The click on stone. The knife. The pouch. The second night. The bread on the stone an arm's length from her foot. The young one lying down at the rim of the light.
+
+When she finished, nobody in the hall said anything at all.
+
+Then Rafe's voice, from the left side, low and hard. "It was after the bread."
+
+"Yes," said Edda. She faced him for the first time. "It was. And I couldn't stand, Rafe. And it was the size of one of Holloway's hounds, and I had a knife the length of my hand. If it had wanted me, it could have had me."
+
+She closed the book.
+
+"That's all I saw, Warden."
+
+---
+
+Fenn sat with his ink-stained hand under his face.
+
+Then he took a clean sheet and began to write. He wrote steadily, without stopping, while the hall shifted and whispered and the rain drummed on the roof. When he was done, he sanded the sheet and shook it and held it up.
+
+"The March grants the Crownspine Survey and Delvers' Company a renewable operating charter for the Cinderfall Wild Dungeon," he read, "for twelve years from this day, on the usual terms. Mapping within the bounds. Extraction of the listed materials. Barriers, paths and stations as needed."
+
+The merchants began to stir. Fenn raised a hand.
+
+"With these conditions. The Company does not own the basin, the water, the grazing, or the living things within the bounds. It will monitor the water of the lower stream and answer for proven damage to the mill and the wells of Reedwater within the year.
+
+It will not extract from any chamber marked by its own surveyor as a breeding chamber, during any breeding period its own surveyor records." He tapped the sheet toward Varro. "And it will not destroy the dam or her young except in the immediate defense of life."
+
+Varro did not move. "Warden. With respect. A breeding clause is written for fisheries and rookeries. This animal has killed six of our men."
+
+"Then the Company may decline the charter." Fenn set the sheet down. "In which case the March closes the Cinderfall under the emergency provision, for collapse with loss of life, which you have now had twice. I post a garrison at the rift, and no one goes down that stair until Stonewake sends me a Factor who will sign." He held her gaze over his ink-stained fingers. "Your choice, Factor."
+
+The left side of the hall erupted.
+
+Men were on their feet. Rafe was shouting. Holm was shouting. Somebody threw a cap. The garrison men along the wall stepped forward, and Fenn sat at his table and let it go on, and went on writing, and did not look up.
+
+Varro stood very still. Then she turned her head toward Edda.
+
+There was nothing in her face at all. She held Edda the way she had held the map in the Company office a year ago. Then she bowed to the warden, once, short, and said, "The Company accepts."
+
+---
+
+Outside, the rain had eased to a drizzle. The square in front of the keep was full of people going home, in knots and lines, arguing. Edda stood under the eaves of the gatehouse with her crutch and her book and watched them.
+
+Varro came out and stopped beside her.
+
+"Its own surveyor," said Varro.
+
+"I didn't ask for that."
+
+"No. He gave it to you." Varro pulled on her gloves, one finger at a time. "Which means that from today, any chamber you write down as a breeding chamber is closed to my delvers. And any chamber you don't write down is open."
+
+She settled the second glove. "You'll come to Brackenford with me. You'll have a desk in the office and a wage, and the title of recorder. And you'll go down again as soon as that leg will hold you."
+
+"And if I write the nest down?"
+
+"Then you'll write it down. In ink. In the Company's book." Varro faced her. "I'd think very hard about what you write in that book, Marr. A lot of people are going to want to read it."
+
+She turned to go, and stopped.
+
+"And you heard the warden. The Company may not destroy them." She smiled, very slightly. "He said nothing at all about taking them."
+
+She walked away across the wet square toward the Company coach.
+
+Edda stood under the eaves a while longer. Then she felt someone at her side, and turned, and it was Rafe.
+
+His face was tight. The new scar on it stood out white.
+
+"You took its side," he said.
+
+"I told him what I saw."
+
+"You told him a story about a dragon that likes bread." He put his cap on. "Forty-one sheep, Edda. Da's breeding ewes. You know what that means for the farm."
+
+"I know."
+
+"Then know this too." He faced the valley, east, toward the mountains he could not see through the rain. "Ashbarrow won't wait for the warden's paper. Or the Company's. We'll go up when the snow's off the high pasture." He turned to go.
+
+"We'll go up with the blades, and we'll go up with fire, and we'll do it ourselves."

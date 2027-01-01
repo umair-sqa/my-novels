@@ -1,175 +1,169 @@
-# Chapter 30: The First Page
+# Chapter 30: Hammers
 
-*Cinderfall Wild Dungeon, the deep crack below the fork. Early Thaw, CR 614, the first three days after the fall.*
+*Cinderfall Wild Dungeon, the nest, the right-hand passage and the pool. Mid Thaw, CR 614, the two weeks after the hounds.*
 
-The young dragon had been gone a long time before Edda's hand stopped shaking enough to put the knife away.
+The hammering never stopped for long.
 
-She sat against the rock with the knife in her lap and stared at the place where it had stood. The moss there was pressed down in four small round shapes. The smell of it hung in the crack, hot and dry, like a smithy.
+It went on through every bright time. It rang through the rock of the nest, through the bowl, through the floor of the domed room, a ring and a pause and a ring, until Kesh heard it in her sleep and woke with her crest twitching. When the seams dimmed it stopped. Then, just as Kesh's crest began to settle, it started again.
 
-It had taken the bread. It had stood close enough to bite her face off, and it had taken the bread, and gone.
+It moved. That was the worst of it. At first it had been above them, over the fork, where the small one had been. Then it went quiet there and began again somewhere else, lower down, off to the side, under the right-hand opening of the nest. Each bright time it was a little closer to the pool.
 
-Edda laughed. It broke from her in a croak and turned into a cough, and the cough jarred her foot, and she stopped.
+Mother lay in the bowl facing the right-hand opening and listened to it.
 
----
+She had not gone out since the barking animals. The flap of her jaw had begun to knit, gray and puckered along the edges, and the punctures on her forelegs had closed. But the torn wing still hung loose from her side, and when she stood she stood slowly, like the old elk in the snow.
 
-She found her book at the bottom of the slope.
+She hunted nothing. She ate what was left of the barking animal. Then she ate nothing.
 
-It took her most of what she guessed was the morning. She could not stand. She went down the loose rock backwards on her hands and her seat, with her right leg held out stiff in front of her and her face clenched, a hand's width at a time. When the foot touched anything, the green dark went white.
+Kesh and Rook and Wisp went down the left-hand opening to the room of hanging teeth and caught the small quick things that lived there, and the pale blind crawlers along the dark water beyond it.
 
-The book was lying open on the stones where the slope met the crack floor. The spine had cracked. Half the pages were bent. One had come loose and lay a little way off, face down. She crawled to it and turned it over.
+It was not enough. Kesh's sides began to show the bones. Rook's temper went short and he snapped at Wisp over a crawler and Wisp went up the wall and would not come down.
 
-It was her drawing of the notched one. The one she had done in her room above the tavern in Brackenford, from memory, a year ago. The long body. The crest. The notch.
-
-There was a smear of soot across it, and a damp patch the shape of a snout.
-
-Edda sat with the page in her hand while the hammers rang far above. Then she tucked it back into the book and buttoned the book inside her coat.
+And the hammers came closer.
 
 ---
 
-She did the things her father had taught her to do with a broken leg in a ewe.
+On the fourth day after the small one left, Kesh went down the right-hand opening alone.
 
-She cut her bootlaces with the knife. She could not get the boot off, so she cut that too, down the side, and peeled it away. The ankle under the stocking was swollen to twice its size and already going dark. The foot turned out at a wrong angle. She looked at it once and then did not look at it again.
+The steam met her at the second turn, as it always had. Wet heat on her face. The orange seams thick along the walls. The passage dropping and twisting, the floor slick under her feet.
 
-There were two flat pieces of rock near her, long and thin. She cut strips from the hem of her coat and bound them on either side of her shin, tight, from the knee to the heel. It took three tries. On the second one she was sick, a little, beside her on the stones, and then sat still until the crack stopped turning.
+But something was different. She stopped at the third turn and lifted her nose.
 
-When it was done she drank three swallows of water from the skin and made herself stop.
+The steam was thinner.
 
-Then she sat back against the rock and listened.
+She went on down. The heat was there, but less of it. The air did not press on her face. When she reached the ledge above the pool, she could see across it, all the way to the far wall, which she had never been able to see before through the haze.
 
-The hammering had started.
+The pool lay under her, black and steaming. The hammering was very close now. It came from somewhere beyond the far wall, from the rock below the waterline. Ring. Pause. Ring.
 
----
+Kesh looked down at the water. She looked at the rock beside the ledge where she had always slid in to drink.
 
-It came from above. Far above. Iron on stone, steady, a ring and a pause and a ring. Two hammers, sometimes three. They stopped for a while and started again. They had started soon after the young dragon left, and they had not stopped since except to rest.
+There was a band of wet dark stone along the wall, as wide as her foot. Above it the rock was dry and pale and furred with old salt. Below it was the water.
 
-Pell. Ashe's boys. Hask. Somebody up there was cutting down toward her.
-
-She called up the crack until her voice gave out. Nobody answered. The rock between was too thick, or the hammering too loud. After a while she stopped calling and just listened to it, and counted the strokes, and lost count, and started again.
-
-When the hammering stopped and stayed stopped, she knew it was night up there.
-
-She slept against the rock with her coat pulled tight and woke, and slept, and woke.
-
-And the second time she woke, there was heat on her face.
+The water had gone down.
 
 ---
 
-It came down the crack from above. From the slant where the young dragon had come down. A long slow breath of air, hot as an oven, smelling of smoke and old blood.
+She came every bright time after that, and the band kept widening.
 
-It went out. It came again.
+The ledge where she had slid in to drink stood high and dry above the water now, and the salt-crusted rock under it was full of small holes and cracks that had always been under the surface, and the crunching things that had lived in them lay in the cracks, dead and white.
 
-Edda lay with her eyes open in the green dark and did not breathe.
+The steam was nearly gone. The air in the passage was only warm, then barely warm. In the nest, the floor of the bowl, which had always held a faint heat from below, went cool under Kesh in the night.
 
-Far up the slant, rock shifted. A big piece. It grated and slid and stopped. Something up there was pushing at the crack. Something that did not fit. The rock groaned under it, and a scatter of pebbles came down the slope and rattled past her outstretched leg.
+Mother noticed it before Kesh did. She got up out of the bowl in the dim time and went and lay with her chest pressed to the floor of the right-hand passage, where it was still warm, and she would not leave it.
 
-Then a sound came down to her that she would remember for the rest of her life. It was very low. It was too low to be a growl. It came through the stone of the wall behind her, and through her, and set the water in her skin trembling.
+On the eighth day, Kesh saw the plated swimmer.
 
-Then the hot breath stopped. The rock settled.
+It was lying in the shallows at the near edge of the pool, where the water had pulled away from a long slope of black rock. Most of its plated hide was out of the water. Kesh had never seen that hide before. It was broad and ridged and plated like the floor of the slope, gray-green and scarred, longer than Mother from nose to tail.
 
-The pebbles stopped falling, and nothing came down after them.
+Its head was turned toward the far wall. Toward the hammering.
 
-She lay there until the hammering began again, far above, and she knew it was morning.
+Its one eye was open. The other side of its head was a puckered pit, healed over, where the eye had burst in Mother's fire a long time ago.
 
----
-
-On the second day, a little after the hammering started, a voice came down to her.
-
-"Marr!"
-
-It was Hask. It came from the left, from along the crack, from somewhere high up where she had not been looking. She turned so fast the crack swam.
-
-"Hask!"
-
-"Gods. Gods, girl. Are you whole?"
-
-"My ankle's broken. I've splinted it. I've got water." Her voice cracked on the last word, and she wiped her face with her raw palm. "Where are you?"
-
-"Up a chimney. There's a seam goes down from the side of the fork, behind where the floor dropped. Ashe found it with his hand on the rock. Too narrow for a man. We're cutting it." A pause. "It's going to be a while, Marr. Two days, Ashe reckons. Maybe three."
-
-"I can wait."
-
-"We're sending you something. Watch your head."
-
-It came down on a cord, bumping against the rock. A canvas bag. Edda reached up for it when it was low enough and the cord jerked twice and went slack. In the bag were two rounds of honey bread, a lamp with a full reservoir, a flint, a blanket, and a flask of something that turned out to be brandy.
-
-She lit the lamp. The crack jumped up around her, close and real and shining wet. She looked at the walls and the wet rock and her own hands in the light.
-
-Then she ate half a round of the bread, very slowly, and drank one swallow of the brandy, and leaned against the wall.
+It lay still. Kesh lay flat on the ledge and watched it until the seams dimmed, and it never moved.
 
 ---
 
-The young dragon came back on the second night.
+The hammers broke through on the tenth day.
 
-The hammering had stopped. The lamp was turned low. Edda was half asleep with the blanket over her and the book on her knee, and she heard the click of claws on stone and came awake all at once, with her hand on the knife.
+Kesh was on the ledge. She heard the last ring of iron, sharper than the others, and then a crack, and then a sound she had never heard. A deep gulping roar from under the far wall, like stone drinking.
 
-It was standing at the end of the crack, just inside the lamplight. The same one. The notch was there in the crest, a clean gap between two spines. Its eyes were gold.
+The pool began to move.
 
-In the lamplight she could see what she had not seen before. A ragged half-healed wound at the root of the tail. Old scars across the chest, three of them, in a row. A tear in the left wing that had grown puckered.
+It went toward the far wall. All of it, all at once, in a long slow slide. A line of foam spread across the black water. The surface tilted and dimpled and began to turn, slowly, in a great circle, and in the middle of the circle a hole opened in the water, a spinning hollow, and the roar came up out of it louder and louder.
 
-It was looking at the canvas bag.
+And from beyond the far wall, very faint, human voices. Shouting.
 
-Edda let go of the knife.
+The plated swimmer moved.
 
-She reached into the bag, slowly, and took out the second round of bread. She broke a piece off it, the size of her palm. The crust cracked, and the smell came up warm and sweet, and the young dragon came forward, and its nostrils opened wide.
+It came off the black slope in a single surge, faster than anything that big should have moved, and went into the turning water and was gone.
 
-She tossed the piece halfway between them.
+The roar went on. The pool went down and down. The black slope grew, and the far wall grew, and the hollow in the middle of the water widened until Kesh could see the bottom of it, a dark ragged hole low in the far wall with the water pouring into it.
 
-It landed on the moss. The young dragon looked at it, and looked at her, and stayed where it was for a long breath. Then it came forward in three low quick steps and took the piece and backed away again and ate it, watching her.
+And lights.
 
-She broke off another piece and tossed it a little closer.
+Human lights, beyond the hole. Orange. Swinging.
 
-It came for that one too.
-
-The third piece she set down on the stone an arm's length from her good foot, and took her hand back, and picked up her pencil.
-
-The young dragon came and stood over the bread. It was close enough to touch. She could hear it breathing. It ate the bread, and then it stood there, and it lowered itself near her splinted leg and smelled it, all the way from the knee to the heel, its breath hot through the cloth.
-
-Then it lay down.
-
-It lay down on the moss just outside the lamplight, just out of reach of her arm, with its snout on its forefeet and its eyes half closed and its nostrils still moving, and Edda sat with her pencil over the open book and did not move.
-
-Then she started to draw.
+Then the screaming started.
 
 ---
 
-She drew it all that night, while it lay there. The shape of the head on the forefeet. The way the nostrils moved. The pattern of the scales along the face, small and close and overlapping, and bigger along the crest. The tail root wound. The three scars. The notch.
+It came through the hole in the far wall with the roar of the water. It was the screaming from the slope at dawn, the screaming of the human Mother had caught, but many of them, and it went on, and under it there was another sound.
 
-It slept, or seemed to. Twice it stirred at some sound she could not hear, far above, and listened, and settled again.
+A wet heavy crunching.
 
-Before the hammering began, it got up and went away up the slant.
+The water went down to the level of the hole and stopped pouring. In the sudden quiet the screaming was very loud. A light spilled from the hole, swinging, and fell into the shallows and hissed and went out.
 
----
+Then a human crawled after it, on its belly in the wet, and got up, and ran along the black slope of the pool bed toward Kesh's ledge, slipping and falling and getting up.
 
-They reached her on the morning of the third day.
+The plated swimmer followed it out of the hole.
 
-The hammering came closer all through the night and the dawn, until bits of rock were falling from the roof of the crack with every blow. Then there was a crack of light, high up on the left, and a chisel point came through it, and then a hand, and then Hask's face, gray with dust, with his eyes very bright.
+It came low and fast with its jaws open, and there was something pale hanging from them, and it dropped that thing and went after the running human across the rock.
 
-They brought her up on a rope in a sling made of a blanket. It took a long time. The chimney was so narrow in places that she scraped both sides at once, and her foot knocked the rock twice, and the second time she fainted, and woke in the light of the fork with Pell's face over her.
+The human reached the foot of Kesh's ledge. It looked up and saw her. It made a high thin sound.
 
-"Marr."
+The swimmer took it by the legs and dragged it down into the shallows.
 
-"Captain."
-
-"Is it broken?"
-
-"Yes." She looked past him. The ward line was still there across the low gap, the eleven stones humming. Beyond it, the gap was dark and silent. "Is she still in there?"
-
-Pell studied her.
-
-"Yes," he said. "Varro's starting a drain gallery under the pool tomorrow. She means to dry the place out and dig them up. The young ones alive, if she can." He took her hand. "We're taking you up. You're done here."
+Kesh did not wait to see the rest. She ran.
 
 ---
 
-That night, in her tent at the top of the slope, with her leg set properly by the Company surgeon and the brandy in her and the lamp turned low, Edda took out her book.
+She ran up the right-hand passage with the screaming behind her, and Mother was already in the passage, coming down.
 
-She opened it to the first page. The one she had left blank in Brackenford, a year ago, because nothing she could think of had seemed right for it.
+Mother had heard. She came down the slope at a heavy shambling run with her torn wing dragging and her face low, and she went past Kesh without a look. Kesh flattened against the wall and Mother's flank went by in a rush of heat, and Kesh turned and went after her.
 
-She dipped her pen. She wrote one line, small, in the middle of the page.
+They met the swimmer at the second turn.
 
-*It did not kill me.*
+It was coming up. It had left the human somewhere below, and the water was gone, and the steam was gone, and it was coming up the passage toward the warmth and the smell of the nest, slow and heavy, its belly scraping on the wet stone. Dark wet stained its face. Its one eye caught the orange light of the seams.
 
-She looked at it for a while. Then she wrote under it, smaller:
+It saw Mother. It stopped.
 
-*It could have. Twice. I do not know why it did not.*
+Mother stopped.
 
-Outside the tent, down the slope, under the mountain, the hammers had already begun again.
+They faced each other down the length of the passage. Neither of them moved. The swimmer gaped, slowly, wide, wider than Kesh's whole body, and a long low hiss rose from it, and its plated hide swelled.
+
+Mother's crest came up. Heat rose in her throat. Kesh smelled the hot smell rising, the smell from the pool, from the passage full of burning barking animals.
+
+The fire did not come.
+
+Mother coughed. A short hoarse sound, with no light in it, and a puff of gray smoke curled from her jaws and nothing else.
+
+The swimmer came at her.
+
+---
+
+It came low and fast with its jaws wide, and it took Mother's foreleg. Kesh heard the scales crack. Mother screamed and threw her weight down on it and it held, and it began to roll.
+
+It rolled as it had rolled at the pool, the first time, when Mother had held its foreleg and it had spun her under. But there was no water now. There was only stone. It rolled and Mother went over with it, and her torn wing hit the wall of the passage and folded under her, and she screamed again.
+
+Then she was on top.
+
+She had let it roll her all the way around, and she came over on top of it as it went over, so that it lay belly-up under her, and it still held her foreleg but its underside was pale and soft between the plates.
+
+She did not try to pull the leg free. She bit into the side of it, behind the plates, where the hide ended.
+
+The swimmer thrashed. It thrashed so hard that Mother was thrown against the wall and off it, and off it again, and its tail lashed the passage floor and cracked the stone. She held on. She held on with her eyes shut, as Rook had held the barking animal. Her jaws worked deeper.
+
+The swimmer's jaws opened. Mother's foreleg came free.
+
+She kept her grip.
+
+It took a long time. Kesh lay pressed against the passage wall and watched all of it. The thrashing slowed, and slowed, and turned into a long shuddering. Then the tail went still. Then the swimmer's jaws closed, slowly, on nothing.
+
+Mother let go. She stood over it with her sides heaving and her foreleg held up off the floor, dripping.
+
+Then she tore open its belly and began to eat.
+
+---
+
+She ate a great deal. When she had finished, she called the young down, and they ate too, and the meat was rich and pale and tasted of the pool.
+
+Kesh lay afterward against Mother's side in the passage, full, with the cold coming up from the floor.
+
+The air was moving. It had never moved down here before. It came up the passage from the empty pool in a long steady draft, cold and thin, and it smelled of the hole in the far wall, and of the dead human on the black slope, and of wet earth, and of something Kesh had not smelled since the slope in the snow.
+
+Sky.
+
+The hole in the far wall went all the way through. All the way out.
+
+Kesh stood in the draft and opened her jaws. The heat came up, slower than the spark on the cliff, and she held it. A small flame stood on her tongue, no longer than a claw, and lit the wet stone in front of her. She shut her jaws. The flame went out. Smoke curled from her nostrils and thinned in the sky-draft.
+
+And on that draft, faint and far away, came the sound of hammers starting again.

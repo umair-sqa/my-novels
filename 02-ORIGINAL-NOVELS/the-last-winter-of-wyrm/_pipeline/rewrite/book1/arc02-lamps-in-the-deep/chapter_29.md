@@ -1,167 +1,175 @@
-# Chapter 29: The Small One
+# Chapter 29: The First Page
 
-*Cinderfall Wild Dungeon, the domed room and the new crack below it. Early Thaw, CR 614, the morning after the hounds.*
+*Cinderfall Wild Dungeon, the deep crack below the fork. Early Thaw, CR 614, the first three days after the fall.*
 
-The humans returned in the bright time, and Mother did not get up.
+The young dragon had been gone a long time before Edda's hand stopped shaking enough to put the knife away.
 
-Kesh heard them before anything else. The clank of the cage at the bottom of the stair, far off. Then their feet in the passage, many of them, coming slowly. Then their lights, a faint orange wash along the passage walls that she could see past Mother through the gap.
+She sat against the rock with the knife in her lap and stared at the place where it had stood. The moss there was pressed down in four small round shapes. The smell of it hung in the crack, hot and dry, like a smithy.
 
-Mother lay across the opening of the domed room as she had lain all through the dim time. Her torn wing was folded loose along her side. The flap of her jaw had stopped bleeding in the night and gone dark and stiff, and she lay slow and deep, and her eyes were open.
+It had taken the bread. It had stood close enough to bite her face off, and it had taken the bread, and gone.
 
-When the lights came, she lowered herself. She set her face flat on the stone, and her eyes went half closed, and every part of her went still.
-
-Kesh knew that stillness. It was the stillness Mother used at the pool, before the plated swimmer came up. It was a waiting.
-
-Kesh lay flat behind her and waited too.
+Edda laughed. It broke from her in a croak and turned into a cough, and the cough jarred her foot, and she stopped.
 
 ---
 
-The humans stopped at the fork.
+She found her book at the bottom of the slope.
 
-Kesh could smell them there. Sweat and oil and iron and the burned stink of their lights, and the bent human's smell, sour and old, and under them, faint, the dry dust smell of the small one. She was there. Kesh lifted her nose and drew her in, and a small soft sound slipped out before she could stop it.
+It took her most of what she guessed was the morning. She could not stand. She went down the loose rock backwards on her hands and her seat, with her right leg held out stiff in front of her and her face clenched, a hand's width at a time. When the foot touched anything, the green dark went white.
 
-Mother's tail twitched. Once. Kesh went silent.
+The book was lying open on the stones where the slope met the crack floor. The spine had cracked. Half the pages were bent. One had come loose and lay a little way off, face down. She crawled to it and turned it over.
 
-Then the humming started.
+It was her drawing of the notched one. The one she had done in her room above the tavern in Brackenford, from memory, a year ago. The long body. The crest. The notch.
 
-It came up through the stone of the domed room floor, into Kesh's belly and along her scales. It was the same hum as the lines in the gallery, but closer, and it set her prickling all along her sides.
+There was a smear of soot across it, and a damp patch the shape of a snout.
 
-Rook got up and turned in a circle and lay down again with his face under his foreleg. Wisp went up the wall of the domed room and pressed herself into a seam near the roof.
-
-Mother did not move at all. Only her nostrils opened wide, and closed.
-
-The humans were talking at the fork. The big one with the gray face, the one who smelled of the slope where Mother had killed. The tall one whose smell was cold and clean. Kesh did not listen to the sounds. She listened to the feet. She listened for the feet that would come toward the gap.
-
-None came.
-
-Then the mountain moved.
+Edda sat with the page in her hand while the hammers rang far above. Then she tucked it back into the book and buttoned the book inside her coat.
 
 ---
 
-It started under Mother.
+She did the things her father had taught her to do with a broken leg in a ewe.
 
-Kesh felt it come up through the stone, a shiver first, then a long grinding lurch, and the domed room swayed around her the way it had swayed on the day the mountain fell. Grit came down from the roof. A piece of the dark seam broke off beside Wisp and fell and shattered. Rook cried out.
+She cut her bootlaces with the knife. She could not get the boot off, so she cut that too, down the side, and peeled it away. The ankle under the stocking was swollen to twice its size and already going dark. The foot turned out at a wrong angle. She looked at it once and then did not look at it again.
 
-Mother came up off the floor.
+There were two flat pieces of rock near her, long and thin. She cut strips from the hem of her coat and bound them on either side of her shin, tight, from the knee to the heel. It took three tries. On the second one she was sick, a little, beside her on the stones, and then sat still until the crack stopped turning.
 
-She made the short hard sound, the one that meant flat, down, still, and the three of them went flat, and she put her weight over them. Kesh pressed her face into the stone and felt Mother come down along her, and the roar went on and on around them.
+When it was done she drank three swallows of water from the skin and made herself stop.
 
-And under it, from beyond the gap, from the fork, a human scream.
+Then she sat back against the rock and listened.
 
-High and short. Then a long sliding crash of rock. Then the humans shouting, all of them at once.
-
-The roar faded. The swaying stopped. The grit stopped falling.
-
-Mother lifted off them slowly. Kesh came up out from under her with her crest flat and her heart going.
-
-Out at the fork, the humans were still shouting. Their feet went to and fro. Then they were moving, all of them, away, up the passage toward the gallery, their lights swinging and shrinking. Kesh heard the bent human's voice and the gray-faced one's, loud and harsh, one against the other.
-
-Then they were gone, and the hum of the line was still there, and the domed room was quiet.
+The hammering had started.
 
 ---
 
-Wisp found the new crack first.
+It came from above. Far above. Iron on stone, steady, a ring and a pause and a ring. Two hammers, sometimes three. They stopped for a while and started again. They had started soon after the young dragon left, and they had not stopped since except to rest.
 
-It had opened at the far wall of the domed room, where the floor met the stone. It was a black slot as wide as Kesh, running down and away into the rock at a steep slant. Cold air came up out of it. Wisp stood over it, drawing the air, and then she looked at Kesh.
+Pell. Ashe's boys. Hask. Somebody up there was cutting down toward her.
 
-Kesh went and put her nose to it.
+She called up the crack until her voice gave out. Nobody answered. The rock between was too thick, or the hammering too loud. After a while she stopped calling and just listened to it, and counted the strokes, and lost count, and started again.
 
-Stone. Water, somewhere far down. Fresh dust, sharp, from the new break. The green smell of lampmoss.
+When the hammering stopped and stayed stopped, she knew it was night up there.
 
-And the small one.
+She slept against the rock with her coat pulled tight and woke, and slept, and woke.
 
-It came up the crack on the cold air, faint and clear. Her dry dust smell. Blood with it, fresh. And the warm burned sweetness of the brown lumpy thing, so strong that Kesh's tongue went wet.
-
-She was down there. Alone. Kesh could hear nothing else down there with her. No other feet. No voices.
-
-Kesh turned to Mother.
-
-Mother had lain down again across the gap, facing the passage and the humming line. Her eyes were closed. Her sides went in and out, slow.
-
-Kesh went down the crack.
+And the second time she woke, there was heat on her face.
 
 ---
 
-It was steep and it was narrow, and the walls were fresh broken and sharp. She went first, braced with all four feet, sliding where she could not climb. Twice the rock shifted under her and she froze until it stopped. Wisp came behind her for a little way and then stopped, high up, and stayed there, a pale shape against the dark, watching.
+It came down the crack from above. From the slant where the young dragon had come down. A long slow breath of air, hot as an oven, smelling of smoke and old blood.
 
-The crack turned. It leveled out. It opened into a longer crack, running across it, with high walls and a floor of broken stone and pale moss.
+It went out. It came again.
 
-At the bottom of the slant something lay on the stones. It was flat and square, made of many thin layers pressed together, and it smelled so strongly of the small one that Kesh stopped beside it. She put her nose to it.
+Edda lay with her eyes open in the green dark and did not breathe.
 
-It fell open under her. The thin layers were covered in dark marks, lines and curves, and on one of them was a shape that Kesh's eyes went over and over without finding a kind for it.
+Far up the slant, rock shifted. A big piece. It grated and slid and stopped. Something up there was pushing at the crack. Something that did not fit. The rock groaned under it, and a scatter of pebbles came down the slope and rattled past her outstretched leg.
 
-A long body. A crest. A notch.
+Then a sound came down to her that she would remember for the rest of her life. It was very low. It was too low to be a growl. It came through the stone of the wall behind her, and through her, and set the water in her skin trembling.
 
-She left it there and went on.
+Then the hot breath stopped. The rock settled.
 
-The small one was lying on the slope at the end of it.
+The pebbles stopped falling, and nothing came down after them.
 
-She was sitting up against the rock with one leg out in front of her. She had a little knife in her hand. It caught the green light from the seams and shook. Her face was dark with blood on one side and gray with dust everywhere else, and her eyes were wide open and looking straight at Kesh.
-
-Kesh stopped.
-
-She stood very still on the broken floor of the crack with her crest down and her nostrils wide.
-
-The small one stayed where she was. Kesh could smell why. It came off her right foot, thick and hot, the smell of a hurt deep inside, a bone hurt. She could not get up. She could not run.
-
-Kesh knew what that meant. Mother had taught her what it meant, at the pool, on the slope, in the snow with the elk. A thing that could not run was a thing you could have.
-
-She took one step forward.
-
-The knife came up.
-
-The small one made a sound. It was not loud. It was a low, shaking sound, the shape of the *Stay* sound, and she held the knife out with her arm straight, and the air went fast and short off her.
-
-Kesh took another step.
-
-She could smell the blood on the small one's face now. Up close, it was the same as any blood. She could hear the small one's heart. It was going fast, very fast, like a hare's.
-
-This was the smell from the stair, from the Thaw before. The small one had not thrown a stick then. She held the knife, and she did not throw it.
-
-And Kesh was full.
-
-Her belly was still tight from the barking animal. She did not want meat. She wanted the other thing, the sweet smell, which was not on the small one at all but on a pouch at her side, a canvas thing tied to her belt. Kesh turned toward it before she meant to.
-
-The small one saw her turn.
-
-She stopped making the sound. She glanced at her belt, then at Kesh. Then, slowly, with her free hand, never taking her eyes off Kesh, she reached down and untied the pouch.
-
-She held it out.
-
-It hung from her fingers. It swung a little. The sweet smell came off it in a warm cloud.
-
-Kesh looked at it, and at the offering, and at it again.
-
-Then she stepped in, close, closer than she had ever been to a human, so close she could feel the warmth of the small one on her crest. She took the pouch.
-
-The small one's fingers let go.
-
-Kesh backed away. One step. Two. The pouch swung from her. The small one's knife had come down onto her knee, and she sat there, watching.
-
-Kesh turned around and went up the crack.
+She lay there until the hammering began again, far above, and she knew it was morning.
 
 ---
 
-She came up out of the slot into the domed room with the pouch and her legs shaking from the climb.
+On the second day, a little after the hammering started, a voice came down to her.
 
-Wisp was waiting at the top. Rook came over at once with his nose out, smelling, his tail going.
+"Marr!"
 
-Kesh dropped the pouch on the floor and tore it open with her foreclaws. There were two round brown things inside, each as big as her forefoot, wrapped in cloth, and a pale hard lump that smelled of milk.
+It was Hask. It came from the left, from along the crack, from somewhere high up where she had not been looking. She turned so fast the crack swam.
 
-She took one of the brown rounds and tore it in half and pushed one half at Rook and one half at Wisp, and they fell on it, and she put her face into the torn cloth and ate the crumbs.
+"Hask!"
 
-Sweet. Warm. Deep.
+"Gods. Gods, girl. Are you whole?"
 
-Then a shadow came over her.
+"My ankle's broken. I've splinted it. I've got water." Her voice cracked on the last word, and she wiped her face with her raw palm. "Where are you?"
 
-Mother was standing. She had risen from the gap without a sound. She stood over the three of them with her torn wing held out from her side and her face low, and her nostrils were working. Kesh heard them. Short sharp pulls of air, one after another.
+"Up a chimney. There's a seam goes down from the side of the fork, behind where the floor dropped. Ashe found it with his hand on the rock. Too narrow for a man. We're cutting it." A pause. "It's going to be a while, Marr. Two days, Ashe reckons. Maybe three."
 
-She was smelling Kesh's face.
+"I can wait."
 
-She was smelling the small one on it.
+"We're sending you something. Watch your head."
 
-Mother's crest came up. It came up slowly, every point of it, until it stood stiff. A sound rose from her, so low that Kesh felt it more than heard it.
+It came down on a cord, bumping against the rock. A canvas bag. Edda reached up for it when it was low enough and the cord jerked twice and went slack. In the bag were two rounds of honey bread, a lamp with a full reservoir, a flint, a blanket, and a flask of something that turned out to be brandy.
 
-Then she turned, slowly, toward the black slot at the far wall of the domed room.
+She lit the lamp. The crack jumped up around her, close and real and shining wet. She looked at the walls and the wet rock and her own hands in the light.
 
-And far above them, through the rock, through the roof of the domed room and the gallery and the mountain, iron rang on stone. The ring came again, and again, a steady cutting that did not stop.
+Then she ate half a round of the bread, very slowly, and drank one swallow of the brandy, and leaned against the wall.
+
+---
+
+The young dragon came back on the second night.
+
+The hammering had stopped. The lamp was turned low. Edda was half asleep with the blanket over her and the book on her knee, and she heard the click of claws on stone and came awake all at once, with her hand on the knife.
+
+It was standing at the end of the crack, just inside the lamplight. The same one. The notch was there in the crest, a clean gap between two spines. Its eyes were gold.
+
+In the lamplight she could see what she had not seen before. A ragged half-healed wound at the root of the tail. Old scars across the chest, three of them, in a row. A tear in the left wing that had grown puckered.
+
+It was looking at the canvas bag.
+
+Edda let go of the knife.
+
+She reached into the bag, slowly, and took out the second round of bread. She broke a piece off it, the size of her palm. The crust cracked, and the smell came up warm and sweet, and the young dragon came forward, and its nostrils opened wide.
+
+She tossed the piece halfway between them.
+
+It landed on the moss. The young dragon looked at it, and looked at her, and stayed where it was for a long breath. Then it came forward in three low quick steps and took the piece and backed away again and ate it, watching her.
+
+She broke off another piece and tossed it a little closer.
+
+It came for that one too.
+
+The third piece she set down on the stone an arm's length from her good foot, and took her hand back, and picked up her pencil.
+
+The young dragon came and stood over the bread. It was close enough to touch. She could hear it breathing. It ate the bread, and then it stood there, and it lowered itself near her splinted leg and smelled it, all the way from the knee to the heel, its breath hot through the cloth.
+
+Then it lay down.
+
+It lay down on the moss just outside the lamplight, just out of reach of her arm, with its snout on its forefeet and its eyes half closed and its nostrils still moving, and Edda sat with her pencil over the open book and did not move.
+
+Then she started to draw.
+
+---
+
+She drew it all that night, while it lay there. The shape of the head on the forefeet. The way the nostrils moved. The pattern of the scales along the face, small and close and overlapping, and bigger along the crest. The tail root wound. The three scars. The notch.
+
+It slept, or seemed to. Twice it stirred at some sound she could not hear, far above, and listened, and settled again.
+
+Before the hammering began, it got up and went away up the slant.
+
+---
+
+They reached her on the morning of the third day.
+
+The hammering came closer all through the night and the dawn, until bits of rock were falling from the roof of the crack with every blow. Then there was a crack of light, high up on the left, and a chisel point came through it, and then a hand, and then Hask's face, gray with dust, with his eyes very bright.
+
+They brought her up on a rope in a sling made of a blanket. It took a long time. The chimney was so narrow in places that she scraped both sides at once, and her foot knocked the rock twice, and the second time she fainted, and woke in the light of the fork with Pell's face over her.
+
+"Marr."
+
+"Captain."
+
+"Is it broken?"
+
+"Yes." She looked past him. The ward line was still there across the low gap, the eleven stones humming. Beyond it, the gap was dark and silent. "Is she still in there?"
+
+Pell studied her.
+
+"Yes," he said. "Varro's starting a drain gallery under the pool tomorrow. She means to dry the place out and dig them up. The young ones alive, if she can." He took her hand. "We're taking you up. You're done here."
+
+---
+
+That night, in her tent at the top of the slope, with her leg set properly by the Company surgeon and the brandy in her and the lamp turned low, Edda took out her book.
+
+She opened it to the first page. The one she had left blank in Brackenford, a year ago, because nothing she could think of had seemed right for it.
+
+She dipped her pen. She wrote one line, small, in the middle of the page.
+
+*It did not kill me.*
+
+She looked at it for a while. Then she wrote under it, smaller:
+
+*It could have. Twice. I do not know why it did not.*
+
+Outside the tent, down the slope, under the mountain, the hammers had already begun again.

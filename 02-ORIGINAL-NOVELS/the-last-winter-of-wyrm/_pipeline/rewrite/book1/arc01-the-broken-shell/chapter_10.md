@@ -18,9 +18,9 @@ He went down the slope with his crest half up, as if he were leading the way, an
 
 Kesh went third. Wisp went last, close on Kesh's tail.
 
-They were all bigger now. Kesh could feel it in the way the passage fit her. In the crack, three moons ago, she had barely squeezed through a gap wider than her body. Now her sides brushed the walls where the passage narrowed, and the folded points of her wings scraped the rock above.
+They were all bigger now. Kesh could feel it in the way the passage fit her. In the crack, three moons ago, she had barely squeezed through a gap wider than her body. Now her shoulders brushed the walls where the passage narrowed, and the folded points of her wings scraped the rock above.
 
-She was heavier. Her claws had thickened. The soreness had gone, mostly, and the new points had come in long and sharp, and she had used them on Rook twice since the last full feed and drawn blood both times.
+She was heavier. Her claws had thickened. Her teeth had stopped aching, mostly, and come in long and sharp, and she had bitten Rook with them twice since the last full feed and drawn blood both times.
 
 The passage turned once more, and opened, and the steam rolled out at them like breath.
 
@@ -72,7 +72,7 @@ Under the water, along the face of the ledge, the rock was covered with small da
 
 Kesh put her face in.
 
-The warmth closed over her. Everything went red and blurred. She could see the clusters as dark smears, and she snapped at one, and caught rock, and the jar ran all the way up into her skull.
+The warmth closed over her. Everything went red and blurred. She could see the clusters as dark smears, and she snapped at one, and caught rock, and her teeth jarred all the way back to her skull.
 
 She pulled out, gasping. The first snap had been too fast. Wisp had gone slowly, and Wisp had come up with food. Kesh put her face in again and this time she did it slowly, opening a little at a time and closing on the smear she wanted.
 
@@ -102,9 +102,9 @@ She held still, the same stillness she had used against the wall after the brown
 
 She dropped.
 
-She went down off the shelf snout first, and the water closed over her and filled her nose and her ears, and everything went red and roaring. She hit something slick. She closed on it.
+She went down off the shelf snout first, and the water closed over her and filled her nose and her ears, and everything went red and roaring. Her jaws hit something slick. She closed on it.
 
-The fish exploded against her. It thrashed so hard that her whole skull shook, and she flipped over in the water, and she did not know which way was up. She held on. Water was going down into her. She held on. Her legs churned at nothing. She held on.
+The fish exploded against her. It thrashed so hard that her whole skull shook, and she flipped over in the water, and she did not know which way was up. She held on. Water was going down her throat. She held on. Her legs churned at nothing. She held on.
 
 Something grabbed her scruff and lifted.
 
