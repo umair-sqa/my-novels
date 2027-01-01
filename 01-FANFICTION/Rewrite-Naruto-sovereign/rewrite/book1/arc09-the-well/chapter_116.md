@@ -40,23 +40,11 @@ Sasuke scanned the shelves without touching. "Winter rice. Harbor widows. Transi
 
 "Keep moving."
 
-They passed a second room where chalk boards listed rice by the bag and ice by the plate. Numbers marched in the Matron's neat hand. A third held winter coats on pegs and a box of children's lamp wicks. Naruto's hand brushed a wick and came away smelling of fish oil.
-
-"This whole place is a desk with a hole in it," he muttered.
-
-"Then we go through the hole."
-
 A fourth chamber held stools in a ring and a slate still damp from a night lesson. Raised. Fled. Returned. Written small. Naruto's mouth flattened. He left the slate alone and followed Sasuke down the next turn.
 
 On a fifth landing a brass bell hung over a tally desk, twin to the one in Tōmi's counting house. Naruto stopped under it long enough to glare. Sasuke pulled him on by the sleeve before his hand could find the rope.
 
 "Later," Sasuke said.
-
-"I'm putting that on a list."
-
-"You don't keep lists."
-
-"I'm starting."
 
 A side door stood ajar on that landing. Inside, ink pots sat capped in a row and a drying rack held pages stamped with empty circles. Naruto leaned in far enough to read one heading: *land nights*. Dates marched under it in a hand he did not know. Sasuke cracked his left eye a hair, then shut it.
 
@@ -65,14 +53,6 @@ A side door stood ajar on that landing. Inside, ink pots sat capped in a row and
 "Still ugly."
 
 "Move."
-
-They took another flight in silence. The air grew wetter. Frost filmed the rail in patches Sasuke broke with his glove so their palms would not slip. Naruto counted landings on his fingers and lost the count at eight when his sage sense snagged on a brand that pulsed once and went flat again.
-
-"Sleeper," he whispered.
-
-"Leave it."
-
-"I am."
 
 At the next bend a child's lamp pole leaned against the wall, wick cold, brand-stamp burned into the wood near the grip. Naruto touched the stamp and pulled his fingers back fast. The script whispered *ours* against his skin and went quiet when he let go.
 
@@ -100,13 +80,9 @@ A branded guard sat at the corridor mouth with his back to the wall, eyes open a
 
 "Sleep," Naruto whispered. "Good choice."
 
-They dragged him half a pace into a niche so a night clerk would not trip and ring something. Naruto wiped his hands on his pants and went on.
-
 Cell by cell. Empty. Empty. A sleeper mouthing three notes behind bars until Sasuke's eye found the brand and Naruto put him under with a palm to the forehead and a thread of gold soft enough not to wake the shaft.
 
 In one niche a tray sat untouched, broth skinned over. In another, chalk marks climbed a wall in groups of seven, then scratched out, then started again. Naruto's chest went tight. Someone had counted weeks until the rock taught them to stop.
-
-A third cell held only a coat on a peg and a bowl turned face down. Naruto lifted the bowl. Dry. No crumbs. He set it back.
 
 "She's farther," he said.
 
@@ -114,21 +90,9 @@ A third cell held only a coat on a peg and a bowl turned face down. Naruto lifte
 
 Sasuke's left eye leaked steadily now. Threads ran along the corridor floor in pale lines, all of them climbing toward the ring and the Matron's kind voice far above. Naruto kept his sage sense on the hot wire ahead and let the other lives blur.
 
-They passed a double cell where two sleepers sat forehead to forehead, brands lit faint under the skin, mouths moving on the same three notes. Naruto's fingers twitched toward gold. Sasuke shook his head once.
-
-Farther on, water sheeted a stretch of floor. Naruto went through it on his toes and still soaked his socks. Sasuke cursed once under his breath and stayed on his toes.
-
-"Out first. Them later."
-
-"Yeah."
-
-Naruto wiped grit from his mouth and tasted iron. He banked the gold under his skin until it was only warmth in his wrists, nothing bright enough to paint the corridor.
-
 The pushing life sat past a turn where the ceiling forced Sasuke onto hands and knees.
 
-Naruto crawled the last stretch on hands and boots. Grit cut his palms. His sage sense narrowed to a point. Heartbeat. Breath. With every step he took, the pulse surged against his sense. Still fighting the rock. Still refusing the quiet the Count sold as sleep.
-
-He stopped outside the last door and let Sasuke catch up. Blood from Sasuke's eye dotted the stone between them. Naruto pointed at the locks with his chin. The hot wire behind the wood pushed once against his sage sense, hard enough to make his teeth click.
+He crawled the last stretch and stopped outside the last door and let Sasuke catch up. Blood from Sasuke's eye dotted the stone between them. The hot wire behind the wood pushed once against his sage sense, hard enough to make his teeth click.
 
 "Here," he said.
 
@@ -165,8 +129,6 @@ He tried again, softer. "Tallyman named you on the ice. Held at the Well. That's
 Still she waited. Half blind, she turned her head a fraction more, sorting the two sets of knees, the loud jacket, the quieter boots that owed the floor a path.
 
 Naruto held still for her. He could feel Sasuke's patience thinning behind him, a heat without words. Eleven years in a box, and she still made guests wait on her terms. He almost laughed and bit it back.
-
-Far down the corridor a guard coughed once, then settled. Water ticked in the corridor. Somewhere higher a lamp child laughed and was hushed. The Well kept living above them while this cell held its own clock.
 
 Sasuke wiped blood from his jaw with the back of his wrist. He shifted forward half a length so his shoulders cleared the frame. One step. Soft. Careful. The step of a boy raised in a compound that taught feet before it taught words.
 

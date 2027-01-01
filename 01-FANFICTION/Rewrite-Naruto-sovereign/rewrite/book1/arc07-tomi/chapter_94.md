@@ -8,8 +8,6 @@ Dawn came thin and blue over the ice, and the Tallyman was still alive enough to
 
 Naruto knelt on the dirty shelf with both hands on the man's shoulders, gold banked so it warmed without burning. Sasuke crouched opposite, left eye open a slit, tracking the wire that had sung all night from the branded palm. Kirie kept her wrapped hand raised a finger-width, sharing the hitch. Toma braced her. Saeko guarded the boats and the crack.
 
-Wind cut across the open white and threw grit into their faces. The Tallyman's breath smoked in short, broken threads. His branded palm glowed faint under skin gone gray. Naruto tightened his grip when the man's shoulders tried to slide toward a black seam in the ice.
-
 "Name," Sasuke said. His voice was raw from cold. "Now."
 
 The Tallyman's lips moved. Ink-dark spit. Breath that smelled of old tea and cold metal. "Uchiha Haruka. Held at the Well. Beyond the ice."
@@ -50,15 +48,9 @@ Kirie lowered her hand. The share-cost showed in the tremor of her fingers. "The
 
 "Then we move before it finishes the thickening," Toma said.
 
-Saeko wiped her knife on her oilskin. "My skiff takes you as far as the walking ice. After that you march plates. I can run supply from Tōmi if the town stays turned. I will not pretend I can storm a Well alone."
+Naruto faced Saeko on the ice. "You already stormed a harbor. Take us as far as the boat goes."
 
-Naruto faced her on the ice. "You already stormed a harbor. Take us as far as the boat goes. Then we talk about the rest."
-
-Saeko held still. Hard widow. Honest dock. Husband's name still somewhere in ruined paper. "I'll take you onto the floe. Past the channel. To the walking ice. You want farther, you earn my second yes."
-
-"I'll earn it," Naruto said.
-
-"We'll earn it," Sasuke said.
+"As far as the walking ice," she said. "You want farther, you earn my second yes."
 
 Kirie stepped closer, wrapped palm against her ribs. "I am coming."
 
@@ -72,29 +64,13 @@ Naruto checked Sasuke. Sasuke checked Kirie's hand. Then he nodded once, hot and
 
 ---
 
-They rowed Saeko's skiff toward a thicker shelf where the walking ice began.
-
-Naruto took an oar and let the work burn the night out of his arms. Between pulls he watched Sasuke's bloody eye track north and felt Kurama settle warm and grim behind his thoughts. Spray froze on the thwarts in white beads. Toma knocked them off with the boat hook before they could make the boards slick.
+They rowed Saeko's skiff toward a thicker shelf where the walking ice began. Naruto took an oar and let the work burn the night out of his arms, and felt Kurama settle warm and grim behind his thoughts.
 
 *Name on the wind. Go get her. Foxes spit on wells that hold people.*
 
 "Working on it," Naruto muttered.
 
-Saeko called the angle around a pressure ridge. Toma bailed with the cracked bowl. Kirie sat quiet, counting her own breaths in Little Crab numbers when Toma asked and Stair House numbers when she forgot. Naruto preferred the Crab ones out loud.
-
-"Stay on those," he told her.
-
-"I am trying."
-
-"Trying is our foreign policy," he said, and earned a faint real crease at the corner of her mouth.
-
-At the thicker shelf they beached again. Saeko restaked the lines and pointed with her chin at the white waste. "That way until the ice goes black. Then you trust his eye. I'll take the skiff round to the next shelf. Look for food there on the third day if I'm alive and the town hasn't sold me."
-
-"You'll be alive," Naruto said.
-
-"Flattery sinks boats. Bring rope. Bring sense. Bring her back if you can."
-
-Sasuke already had one foot on the walking ice. Naruto caught his sleeve. "Report first. Two minutes. Dad needs the name on paper before we vanish into a color."
+At the shelf Sasuke already had one foot on the ice when Naruto caught his sleeve. "Report first. Two minutes. Dad needs the name on paper before we vanish into a color."
 
 Sasuke's jaw worked. He waited.
 
@@ -108,23 +84,13 @@ Sasuke watched the empty air. "He'll send four letters and a lecture."
 
 "Five," Naruto said. "And boots."
 
-Saeko snorted. "Go before I remember heroes sink boats."
+Saeko snorted. "I'll take the skiff round to the next shelf. Look for food there on the third day, if the town hasn't sold me. Go, before I remember heroes sink boats."
 
 ---
 
 They walked.
 
 The first day the plates held clean and the wind came sideways with grit. Naruto talked to keep Kirie's mouth on ordinary things: bad soup, worse tea, the fishwife who had given them bread. Toma added Little Crab stories that made her answer in her own voice for whole minutes at a stretch. Sasuke walked point and said almost nothing except when the eye pulled them around a thin sheet.
-
-At noon they stopped in the lee of a pressure ridge and melted ice for water. Kirie held her cup in both hands and watched the steam as if it were a lesson. Toma blew on his until it stopped biting and made her blow on hers too.
-
-Once Naruto slipped and went to a knee in meltwater. Sasuke hauled him up by the collar without slowing. "Watch your feet."
-
-"Joint envoy includes falling with style."
-
-"No it doesn't."
-
-Toma snorted. Kirie almost laughed. The almost counted.
 
 Camp was a canvas lean Saeko had forced into their packs. They melted ice for water. They ate hard bread. Naruto took first watch and counted stars that looked too sharp. Under the lean, Sasuke cleaned the eye with a scrap of cloth until the cloth stiffened red, then lay down facing north.
 
@@ -142,8 +108,6 @@ Naruto laughed into the wind until his eyes watered. "Marry me, Saeko," he shout
 
 "She'd charge you interest for saying so," Toma said.
 
-"I'd pay."
-
 ---
 
 By the last week of June the wind had blurred the marches into one long cold.
@@ -152,39 +116,17 @@ Naruto marked time by toad silence and by Sasuke's eye, which worsened and then 
 
 Twice she dreamed aloud of lamps in a circle. Twice Naruto woke her with a joke too dumb to belong to any Voice. She thanked him in Stair House manners and then corrected herself into a plain "thanks," which Toma counted as victory.
 
-Saeko's second cache appeared with a second note: *Chalk runners quiet. Matron locked in. Dock holds. Go.*
-
-Sasuke read it and put it inside his shirt with the other papers. "We owe her a harbor."
-
-"We owe her a fleet," Naruto said. "First ship's hers."
-
-"I remember."
-
 On the evening of the twenty-seventh they cooked the cache fish over a low flame Sasuke kept viciously small. Naruto burned his tongue and complained for the pleasure of hearing ordinary noise. Kirie ate neat, then licked her fingers with ordinary hunger. Toma watched her do it and finally let his shoulders drop, breath leaving him in a long stream of fog.
 
 "Tomorrow the ice thins," Sasuke said.
 
-"Tomorrow we start looking for black water," Naruto said. "Then we stop being tourists."
-
-"We were never tourists," Toma said.
-
-"Speak for yourself. I bought a souvenir brand scare and a polite murder. Terrible shop."
-
-Sasuke threw a crust at him. Naruto caught it and ate it anyway. On the ice, that passed for peace.
+Sasuke threw a crust at him. Naruto caught it and ate it anyway.
 
 Later, under the lean, Naruto whispered to the dark where Kurama listened. "She's out there. Haruka. We don't leave her."
 
 *Then don't talk. Sleep. Walk. Take.*
 
 Naruto slept. He dreamed of Akane's fork and a woman with her eyes who had been missing too long, and he woke ready, boots already reaching for the ice before his mind finished the dream.
-
-On the twenty-eighth they rested at noon in the lee of a pressure ridge and argued about clause nine.
-
-"September," Naruto said. "Border stone. You still make it if we don't marry the ice."
-
-"I make it," Sasuke said. "She comes with us or I come back with proof and a war."
-
-"Both," Naruto said. "We're greedy."
 
 Kirie listened, head tilted. "The Count prices greed too. Bring more than greed. Bring cutting. Later."
 

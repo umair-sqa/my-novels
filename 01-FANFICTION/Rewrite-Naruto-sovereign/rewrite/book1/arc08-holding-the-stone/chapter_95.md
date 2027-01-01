@@ -10,8 +10,6 @@ Gray light sat on the old road. Frogs still argued in the ditch. His spear tip l
 
 A month of mornings. Nobody had crossed who should not have crossed. The clear-wax letter had gone north in a pocket. The stone under his palm was only stone again, cold and clean.
 
-The last rain had washed the road grit off the stone. He checked the flat top anyway. Empty.
-
 Kenzō breathed out through his nose and turned for home.
 
 ---
@@ -24,21 +22,13 @@ Hayato already had the Whites in a line, wooden spears on their shoulders, faces
 
 Kenzō set his real spear against the fence and took a practice shaft from the rack. The wood was smooth where a hundred hands had worn it. He rolled his shoulders once and stepped into the first form.
 
-"Again," the yard master said.
-
-They went through it twice. Then the Yellows peeled off for their own work, light starting in their palms in pale sparks, and Kenzō stayed with Hayato for the harder set. By the twentieth pass his forearms burned.
-
 "You're leaning," Hayato said.
 
 "I'm not."
 
 "You are. Left foot. Fix it before somebody sticks a blade through the gap."
 
-Kenzō fixed it. Sweat ran into his eyes. He dragged a forearm across his face and went again. This time Hayato grinned at him. He had learned that form from Kenzō, and he enjoyed this far too much.
-
-When the sun cleared the clinic roof, the yard master clapped once. Spears grounded. The line broke for water at the trough. Someone laughed. Someone cursed a blister. The yard smelled of dust and wet wood.
-
-Kenzō drank from the ladle and watched Hayato correct a White's grip with two fingers and a short word. A month ago that had been Kenzō's whole work. Now the spear on the fence was the real one. Nineteen years after Iron took his post away, a country had handed him its border, and some mornings the weight of it still caught him in the back.
+When the sun cleared the clinic roof, the yard master clapped once, and the line broke for water at the trough. Nineteen years after Iron took his post away, a country had handed Kenzō its border, and some mornings the weight of it still caught him in the back.
 
 Genta came jogging up with a brown nanny on a short lead and a face already set for trouble.
 
@@ -50,47 +40,21 @@ Kenzō closed his eyes for half a breath. Then he took his spear from the fence 
 
 ---
 
-By midmorning the bench-house smelled of ink and old tea.
-
-Mori sat behind the table with his face that barely moved. Okabe had a sheet open and a brush wet. Ukai leaned on the wall with his arms folded, eyes on the door.
-
-The nanny planted herself between the benches and chewed a corner of somebody's hem. Genta held the lead tight. The woman who owned the beans stood opposite with her fists on her hips and a purple stain up both wrists.
+By midmorning the nanny had planted herself between the benches in the bench-house and was chewing a corner of somebody's hem. Genta held the lead tight. The woman who owned the beans stood opposite with her fists on her hips and a purple stain up both wrists.
 
 "She ate half a row," the woman said. "Half. I counted."
 
 "She ate three plants," Genta said. "I counted too."
 
-Okabe's brush paused. "Both, then."
+"The nanny belongs to the common store," Mori said at last. "The beans are yours." He tipped his head at the woman. "Paid in seed, same measure she ate. Genta digs the new row. Today."
 
-Kenzō stood where the heir stood, just off the end of the table, spear grounded. He knew how to stand beside a table and keep his mouth shut. Iron had taught him that much. Mori's silence meant Mori was still listening, and interrupting Mori was how you lost a sitting before it started.
-
-"The nanny belongs to the common store," Mori said at last. "Genta keeps her. The beans are yours." He tipped his head at the woman. "Damage paid in seed from the store, same measure she ate. Genta digs the new row. Today."
-
-"Today," Okabe wrote.
-
-The woman opened her mouth. Closed it. Her eyes went to the animal, which had moved on to a chair leg. "Fine."
-
-Genta's shoulders dropped. "Fine."
-
-"Next," Ukai said from the wall.
-
-There was no next. The lane outside was quiet in the heat. Kenzō let his breath go and felt the spear settle in his hand.
-
-"Anything from the stone?" Mori asked him.
-
-"Nothing since dawn. Ferry came up at first light with two Rain baskets. The fisherman is still on the rope for the afternoon run."
-
-Okabe nodded once and capped his brush. "I note it."
-
-Kenzō left them to the ink. Outside, the nanny stretched for his spear tip, and he had to lift it over her head until he reached the yard fence.
+Kenzō left them to the ink. The nanny stretched for his spear tip, and he had to lift it over her head until he reached the fence.
 
 ---
 
 Noon was rice and melon rind under the sail on the threshing floor.
 
 Akane sat with the younger of the nine, counting heads without seeming to. Suzu had frost on her knuckles from the morning's cold-store turn and was sucking them between bites. Shun sat a little apart, eyes half shut, listening to something the rest of them could not hear.
-
-Mina argued with Daichi over the last piece of rind until Hotaru split it with her thumbs and gave them each half. Ren watched the lane. Natsu stacked melon seeds in a careful line. Yuzu fell asleep against Kaito's shoulder and left a damp patch on his sleeve.
 
 Kenzō took his bowl at the edge and ate standing. Hayato dropped down beside him with his own bowl and talked around a mouthful about the Whites' footwork, which was bad, and about the fence post the nanny had ruined, which was also bad.
 
@@ -104,27 +68,17 @@ Kenzō's jaw tightened. He shoved rice into his mouth so he would not have to an
 
 Across the floor, Karin came out of the clinic with a basket of washed cloth and pinned it on the line without speaking to anyone. Jūgo followed with a bird on his shoulder and a smile for the children. Ordinary July. Ordinary land.
 
-Shinjirō passed with a sack of millet for the store and gave Kenzō a short nod, tired to tired. Kenzō nodded back.
-
 He finished his bowl and went to the stone for the afternoon watch. The heir's mornings ran into heir's afternoons. The road did not watch itself.
 
 ---
 
 By afternoon the old road shimmered in the July heat.
 
-He sat against the stone with the spear across his knees and counted carts. Two south. One north, empty, the driver half asleep under a hat. A boy from the east row ran past with a message for the common store and waved without stopping.
+He sat against the stone with the spear across his knees and counted carts. Two south. One north, empty, the driver half asleep under a hat.
 
-Hot. Quiet. The kind of quiet that made a man check the ditch twice for no reason.
-
-At the second check he found nothing but frogs and a lost sandal. He hung the sandal on the stone's stick beside Akane's old rag and went back to sitting.
-
-A hawk turned once high over the Rain line and drifted on.
-
-It bent its path wide around the falls, as every bird here did, and nobody on the land ever remarked on it. Kenzō tracked it until it was a speck, then forced his eyes back to the road.
+A hawk turned over the Rain line and bent its path wide around the falls, as every bird here did, and nobody on the land ever remarked on it.
 
 Clause nine sat in his head. First of September. The keeper had to stand here by then, or Konoha could call the land vacant. Homura would like that. Homura had never liked the land.
-
-He ate a cold rice ball from his pocket and drank from the ditch jug. Ants worked a line across the stone's base. He left them alone. Somewhere south, a hammer went on a fence rail, slow and even. The land kept making ordinary noise while he held the edge of it.
 
 When the sun slid west he walked the lane home for the evening report, spear on his shoulder, boots dusty to the ankles.
 
@@ -190,7 +144,7 @@ Night came slow and heavy.
 
 He took the late watch at the stone himself. Hayato offered to split it. Kenzō sent him to sleep and sat alone with a lamp and the frogs and the empty road.
 
-He checked the stone's flat top twice. Nothing new. He walked twenty paces up the road and twenty back. Dew found his hair. Somewhere in the east row a baby cried and stopped.
+He checked the stone's flat top twice. Dew found his hair.
 
 Near the middle of the night a dog barked once down by the ferry landing and went quiet.
 

@@ -14,10 +14,6 @@ Naruto pulled opposite Sasuke, breath loud, jacket already stiff with ice. Toma 
 
 Her branded hand was open to the north.
 
-Palm out, fingers flat, held low enough that the wind could take it without lifting it for a signal. The wrap had come off that morning by her own choice. The mark sat dark against skin gone pale from wind.
-
-Toma's jaw worked every time he glanced at it. He kept glancing anyway.
-
 "Sit," Sasuke said.
 
 Kirie did not sit. "The road is already under the water. Sitting will not make it slower."
@@ -42,23 +38,11 @@ Ice knocked the hull in flat reports. Once a plate tipped and black water slappe
 
 Naruto spat salt. "Joint envoy. Glamorous again."
 
-"Pull."
-
-"Pulling. You pull quieter."
-
-"I pull. You talk."
-
-"That's the division of labor. I invent it."
-
 Sasuke put his back into the next stroke hard enough that Naruto had to match or eat the oar. The skiff jumped. One corner of Saeko's mouth lifted, then settled.
 
 Toma knocked ice from the boat hook with his knuckle. "How far to walking ice?"
 
 "Until the sea stops pretending," Saeko said. "You'll know. The oar finds nothing to push."
-
-Kirie's open hand did not tremble. Wind cut across it and left the brand dull and dry. Sasuke cracked his left eye open a hair.
-
-Thin threads ran north and up from that palm, humming under ordinary hearing. He shut the eye before blood could freeze on his lashes.
 
 "Hand down," he said.
 
@@ -73,8 +57,6 @@ Sasuke's teeth showed. He rowed.
 ---
 
 Noon went white and flat. The black pockets between plates shrank until the skiff scraped more than it floated.
-
-Saeko ordered ballast shifts. Toma moved packs with his good side and did not complain when the boat lurched. Naruto sang half a rowing chant, caught Sasuke's glare, and switched to counting strokes out loud.
 
 Kirie named nothing. She faced north with her palm open and let the cold take the heat out of her fingers without flinching.
 
@@ -130,8 +112,6 @@ The hull kissed ice and stuck. Cold climbed the boards into their bones.
 
 They unloaded onto the floe edge. Wind came harder here, clean of harbor smell, full of iron and old snow. The plates ran north in broken stairs.
 
-Between the near shelves black seams showed, then sealed under a skin of new white that had fallen since dawn.
-
 Saeko dragged a wrapped bundle from under the stern thwart and kicked it onto the ice. Seal fat, packed in oilcloth, heavy enough to make Toma grunt when he lifted it.
 
 Beside it she set a short sledge with rope traces and a canvas deck already patched twice.
@@ -176,27 +156,11 @@ Supply runs from a turned dock. No storming of Wells. She kept her promises in t
 
 Sasuke took first watch. The left eye stayed shut. The right watched the north where the plates climbed into a darker white.
 
-Kirie sat with her back to the ice wall, branded palm open on her knee, eyes half-lidded. Toma slept sitting up with the boat hook across his lap. Naruto snored once, loud, then rolled and went quiet for an hour.
-
-Near midnight Kirie spoke without opening her eyes. "The one who sleeps turns when the ice thins. She does not wake. She only turns."
-
-"Shut it," Sasuke said.
-
-"I am shutting the Voice's words into weather. Weather is allowed."
-
-"Weather is allowed. Prophecy is not."
-
-Her lashes lifted. For a breath her jaw loosened and something younger showed underneath, sharp and human. Then her face went smooth again. "As you like, founder."
-
-He almost snapped at the title. He saved it. The floe did not need his voice carrying.
+Kirie sat with her back to the ice wall, branded palm open on her knee. Toma slept sitting up with the boat hook across his lap. Naruto snored once, loud, then rolled over.
 
 Wind rubbed the plates in long strokes. Somewhere far off a seam cracked and settled. Sasuke kept his hands open and cold so fire would have to ask before rising.
 
 He thought of Haruka's unfinished cut on the charcoal page and of Akane's face when she learned a living name. The thought put heat behind his teeth. He swallowed it and watched the north until the plates blurred into one long pale stair.
-
-On the second watch Naruto woke without being asked and took the post with a grunt and a stretch that made ice crack off his jacket. "Go sleep. You're uglier when you're stubborn."
-
-"I'm always ugly," Sasuke said, and lay down anyway with his back to the sledge and his eyes on Kirie's open hand until sleep took him in pieces. Cold worked into the ground under his shoulder and he let it, counting it cheaper than fire.
 
 ---
 

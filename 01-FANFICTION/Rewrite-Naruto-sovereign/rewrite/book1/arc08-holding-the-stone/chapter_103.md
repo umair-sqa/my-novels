@@ -22,15 +22,11 @@ She walked faster.
 
 The board bit cold through the cloth into her ribs. Frost filmed the wrap where her palms pressed. She blew once on her knuckles and kept going.
 
-Past the wells the lane smelled of soap from Karin's rinse basin and of goat from Genta's evening pen. A moth bumped her cheek. She jerked her chin away and counted fence posts one and two and three, the same count Natsu used on bottle caps, to keep her feet honest.
-
 The lane narrowed between the clinic fence and the alder ditch. Mud sucked at her sandals.
 
 On the second night of open eyes she had watched from the cold-store slit while a woman from the east row walked past humming with her arms full of nothing. Hisame had pulled her back from the door and shut it.
 
 Tonight Hisame had sent her out anyway. The ice block for morning rounds would not grow legs. The Whites on the well left the clinic path short of hands.
-
-Suzu told herself the path was short. Short paths finished.
 
 That was when she heard the humming.
 
@@ -70,8 +66,6 @@ Suzu's breath went short and thin. Her ribs would not open. Heat and cold fought
 
 "Hisame," she tried to shout.
 
-The name came out small.
-
 The fisherman's bare foot found the mud a pace from her toes. The hum rose a note. His empty eyes never blinked.
 
 Suzu's arms jerked up without a plan. The ice board fell between them and cracked on a stone. White chips skittered into the ditch.
@@ -106,6 +100,26 @@ Suzu's own breath fogged inside the shell. She could not lower her arms. The ice
 
 ---
 
+*Open coast, far to the north. The same night.*
+
+Rain came over the bow in sheets. Sasuke sat with his back to the mast and his eyes on the dark where the south was.
+
+"You can't get us there by glaring," Naruto said. Water was running off the end of his nose. "Sleep."
+
+"How many days?"
+
+Naruto didn't ask to what. There was a page on this boat, dry inside somebody's coat, with one night circled on it in a stranger's neat hand. Sasuke had looked at it until he could have drawn it.
+
+"Fifteen."
+
+"And the toad?"
+
+"Six days gone. He's small, but he's spiteful." Naruto wiped his face, which did no good at all. "He'll make it."
+
+Every harbor down this coast had been told to shut its chain on them. Sasuke took the nearest oar and pulled until the wood groaned. It would be a warm night at home. They'd be asleep by now, all of them, with the shutters open for the air.
+
+---
+
 She tried to call the frost home.
 
 On a milk trough she pulled and the lid thinned and cracked and answered. She pulled the same pull now. The coat refused. Pain flared under the ice and went nowhere. Frost crumbs fell from the web on the fisherman's shirt. The plates on her own arms stayed.
@@ -115,10 +129,6 @@ On a milk trough she pulled and the lid thinned and cracked and answered. She pu
 Nothing came off.
 
 She rocked her weight left, then right, testing whether the shell would let her step without dropping him. The plates clicked. The web held. He hummed on, empty, soft, north.
-
-Suzu's stomach turned once and settled into a hard knot. Her mouth tasted of metal. Sweat tried to run at her hairline and froze into a thin salt film under the collar.
-
-She thought of Hisame's scarred palm held out in daylight. She thought of the iron Hisame would not show. She thought of the child Asa in the long-house yard, rice ball in one fist, the faint brand showing when the fingers opened.
 
 Hisame's rule had been plain: freeze the ground under their feet. Call. Do not take a marked hand. Do not follow the song.
 
@@ -130,27 +140,11 @@ Somewhere behind her a shutter banged. A lantern hinge squealed.
 
 Suzu kept her feet planted and her arms locked and the fisherman humming in her shell. Mud cold climbed her calves. She wanted to wipe her face and could not reach it. Wet gathered on her lashes and froze in tiny beads.
 
-Four nights of open eyes. Tallies on doors. Threads Karin counted. Hinata's white sight on a line that ran up. The well cover shut. Kakashi's quiet order.
-
-All of it pressed into this one lane with a cracked ice board in the mud and a girl sealed in white.
-
-She thought of the clinic block, dropped and ruined. She thought of Shun counting shapes in the long-house dark. She thought of Ren and Natsu and Kaito and Hotaru with lids shut and Daichi and Yuzu, all told to stay in, all sleeping or pretending to.
-
-She had gone out with a board of ice because the clinic asked. The clinic lamp still burned. The step was ten paces away and might as well have been the stone.
-
 The fisherman's hum stuttered when her ice web tightened a fraction. She eased at once. Hisame's voice in her head said do not cut. Suzu eased until the web was only a hold again.
 
 Her shoulders burned inside the plates. Her fingers, if they still existed, had gone past cold into a dull absence. She swallowed and tasted frost.
 
-She pulled for release again. On trough work the frost always came home when she asked. Here the shell only thickened at the collar and sang when she strained.
-
-"Come off," she said again, louder.
-
-The coat stayed.
-
 A goat bell rang once toward Genta's pen and stopped. From the well cover a White called a soft challenge into the dark and got no answer back. The lane held its heat. The fisherman held his hum. Suzu held the man and could not hold her own arms down.
-
-She rocked her weight to test a step toward the clinic. The plates allowed a half shuffle. The web held him with her. They were one stuck shape in the mud, girl and ferry man and ice.
 
 Her breath went ragged. Her vision narrowed to the empty eyes and the ring and the dark beyond his shoulder. Akane's stare tried to climb into her face and failed; the wet got there first.
 
@@ -190,16 +184,10 @@ Hisame's jaw set. She put her good fingers on the outer plate over Suzu's wrist 
 
 Behind them the lane held still. Crickets. The well guards' quiet. The fisherman's hum, soft and endless, empty eyes open on the dark toward the stone.
 
-Suzu stood inside the shell with her arms locked out and her breath fogging the collar and nowhere left to put her hands.
-
-She tried one more pull. The coat answered with a bright sting at her collarbone and nothing else.
-
 Hisame's scarred palm stayed near without forcing. Karin's glasses had slid; she shoved them up with a wet wrist and kept her other hand on the man's pulse.
 
 "Stay with me," Hisame said.
 
 Suzu nodded once. The ice nodded with her, a stiff white bow.
-
-The lanterns hissed. The plates held. Suzu pulled again until her buried fingers tried to curl and failed.
 
 The web cracked away from his shirt. The fisherman sagged at last, and Karin caught him. Suzu tried to let her arms drop. The ice stayed on them, white and hard as shell, and would not come off.

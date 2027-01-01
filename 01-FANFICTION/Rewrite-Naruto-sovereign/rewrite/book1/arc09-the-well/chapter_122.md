@@ -14,12 +14,6 @@ Her branded palm glowed faint under his grip. Her feet scraped stone toward the 
 
 "Stay," Toma said. "Kirie. Stay with me."
 
-"It went under," she said. Soft. Certain. "It took the book. The Voice left a door in the rock. Doors want opening."
-
-"Doors can want whatever they want. You are staying."
-
-Naruto's shout rolled down from the rim. Sasuke's shorter bark followed. Madara's silence sat over both like weather. Toma could not fight any of that. He had a boat hook and a stubborn back. Neither could keep Kirie here forever.
-
 The Matron ran past the mouth of their shelf with two boxes hugged to her chest and ink on her thumb and her pleasant face cracked open into hurry.
 
 Toma's body moved before his head finished the sentence.
@@ -50,17 +44,11 @@ The Matron lunged for the corded box. Toma hooked it with the boat hook and drag
 
 "You already tried," Haruka said. "Eleven winters. My turn."
 
-Around them the terraces boiled. Branded folk pulled walked guards into doorways. Lamp children held poles and stared at the sealed rim. An elder tried to chalk a circle on a sled and got his chalk slapped away by a fishwife with both hands shaking. Snow took footprints in every direction and kept none clean.
-
 A lamp girl of maybe ten planted her pole beside Toma's shoulder and watched him sit on the Matron with solemn interest. "Matron said guests pay," she whispered.
 
 "Guests are renegotiating," Toma said. "Hold your pole. Stay warm."
 
 The girl nodded once and stayed put. Her branded palm was small and pale on the wood. Toma filed that under reasons to keep sitting.
-
-From the rim came the sound of Sasuke's blade striking sealed stone again and again, useless and hot, the kind of noise Toma could hear without needing a name for it. Naruto yelled at him to save the edge. Madara said one short thing Toma could not catch. The striking paused.
-
-Toma spat pink into the snow and kept his seat. The lamp girl watched him spit and copied nothing, which he counted as wisdom. Cold bit his ears. He ignored it the same way he ignored the Matron's curses: by deciding they were weather.
 
 Naruto dropped onto their shelf in a flare of gold and took Kirie from his clone. She still twitched toward the shaft. "Toma. You sat on the Matron. I love this plan. Horrible. Effective."
 
@@ -82,10 +70,6 @@ Kirie's mouth moved. "I can still ask to stay."
 
 "Then keep asking," Toma said, without turning. "Out loud. Every breath."
 
-Snow melted under his knees and refroze in the weave of his trousers. His shoulder ached where he had hit the Matron. He had never been a fighter. Saeko had said so. The quay had said so. He sat on a woman who wrote children into silence and decided the quay could revise its opinion.
-
-Naruto's clone holding Kirie grunted as she surged once toward the rim. The real Naruto glanced over, gold flickering, then went back to binding an elder who kept trying to spit ink. Sasuke moved through the shelf like a blade still looking for a throat. Madara watched and withheld.
-
 "Little Crab," Haruka said, almost gentle. "Breathing is allowed. Leaving the box is not."
 
 "I am breathing," Toma said. "Ugly breathing. Counts."
@@ -97,8 +81,6 @@ They bound the Matron with sled rope and a strip of her own coat.
 Toma did the knots. He had tied crab pots in worse weather. Naruto checked the pulse at her wrist and declared her alive enough for a cell. Sasuke watched the rim, waiting for sealed stone to change its mind, getting nothing.
 
 Madara came down the terrace steps without hurry. Red armor. Flat face. He glanced once at the corded box and once at Kirie's glowing palm and offered no advice.
-
-Toma almost asked him what the husk was doing now that the Voice had gone under. He kept the question behind his teeth. Madara's face said answers were a tax he refused to pay.
 
 "She runs for sledges when the house breaks," Haruka said, chin toward the Matron. "Always has. Papers first. People never."
 
@@ -126,8 +108,6 @@ Sasuke's jaw flexed. "We burn the brand when we can do it without killing the ha
 
 Toma's throat closed. He nodded hard enough to hurt. "We will."
 
-Chaos kept rolling uphill and down. Someone had opened a storehouse and flung dried fish into the snow for anyone who would eat. Someone else rang a handbell that was not the Count's and got shouted at for the resemblance. Lamp children began to move again, slow, poles high, guiding dazed branded folk toward the warmer doorways, night's work unfinished and still somehow resumed.
-
 Haruka lowered herself to sit on the step. "Read me the first page when the rope is done. I want a date. I want a name. I want proof this house counted my children into silence."
 
 Toma stood long enough for Naruto to cut the red cord, lift out a sheaf and shut the lid again. He sat back down and took the papers. Toma's reading had always been slow. He made it careful.
@@ -142,15 +122,7 @@ He turned another page. More counts. A list of Stair House names with Kirie's ne
 
 "She wrote me back in," Kirie said, hearing him. "She kept the bed. She told the lamps I would come."
 
-"You came for your own reasons," Toma said. "She can keep the bed empty."
-
 Madara's gaze rested on Kirie a moment longer than on anyone else. Then he looked at the sealed rim and the thin dawn over the ice and said nothing.
-
-Sasuke started giving orders because someone had to: elders bound here, walked guards stacked there, branded folk to the warm rooms, lamp children with anyone who would feed them without chalk. Naruto translated the snaps into something people would follow. Toma stayed on the box and watched Kirie breathe.
-
-For a stretch of minutes the ring almost held a kind of order if you ignored the sealed stone and the missing book and the brand still lit under Kirie's skin. People carried water. People tore chalk marks off doors. Someone laughed once, high and shaky, and got glared into quiet.
-
-Toma checked the Matron's knots again. Tight. He checked the box cord. Cut, but the lid held under his weight. He checked Kirie's face. Still hers. Still listening when he said her name.
 
 Then Kirie stood up.
 

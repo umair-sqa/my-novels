@@ -22,8 +22,6 @@ Naruto's gold flared. A Rasengan chewed the jam into stone dust and broken mail.
 
 Sasuke's left eye opened. The world rang. Threads ran from empty-circle brands up into the rock and away toward the shaft's heart. The guards moved on rails only they could feel.
 
-He went in again before his ribs finished complaining.
-
 ---
 
 The ceiling scraped his hair.
@@ -72,13 +70,9 @@ Stone dust sifted from the ceiling. Somewhere above, a counting room's floor joi
 
 Two more branded men pushed through the dust. Sasuke threw fire up the stair without standing. The heat licked their coats and the thread held them upright until Naruto's fist put them down. Sasuke's pathways howled. He got up anyway.
 
----
-
 They climbed.
 
 Sasuke first when he could stand, blade up, left eye reading every turn. The Susanoo's ghost still ached along his ribs, six breaths burned into the bone. Each step sent a bright line from the cut in his side to his numb hand.
-
-He had pulled a giant into a coat because the room had given him no other choice. The coat had held for six breaths and then tried to take him apart from the inside. He put that cost away for later, when he could stand still long enough to count what it had taken.
 
 Naruto carried Haruka for three flights when her ankles failed, then set her on her feet when she snapped at him to put her down. She kept one palm on the wall and counted doors by the change in echo.
 
@@ -88,17 +82,9 @@ Naruto carried Haruka for three flights when her ankles failed, then set her on 
 
 "Then I will count them new."
 
-"Mid terrace," she said. "River side. Two turns. The sticking door."
+"Ledger," Haruka said.
 
-"Later," Sasuke said.
-
-"Ledger," she said.
-
-"Alive first." His voice scraped. "Then the door. I said I would find it. I keep that."
-
-Haruka's grip on his sleeve tightened once, then eased.
-
-A branded clerk came out of a side slit with a knife and no expression. Sasuke's fire took the man's sleeve and the wall behind him. The cost was a cough that put fresh blood on his chin. Naruto's fist ended the clerk before the fire could climb the tar seams in the timber braces.
+"Alive first," Sasuke said. His voice scraped. "Then the door. I said I would find it."
 
 The passage behind them collapsed in a roar of black rock. Dust rolled up the stair and filled their mouths. Haruka spat once, neat, and kept climbing.
 
@@ -130,8 +116,6 @@ One girl blinked. The pole tip trembled. Haruka's hand found the girl's branded 
 
 "Go to the Matron's kitchen and stay there," Haruka said. "Do not come back to this stair."
 
-The children ran. Sasuke watched the threads on their wrists twitch and fail to yank them back. For a breath he almost went after the pull to cut it at the source. His side opened wider when he turned. He kept climbing.
-
 ---
 
 They hit the counting rooms.
@@ -141,14 +125,6 @@ Paper everywhere. Ink pots tipped. Clerks gone or pressed flat against shelves w
 "There," she said. "Two turns past this room. Wet hinge."
 
 Sasuke's eyes cut that way. He wanted the door. He wanted the book. His legs wanted the rim and air.
-
-A branded spearman came through the far shelves at a run, eyes empty, point low. Sasuke met him first. He cut the shaft, then the man.
-
-The body fell across a ledger desk and scattered winter tallies across the floor. Naruto's heel pinned a second clerk who had found a knife under a blotter. The knife skittered away.
-
-The clerk's brand still pulled his empty hand toward Sasuke's throat until Haruka stepped on the wrist and held it.
-
-"Up," she said. "This room is done."
 
 A whole section of ceiling came down between them and the river-side turn. Black stone. Dust. The way to the sticking door vanished behind a new wall of rubble.
 
@@ -165,18 +141,6 @@ Haruka's fingers dug into his sleeve. Then they loosened.
 "From above," she said. "I will hold you to that, Fugaku's boy."
 
 They climbed the last flights with the shaft wind in their faces. Cold. Clean. The cell bell far below had gone quiet.
-
-His pathways throbbed. The numb arm began to prickle. He made the fingers close on the hilt and kept them there.
-
-Sasuke took more of Haruka's weight when the stair steepened. She let him for eight steps, then put her feet down again and made him stop carrying her. Her chin stayed high. Sasuke kept the point of the stair clear and did not comment.
-
-Dust still poured from the collapse below. A timber brace gave somewhere under their heels with a long wet crack. The Count's house was eating its own throat to keep the ledger buried.
-
-"Faster," Sasuke said.
-
-Naruto's gold pushed once under his skin and gave them speed up the last bend. The cost showed in the shake of his hands when they hit the final landing. He grinned anyway, crooked and bright, and wiped blood from a split lip with his thumb.
-
-They ran the last turn.
 
 ---
 

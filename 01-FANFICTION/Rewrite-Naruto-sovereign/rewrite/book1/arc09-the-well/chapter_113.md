@@ -16,8 +16,6 @@ Toma's hook lay across the mouth of the tent. His hand was on it even in sleep, 
 
 "The hitch is up," Kirie said. "We walk."
 
-His mouth flattened. He did not argue. He rolled onto his knees and began packing with the same stubborn care he used on nets, every knot checked twice, every glance returning to her in case she slipped out through canvas.
-
 Naruto snored once and then sat bolt upright. "I'm awake. I'm useful. Who do I punch."
 
 "The ice," Sasuke said from the far side, already tying his cloak. Blood had dried under his left eye in a thin fan. "Save your fists."
@@ -44,29 +42,11 @@ Kirie stepped onto the white road.
 
 ---
 
-By midmorning the ice changed under her feet.
+By midmorning the ice had gone from flat plates to pressure ridges, frozen waves stacked on their sides, with narrow lanes of darker ice between them that sang when weight crossed. Kirie walked those lanes without checking. Toma stayed a half step behind her left shoulder, boat hook ready for a floor that was not water.
 
-It went from flat plates to pressure ridges, frozen waves stacked on their sides, and between them narrow lanes of darker ice that sang when weight crossed. She walked those lanes without checking. The brand knew where the plates held. The Voice had always known.
+"You knew that seam," Toma said.
 
-Toma stayed a half step behind her left shoulder. Each time she turned for a ridge he turned with her, breath short, boat hook ready for a floor that was not water. Once she stopped without warning and he stopped so hard his boots scraped. His free hand hovered near her elbow and did not quite close.
-
-"You knew that seam," he said.
-
-"The hitch knows," Kirie said. "I am only listening."
-
-"Listening is how houses finish people."
-
-"Listening is also how you find the dock in fog." She tipped her face toward him, mild. "I am still choosing where I put my feet."
-
-His jaw worked. He nodded once, small, paying for the nod with a breath he held too long.
-
-Naruto walked on her right and talked to the air when the quiet got too long. He named clouds and the shapes of ridges. He asked if the ice liked jokes.
-
-Once he slipped and laughed at himself loud enough to bounce off the white, and for a breath Kirie's mouth found a real crease.
-
-Sasuke hauled the sledge behind the three of them, left eye open a slit, reading threads Kirie could feel without seeing. The north pull on her palm matched the lean of his head.
-
-The Voice liked having his eyes on her hand. Kirie tucked it closer to her ribs.
+"The hitch knows," Kirie said. "I am still choosing where I put my feet."
 
 At noon they ate seal fat on hard bread in the lee of a ridge. Kirie chewed because Toma watched her chew. The fat tasted of smoke and old boats. She swallowed and set her palm flat on the ice.
 
@@ -106,8 +86,6 @@ A broken ring of walking lights out on the white, each child keeping a span, eac
 
 Between them the ice held old sledge grooves cut deep enough to hold meltwater in summer. Here the grooves held only shadow.
 
-Toma swallowed hard. His eyes stayed on the nearest girl hard enough that Kirie could almost hear him trying to invent a coat for her. His shoulders climbed toward his ears and stayed there.
-
 "We don't grab them," Sasuke said. "We walk. We see what they do."
 
 "I know," Naruto said, and his fists stayed open at his sides for once.
@@ -130,15 +108,9 @@ Toma's breath came harsh beside Kirie's ear. "They branded babies."
 
 "They branded beginners," Kirie said. "The Matron starts early. Early ink holds."
 
-His face went gray under the cold. She put her free hand on his sleeve for three steps, then took it back before the Voice could price the touch.
-
-A second oval of lamps crossed theirs farther out, guiding a distant sledge whose runners flashed once and vanished behind a ridge. The Count's cargo moved on light and small feet. Kirie felt the hitch in those distant palms answer her own, a polite nod along a wire.
-
 "How long have they been out here," Naruto asked.
 
 "Since the ice held," Kirie said. "Since the Count needed a porch for his road."
-
-"Years," she added. "Summers. Winters. The ring does not stop for southern calendars."
 
 Sasuke's eye streamed a thin line of red. He wiped it without looking away from the lamps. "Any of them awake."
 
@@ -196,15 +168,7 @@ Toma's eyes followed her gaze. His throat moved. He shifted half a step, trying 
 
 Naruto set the sledge and started the tent with his hands shaking from cold and from the children's quiet. He kept glancing at the girl, hunting for a joke that might still land. It stayed lost.
 
-He packed seal fat into a tin and held it out anyway. The girl did not take it. He set it on the ice at her feet for an offering and pretended that counted.
-
 Kirie helped peg a corner. The brand warmed through the work, a small heat under the wrap. Around them the oval of lamps kept walking, soft boots, soft flame, small circles on small hands. She knew those circles from chalk dust and whalebone pointers and mornings that began before gulls.
-
-Another child passed close enough that the horn pane warmed Kirie's cheek for a blink. The child's brand glowed faint.
-
-Held. Ours. Beginner size.
-
-Kirie did not reach for it. Reaching was how finishes spread.
 
 Toma knelt to drive a peg and missed the first strike because he was watching her face. The second strike landed. He stayed on one knee a breath too long, shoulders high, breath short, eyes wet at the edges from wind he blamed out loud.
 

@@ -12,13 +12,7 @@ He walked the old road to the border stone first, because that was the rule he h
 
 The stone was cool under his palm. Clause nine lived in that coolness now. First of September. Homura's date hanging over the land like weather nobody could plant around. Kenzō took his hand back and kept walking.
 
-At the yard fence Genta's goats breathed in a huddle. One lifted its head. Kenzō clicked his tongue. The goat put its head down again.
-
-Hayato's lodging showed no light. Kakashi's lodging, two doors further, showed a thin crack under the door. The Leaf man slept light or not at all. Kenzō had stopped trying to guess which.
-
 He turned at the wells and started back.
-
-On the clinic step a basin still held rinse water from Karin's last patient. A cloth hung over the rail, stiff with dried soap. Kenzō touched the cloth once to be sure it was only cloth. Since the rings began, ordinary things had started asking to be checked twice.
 
 He took two more steps.
 
@@ -53,8 +47,6 @@ He threw the lantern.
 Glass broke on stone somewhere in the drop. Flame sheeted once across the water and died. Darkness slapped up the shaft. Kenzō grabbed for his spear and nearly put the tip into his own foot. He got the shaft into both hands and held it over the open half.
 
 Nothing rose.
-
-He heard his own pulse in his ears. He heard a dog bark once toward the long house and go quiet. He heard, very clear, the soft scrape of a sandal on grit behind him.
 
 "Easy," Kakashi said.
 
@@ -122,27 +114,15 @@ Kenzō's jaw worked. "Was it human."
 
 They passed the clinic. A night lamp burned low in Karin's window. Kenzō almost knocked. Kakashi's fingers flicked once, a small stop. They went on.
 
-At the long house a child coughed and settled. Shun's sensing, if he was awake, would find Kakashi and Kenzō with his chakra pulled in tight. Kenzō pulled it in tighter. He had learned that much from the yard and from nights at the stone: a bright open pulse draws things.
-
-Akane's shutters were dark. Good. If she woke she would ask questions with a fork still in her hand from habit, and he would answer, and the whole loft would hear.
-
 They came around behind the bench-house again. The well cover stayed shut. Kakashi crouched and put his ear near the wood. Kenzō held still with the spear ready. A beetle ticked across the stone rim and dropped into the grass.
-
-The water held still. The bench-house timber ticked as it cooled.
-
-Kenzō wanted to open it again and prove the water empty. He left the latch alone. Proof could wait for Karin.
 
 Kakashi stood. "Tell me the rest while we walk. Everything since the first tally. Leave out the speeches you made to yourself about being worthy. I already believe you are trying."
 
 Heat climbed Kenzō's neck. He walked.
 
-He told it in order, short, in Okabe's fact voice.
+He told it in order, short, in Okabe's fact voice: the chalk on the bench-house door, the palms, the tallies, the four threads north, the one that ran up. Kakashi listened without interrupting.
 
-Empty circle chalked on the bench-house door. Rain fisherman's palm. Tallies spreading up the lane. Child Asa. Karin's four threads, all north. Hisame scrubbing wood and going still.
-
-The toad from Naruto with a name Akane should not have had to hear from him. Kakashi's own lodging marked the morning after he came. Hinata in the clinic with her eyes veined white, saying one thread ran up.
-
-Kakashi listened without interrupting. When Kenzō finished, the Leaf man hummed once, low, and nodded.
+When it was done the Leaf man hummed once, low, and nodded.
 
 "The shape in the well," Kakashi said. "Size."
 
@@ -158,8 +138,6 @@ Kenzō thought of the ring on the water. "The water moved. The eye stayed on me.
 
 "Good throw," Kakashi said. "Bad aim for thrift. Fine aim for not being climbed."
 
-They stopped at the wells. At the second well Kenzō cranked a bucket up and sniffed the water. It smelled of stone and clean mud. He poured it back.
-
 "I should post a guard on the cover," he said.
 
 "You should post two," Kakashi said. "Hayato and someone who does not spook. Rotate at the bell. No children on well duty until I say. If Karin argues, send her to me."
@@ -174,25 +152,7 @@ Kenzō's mouth twitched despite everything. Then it flattened. "The marked. If t
 
 Kenzō planted the spear and leaned on it. The land slept around them in rows and stalls and lofts. He was heir in the middle of it with a broken lantern at the bottom of a well and a story that would run ahead of him if he opened his mouth in the wrong doorway.
 
-"Sasuke should hear," he said.
-
-"Sasuke is north," Kakashi said. "You hold the stone. That was the bargain. You tell me. I tell Minato what he needs. We keep the rest in a small circle until dawn gives us edges."
-
-Kenzō nodded. The nod felt like lifting a bag of grain.
-
-They made one more pass by the well. Kakashi checked the latch with his fingers. Kenzō checked the ground for prints and found only their own and a goat's, hours old.
-
-A moth bumped the dark air near Kenzō's face. He flinched, and his ears went hot. Kakashi pretended not to see it, which was a kindness, and also a lie they both accepted.
-
-"In the morning," Kenzō said, "I note it with Mori. I call Karin. I ask Hinata to look at the shaft if she will. I keep Asa's mother from hearing the word eye until we have a steadier word to hand her."
-
-"Good list," Kakashi said. "Add: replace my lantern. You owe the Hokage's eyes a light."
-
-"I'll replace it."
-
-"I know."
-
-They stood a moment longer in the dark behind the bench-house. The cover held. The water under it made no sound. Kenzō's shoulders had gone tight up under his ears. He forced them down. The spear weighed honest in his hands. That, at least, was a fact he understood.
+They came round to the well once more. The cover held. The water under it made no sound. Kenzō's shoulders had gone tight up under his ears, and he forced them down.
 
 Kakashi's head tilted again. Both ordinary eyes stayed on Kenzō's face, then on his grip, then back.
 

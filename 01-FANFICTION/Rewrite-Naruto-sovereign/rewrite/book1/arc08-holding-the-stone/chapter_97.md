@@ -28,15 +28,9 @@ Suzu scrubbed the soft spot with more cold until the whole fish sat hard and cle
 
 By midmorning the left wall was done.
 
-Hisame took the broom of bound straw and swept frost dust into a heap by the drain. Suzu copied her, shorter strokes, eyes on Hisame's wrists more than on the floor.
-
-Outside, the lane baked. Inside, the air bit the soft place under the jaw. Hisame liked that bite. It told her the store was holding.
-
-"Break," she said.
+"Break," Hisame said.
 
 They sat on the bottom step with two rice balls wrapped in a cloth. Suzu tore hers small and ate without talking. Hisame ate half and wrapped the rest for later.
-
-A beetle crawled along the clay wall and froze when the cold reached it. Suzu watched it until it moved again.
 
 "Does it hurt," Suzu said. "When you make a lot."
 
@@ -54,21 +48,7 @@ Suzu's mouth flattened. She had Akane's stare when she wanted it. Hisame met it 
 
 A Rain woman came down the lane with a basket of river fish and a cloth over them against the sun.
 
-Hisame took the basket at the door. The threshold stayed hers. The Rain woman peered past her into the white dark and shivered once, hard.
-
-"Same count as Tuesday," the woman said. "Plus three small."
-
-Hisame counted. Sixteen. She put the tally stick against the doorframe and cut a short notch with her knife for the delivery, then wrote the number in the store book in a plain hand.
-
-"First block still goes to Mina," the woman said, almost smiling. "She told half the ferry."
-
-"She would," Hisame said.
-
-The woman left. Suzu had already begun on the new fish, frost rising under her palms in a clean sheet. Hisame sorted by size and hung the heavy ones herself. When Suzu reached for a tray that was too wide, Hisame took one end without a word, and they carried it together to the back rack.
-
-"Push," Hisame said.
-
-They pushed. The tray seated. Frost sealed the join where wood met wood.
+A Rain woman's basket came to the door, and Hisame took it over the threshold, because the threshold was hers. Suzu began on the new fish, frost rising under her palms in a clean sheet.
 
 Suzu flexed her fingers. Color had gone out of them. Hisame caught the girl's wrists and held them between her own palms for a count of ten, giving back a little warmth she could spare. Suzu's shoulders dropped a fraction.
 
@@ -90,21 +70,11 @@ Hisame took the pail. She set it on the floor stone nearest the back wall, where
 
 It was the first soft word she had given all morning. Suzu's ears went pink. She turned back to the hooks too fast and bumped a hanging carp, and the carp swung and slapped her shoulder.
 
-She muttered something under her breath that sounded like one of Akane's shorter swears. Hisame's mouth almost moved. She hung the carp straighter and pointed at the next gap.
-
-They worked through the heat. Sounds from the yard reached them thin through the hill: a goat complaining, someone calling for water at the wells, the dull knock of practice poles.
-
-Hisame kept to the store. The hill was her sentence and her work both. She checked the soft spots with two fingers between loads and wiped fish oil off a post when it showed.
-
-Mina's voice carried once from the well path, arguing with someone about the first ice block. Suzu's head tipped toward the vent. Hisame pointed at the next fish. The girl went back to frost.
-
 ---
 
-In the late afternoon she sent Suzu to the well for a rinse of the knives.
+In the late afternoon she sent Suzu to the well to rinse the knives, and stepped to the door for air.
 
-Alone, Hisame walked the shelves once more. She opened the store book and ran her eye down the morning's numbers, then shut it. The lamp smoked a little; she trimmed the wick with her nail.
-
-When she stepped to the door for air, the light outside hit her hard.
+The light outside hit her hard.
 
 The doorframe on the land side had new marks in it.
 
@@ -117,8 +87,6 @@ Her breath stayed in her chest for a long count. The knife in her hand stopped m
 She knew that hand.
 
 The person was gone from her. The cut remained. The depth. The little kick at the end of each tally where the blade came free.
-
-She had seen those marks on doorposts and cellar lintels and the soft wood of counting-house shelves, years back, when she had gone asking for books and been told to keep to the jars. The same neat violence. The same empty round.
 
 Her scarred left hand closed until the knuckles went white.
 
@@ -134,9 +102,7 @@ Suzu came closer. "What is that."
 
 "Tally," Hisame said.
 
-"From the lane? Karin said there were more up by the bench house."
-
-"Same hand."
+"Karin said there were more up by the bench house."
 
 Suzu's chin came up. "How do you know."
 
@@ -202,8 +168,6 @@ She scrubbed with her whole arm. The old burn on her palm pulled when she braced
 
 Soap came first. Water after. The circle smear came off in gray streaks. The tally cuts would not; they were in the grain. Hisame scrubbed anyway until the wet wood shone and her wrist ached.
 
-A woman from the next hut stood in her doorway with a child on her hip and said nothing. Hisame kept her eyes on the wood.
-
 Suzu knelt beside her with a second cloth and copied the motion, shorter, harder. Frost beaded on the scrubbing water and melted. Between them the frame went from marked to merely wounded.
 
 "Will they come for the fish," Suzu said, low.
@@ -211,8 +175,6 @@ Suzu knelt beside her with a second cloth and copied the motion, shorter, harder
 "They come for people," Hisame said. "Fish is practice."
 
 Suzu's hands paused. Then she scrubbed again.
-
-Down the lane, someone called for Okabe. A child ran past with a stick and slowed at the wet frame, staring, until the woman in the doorway hissed him on. Hisame wrung the cloth and started on the latch side, where a second empty round had been rubbed into the grain with a thumb.
 
 Suzu's voice came small. "When you say later."
 

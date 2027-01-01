@@ -30,8 +30,6 @@ Kenzō's fingers tightened on the tube until the wood creaked.
 
 "'Uchiha, H.'" The toad blinked. "Held. That's the line. The man on the floe said north of the ice."
 
-Kenzō stood very still. The morning insects kept going in the ditch. His face went white, then set, the same change it had made the night Sasuke put the stone in his keeping.
-
 "There's more on the scroll in Naruto's hand, which is worse than mine," the toad went on. "He says tell the girl with the fork. He says tell her careful."
 
 "Akane," Kenzō said.
@@ -48,33 +46,21 @@ Kenzō looked at the stone under the toad. The clear-wax letter was long gone no
 
 Kenzō took the scroll to the bench house without running.
 
-Running would have made it worse. He kept the spear on his shoulder and his pace even, past the wells, past the clinic where Karin was already shouting at someone about clean cloth, past the cold-store hill where frost smoked faintly from the vent.
-
 Okabe sat at the long table with the custody book open. Mori stood by the window with a cup. Ukai had a stack of ferry tallies and ink on his thumb.
 
 "Post," Kenzō said. He set the tube down. "From Naruto. Tōmi."
-
-Okabe uncapped it, drew the scroll, and read in silence. His mouth stayed still until the end. Then he said, "I note it," and turned the page so Mori could see.
 
 Mori's face barely changed. One finger tapped once on the wood.
 
 "The line," Okabe said to Kenzō. "You understand which house it names."
 
-"I understand." Pressure sat in Kenzō's jaw until it hurt. "I have to tell her."
+"I understand." Pressure sat in Kenzō's jaw until it hurt. "I'll tell her before the lane does."
 
-"You do," Mori said. "Before the lane does."
-
-Ukai set his pen down. "Want company."
-
-"No." Kenzō picked the scroll up again. "Heir's job."
-
-He went out before any of them could make it kinder. Behind him Okabe was already reaching for a clean page. Mori's cup clicked once on the sill.
+He picked the scroll up and went out before any of them could make it kinder.
 
 ---
 
 Akane was in the practice yard with Ren and Hotaru, walking the morning forms.
-
-Dust rose around their feet. Ren's hands moved neat and small. Hotaru kept her lids shut and still hit every mark. Akane corrected a stance with the side of her foot and kept her voice down. The filed fork hung at her belt where it always hung.
 
 Kenzō stopped at the rail. His mouth was dry.
 
@@ -154,12 +140,6 @@ Akane's mouth was a thin line. She lowered her hand by degrees. When it reached 
 
 "You stay. We send word back with the toad. We wait for what Sasuke finds."
 
-"Wait." She said it as if the syllable tasted wrong.
-
-"Yes."
-
-"For how long."
-
 "Until he writes again. Or until September forces the stone." Kenzō swallowed. His jaw locked until the muscle jumped. He wiped his mouth with the back of his wrist as if the words had left a taste.
 
 Akane searched his face. Whatever she found there, she kept without naming it. She turned on her heel, walked three steps into the sun, and stopped with her back to him.
@@ -184,45 +164,9 @@ At the bench house he dictated while Okabe wrote.
 
 The reply went onto a fresh scroll in Okabe's square hand: marks on the doorframes, yes; empty circles, yes; Karin counting threads north; Kenzō at the stone; Akane informed. He gave Okabe her last words exactly. *If they find her, they don't leave her in a cellar for the season. They bring her or they burn the house trying.* Kenzō signed under it with a spear-callused thumb and the name Iron had once struck off a roll.
 
-Mori read the copy once. "Harsh."
-
-"It's hers," Kenzō said.
-
-"That too," Okabe said, and sealed the tube.
-
-The toad took the reply at noon and left in a dusty hop that somehow still looked offended. Ukai watched it go from the ferry path and shook his head. Kenzō waited until the toad was past the north bend before he let his shoulders drop.
-
 Kenzō spent the afternoon at the stone.
 
-Heat sat on the old road in a flat shimmer. Ants worked a line across the border cut. He counted them once for something to do with his eyes, then stopped, because counting felt too close to the north books. A cart rolled south with empty baskets. The driver nodded at the spear and did not ask questions. Kenzō nodded back and kept his mouth shut.
-
-Hayato came by with water and kept his questions behind his teeth. Genta brought a report about a goat in the wrong pen and went away again when Kenzō only nodded. A Grass aunt stopped to ask if the heir needed shade; he thanked her and stayed in the sun until sweat ran into his collar.
-
-From the yard he heard Akane call the next form, voice flat, poles knocking wood. Ren answered her. Hotaru did not. The sound of training went on as if the scroll had never opened. Kenzō planted the spear harder and watched the empty road instead.
-
-Karin crossed once from bench house to clinic, glasses high on her head, and slowed when she saw his face.
-
-"You told her," she said.
-
-"Yes."
-
-"She still upright."
-
-"She nearly put her fist through my teeth."
-
-Karin's mouth twitched. "Good. Means she heard you." She tipped her chin at the road. "Any new marks on the stone."
-
-"Nothing today."
-
-"Tell me if that changes." She went on, already reaching for the clinic door with her other hand.
-
-Toward evening the heat broke a little. Cicadas started in the trees. Kenzō rolled his shoulders and kept the spear grounded, eyes on the track. Dust stuck to the damp on his wrists. He rubbed it off on his trousers and found his hands still wanted something to hold besides wood.
-
-Hayato returned once more with a second waterskin and a strip of dried fish. Kenzō ate standing. The ronin waited until the skin was empty, then took it back without comment and went to walk the lane marks before dark.
-
-Kenzō set the spear across his knees for a stretch, then stood again. The border needed a body on it, upright, visible. He meant to be that body until the lamps came on.
-
-He was still on his feet when the Konoha hawk came in from the east.
+Toward evening the heat broke a little, and cicadas started in the trees. He was still on his feet when the Konoha hawk came in from the east.
 
 It was a dark bird with a message cylinder on its leg, Leaf seal clear even at distance. It circled the bench house once, then the stone, and dropped to the rail beside Kenzō with a neat, tired fold of wings.
 

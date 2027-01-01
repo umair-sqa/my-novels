@@ -32,25 +32,11 @@ Nothing answered.
 
 The ice held no mice under snow, no fish in the black seams, no birds overhead. The cold had emptied the plates of anything that breathed for pleasure. Naruto's shoulders hitched once.
 
-He kept walking and kept the sense open anyway. Blank was information too. Blank meant they were already inside somebody else's garden.
-
 ---
 
-By noon the tracks were still ahead, large and sandaled, the stride long and even.
+By noon the tracks were still ahead, large and sandaled, the stride long and even. Older than this morning, and still going.
 
-Naruto crouched once to set his hand beside a print. His palm looked small in the hollow. The edges had crusted. Older than this morning, matching the floe-edge line, and still going.
-
-The print showed no blood and no drag mark. A walk with balance left in it.
-
-"Someone's rude," he said. "Leaving a road and not waiting for company."
-
-"Keep your voice down," Sasuke said.
-
-"Why. The ice already knows we're loud."
-
-"The ice isn't the part that walks."
-
-Naruto stood. He put himself at Toma's shoulder and reached for the trace again. Toma shifted away and kept the rope.
+Toma had pulled since dawn. Naruto put himself at his shoulder and reached for the trace. Toma shifted away and kept the rope.
 
 "Share," Naruto said.
 
@@ -94,8 +80,6 @@ That night they pitched Saeko's lean canvas against a buckled rise of ice and co
 
 Naruto scorched his tongue on the first bite and made a production of it until Toma told him to chew quieter. Kirie ate neat. Toma ate without tasting, eyes on the dark beyond the rise.
 
-Sasuke sat with his papers inside his shirt and his palms open to the cold, holding fire down by will alone.
-
 Naruto tried again after the lamp died.
 
 "Knock knock."
@@ -117,14 +101,6 @@ Kirie's head tilted. "Dignity is a southern word."
 Naruto flopped onto his back and stared at the canvas. "I'm failing comedy on ice. Add it to the war crimes."
 
 Sasuke let out a short breath through his nose that he would never have called a snort. Toma's mouth twitched. Kirie's face stayed weather.
-
-Naruto slept in pieces. Each time he woke he opened the sage sense and found the same empty white. The gold under his skin stayed warm and quiet, a banked coal with nothing to hunt.
-
-"Still empty," he whispered to the dark, and slept again.
-
-Before dawn he woke once more and checked the sandal line by feel, crawling to the flap and setting his palm in a print whose crust had gone stiff overnight. Still older than their camp. Still alone. Still north.
-
-He crawled back and did not wake the others.
 
 ---
 
@@ -152,18 +128,6 @@ Sasuke, without turning, said, "Your audience has taste."
 
 "Traitor."
 
-They marched until the sun was a pale coin behind thin cloud. The sandal tracks never vanished.
-
-Sometimes the stride shortened on a climb. Sometimes it lengthened on a flat. It never stopped.
-
-Naruto's hands flexed at his sides until the knuckles ached, and he shoved that ache down into his legs where it could do work.
-
-Toma refused to give up the trace. His side seeped once through the bandage; Naruto smelled iron and moved in with gold muted in his palm. Toma let him seal the seep and then took the rope again before Naruto could steal it.
-
-"Stubborn," Naruto said.
-
-"Useful," Toma said.
-
 Kirie walked. The brand in her palm stayed dull. Once a half-note started in her throat and she cut it off the moment Naruto cleared his. Her eyes flicked to him, startled at her own mouth, and she pressed her lips shut hard enough to pale them.
 
 "Good catch," he said, soft.
@@ -182,17 +146,11 @@ Sasuke paused at the far side and cracked his left eye. Blood ran pink into the 
 
 "Toward the ring," Kirie said.
 
-"You don't know that."
+"How d'you know?"
 
-"I know the pull. The ring is where pulls go to stand."
+"I know the pull."
 
-Naruto put his fist lightly against Sasuke's shoulder. "We knew that before we left the dock. Walk."
-
-They walked. The sledge hissed. The tracks went on.
-
-Naruto counted his own breaths to keep from filling the white with talk that went soft and useless if he let it. He lasted forty breaths. Then he talked anyway.
-
-"When we get her out," he said, "first thing she eats is real kitchen food. Rice. Eggs. Something that remembers a stove."
+They walked. Naruto lasted forty breaths before he talked.\n\n"When we get her out," he said, "first thing she eats is real kitchen food. Rice. Eggs. Something that remembers a stove."
 
 "She gets what we can carry," Sasuke said.
 
@@ -232,12 +190,6 @@ Kirie's fingers opened again to the wind. The brand stayed dull. She walked.
 
 The thirteenth was the longest day. White underfoot. White overhead. The tracks always one ridge ahead, sandaled and sure, never a companion print beside them.
 
-Naruto's sage sense found nothing living beyond the four of them from dawn until dusk went pale. He stopped opening it every mile. Empty still hurt when you asked for it on purpose.
-
-He asked less and marched more. Toma pulled. Sasuke pointed.
-
-Twice Naruto offered to take the trace and twice Toma stepped out of reach without breaking stride. On the third offer Naruto stopped asking and put his shoulder into steering the sledge around a black seam instead, boots skating until he found purchase.
-
 Kirie walked coatless and unshaking, and once, when Naruto slipped on black glass and sat down hard, she made that same small mouth-twitch again without him trying.
 
 He pointed at her face.
@@ -256,11 +208,7 @@ Evening dropped fast. They pitched the lean on a flat plate with no ridge for sh
 
 Sasuke's small flame ate a scrap of fat and died. They chewed dried fish in the dark. Outside, the wind rubbed the ice in long strokes.
 
-Naruto lay with his boots toward the door flap and his hands tucked into his armpits. Warmth from the gold sat behind his ribs and refused to travel into anyone else's coat. He listened to Toma's breathing go slow, to Kirie's quieter one, to Sasuke turning once and going still.
-
-Sleep came in a thin sheet.
-
-It tore when the ice under the tent began to sound.
+That night the ice under the tent began to sound.
 
 Naruto's eyes opened on black canvas. The plate beneath his shoulder blade vibrated, soft and steady.
 

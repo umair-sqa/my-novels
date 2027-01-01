@@ -28,8 +28,6 @@ Cloth whispered. Two bodies settled on the cell floor. The loud one sat too clos
 
 Good.
 
----
-
 Root had sent her to the Land of Hot Water under a merchant's name and a clean face.
 
 Watch the buyers. Count the jars. Follow the children who left in crates marked salt. Report by dead drop on the third night of every month.
@@ -37,8 +35,6 @@ Watch the buyers. Count the jars. Follow the children who left in crates marked 
 Do not engage. Do not burn. Do not bring the eyes home unless ordered.
 
 She had done the watching. She had counted. She had written the names in tidy columns, red date then black price. The steam of the baths had hidden the ink stains on her cuffs. The buyers had spoken prices over cups of rice wine and never asked why a salt merchant's wife sat so still.
-
-She had followed one crate to a quay at dawn and watched a child sleep through the loading. She had put the crate's mark in her report and sealed the drop under a loose bathhouse tile. Root's reply came late and short: continue.
 
 Then Root sold her.
 
@@ -50,15 +46,9 @@ Recovered. Held. Written dead so Leaf would stop looking.
 
 She had walked north in chains that did not look like chains. Soft rope. Soft words. A brand cut into her left palm while she kept her face empty, Root-clean, eyes on the far wall.
 
-She had counted every stair of this shaft since the day they put her under it. Up meant food. Down meant questions. Once a month, when the moon was round, down meant all the way down, to the black water, and a man with a lamp who asked what she had heard.
-
 Middle meant the Matron's soft shoes and a winter without her daughter's name.
 
 She would not mention the black water to rescuers. It was the sort of thing people made plans about.
-
-On quiet nights she counted the Matron's steps twice, once going and once returning, to be sure the woman had not stopped at a different cell. On loud nights she counted the branded boots that dragged sleepers past her door toward the water.
-
-She kept counting.
 
 ---
 
@@ -93,8 +83,6 @@ Haruka let out a thin breath through her nose.
 Leaf. Real Leaf.
 
 Count men in stolen flak would have failed the chestnut woman. Root ghosts with clean papers would have answered the gate wrong and smiled.
-
-These two had mud on their boots that smelled of ice and south roads. They had the right answers and the wrong ages for the war she had left behind.
 
 "One more," she said. "Fugaku's dining hall. Which wall takes the river sound."
 
@@ -204,12 +192,6 @@ Sasuke's mouth went thin. He nodded once, sharp, Fugaku's old nod for an ugly tr
 
 ---
 
-Haruka listened past them.
-
-Mid stair: empty. Upper ring: a child's lamp pole tapping once, then still. Counting rooms above the cells: brushes in ink pots, three clerks, soft. Matron's floor: one pair of soft shoes turning, pausing, turning again.
-
-Under all of it, in the black water at the shaft's true bottom, a drone that put a tick in her jaw. The Voice slept light when the moon got near its mark.
-
 "Your eyes," she said to Sasuke. "Both ringed now. I can smell it. Fugaku never lived to see that."
 
 "Don't," Sasuke said.
@@ -221,10 +203,6 @@ Naruto shifted.
 "Nobody's taking his eyes. Or yours. We're getting you up those stairs."
 
 "After the ledger," she said again.
-
-She flexed her fingers. Stiff. Cold. Still hers. The brand on her left palm was an empty circle faded to a scar. They had stopped cutting new rings into her years ago. A dead woman needed no fresh ink.
-
-Root had taught her to sit quiet and hear the building. This building talked.
 
 The ledger room sat two turns off the mid terrace, river side of the shaft, behind a door that sticks on wet nights. The wheels stopped there. She had never walked it. She had counted every roll.
 
@@ -240,8 +218,6 @@ Naruto was already half up.
 
 "Changed how."
 
-"Fewer clerks. More boots. Branded ones walk without caring if they break toes."
-
 Her hands left her knees at last and found the wall.
 
 "They felt you on the stair. Or the Matron finished talking to whoever kept her busy."
@@ -255,18 +231,6 @@ Haruka got her feet under her. Eleven years had stolen the spring from her ankle
 "We won't fall," Naruto said.
 
 Sasuke did not promise. He put himself between her and the cell door, blade already in his hand, and listened as she listened.
-
-She told them the rest while she still had time to tell it.
-
-How Root had written her mission in tidy columns that seemed kind. How the bathhouse man had paid in sealed jars and Leaf silence. How the Matron had come down each winter with a soft voice, and how Haruka had asked her, every winter, for her daughter's name.
-
-"She never gave it," Haruka said. "Names unlock doors, she told me. They are for the living who can still walk out."
-
-Naruto's fists tightened at his sides.
-
-"You're walking out."
-
-"After the door," she said.
 
 She gave them one more piece because Root had taught her that unfinished reports got people killed.
 

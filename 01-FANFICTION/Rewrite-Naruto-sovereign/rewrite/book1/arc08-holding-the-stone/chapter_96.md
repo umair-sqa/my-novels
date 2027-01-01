@@ -50,31 +50,13 @@ The fisherman nodded too fast. Karin wrapped his palm in clean cloth she knew wo
 
 When the others followed them out and the door shut, she stood alone a moment with her sensing still half open. That thin north line stayed under everything else, a wire humming beneath floorboards.
 
-She scrubbed the table twice. The smell of boiled cloth rose off the basin. Outside, children ran past toward the wells, bare feet slapping, and for a breath the room was only boiled cloth and sunlight. Then the thread tugged, faint and patient, and the ordinary day thinned.
-
 ---
 
-She checked him again at noon and again at dusk.
-
-The mark did not deepen. The thread did not thicken. It simply stayed, a quiet theft, and every time she touched it her stomach turned over once and settled.
+She checked him again at noon and again at dusk. The mark did not deepen. The thread simply stayed.
 
 Shun came to the clinic step on the second morning without being called. He stood with both hands tucked into his sleeves, head tipped, listening.
 
-"You feel it too," Karin said.
-
 "It's small," he said. "But it's loud if you stand next to it." He glanced toward the ferry path. "He dreams with his eyes open. I heard him from the wells."
-
-"Tell Akane. Tell her before you tell the others."
-
-Shun nodded and went. Karin went back to boiling cloth and pretending the day was a day for boils and splinters.
-
-It was not.
-
-Jūgo brought her lunch and left it on the sill. She ate standing, glasses fogged from the steam, sensing still brushed out toward the ferry shed where the fisherman's wrong thread tugged and tugged.
-
-Hisame stopped at the clinic door in the afternoon with a question about milk ice and saw Karin's face. She asked no question about the face. She only said the cold store was holding, and Suzu's frost was steady, and went back under the hill.
-
-That night Karin slept in short pieces on the clinic cot. Each time she woke she threw her sensing out on habit, found the fisherman's thread still north, and lay there listening to frogs until sleep took her again. Once she dreamed the thread thickened into a rope and pulled the whole land after it. She woke with her fists clenched and her glasses crooked under her cheek.
 
 ---
 
@@ -140,18 +122,6 @@ Jūgo carried the blankets. Hotaru brought a cup of rice and set it on the floor
 
 "Two days between. Give or take the hour they woke."
 
-His face went white, then set. "So more are coming."
-
-"I don't know that."
-
-"You feel more?"
-
-She almost said no. Then she opened her sensing a fraction wider, past the two bright wrong threads, and felt the land's ordinary noise press back. Nothing else showed for now.
-
-"Nothing fresh today," she said.
-
-Kenzō nodded once and went to the stone.
-
 Okabe found her in the passage with a fresh sheet. "I have the child's mark, and the long house," he said. "I've put that the mother won't be parted from her."
 
 "Note whatever you want," Karin said. "Just send another lamp."
@@ -159,8 +129,6 @@ Okabe found her in the passage with a fresh sheet. "I have the child's mark, and
 ---
 
 The third night was hot.
-
-Karin sat on the long-house stool with her back to the wall and her glasses off and her sensing thrown out in a wide net. Asa slept curled against her mother's side, bandage pale in the lamp. The fisherman snored on a pallet at the far end with his wife sitting up beside him, eyes open, watching his hands.
 
 Hayato's chakra held steady at the door. Outside, someone walked the lane on the late round: Kenzō, spear, the particular hard brightness she had learned to pick out of six hundred sparks.
 

@@ -26,10 +26,6 @@ Her feet slid on the black rock. She caught herself once on the cracked rim. The
 
 Wind came up the shaft and put grit between her teeth. The brand pulsed in time with nothing she could name as a heartbeat. It was counting. It had always been counting. Now the count pointed down.
 
-Toma shouted her name from the terrace snow. She heard his boots scrape stone. She kept her face on the opening. Turning would mean choosing him with her eyes, and her eyes had already been claimed.
-
-Naruto's gold flared somewhere to her left, loud even without a shout. Sasuke was closer. The air went sharp when his chakra cut the cold.
-
 Come, child of the stairs.
 
 Her mouth opened. She nearly answered yes.
@@ -58,8 +54,6 @@ Naruto skidded in behind Toma, gold low around his hands.
 
 Haruka stood on a step below them, half blind, head tilted toward the shaft. Sound was drawing her a map. The Matron lay in the snow where Toma had left her, ink-stained thumb twisted in a fist, papers spilled from a box. Children of the lamps held their poles on the terraces and kept their places. Branded elders sprawled or fled. The ring smelled of blood and burned cloth.
 
-All of that weighed less than the hitch in Kirie's hand.
-
 Follow, said the Voice, almost kind.
 
 She took one step toward the hole. Sasuke's grip locked. A white flash ran up her arm from the brand. Her breath went thin.
@@ -72,8 +66,6 @@ Sasuke's jaw flexed. "What?"
 
 ---
 
-Silence held for a breath. Wind came down the shaft and lifted grit into her teeth.
-
 "No," Sasuke said.
 
 Naruto's mouth opened. "Sasuke."
@@ -84,19 +76,11 @@ Naruto's mouth opened. "Sasuke."
 
 Toma shoved between them as far as the rim allowed. "There has to be another cut. Your eye. Naruto's gold. Something that leaves the skin."
 
-"The hitch is in the skin," Kirie said. She flexed her fingers. The circle glowed. "It is under the skin. It is teaching my feet. I am still asking with my own mouth. That will stop."
-
-Haruka's head turned toward Sasuke's voice. "Boy. If the mark owns the walk, black fire is the only honest tool left."
-
 Sasuke bared his teeth. "You do not know what you are asking."
 
 "I do," Kirie said. "I watched sleepers walk into black water for a ledger. I raised my hand and they stopped. The same line that stopped them is pulling me into the hole. Cut the line."
 
 The Voice hummed approval and warning in the same note. Good child. Come. Leave the loud ones.
-
-Her knees bent toward the drop. Sasuke yanked her upright hard enough that her shoulder popped.
-
-"Again," she said. "Burn it. I am asking again."
 
 Naruto grabbed Sasuke's sleeve. "There has to be a softer way. Let me try sealing. Let me try sage stuff. Give me ten breaths."
 
@@ -107,10 +91,6 @@ Toma dropped to one knee and caught her free wrist with both hands. "I will hold
 "Tomorrow will still have the hitch," she said. "And I will have walked in my sleep."
 
 Sasuke's eyes flicked to her palm, to the hole, to Madara on the far rim. The man in red armor watched without moving closer. His face gave nothing. He offered no third plan.
-
-The sealed stone around the new mouth still smoked where her brand had pressed. Frost melted in a wet ring. The thread from her palm hung brighter now, a chalk line anyone with eyes for hitch-work could see, running from her circle down into the dark water.
-
-On the terraces a lamp pole tipped. A child caught it with both hands and held still, watching Kirie as weather is watched after a storm breaks. The Matron's spilled box fluttered. One sheet stuck to wet rock and showed a column of oil measures nobody had time to care about. Another sheet blew toward the shaft and stuck to the rim, ink running into the frost.
 
 Sasuke peeled Naruto's fingers off his sleeve.
 
@@ -126,8 +106,6 @@ Toma and Naruto pinned her shoulders to the black rock. Cold bit through her coa
 
 "Eyes on me," Toma said.
 
-She gave him one glance. His eyes were wet and hard. She put that away. She needed her mouth free for the ask. Comfort could wait.
-
 "Do it," she told Sasuke.
 
 He knelt. His left hand caught her wrist. His gaze fixed on the pale circle. Heat gathered without flame at first, the air warping above her skin.
@@ -142,13 +120,9 @@ It had no color that ordinary eyes trusted. It was a hole shaped like flame, sil
 
 She bit through her lip. Blood filled her mouth. Her back arched against Toma's weight. Naruto swore and pressed harder, gold flaring around his hands where he tried to keep her shoulder from tearing free.
 
-The circle blackened. The empty mark collapsed into char. The hitch under her knuckles jerked once, twice, then broke. Something finer stayed, a strand running from the ruin of her palm down into the shaft, humming like a plucked line.
-
 Come, the Voice said, sharper now, farther, shouted down a long stair.
 
 She tried to answer and found only smoke in her throat.
-
-Sasuke's face had gone flat with concentration. Sweat cut clean tracks through dust on his temples. He kept the black flame small, a coin of night on her palm, and nothing more. Even so the fire wanted to climb her fingers. He forced it down with a twist of chakra that made the rings in his eyes spin.
 
 "Enough," Naruto said. "Sasuke, enough."
 

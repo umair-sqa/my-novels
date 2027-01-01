@@ -24,21 +24,13 @@ Outside, August heat pressed the clinic shutters. Somewhere Genta's goats compla
 
 They worked palm by palm.
 
-Shun kept a private tally on a scrap under the sheet corner, hash marks in groups of five, because numbers said aloud sometimes slipped when his head ached. Karin pretended not to see the scrap. She saw everything in her clinic and chose her fights.
-
-Hinata stopped in once on the fourteenth with clean bandages and pale eyes shut. She asked if the upward thread had moved. Shun said it waited. She nodded and left before the questions in her face could become words.
-
 ---
 
 The fourteenth took the ferry folk and the houses along the east path.
 
-Shun sat through each hand. He refused to rush. Rushing made him jump, and jumping made the note blur. Karin held the wrists steady and kept her mouth sharp when someone tried to pull away.
-
-"It is only a count," she said to the wool-carder. "You already walked. This is ink."
+"It is only a count," Karin said to the wool-carder, who was trying to take her hand back. "You already walked. This is ink."
 
 The wool-carder stared at the wall and left her hand on the table until Shun said the next number.
-
-Asa arrived holding her mother's sleeve. The pale circle sat neatly in the center of the small palm she offered. Shun's sense found the thread and the leftover night-pull still wound in it. He kept his face flat so the mother would miss the flinch in his shoulders.
 
 "Four," he said.
 
@@ -60,19 +52,11 @@ By dusk of the fourteenth the sheet held twenty-three names and twenty-three rin
 
 One note sat nearer than the others, brighter, up the lane toward the stone. He left that one closed for now. Karin had said Kenzō last.
 
-In the night he dreamed of forty doors opening at once and one hatch in a ceiling that would not latch. He woke with both palms clamped to his ears and the clinic clock ticking. Karin was asleep on the other cot. He drank water and went back under the blanket until dawn made the hash marks readable again.
-
 ---
 
 The fifteenth and sixteenth filled the west path and the lanes by the common store and a yard White who had drawn well duty and woken marked after the bow.
 
-Shun learned the shape of each thread. Some were new and sharp. Some were older and thinner, matching the soft woman's brand as Karin had checked it in front of the bench. All of them ran north except the one he was saving.
-
 Natsu sat on the clinic step some afternoons with bottle caps lined in color order and counted out loud with him for luck. Ren kept a second slate and frowned when the numbers drifted.
-
-Mina brought ice chips from Suzu and set them on Shun's wrists when the sensing made his hands hot. Hotaru sat with lids shut and listened to the quiet between names. Daichi shared melon with Yuzu in the shade. Kaito watched the door.
-
-Suzu came once, frost on her knuckles, and asked if ice could dull a thread. Karin said no. Hisame, behind Suzu, said nothing and touched her scarred palm to the doorframe as she left.
 
 Kakashi leaned in the doorway on the sixteenth with his leaf plate crooked.
 
@@ -85,10 +69,6 @@ Shun tipped his head. "Forty on the night. I said forty bright."
 Kenzō had left the stone after dawn on the thirteenth under Karin's order and Hayato's stick. He drilled in the yard with Black on and off. He took night watch with the spear. He stayed away from the clinic table. When Mori sent for him, he sent back that he was not a line on a sick list.
 
 Shun heard that answer through the wall and filed it under work still open.
-
-Mori sent a second note on the sixteenth. Okabe delivered it. Kenzō's reply came back shorter: stone first, list later. Karin's jaw set. She sanded the sheet harder than ink required and kept the brush moving whether the heir walked in or not.
-
-Between palms he drank barley tea and washed his face in the rinse basin. The water smelled of boiled cloth. His sensing kept snagging on the upward note whether he wanted it or not, a mosquito at the edge of hearing. He shook his hands out and went back to north threads that behaved.
 
 ---
 
@@ -112,15 +92,11 @@ Shun opened his eyes. The room swam and then settled. The braid of forty wrong n
 
 "Kenzō," Shun said.
 
-Karin's mouth thinned. "I'll send for him."
+Karin's mouth thinned. "I'll send a White to fetch him."
 
 Jūgo brought a late bowl of rice and left it on the sill without asking questions. Shinjirō passed in the lane with a sack and glanced once at the clinic door and kept walking. Hayato's stick tapped chalk in the yard. The land made its afternoon noise while the last name on the list refused to walk into the room.
 
 Shun ate a few bites. The rice sat heavy. He listened to the upward thread and mapped its pitch against the forty north wires until the difference was a clean cut in his head: herd one way, lone note the other.
-
-Akane sat with him while he ate. She skipped the number; she already knew it from his face. She asked if he wanted Ren on the door to keep the curious out. He said yes.
-
-Ren took the door with his slate and a soldier-small nod.
 
 The soft woman remained at the ferry lodging through those days. Whites reported her window lamp at dusk and her branded palm shown once to a ferry boy who asked if the lifts were still offered. She had smiled with her mouth only and said the offer had ended at the stone. Counting continued. Shun felt that sentence in the threads as a tightening that needed no messenger.
 
@@ -162,8 +138,6 @@ Karin's brush hung wet. "Direction."
 
 "Up," Shun said. "His is the one that runs up."
 
-Kenzō's fingers twitched once on the wood. He left the hand where it was. Black stayed down. The spear stayed on the wall. Outside, a goat bell rang. Inside, the forty north threads hummed on, smaller suddenly beside the one that climbed.
-
 Shun opened his eyes. He met the heir's stare and held it, though his shoulders wanted to climb to his ears.
 
 "You are on the sheet," Shun said. "I counted you."
@@ -177,9 +151,5 @@ Shun sat back. His head hurt. The list was complete. Forty north. One up. Forty-
 He kept his sense on the upward thread a moment longer, mapping it, and then he pulled in because Akane's hand settled on his hair and left again, permission and limit in one touch.
 
 Kenzō closed his fist over the mark and took his spear. He went out into the August glare without another word. The clinic smelled of ink and boiled cloth. Karin capped the dish.
-
-Shun kept his eyes on the last line until the characters steadied. The brush hairs still held a bead of ink. The dish lid clicked when Karin set it true.
-
-He folded the scrap of hash marks and pushed it under the finished sheet. Forty north hashes. One mark set apart at the bottom in a different stroke.
 
 Forty-one. Kenzō's was the ring that ran up.

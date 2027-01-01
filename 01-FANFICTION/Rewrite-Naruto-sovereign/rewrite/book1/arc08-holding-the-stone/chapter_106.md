@@ -10,17 +10,11 @@ The border stone stood pale behind him. Kenzō had taken the night watch with th
 
 The well lid stayed barred. Night walkers still hummed in the east row. Brands still pulled north. Threads still needed a room with better chairs than mud.
 
-That grit belonged in Minato's hands, in order, before Homura named a date in a hall without ditch frogs.
-
 Kakashi ran.
 
 He kept to the old trade track through Rain's edge and into Fire country scrub. He ate dry rice from a twist of cloth. He drank from a roadside spring that tasted of iron and leaf mold, then rinsed his hitai-ate and set it crooked again out of habit.
 
-He slept in short drops under roadside pines with one eye open, out of habit, and his sandals still tied, and the packet under his ribs where it dug in. His head tilted when a cart passed, reading feet and hands before faces.
-
 On the fifth a Rain patrol asked his business and took the Hokage seal as answer enough. He left them the dust of his sandals and nothing else. A farmer with a melon cart offered him a heel of bread at a fork; Kakashi took it, touched two fingers to his forehead plate, and kept the packet dry under his vest while he chewed on the move.
-
-By the sixth the road smelled of Leaf pine and cook smoke. Farm dogs barked and then thought better of it. He crossed a bridge he remembered from the war and did not stop to name the dead under it. The scrub thinned. The pin on Minato's map for this stretch had always looked short; the sandals disagreed.
 
 By the seventh the village walls showed through the haze. By the morning of the eighth he was through the gate with dust to his knees and the packet still dry. Tower smoke rose clean. A training yard cracked with sticks somewhere behind the wall. Ordinary Leaf noise, and under it Homura's early paper already waiting.
 
@@ -29,6 +23,16 @@ A chunin at the tower took one look at the Hokage seal and waved him on without 
 "Council's already seating," the chunin said. "Homura filed early."
 
 "Of course he did," Kakashi said, and kept walking without a bath.
+
+---
+
+*A river in the north of Fire Country. The same week.*
+
+The toad was no bigger than a fist. It had come under the ice where it could, and then along the floor of a sea that was never meant for toads, and the burns the cold had left down its back had not closed. The little scroll case had rubbed its belly raw.
+
+It lay in the reeds until the heron had gone by. It had been told that the distance was stupid, and that it needn't be polite to a soul on the way.
+
+It turned its face to where the sun went down. Three hops, and a rest. Three hops.
 
 ---
 
@@ -47,8 +51,6 @@ Homura cleared his throat. "Then we proceed. The chair asked for eyes on the str
 Minato's mouth flattened. "Read your motion in full, Homura. Skip the summaries."
 
 Homura stood. He read.
-
-Kakashi listened with his head tilted and counted the cuts as they came. Homura's voice stayed even. The paper edges stayed crisp. Each named fact landed like a stone set for a foundation Homura meant to own.
 
 The motion named clause nine of the border accord. The keeper of the land must stand at the stone by the first of September in the year of the accord's third summer, or Konoha may call the holding vacant and open talks for a Leaf ward.
 
@@ -98,13 +100,9 @@ Minato nodded once. "Read the packet, then vote the date. Hatake's report first.
 
 Kakashi stepped off the wall.
 
-He kept it short.
+He kept it short. The heir held, and the yard had a Black skin. The marked walked at night with their eyes open.
 
-Heir holds. Yard has a Black skin now, first on the strip. Clinic counts threads north. Hyūga exchange sees one faint thread run up. Marked walk at night with open eyes. Ice child sealed a walker without a cut and could not drop the coat at once.
-
-Well barred on his order after a black shape with a pale eye showed on the water. Children not told. Count agent branded, soft, offered lifts for a ledger signature, one day. Asa's mother pressed the guardian to accept. September first still sits on the stone.
-
-He did not decorate. He did not argue. He set the facts where Homura's motion had left clean spaces and let the room feel the grit.
+"There's a well barred on my order, after a black shape with a pale eye showed on the water," he said. "And the Count's agent is at the ferry, offering to lift every brand for one signature."
 
 Homura's mouth had gone thin. "A black shape in a well is not evidence in a vacancy hearing."
 
@@ -126,21 +124,13 @@ Kakashi stayed until Minato crooked two fingers. They took the side room with th
 
 "I ran," Kakashi said. "Homura filed early. The land offered me a soft woman with a brand and a well that watched back. I picked the road."
 
-Minato opened the packet and read in silence. His thumb stopped on the line about the pale eye. Stopped again on Asa's mother. Stopped on Kenzō's Black. He read the clinic count twice, then the note on the ice child who could not drop her coat at once, then the barred well where something watched back from the water. His shoulders stayed level. His mouth stayed flat.
-
 "Shikamaru held the clause," Minato said.
 
 "He held it as inventory," Kakashi said. "Annoying. Useful."
 
 "Homura will spend August building a case that noon on the first is mercy." Minato folded the pages. "I will spend August making sure Sasuke hears the hour. Kushina already has a hawk list. You're going back?"
 
-"After a bath," Kakashi said. "And after you write what the council just did in a hand Homura cannot claim I invented on the road."
-
-Minato's mouth twitched. He wrote. The brush moved in clean Leaf strokes, date first, hour second, then the line that the keeper must stand or the vacancy talk could open. He sanded once, blew the grit aside, and reached for the red wax.
-
-Kakashi drank the cold tea anyway. His legs hummed from the run. His head wanted to tilt at the map pins over the land's strip. He let it. He traced the road he had just finished and the road he would take again. The pins over Rain's edge and the land's ditch looked closer on paper than four days of dust had made them.
-
-"The Count named a day on the second," he said. "The heir will answer at the stone. He's made her wait for the families. Whatever it is, September first is louder now."
+Kakashi drank the cold tea. "The Count wants its answer too," he said. "He's made her wait for the families. Whatever it is, September first is louder now."
 
 "Noon," Minato said. "Write it on your eyelids."
 
@@ -149,10 +139,6 @@ Kakashi drank the cold tea anyway. His legs hummed from the run. His head wanted
 Minato sealed a copy of the council minute for the land. Leaf red wax, solid, nothing empty in the middle. Kakashi preferred a seal that stayed full. He slid the minute under his vest beside the report grit and felt the paper sit against his ribs.
 
 "Kenzō," Minato said.
-
-"Kenzō," Kakashi said. "He holds. He hurts when he holds. He holds anyway. You'd like him. Homura would not."
-
-"Homura likes clean empty spaces," Minato said. "We are short on those."
 
 They stood. In the corridor Shikamaru was already arguing with an aide about copy counts, voice low, hands lazy, brain sharp. Homura's sheaf vanished around a corner, a white bird with a grudge. Kakashi tipped his hitai-ate once toward the map, then toward the door, feet already aiming for the baths and the road home with the hour fixed.
 

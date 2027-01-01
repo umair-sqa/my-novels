@@ -22,47 +22,17 @@ Naruto spat salt. "How far."
 
 "Hour if the wind holds," Saeko said. "Less if you two stop talking and pull."
 
-They pulled. Ice plates knocked the hull. Once a seal surfaced, stared, and sank. Kirie hummed half a note and stopped when Toma touched her wrist. Sasuke filed the hum and kept rowing.
-
-Between strokes he checked the papers under his shirt. Land names. The unfinished H. The fox's priced threat buried under charcoal proof. Spray soaked the cloth over them. He pressed the packet flatter and rowed harder.
-
-Naruto caught him doing it. "Still there."
-
-"Still there."
-
-"Good. I don't lose homework."
-
-Sasuke almost snapped and saved the breath for the oar.
-
----
-
-They took water twice and bailed with a cracked bowl Saeko kept for the purpose.
-
-Naruto sang half a rowing chant and quit when Sasuke glared. Toma offered to take an oar and was waved off until his side stopped seeping. Kirie counted waves under her breath in the Stair House rhythm, then switched to Little Crab numbers when Toma asked. Sasuke listened to the switch and let himself believe it meant she was still choosing.
-
-Spray froze in Naruto's hair. He shook it out and laughed once at himself. "Joint envoy. Glamorous work."
-
-"Pull," Sasuke said.
-
-"Pulling." Naruto dug the blade in again. Ice water ran down both their wrists and into their sleeves, needles all the way to the elbow. Sasuke kept pulling hard anyway.
+They pulled. Ice plates knocked the hull. Once a seal surfaced, stared, and sank. Kirie hummed half a note and stopped when Toma touched her wrist.
 
 A chase boat from Tōmi showed once far behind, the dock crews with more hope than hull. Saeko watched it turn back at a ridge of ice and kept her mouth flat. "Town's still turned enough to chase ink. Good. They can have the leftovers. We take the man."
 
-Sasuke marked the turning point in his mind anyway. If they lived through the floe, someone in Tōmi would need a story about who left and who stayed. Saeko would tell it better than he could.
-
-The afternoon light flattened until there was no telling ice from sky.
-
-The channel narrowed between plates that groaned under the skiff's weight. Saeko called angles. Toma shifted ballast with his good side. Kirie watched the north with that borrowed calm that made Sasuke want to shake the Voice out of her ears.
+By afternoon there was no telling ice from sky, and the channel had narrowed between plates that groaned under the skiff's weight.
 
 "Talk," Sasuke told her, short. "Something that isn't weather."
 
 Kirie blinked. "The Matron used to punish humming with cold water. The Voice rewards it. I am learning which teacher I prefer."
 
-"Prefer the dock," Toma said.
-
-"I am trying."
-
-Naruto huffed a laugh that fogged. "Join the club. Trying is our whole foreign policy."
+"I'll vote for the dock," said Toma, and Naruto huffed a laugh that fogged.
 
 An ice ridge forced them wide. For ten breaths they lost the Tallyman's hull behind a wall of white. Sasuke's eye tracked the thread anyway, a pale wire through glare. When the ridge fell away the dark chip was closer, oars frantic, ledgers stacked in the stern under oilcloth.
 
@@ -71,8 +41,6 @@ An ice ridge forced them wide. For ten breaths they lost the Tallyman's hull beh
 "Books first if he dumps," Sasuke said. "Then him."
 
 "Priorities of a romantic," Naruto muttered, and pulled until the oar creaked.
-
-A plate scraped the hull hard enough to tilt them. Water poured over the gunwale. Toma bailed. Kirie held the bread packet above the wash with both hands, wrapped palm careful against her ribs. Sasuke never stopped rowing.
 
 ---
 
@@ -106,16 +74,6 @@ Naruto's fists curled. "You put my name on a page."
 
 Sasuke planted a boot on the corner of the oilcloth before the wind could take it. "Sell faster."
 
-Naruto circled left. Toma and Kirie held right. Saeko stayed by the boats because boats were life and she trusted nobody else with the knots. The floe under them ticked and settled. Far out, open water showed black between plates, a mouth waiting.
-
-"You brought enough paper to sink yourself," Naruto said.
-
-"Paper floats until it doesn't," the Tallyman said. "I preferred the metaphor when I was warm."
-
-Sasuke nudged the top ledger open with his toe. "Warmth is over. Maps. Now."
-
----
-
 The Tallyman's throat moved.
 
 "Beyond the floe, days of hard walking even in good weather, the ice opens on black water that never freezes clean. In that water a stone ring stands open to the sky. The Well. The Count watches the moon from it. Children of the lamps. Elders. The Matron's sisters. Held stock."
@@ -129,10 +87,6 @@ Sasuke's mouth flattened. "Say the name."
 "Buy first." The Tallyman's branded palm twitched harder. "Gold. Silence. A boat south under Saeko's flag. Then the name. I empty no last column before the ink dries on my safety."
 
 Naruto stamped hard enough to crack a plate. "You're dying of manners."
-
-"I am dying of usefulness running out," the Tallyman said. "Those measure different. Both matter to me."
-
-Saeko's laugh was a bark. "He still thinks he has a column left."
 
 Toma shifted his hook. "He has a hand that's starting to own him. I've seen brands do worse on smaller wrists."
 
@@ -180,15 +134,11 @@ Naruto moved in anyway, gold flaring, hands out to keep the man from sliding int
 
 Wind threw ice grit into their faces. Saeko cursed and checked the boat knots. Toma braced Kirie's raised arm with his shoulder so she would not take the whole hitch alone. The Tallyman wept tears that were only cold and blood.
 
-Sasuke wiped his eye with the back of his wrist and forced the ripples wider. The thread climbed clear. No metaphor left in it. A leash. A wire. A claim.
-
-He thought of Mika's wrist on the Frost road. Of midnight doors opening in Tōmi. Of the ledger stone under the bell and the unfinished H. All of it ran to the same standing end. All of it climbed the same wire he was watching kill a clerk who had finally run out of polite exits.
+Sasuke wiped his eye with the back of his wrist and forced the ripples wider. The thread climbed clear. Mika's wrist ran to the same standing end. So did every door that had opened in Tōmi at midnight.
 
 "Stay with him," Naruto told Kirie. "If you drop the share he goes into the crack."
 
 "I know rates," Kirie said, soft. "Sharing costs. I am paying."
-
-Toma's mouth shook. He kept his shoulder under her arm anyway. Saeko hauled the skiff a foot higher on the shelf so a swell would not steal their road home. Practical. Alive. The kind of arithmetic Sasuke respected.
 
 The Tallyman tried one more sentence. "The unfinished... woman... Well..." Then the pull took his breath and left only the arch of his back on the ice.
 

@@ -160,11 +160,11 @@ Haruka had Toma bring the Matron's box to the step. She would not touch the shee
 
 "Read," Haruka said.
 
-Toma cleared his throat. "Supply list. Seal fat. Lamp oil. Rope. Dated last week."
+Toma cleared his throat. "Supply list. Seal fat. Lamp oil. Rope."
 
 "Next."
 
-"Names of lamp children. Numbers beside them. Small brands noted."
+"Names. Numbers beside them." Toma bent closer. "It's a pay list. One wooden disc for every child brought in, and who was paid for it."
 
 Haruka's mouth flattened. "Keep that one. Next."
 
