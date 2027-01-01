@@ -56,7 +56,7 @@ Isshin set the cup in its clip without a word and held out his hand. Kanta gave 
 
 "Again," he said to Tokuma.
 
-Tokuma pressed. Kanta's wrist jerked in his grip. One of the Enjin men lifted a hand off the steel, saw Isshin's raised finger, and put it back.
+Tokuma pressed. Kanta's wrist jerked in his grip. One of the Enjin men half turned from the steel, saw Isshin's raised finger, and turned back.
 
 "Stop," said Isshin. "Window. All of us."
 
@@ -100,11 +100,11 @@ He stood on nothing, just beyond the shield, upright and still. White robes hung
 
 Long white hair lay down his back. Two short horns rose from his forehead, smooth as bone. His face was pale and calm and his eyes were white all through, with no pupils, and they shone faintly from inside.
 
-Across both hands, held level at the height of his chest, he carried a thin rod. One hand near each end. The fingers set on it with great care, as a merchant sets his fingers on a balance beam.
+Across both hands, held level at the height of his chest, he carried a thin rod. The fingers were set on it with great care, as a merchant sets his fingers on a balance beam.
 
 "Seiji," Kanta whispered. "Can you see him?"
 
-Seiji took one hand off the rope and rubbed his eyes with his knuckles. He put it back.
+Seiji rubbed his eyes with his knuckles.
 
 "Yes," he said. "Both eyes. Plain."
 
@@ -186,7 +186,7 @@ It had been one steady note for two years. Kanta had long since stopped hearing 
 
 ---
 
-Minato came in a flash of yellow beside the anchor-room hatch with a marked kunai in his hand and his coat still settling round his legs. He took in all of it at once: the Enjin on the ring, the glowing slate, Tokuma at the top of the shaft holding Kanta's wrist in both hands.
+Minato came in a flash of yellow beside the anchor-room hatch with his coat still settling round his legs. He took in all of it at once: the Enjin on the ring, the glowing slate, Tokuma at the top of the shaft holding Kanta's wrist.
 
 "Where?"
 

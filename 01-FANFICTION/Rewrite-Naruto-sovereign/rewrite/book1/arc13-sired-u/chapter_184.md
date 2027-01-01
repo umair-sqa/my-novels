@@ -96,7 +96,7 @@ Hisame pulled Suzu behind a stone post. Suzu shrugged off her pack, boots scrapi
 
 The attacker raised his left hand. A short blade gleamed between his fingers.
 
-Shinjirō turned. His eyes followed the man's shoulder. His left hand reached for the wrist, and his right foot crossed the gap.
+Shinjirō turned. His eyes followed the man's shoulder, and he stepped across the gap and reached for the wrist.
 
 The blade changed direction. A second weapon came out from under the man's coat.
 
@@ -328,7 +328,7 @@ Suzu swallowed. "I will."
 
 He nodded once. The Reds carried him up toward the clinic road, their cloaks moving through the pale morning.
 
-Akane stayed beside Suzu. Her fork was still in her hand, a strip of dark cloth from one attacker's sleeve caught between the prongs. She looked at the frozen gate, then at Suzu's hands.
+Akane stayed beside Suzu. A strip of dark cloth from one attacker's sleeve was still caught between the prongs of her fork. She looked at the frozen gate, then at Suzu's hands.
 
 "Can you stand?"
 

@@ -170,7 +170,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 142 | Points Up | Kenzō | `arc10-clause-nine/chapter_142.md` |
 | 143 | Bandages | Naruto | `arc11-the-empty-circle/chapter_143.md` |
 | 144 | House Hands | Kirie | `arc11-the-empty-circle/chapter_144.md` |
-| 145 | Five Wells | Okabe | `arc11-the-empty-circle/chapter_145.md` |
+| 145 | Guilty | Okabe | `arc11-the-empty-circle/chapter_145.md` |
 | 146 | The Names | Shikamaru | `arc11-the-empty-circle/chapter_146.md` |
 | 147 | Caravan Salt | Gaara | `arc11-the-empty-circle/chapter_147.md` |
 | 148 | Sea Caves | Mei | `arc11-the-empty-circle/chapter_148.md` |

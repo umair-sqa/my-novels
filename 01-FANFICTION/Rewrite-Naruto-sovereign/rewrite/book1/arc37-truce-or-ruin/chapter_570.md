@@ -106,7 +106,7 @@ The sixth came to Natsu.
 
 He heard it before he saw it, a grinding in the wall behind the shelves, low down. The old stone tablets began to walk along their shelf by themselves. Then the floor in the corner folded back like wet paper, and something stood up out of it with dust running off its shoulders, and it had to bend its neck to fit under the ceiling.
 
-It was very thin. One of its horns was broken off short. It looked at the lamp, and at the runner flat against the door. It looked at Natsu. Then it looked at the book.
+It was very thin. One of its horns was broken off short. It looked at the lamp, and at the runner flat against the door. It looked at Natsu. Then it turned to the book.
 
 Natsu had both arms round the book. He didn't remember putting them there.
 
@@ -122,7 +122,7 @@ Overhead the bells started again. Somebody in the hall shouted. And the thing's 
 
 Natsu ran up after it with the book against his chest.
 
-The war table was in two halves. Shikamaru stood behind one of them with his hands locked in a seal and blood running into one eye. His shadow lay across the floor of the hall, thin as a ribbon, and at the far end of it the thing stood with its arm drawn back and could not bring the arm down.
+The war table was in two halves. Shikamaru stood behind one of them with his hands locked in a seal and blood running into one eye. His shadow lay across the floor of the hall, thin as a ribbon, and where it ended the thing stood with its arm drawn back and could not bring the arm down.
 
 "Four," Shikamaru was saying, through his teeth. "Five. Six."
 
@@ -150,7 +150,7 @@ At the last name, Ishiki stopped. He held the cup a while, saying nothing.
 
 "It read my page," said Natsu. "Last night. With its finger."
 
-Ishiki set the cup down. It took him two tries to find the table.
+Ishiki set the cup down. He missed the table the first time.
 
 "Yes," he said. "That was how."
 

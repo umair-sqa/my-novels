@@ -80,7 +80,7 @@ Isshin breathed slowly through his nose. "Stars."
 
 "More stars."
 
-Seiji did the Purples' trick, a little chakra pushed into the eyes, and held his breath, and covered one eye with his hand. After a while he took the hand away.
+Seiji did the Purples' trick, a little chakra pushed into the eyes, and held his breath, and covered one eye. After a while he shook his head.
 
 "Nothing," he said. His mouth went tight, and he pushed himself back from the ice.
 
@@ -152,7 +152,7 @@ Seiji floated against the wall with his arms folded. "Could be a week."
 
 It was the same evening.
 
-A flash of yellow filled the round room and the leaves of the tree streamed sideways. Minato was there, floating by the seal ring with one hand on the rope and the other already catching a loose page before it could drift into the branches. His coat was open. There was land dust on his sandals and a barley husk in his hair.
+A flash of yellow filled the round room and the leaves of the tree streamed sideways. Minato was there, floating by the seal ring, already catching a loose page before it could drift into the branches. His coat was open. There was land dust on his sandals and a barley husk in his hair.
 
 "Station Nine," he said.
 

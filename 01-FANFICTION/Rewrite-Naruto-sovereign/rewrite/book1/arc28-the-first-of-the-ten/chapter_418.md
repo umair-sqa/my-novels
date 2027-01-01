@@ -58,13 +58,13 @@ Ishiki didn't answer at once.
 
 "When I left the clan," he said at last, "I told myself the Ten would not trouble to look for one old man who had walked away from the table. That there was nothing in me worth the weight." He turned his stick a little on the flagstones. "Shiren has always been the one who decides what is worth the weight."
 
-Naruto kept his eyes on him a moment longer. Then he put his gloved hand on the old monk's shoulder, briefly, and took it away.
+Naruto kept his eyes on him a moment longer. Then he nodded, once.
 
 ---
 
 "How does he fight?" said Shikamaru.
 
-"He doesn't, in your sense." Ishiki lifted one hand, palm up. "There is a scale in him. You have seen the rod. That is only its outside. Whatever you send against him made of chakra lands on it. He holds it a breath. Then it comes back to you, and it comes back doubled."
+"He doesn't, in your sense." "There is a scale in him. You have seen the rod. That is only its outside. Whatever you send against him made of chakra lands on it. He holds it a breath. Then it comes back to you, and it comes back doubled."
 
 "Doubled," said Naruto.
 
@@ -172,7 +172,7 @@ Nobody in the round room moved.
 
 ---
 
-"I have been eating what this world grows," said Ishiki. His voice was steady. His hand on the rope was not. "It agrees with me."
+"I have been eating what this world grows," said Ishiki. His voice was steady. The rope shook where he held it. "It agrees with me."
 
 "*That is plain,*" said Kanta's mouth. The white shape outside the window did not move at all. "*I am sent to weigh this field. It has grown strangely. It has stones in its sky. It has eaten one of us, and starved another, and burned a third.*" A pause, measured. "*The count is curious.*"
 
@@ -186,9 +186,9 @@ The slow cold voice went on as if he had not spoken.
 
 "*By all of us,*" said Kanta's mouth.
 
----
+At the anchor hatch Yoshie had stopped. She was white to the lips.
 
-At the anchor hatch Yoshie had stopped with both hands on the frame. She was white to the lips.
+---
 
 "The trials," she said. "Where? On the land? Up here?"
 
@@ -200,9 +200,9 @@ Nobody answered her. She looked from Isshin to the Hokage to the old monk, and h
 
 Minato was already gone in yellow. Yoshie stood a moment longer, then pushed off down into the anchor room, and they heard her voice through the hatch, quick and level, reaching for the steel.
 
----
+Sasuke had turned for the shaft and taken hold of its rope.
 
-Sasuke had a hand on the rope to the shaft.
+---
 
 "I'll go out to him," he said. "Now. Before he picks the ground."
 

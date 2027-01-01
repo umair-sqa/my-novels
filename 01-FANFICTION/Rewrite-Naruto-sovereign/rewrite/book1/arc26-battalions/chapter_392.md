@@ -34,7 +34,7 @@ Shun's face worked. His hands were shaking.
 
 "Close it first. Then you can have it back."
 
-The boy squeezed his eyes shut. His whole body was rigid. When he opened them again, both were brown.
+The boy shut both eyes tight. His whole body was rigid. When he opened them again, both were brown.
 
 He bent over on the stool with his face buried in both hands, and his back went up and down.
 

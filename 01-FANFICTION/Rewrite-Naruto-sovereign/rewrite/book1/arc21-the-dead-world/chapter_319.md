@@ -24,7 +24,7 @@ She sat down at it that night and wrote six hundred names.
 
 ---
 
-There were six of them on the watch. Kirie and Toma, because the land had asked them and they had said yes the same evening, and four Purples from Akane's guard, who came in pairs and went in pairs and argued in pairs.
+The watch was six. Kirie and Toma, because the land had asked them and they had said yes the same evening, and four Purples from Akane's guard, who came in pairs and went in pairs and argued in pairs.
 
 They kept the land's time by Okabe's clock, a fat brass one on a shelf above the stove box, because the dead world kept none of its own. The gray light overhead never changed. No dawn came, and no dusk. After the first week Kirie stopped looking up when she went out. The clock said when it was morning. The clock said when to sleep.
 

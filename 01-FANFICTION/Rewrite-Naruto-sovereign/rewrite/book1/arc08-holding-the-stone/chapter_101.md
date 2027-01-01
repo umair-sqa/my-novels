@@ -20,8 +20,6 @@ The cold store ran under the hill behind the wells, a long dug room with timber 
 
 Hisame worked the fish hooks with a short knife and a cloth. She worked without talk. She had taught Suzu that first: watch the hands, then do the hands, then ask if the hands went wrong.
 
-Suzu watched the hands.
-
 The left one had an old burn across the palm, pale and tight, the color of spilled wax gone cold. The two fingers beside it never quite closed fully. They hooked when Hisame gripped a knife.
 
 Suzu had seen that burn two weeks ago, when Hisame scrubbed tally marks off a doorframe and went still. She'd asked how. Hisame had said later. Suzu had given her two weeks of later.
@@ -76,7 +74,7 @@ Suzu's eyes went to Hisame's scar. The shape under the burn was almost a circle 
 
 "They did then, too." Hisame's free hand made a small line in the air, north. "At night you felt it. A tug. Toward whoever kept the books that season. Toward the empty circle people. Toward the house that wrote you down."
 
-Suzu's jaw set. "Asa has one. The fisherman. The ferry boy. The wool-carder. Karin counted four."
+"Asa has one. The fisherman. The ferry boy. The wool-carder. Karin counted four."
 
 "I know."
 
@@ -98,7 +96,7 @@ Suzu's frost crept over the bench between them in a thin white lace. Hisame put 
 
 "I went back to my pallet," Hisame said. "I put a pan on the jar-room stove. I waited until the iron went dull red. Then I set my marked palm on it and I held it there."
 
-Suzu's breath stopped. Her own hands had curled into fists in her lap.
+Suzu's breath stopped.
 
 "I burned the ring out," Hisame said. "The skin. The seal under it. Whatever they put in with the coin. I smelled myself cooking. I kept the hand there until the circle was gone and there was only meat."
 
@@ -178,7 +176,7 @@ Hisame shook her head. "No."
 
 Suzu accepted that because Hisame's face had gone the color of the milk lids, and because pushing further would be like kicking a prop out from under the hill.
 
-They went back in. Hisame hung three more fish. Suzu sealed the near trough again, lighter this time, a skin that would break clean for the morning scoop. The work put their hands back into a language they both knew.
+They went back in. Hisame hung three more fish. Suzu sealed the near trough again, lighter this time, a skin that would break clean for the morning scoop. The work was a language they both knew.
 
 At the bottom of the hour Hisame spoke without looking up.
 

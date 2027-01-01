@@ -94,7 +94,9 @@ The bull blinked at him. Then it laid its chin back down in the grass.
 
 ---
 
-Kakashi's line stakes ran away from the clearing along the edge of the forest and out of sight, forty of them, cut hazel with red cord strung between. Minato went to the first and laid his palm on its top. He shut his eyes. When he took his hand away, there was a mark burned into the pale wood, small and black and precise, with a gap in its third ring the width of a hair.
+Kakashi's line stakes ran away from the clearing along the edge of the forest and out of sight, forty of them, cut hazel with red cord strung between. Minato went to the first and laid his palm on its top. He shut his eyes.
+
+When he took his hand away, there was a mark burned into the pale wood, small and black and precise, with a gap in its third ring the width of a hair.
 
 "There," he said. "Now there's a piece of home on this side."
 

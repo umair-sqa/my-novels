@@ -236,7 +236,7 @@ Hisame looked up from the bowl. "Yes."
 
 Shinjirō set the spoon down. "Close the shutters."
 
-Suzu closed them. The room dimmed. She came back to the chair, and Hisame sat by the table with her hands folded over her knees.
+Suzu closed them. The room dimmed. She came back to the chair, and Hisame sat by the table.
 
 Shinjirō shifted against the pillows. "Do you know the Police knocks?"
 
@@ -278,7 +278,7 @@ Suzu tried the first three letters. Her first try ran together. She stopped and 
 
 "I know."
 
-Hisame leaned forward and laid her scarred palm on the table. "Her hands are still cold."
+Hisame leaned forward and laid her scarred palm on the table. "She's still cold."
 
 Shinjirō looked at Suzu's fingers. She had stopped tapping. The tips had gone pale against the wood.
 
@@ -356,7 +356,7 @@ She had a word ready. He saw her mouth start on it, and stop.
 
 Shinjirō's hand closed around the edge of the blanket.
 
-"Tomorrow, then," she said. She held the doorframe with one hand. "Shinjirō."
+"Tomorrow, then," she said. She stopped in the doorway. "Shinjirō."
 
 He held her eyes. "Tomorrow."
 

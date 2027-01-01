@@ -34,8 +34,6 @@ She felt it go in.
 
 It was a small thing. It always was. A warmth that spread out from Naruto's palm, through the skin, into the closed knot in the middle of Toma's chest, and found the edges of it, and pushed. Gently. 
 
-Sakura had felt a thousand networks open under her hand and it still made the hair stand up on her arms.
-
 Toma's heart jumped once, then settled. Seventy-two. Seventy-four. Seventy.
 
 "There," said Naruto, and took his hand away.
@@ -66,7 +64,7 @@ The net-mender was called Ochiyo, from the Mist coast, forty years old. She sat 
 
 He put it there.
 
-Sakura had her palm on Ochiyo's breastbone. She waited. Nothing came. She kept her face still, kept her hand still, and counted. Twelve heartbeats. Twenty.
+Sakura had her palm on Ochiyo's breastbone. She waited. Nothing came. She kept her face still, and counted. Twelve heartbeats. Twenty.
 
 Then she felt it.
 
@@ -158,7 +156,7 @@ Naruto said, from the sink, "Who's eight?"
 
 ---
 
-She said yes at midnight. Her fingers had curled into her palm before the word was finished.
+She said yes at midnight. Her mouth was dry before the word was finished.
 
 The boy from link seven sat behind Isaku on the root ground with his cool hand lifted, and set it down, and they waited.
 

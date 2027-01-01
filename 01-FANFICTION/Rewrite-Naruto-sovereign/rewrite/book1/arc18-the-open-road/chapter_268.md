@@ -34,7 +34,9 @@ The boy came down the ladder in his bare feet and took the key, and weighed it o
 
 Sasuke opened the door at eight, for a work party.
 
-There was one most days now. The Council had agreed that small parties could go through by day, to map and to measure, as long as Sasuke took them and brought them home before dark. Okabe sat on a stool by the drill post with his book on his knee and wrote down each name as it went past him into the green, and each name again as it came out.
+There was one most days now. The Council had agreed that small parties could go through by day, to map and to measure, as long as Sasuke took them and brought them home before dark.
+
+Okabe sat on a stool by the drill post with his book on his knee and wrote down each name as it went past him into the green, and each name again as it came out.
 
 Today it was Kakashi, walking the line with a sack of new stakes; Akatsuchi and two Stone diggers with their bags of clay; and Hōki of Mist, writing.
 

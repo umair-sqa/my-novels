@@ -162,3 +162,10 @@ One short page of facts that later chapters keep forgetting. Check it before fix
 - **The Ashen Plain's** sun never moves.
 - **Minato** left six marks on Long Night. One survived, and Naruto reached it thirteen hours later.
 - **New moons, year fourteen,** from D-146: about 7 April, 6 May, 5 June, 4 July, 3 August, 1 September, 1 October, 30 October, 29 November.
+
+### Facts from the January 2027 pass on Grok's review
+
+- **Black Zetsu** is gone since 252, sealed with Kaguya (D-154). Anything called "the will" after that is memory.
+- **Long Night's four sensors** (Chiyo, Masaru, Tobio, Daiki) are alive after 15 January, year nineteen. They fed the battalion to the sleeper (480).
+- **The bench-house** is always written with a hyphen.
+- **The Cedarfall names** were written under Lost in 412 and never read aloud (541).

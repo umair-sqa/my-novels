@@ -14,7 +14,7 @@ Hayashi brought it up at a quarter past nine.
 
 ---
 
-Hayashi was the Fire Daimyō's man. He was small and round and very well dressed, in a gray silk coat with the Daimyō's crest picked out in thread on the breast, and he had come up from the capital three days ago with two clerks and a lacquered box of papers and an expression of permanent mild surprise. He had sat through two hours of reports with his small soft hands in his lap.
+Hayashi was the Fire Daimyō's man. He was small and round and very well dressed, in a gray silk coat with the Daimyō's crest picked out in thread on the breast, and he had come up from the capital three days ago with two clerks and a lacquered box of papers and an expression of permanent mild surprise.
 
 Then he had folded them on the table and said:
 

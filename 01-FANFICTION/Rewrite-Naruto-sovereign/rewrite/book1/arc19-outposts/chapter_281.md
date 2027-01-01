@@ -126,7 +126,7 @@ Naruto turned that over, his elbows on his knees.
 
 They went home at dusk, Naruto and Sasuke, as the treaty said.
 
-At the ring, Naruto hugged Kaede, who let him, and shook Hōsuke's hand, and bowed to the rest. Sasuke stood by the steel and waited. When Amane came to see them off, he looked at her with the left eye, that still gray ringed eye, and she met it.
+At the ring, Naruto hugged Kaede, who let him, and shook Hōsuke's hand, and bowed to the rest. Sasuke stood by the steel and waited. When Amane came to see them off, he turned the left eye on her, that still gray ringed eye, and she met it.
 
 "Knock," she said.
 

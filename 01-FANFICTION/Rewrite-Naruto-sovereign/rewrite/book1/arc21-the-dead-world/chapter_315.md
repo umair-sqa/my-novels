@@ -108,7 +108,7 @@ She drew three signs in the clan's hooked numerals. She drew them from memory. S
 
 The monk bent over the paper.
 
-He stayed bent over it. Then he raised his eyes to her face, and then lowered them to her right hand, the burned one, curled in her lap in its half fist.
+He stayed bent over it. He raised his eyes to her face, and then lowered them to her right hand, the burned one, curled in her lap in its half fist.
 
 "Where did you get it?" he asked.
 

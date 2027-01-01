@@ -36,8 +36,6 @@ The humming filled everything.
 
 She didn't need the lamp. She knew it. She knew where the passage split, ahead, into three, and that the left one went toward the river side of the hill and the right one toward the mill, and the middle one down into the heart of the tree, where they were.
 
-She knew the walls would start to have hands in them soon.
-
 ---
 
 At the second turning a hand reached from the wall.
@@ -60,7 +58,7 @@ The fingers tightened on hers. Just a little.
 
 She let go, and picked up the lamp, and went on.
 
-Behind her Emi had stopped by the hand. She had her pick in one hand, and with the other she reached out, very carefully, and put the point of her knife against the white wood where it had grown round the wrist.
+Behind her Emi had stopped by the hand. She reached out, very carefully, and put the point of her knife against the white wood where it had grown round the wrist.
 
 "Don't," said Kurotsuchi, without turning round.
 
@@ -103,8 +101,6 @@ Kurotsuchi stood at the bottom of the passage with the lamp in her hand.
 Nine months.
 
 There was a gap in the last row, third from the left, a small square of empty white floor. Nobody had ever stood in it. It was the right width for a short woman with broad shoulders. The tree had kept a place for her.
-
-Her hands were shaking so badly the lamp flame jumped.
 
 "Kurotsuchi," said Emi quietly, behind her.
 
