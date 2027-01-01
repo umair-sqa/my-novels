@@ -114,7 +114,7 @@ Claude told Umair that an outside review wanted "your no-named-feelings rule loo
 
 - **The rule is loosened.** Narration may name a feeling when that is the plainest way to share it. This changes rule 2 of the writing contract in [01-STYLE-GUIDE.md](01-STYLE-GUIDE.md). Nothing was said about the other rules or about Chapter 29, so those stand.
 - **The book as written doesn't work for Umair.** That outranks every score an AI reader gave it. It is NWW-CLR-006 in [findings.json](12-STUDIO/findings.json), and it holds all of Book 1.
-- **Next** (Claude's plan, not Umair's words): a fresh first page in [NEW-VOICE](NEW-VOICE/README.md). Nothing else is rewritten, and Arc 4 isn't started, until Umair would happily keep reading that page. Then it becomes the voice reference.
+- **The new voice.** Claude wrote a fresh first page and asked "Would you keep reading after this new first page?" Umair wrote: **"Yes, keep going"**. That page is the voice reference, and the rest of Chapter 1 is written the same way in [NEW-VOICE](NEW-VOICE/README.md). The chapters in 11-REVISION haven't changed. Redoing the rest of the book, and Arc 4, still wait for Umair's word.
 
 ## Title check (2026-12-30)
 

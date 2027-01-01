@@ -310,7 +310,7 @@ Umair posted an outside review of all 100 chapters, made with Grok (C+ overall),
 
 | ID | Severity | What | Now |
 |---|---|---|---|
-| NWW-CLR-006 | **Blocker** | The first page doesn't tell a reader who is in danger, from what, or why it matters, and the old British voice goes on through the book | Confirmed by Umair. A fresh first page is proposed in [NEW-VOICE](../NEW-VOICE/README.md). Only Umair can settle it |
+| NWW-CLR-006 | **Blocker** | The first page doesn't tell a reader who is in danger, from what, or why it matters, and the old British voice goes on through the book | Confirmed by Umair. The fresh first page in [NEW-VOICE](../NEW-VOICE/README.md) works for Umair ("Yes, keep going"). The book still has the old voice, so this stays open |
 | NWW-STY-001 | Minor | Named feelings in the narration | Accepted. Umair loosened the rule, and five turns of phrase are no longer a fault |
 
 The full check of the Grok review is paused, because most of it is about prose that may be replaced. What was already counted in the current text, in case it is needed:
