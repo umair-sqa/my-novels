@@ -40,11 +40,11 @@ She sat down across from him and pulled the bread board toward her own place.
 
 He ate. Across the table his daughter considered him over her bread with great seriousness, chewing, and then held one damp strip out to him across the boards.
 
-"Bear," she said.
+"Bears eat bread," she said.
 
 "I'm not a bear."
 
-"Bear," she said firmly, and kept holding it out until he took it.
+"You are till lunch," she said, and kept holding it out until he took it.
 
 ---
 
@@ -176,7 +176,7 @@ He pulled his hand back.
 
 The ice cracked under him, loud and long. The light went from gray to dark gray, and then, while he watched, to almost black. He stood up and turned and reached for the land with everything the eye had left.
 
-For one long breath he could not find it. There was only the ice going dark round him and the black coming in from every side, and the cold getting into his chest through the cloak. He thought of the drill yard. The cricket. His daughter asleep upstairs with her fist in her mouth.
+For one long breath he could not find it. There was only the ice going dark round him and the black coming in from every side, and the cold getting into his chest through the cloak. He thought of the drill yard. The cricket. His daughter asleep upstairs with her feet on the pillow.
 
 There.
 

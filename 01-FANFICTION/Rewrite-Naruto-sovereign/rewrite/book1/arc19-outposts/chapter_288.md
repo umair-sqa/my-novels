@@ -62,11 +62,11 @@ They packed into the bench-house, all of them, three hundred and more, with the 
 
 The grazers came out of the dust at dusk.
 
-She had seen them on the far slopes every day since December: the big six-legged grazers with their humped gray backs and their long blunt faces, wandering slow across the plain in herds of a hundred, cropping the grass. She had counted them for the blue book in March. Four thousand on the near plain, she had written. Perhaps more on the far one.
+She had seen them on the far slopes every day since December: the big long-legged grazers with their long necks and their blunt brown faces, wandering slow across the plain in herds of a hundred, cropping the grass. She had counted them for the blue book in March. Four thousand on the near plain, she had written. Perhaps more on the far one.
 
 They were all coming now.
 
-They came over the plain in a gray flood a mile wide, all six legs pounding, their heads down, their humps rolling. The ground shook. The shutters rattled in their frames. Dust came in through the crack in the window and into Hibiki's eyes and mouth and she did not close the shutter.
+They came over the plain in a gray flood a mile wide, legs pounding, their necks stretched out flat. The ground shook. The shutters rattled in their frames. Dust came in through the crack in the window and into Hibiki's eyes and mouth and she did not close the shutter.
 
 At the moon stones they split.
 
@@ -124,7 +124,7 @@ Kōta was out of the door before his mother could catch his arm. Hibiki heard hi
 
 The last wave went past at three.
 
-It was the slowest. It was the old ones, the sick ones, the ones who had been too lame or too heavy or too young to run with the rest: grazers limping on five legs, a calf of something Hibiki had no name for, struggling along alone and bawling, deer that could barely stand.
+It was the slowest. It was the old ones, the sick ones, the ones who had been too lame or too heavy or too young to run with the rest: grazers limping on three legs, a calf of something Hibiki had no name for, struggling along alone and bawling, deer that could barely stand.
 
 They went past in ones and twos in the dark, very slowly, heading south, and some of them lay down in the barley stubble and could go no further, and lay there breathing.
 

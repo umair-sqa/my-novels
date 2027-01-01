@@ -24,7 +24,7 @@ Kirie had a hand on Sasuke's sleeve. Her good hand. The other was inside her coa
 
 ---
 
-Sasuke had made more than a dozen rings since the summer before. He had opened the land onto Greenreach and the bull's plain, onto Saltglass and the cold sea and the mountain the miners called Ironfall. Every one of them was a door. You stepped through, and the far side was there, a single step away.
+Sasuke had made more than a dozen rings since the autumn before. He had opened the land onto Greenreach and the bull's plain, onto Saltglass and the cold sea and the mountain the miners called Ironfall. Every one of them was a door. You stepped through, and the far side was there, a single step away.
 
 This was something else. This was a corridor, and it had length.
 
@@ -168,7 +168,7 @@ Its edges were hard and straight, as straight as a mason's line, and it ran out 
 
 The air at its mouth smelled different. Older. Colder, with something in it that caught at the back of Sasuke's throat.
 
-"I walked forty paces along it, in the autumn," said Madara. "The air changed. I came back." He planted his stick. "I'm too old to walk into a place I can't read."
+"I walked forty paces along it, in the spring," said Madara. "The air changed. I came back." He planted his stick. "I'm too old to walk into a place I can't read."
 
 Sasuke went down into the dip.
 

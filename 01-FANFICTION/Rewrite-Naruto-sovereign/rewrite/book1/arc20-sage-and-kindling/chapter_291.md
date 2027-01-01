@@ -34,9 +34,9 @@ Her chakra went into his arms and came straight back out at her, unchanged, refu
 
 "Leave it," Jūgo had said, very calm. "It's going on its own. Feel."
 
-And it was. She'd sat beside him on the step through the whole morning, with her palm on his forearm, and felt it draining out of him through the soles of his bare feet into the ground, slow and steady, like sand out of a glass. By noon his hands were his own color again to the wrists.
+And it was. She'd sat beside him on the step through most of the day, with her palm on his forearm, and felt it draining out of him through the soles of his bare feet into the ground, slow and steady, like sand out of a glass. By mid-morning his hands were his own color again to the wrists.
 
-By sunset his elbows. By two in the morning he was asleep on a cot in the clinic hut with his arms flung over the sides and his fingers twitching, and the last of the gray had gone out of his shoulders, and she'd written it in her own book in small careful letters.
+By mid-afternoon his elbows. By seven in the evening he was asleep on a cot in the clinic hut with his arms flung over the sides and his fingers twitching, and the last of the gray had gone out of his shoulders, and she'd written it in her own book in small careful letters.
 
 *Fourteen hours, bare feet on the earth. No harm I can find.*
 
@@ -76,7 +76,7 @@ That night Sakura went home.
 
 Each crossing, her breath caught at how short it was. Twelve steps from the clinic hut to the ring, a breath of blue and cold, and she was standing in the Gate Hall on the land with the night lamps lit and Mio asleep on her crate with her cheek on the ring book. Out across the drill yard, up the hill, her own kitchen window was dark.
 
-Their daughter was asleep in the cot under the eaves with both fists up by her ears. Sasuke was asleep in the chair beside her, still in his boots, with a scroll of Masu's ring sums open on his knee and his head tipped back against the wall.
+Their daughter was asleep in the bed under the eaves with one foot out of the blanket. Sasuke was asleep in the chair beside her, still in his boots, with a scroll of Masu's ring sums open on his knee and his head tipped back against the wall.
 
 Sakura stood in the doorway a while.
 

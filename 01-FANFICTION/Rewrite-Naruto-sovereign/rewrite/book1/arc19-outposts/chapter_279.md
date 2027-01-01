@@ -120,7 +120,7 @@ At half past four there were no more objections.
 
 ---
 
-Kirie had written out thirteen copies of the terms on the best paper Iron could find, one for every seat and one for the hall. She laid them down the table in a row.
+Kirie had written out thirteen copies of the terms on the best paper Iron could find, one for every chair at the table. She laid them down the table in a row.
 
 They signed in order of seats, and Mifune watched each hand.
 

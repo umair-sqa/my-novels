@@ -6,7 +6,7 @@ They dug the grave on the slope above the long-house, where the grass was long a
 
 Okabe had chosen the place himself, at Akane's asking, because he knew the ground. He knew where the old irrigation channel ran under the north lane and where the clay was too heavy for a spade and where, two summers ago, Masu's boys had hit rock putting in the cold-store footings. The rise was good soil, dark and loose. It had been barley once. Nobody had planted it this year.
 
-Kenzō and Goro and three of Masu's forge boys dug it in the early morning, in shirtsleeves, taking turns. Nobody talked. When it was deep enough Kenzō climbed out and stood leaning on his spade over it, and then went and washed his hands at the trough for a long time.
+Kenzō and Hayato and three of Masu's forge boys dug it in the early morning, in shirtsleeves, taking turns. Nobody talked. When it was deep enough Kenzō climbed out and stood leaning on his spade over it, and then went and washed his hands at the trough for a long time.
 
 From the top of the rise, if you turned around, you could see the tree.
 
@@ -74,7 +74,7 @@ He read on. He read everything. It was all in there, in his own hand, the small 
 
 Year eight. Year ten. This spring.
 
-"Thirtieth of March," Okabe read. "Went down the Count's last well, alone, by her own choice, to sit by the stone and hold it. Did not come up."
+"Thirtieth of March," Okabe read. "Went down the long-house well, alone, by her own choice, to sit by the last stone and hold it. Did not come up."
 
 He stopped there. The page went on. There was a column ruled down the right side of every line in the register, and its heading was *returned*, and beside her name in that column there was nothing.
 
@@ -94,7 +94,7 @@ Akane let out a breath. Her shoulders came down, slowly, an inch, and then anoth
 
 ---
 
-They lowered her on ropes. Kenzō and Goro and Daisuke and Ren, and the ropes ran smooth over the edge, and nobody dropped anything, and she went down into the dark soil easily, without a sound.
+They lowered her on ropes. Kenzō and Hayato and Daisuke and Ren, and the ropes ran smooth over the edge, and nobody dropped anything, and she went down into the dark soil easily, without a sound.
 
 Daichi stepped forward then. Nobody had told him to. He went to the edge of the grave with his left arm held against his chest and stood looking down, and Okabe saw his lips move.
 
@@ -118,7 +118,7 @@ Okabe looked at the mound, and at the open sky, and at the iron plate Masu was c
 
 Sasuke nodded once, and let Sakura take him back down toward the field.
 
-It took an hour, all told. Nobody hurried. Masu set the stone at the head herself, an iron plate she had beaten flat in the night, with the name cut into it in Kirie's careful hand.
+It took an hour, all told. Nobody hurried. Masu set the marker at the head herself, an iron plate she had beaten flat in the night, with the name cut into it in Kirie's careful hand.
 
 *Haruka*. And under it, because Akane had asked: *She counted.*
 

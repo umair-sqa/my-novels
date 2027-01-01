@@ -40,7 +40,7 @@ Kaito was Sayo's line. Haruka had said so in front of everyone.
 
 So was he.
 
-Haruka had never said that part. She had gone down the well with it. Masu, fitting the test cuff on him in January, had held his wrist in her rough fingers for a long time without speaking, and then said nothing either.
+Haruka had never said that part. She had gone down the well with it. Masu, fitting the test cuff on him in February, had held his wrist in her rough fingers for a long time without speaking, and then said nothing either.
 
 After March, everyone watched Kaito, and put guards on Kaito's door. Daichi stood his watch at the north gate every night, spear on his shoulder, and waited for someone to turn round and say *and you*.
 

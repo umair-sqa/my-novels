@@ -18,7 +18,7 @@ Kakashi put the ledger in the drawer, and locked the drawer, and took his vest o
 
 The field was very quiet when he got there.
 
-The fires along the ditch had burned down to red. The Purples knelt at their posts in the violet light, working in shifts, and beyond the light the walkers stood in their thousands, faces raised to the stone. Nobody on the ropes was talking.
+The fires along the ditch had burned down to red. The posts knelt in their violet light, working in shifts, and beyond the light the walkers stood in their thousands, faces raised to the stone. Nobody on the ropes was talking.
 
 Nanami walked the line with her spear across her shoulders and gave Kakashi one look as he passed, and he saw in it that she had heard it with her own ears and would not be sleeping tonight.
 
@@ -56,7 +56,7 @@ It took them until the sky went gray.
 
 They moved the ropes first, stake by stake, back across the field toward the land, two hundred long paces. Then the fires. Then the people.
 
-The farmers argued and Kakashi let them argue and moved them anyway. Kaito's bone could not move, so Kaito drew it back into himself, slowly, with Masu holding him upright, and grew it again farther in. The Purples broke their posts one at a time, ran back, and knelt again.
+The farmers argued and Kakashi let them argue and moved them anyway. Kaito's bone could not move, so Kaito drew it back into himself, slowly, with Masu holding him upright, and grew it again farther in. The posts broke one at a time, ran back, and knelt again.
 
 The walkers followed.
 

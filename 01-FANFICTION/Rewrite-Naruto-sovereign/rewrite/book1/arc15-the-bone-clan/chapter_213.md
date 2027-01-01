@@ -54,7 +54,7 @@ Naruto stood up.
 
 He didn't plan it. His chair scraped on the boards, loud in the hush between cicada bursts, and then he was on his feet, and Kenzō was looking up at him from the next seat with his cuffed hand flat on his knee.
 
-Naruto walked round the end of the table. Nobody tried to stop him. He went past Mifune's chair and past the two empty seats and stopped beside Sasuke, close enough that their shoulders nearly touched.
+Naruto walked round the end of the table. Nobody tried to stop him. He went past the gap where the monk's chair had stood and stopped beside Sasuke, close enough that their shoulders nearly touched.
 
 He folded his arms.
 
@@ -214,7 +214,7 @@ She did it slowly, one hand on the arm of her chair, an old woman's care in a bo
 
 "Put it on the record."
 
-Homura leaned forward along the wall, ready to speak. Minato lifted one finger without turning round, and the elder settled back into his chair.
+Homura leaned forward along the wall, ready to speak. Minato lifted one finger without turning round, and the elder settled back against the wall.
 
 Then something moved at the end of the table.
 

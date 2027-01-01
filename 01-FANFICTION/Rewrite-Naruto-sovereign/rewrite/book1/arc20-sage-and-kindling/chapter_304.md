@@ -4,7 +4,7 @@
 
 On the other side of the trunk, the clerk was reading the seventh clause.
 
-Sasuke could hear it through the dead wood. Hibiki's voice, level and clear, the same words she'd read at dusk every night since the eleventh, to every ten who sat.
+Sasuke could hear it through the dead wood. Hibiki's voice, level and clear, the same words she'd read at dusk every night since the twelfth, to every ten who sat.
 
 The boy's name first, and his father's, and the paddocks he came from. Then the pause she always left, a single breath long. Then the rest: the week, and the heart, and the asking. She never hurried it.
 
@@ -198,7 +198,7 @@ He waited before it a moment, very still.
 
 Then he opened his eyes all the way. Both of them, the rings in both, ripple on ripple, gray and violet, and Sasuke felt his own left eye answer, the eye that kept the roads.
 
-There was a road there. Sasuke had seen it once before, in the summer, already open, waiting, and hadn't known whose it was. He knew now. It had been Madara's all along.
+There was a road there. Sasuke had passed the mouth of it once, a year ago last October, a thin gray line going off from the red one, and had not asked himself where it went. He knew now.
 
 The air in front of the border stone folded back.
 

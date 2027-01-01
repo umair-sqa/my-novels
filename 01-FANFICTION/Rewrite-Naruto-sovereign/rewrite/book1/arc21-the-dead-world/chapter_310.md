@@ -1,6 +1,6 @@
 # Chapter 310: Where He Ate
 
-*27 December, year thirteen. The Gate Hall at first light, then the dead world by Sasuke's new ring: the library between the roots, the empty town, and the long walk to the foot of the stump.*
+*27 December, year thirteen. The Gate Hall at first light, then the dead world, by a fold in the eighth bay: the library between the roots, the empty town, and the long walk to the foot of the stump.*
 
 The monk came to the Gate Hall barefoot over the frost. He wore his beads on his wrist and carried nothing else at all.
 
@@ -180,7 +180,7 @@ Naruto took a step forward. Kakashi put a hand on his arm without looking at him
 
 The monk took his hand off the bark. He turned round to face them, and Kakashi saw his face clearly in the flat gray light.
 
-It was the face Kakashi had watched since the first Council. The gentle old priest's face, the brown eyes, the lines of a long kind life lived somewhere far from all of this. And behind it, for the first time, something else. Something that sat behind the eyes very still and very old and looked out through them at the five of them standing in the dust.
+It was the face Kakashi had watched since the first Council. The gentle old priest's face, the brown eyes, the lines of a long kind life lived somewhere far from all of this. And behind it, for the first time, something else. Something that sat behind the eyes very still and very old and looked out through them at the four of them standing in the dust.
 
 "Before you had villages," said Ishiki. "Before you had names. Before the woman on your moon had ever seen your world." He folded his hands again. "We came here together. Ten of us. When the tree was ripe."
 

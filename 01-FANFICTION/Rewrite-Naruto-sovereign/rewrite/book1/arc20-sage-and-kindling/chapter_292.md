@@ -80,11 +80,11 @@ She stayed there a long time. Then she opened her eyes and sat back.
 
 "How long," said Fukasaku. "Your grazer. How long was it stone before it woke?"
 
-"Five days. A little more."
+"Seven days."
 
 "And this one has been stone for four hundred years." He took his hand off the flank. His voice was steady.
 
-"If somebody had sat beside it on the fifth day with a cup of water, perhaps. Perhaps. We never thought to try. We never thought it could be undone. We struck the students who were going, and we buried the ones who'd gone." He was quiet a moment. "Well. We put them here."
+"If somebody had sat beside it on the seventh day with a cup of water, perhaps. Perhaps. We never thought to try. We never thought it could be undone. We struck the students who were going, and we buried the ones who'd gone." He was quiet a moment. "Well. We put them here."
 
 ---
 
@@ -154,7 +154,7 @@ Shima turned her sharp eyes on her.
 
 Naruto went still.
 
-Orochimaru. The cell in the north. *That was what Orochimaru wanted from me,* Jūgo had said, a year ago on the far side of the first road, very quietly, in the dark.
+Orochimaru. The cell in the north. *That's why he wanted me,* Jūgo had said, a year ago, by a fire at the edge of the green forest, very quietly, in the dark.
 
 ---
 

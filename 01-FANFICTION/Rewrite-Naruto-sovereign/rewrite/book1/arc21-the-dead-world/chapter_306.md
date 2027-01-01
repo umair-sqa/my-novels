@@ -120,7 +120,7 @@ Sasuke stood in front of him with his hands at his sides. Kirie saw his jaw lock
 
 Madara was silent a moment.
 
-"Yes," he said. "I felt that too, in the autumn. At forty paces." He straightened. "That's why I stopped. It wasn't the air."
+"Yes," he said. "I felt that too, in the spring. At forty paces." He straightened. "That's why I stopped. It wasn't the air."
 
 "Then let me carry you."
 

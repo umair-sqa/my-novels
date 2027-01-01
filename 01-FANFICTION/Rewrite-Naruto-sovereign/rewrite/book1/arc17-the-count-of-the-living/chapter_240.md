@@ -14,7 +14,7 @@ He turned his head. A woman from the rope line, one of the north lane wives. Kir
 
 Beyond her he counted shapes. Three. Six. A Red with his spear still in his fist. Two of the Purples, kneeling, staring at their own hands. A boy he didn't know. More, further out, half hidden in the blowing white.
 
-Forty, perhaps. Perhaps more. Everyone who had been standing on the field when the ground opened.
+Forty, perhaps. Perhaps more. Everyone who had been standing where the frost broke.
 
 ---
 

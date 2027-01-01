@@ -82,7 +82,7 @@ He put his one hand on the table. It was a big hand, and it was shaking very sli
 
 "So let me understand this," the Raikage said. "Every door to every world goes through one man. One eye. If he says no, nobody goes anywhere. If he says yes, he decides who." His voice was getting louder.
 
-"We fought a war to stop one Uchiha deciding what the whole world gets to have. I lost my arm in it. I watched my brother lose a lot more than that. And now we sit here on cushions and we pass him the same thing on a plate."
+"We fought a war to stop one Uchiha deciding what the whole world gets to have. I lost my arm to another one before it had even started. And now we sit here on cushions and we pass him the same thing on a plate."
 
 The crater was very quiet. Snow slid off a branch of the white tree and fell in a soft lump on the table.
 

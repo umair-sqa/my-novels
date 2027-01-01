@@ -24,7 +24,7 @@ The eye was the first thing he checked when she had gone.
 
 He sat on the edge of the bed with the shutters open and turned his head from side to side. Light came through the left eye. Colors, faintly. Shapes when they were close. The ripple in it, when he reached for it, turned once, very slowly, and stopped, a cart wheel sticking in mud.
 
-And behind it, far off, the room.
+The right one saw well enough. But he had put forty thousand people through that eye in three days, and behind it, far off, was the room.
 
 He could feel them. Forty thousand people sitting on cold stone in the gray light, and Kakashi among them, and the Reds who had gone back in with him before the seal carrying sacks of rice and blankets on their backs. Waiting for him. They could not come out unless he opened it, and he could not open it.
 
@@ -34,7 +34,7 @@ He had put every one of them there himself. He could not stop feeling them any m
 
 He tried. Just a crack.
 
-The pain came up from behind the eye so fast and white that he found himself on his knees on the floor with his forehead against the boards, with no memory of getting there.
+The pain came up from behind the right eye so fast and white that he found himself on his knees on the floor with his forehead against the boards, with no memory of getting there.
 
 ---
 
@@ -118,7 +118,7 @@ Sasuke sat.
 
 Madara considered the question.
 
-"Heavy," he said finally. "Everything is heavy. I stood up this morning and my knees told me about it. I ate rice at noon and my stomach told me about that. My heart beats when it likes." He lifted one hand and studied the back of it, the thin skin, the spots. "I'd forgotten. Eighty years. More. I'd forgotten that a body is a thing that complains."
+"Heavy," he said finally. "Everything is heavy. I stood up this morning and my knees told me about it. I ate rice last night and my stomach told me about that. My heart beats when it likes." He lifted one hand and studied the back of it, the thin skin, the spots. "I'd forgotten. Eighty years. More. I'd forgotten that a body is a thing that complains."
 
 "Sakura says you'll live."
 

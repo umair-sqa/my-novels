@@ -60,7 +60,9 @@ Akane had drilled it every night for a month on the long-house well. It was only
 
 Two lines of rope down the shaft, one on each side of the ladder, anchored at the top to Kurotsuchi's iron bars driven into the stone. A short line from each climber's belt to the rope, with a hook. Hook, climb eleven rungs, unhook, rehook below the next bolt. Climb eleven. Rest. Three groups of three, and then two.
 
-They did it now in the lamplight, quietly, checking each other's knots without being told. Nanami's hands shook a little on her hook and she held them under her arms for a count of ten until they stopped. Goro, the big Red who had come along to carry rope, stood over the hole and stared down it, and his lips moved.
+They did it now in the lamplight, quietly, checking each other's knots without being told. Nanami's hands shook a little on her hook and she held them under her arms for a count of ten until they stopped.
+
+Goro, the big man who had traded his White's post at the border stone for a red cord so that he could carry rope, stood over the hole and stared down it, and his lips moved.
 
 Shun stood alone by the curve of the wall, away from the others, with his eyes shut.
 
@@ -76,7 +78,7 @@ He opened his eyes. He was a thin boy, younger than her, with a sensor's way of 
 
 "Three people. Two I know." His eyes went to her face. "One's your mother. One's Daichi."
 
-Akane's hand went to the fork at her belt and closed on it.
+Naruto had caught them up at midday with a torn pack in his hand and Masu's stamp on the buckle. Nobody had said much after that. Akane's hand went to the fork at her belt and closed on it.
 
 "And the third?"
 
@@ -142,7 +144,7 @@ Somewhere past a hundred, her arms began to ache.
 
 Past one hundred and fifty, the ache went out of them and into her shoulders and stayed there, a slow, dull fire.
 
-At one hundred and eighty she stopped and waited, because that was where Shun froze. He had frozen at forty, in the winter, the first time. Then at ninety. Then, since March, at one-eighty, on every long count they had drilled, up and down the long-house well three times over to make the number.
+At one hundred and eighty she stopped and waited, because that was where Shun froze. He had frozen at forty, in May, the first time. Then at ninety. Then, all through June, at one-eighty, on every long count they had drilled, up and down the long-house well three times over to make the number.
 
 Each time it was a little further down. Akane had decided that was a good sign.
 

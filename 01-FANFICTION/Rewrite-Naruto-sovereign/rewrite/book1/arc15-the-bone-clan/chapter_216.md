@@ -64,7 +64,7 @@ He rubbed the dust off his finger onto his robe. "Hamura made it hard to open. H
 
 Sasuke sat back on his heels.
 
-He thought about the wall of numbers in the bench house. Four hundred and twelve rungs down. One long pulse. The rings in his own eyes, and the room on the moon that he had looked into eight years ago from the edge of a crater, alone under a sky black and close and full of hard white stars.
+He thought about the wall of numbers in the bench house. Four hundred and twelve rungs down. One long pulse. The rings in his own eyes, and the room on the moon that he had looked into eight years ago, hung on a thread above the white dust, alone under a sky black and close and full of hard white stars.
 
 He had seen a woman asleep, eight years ago. White hair. Horns. Eyes shut. He had watched her through his eye, and she had not moved, and he had felt the room look back.
 
@@ -188,7 +188,7 @@ Akane's hands tightened on the rope.
 
 Ishiki climbed out after Goro, slowly, and sat down on the edge of the collar to get his breath back. His bare feet were blue with cold.
 
-"It has the key," Ishiki said, to no one in particular. "It has the place. It can wait as long as it needs. She has not given it the moment, and as long as she holds out, it cannot use the moment even if she gives it."
+"It has the key," Ishiki said, to no one in particular. "It has the place. It can wait as long as it needs. She has not given it the moment. And if she gave it tonight, it could do nothing with it."
 
 He looked up at the circle of faces. "Because the stone wants a hand of her blood. And the hand it wants is still up here."
 

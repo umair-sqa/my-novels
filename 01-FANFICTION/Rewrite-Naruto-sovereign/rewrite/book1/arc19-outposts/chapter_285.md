@@ -174,7 +174,7 @@ When it was done she went to the top of the rows with her hands black to the wri
 
 Akatsuchi stood beside her with the camp ledger in his hands.
 
-"Grandfather will want a report," he said. "For the Council. What do I put?"
+"The old man will want a report," he said. "For the Council. What do I put?"
 
 Kurotsuchi was quiet for a long time.
 

@@ -92,7 +92,7 @@ He read the page in the clinic book twice, standing, with his finger moving down
 
 "You think someone would steal from a clinic?"
 
-"I think," Kakashi said, "that I spent fifteen years in Anbu, and I know what a village will do for a medicine that closes a cut in one breath."
+"I think," Kakashi said, "that I spent ten years in Anbu, and I know what a village will do for a medicine that closes a cut in one breath."
 
 ---
 
@@ -142,7 +142,7 @@ The Rain envoy sent nothing at all. Sakura thought about her silence longer than
 
 On the morning of the fifteenth, two stems were missing from the tree in the tub.
 
-Sakura saw it at once, because she'd measured it the night before and counted the leaves. There had been fourteen. Now there were eleven. Two low side stems were gone, snapped off cleanly near the trunk, and where they had been, two small beads of pale gold sap had dried on the gray bark.
+Sakura saw it at once, because she'd measured it the night before and counted the leaves. There had been fourteen. Now there were nine. Two low side stems were gone, snapped off cleanly near the trunk, and where they had been, two small beads of pale gold sap had dried on the gray bark.
 
 She stood there with the rule in her hand. Then she went and found Sasuke in the drill yard, where he was shouting at the Reds, and showed him.
 

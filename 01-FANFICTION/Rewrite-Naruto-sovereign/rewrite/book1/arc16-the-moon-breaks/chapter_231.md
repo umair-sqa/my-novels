@@ -180,7 +180,7 @@ It came down out of the dark without a sound and settled on the stone's square t
 
 Something was tied around its leg with black thread. A roll of paper.
 
-Okabe knew the bird. He had seen it in the spring, waiting on a sill at dawn, and he knew whose hand had written the line it carried. His fingers had gone very stiff. He reached out anyway, slowly. The crow held still while he picked the knot loose.
+Okabe knew the bird, or its kind. He had seen one twice in twelve years, waiting on a sill at dawn, and he knew whose hand wrote the lines they carried. His fingers had gone very stiff. He reached out anyway, slowly. The crow held still while he picked the knot loose.
 
 The paper was the same thin stuff. The hand was the same, sharp and narrow and slanting.
 

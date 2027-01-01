@@ -28,11 +28,11 @@ There were too many for the white tree.
 
 Jūgo could hold the ground there for twenty in a night, at the most, with Tane's medics walking the ring. Twenty a night was six hundred in a month. The list at the land had passed nine hundred names in the first week after the Council, and the birds kept coming.
 
-So Naruto had brought the second ring to Greenreach.
+So Naruto had brought a second sitting to Greenreach.
 
 The sage ground here was older than anything on the land. The bull's clearing at the forest edge, where the tide had broken in June, still pressed on the ears when you stood in it. The bull stood in the middle of it every night with its head down and its mouth on the earth, drinking and passing it on.
 
-The grazers they had woken in the summer lay round it in a loose circle, chewing, with Grandmother nearest, her stone patches still pale on her flanks.
+The grazers they had woken in the summer lay round it in a loose circle, chewing, with Grandmother nearest, the stone patches still pale on his flanks.
 
 Fifty could sit there in a night. Tane had walked the clearing herself with her green book and said so.
 

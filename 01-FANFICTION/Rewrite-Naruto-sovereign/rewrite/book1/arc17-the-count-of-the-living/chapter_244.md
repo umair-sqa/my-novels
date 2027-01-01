@@ -24,6 +24,10 @@ She sat on the ground with her back against a Purple post, her red hair down and
 
 "There's no door, Naruto. She made one, and she closed it behind her."
 
+"Madara got through."
+
+"Madara has the eyes for it." She tipped her head at the red cloak lying empty at the foot of the trunk. "And it shut on his heels. He was gone before Sakura could turn round."
+
 "Then I'll make one."
 
 "With what?"
@@ -148,7 +152,7 @@ His grandson brought him in the barrow. He sat in it like a sack of flour, his r
 
 "North lane first," said Okabe.
 
-"North lane's got a lot of folk in it." Hiroshi's jaw worked. "My brother's girl is on the mill page. Emi. Twenty-six. She went walking the first night and she's lying out by the ditch with her face in the dirt, and I've sat by her six days on that bucket, and I'm asking you."
+"North lane's got a lot of folk in it." Hiroshi's jaw worked. "My brother's girl is on the mill page. Emi. Twenty-six. She went walking the first night and now she's lying out by the ditch with her face in the dirt, and I've held a rope for five days on that bucket, and I'm asking you."
 
 Okabe turned the pages.
 
@@ -170,7 +174,7 @@ Okabe watched him reach her. He watched the old man kneel in the mud and take th
 
 "Uncle," she said. "My mouth tastes of ash."
 
-"That'll be the dirt, girl. You've been eating it six days."
+"That'll be the dirt, girl. You've had your face in it since supper."
 
 Okabe made a tick in the margin beside her name. His hand was steady. He made it neat.
 

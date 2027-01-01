@@ -90,7 +90,7 @@ He shut his eyes.
 
 Naruto gave him no answer.
 
-*Naruto. I can see where your hand is going. Stop. Him, of all of them? He tried to tear me out of you. He put a dream over the whole world.*
+*Naruto. I can see where your hand is going. Stop. Him, of all of them? He tore me out of you once. He put a dream over the whole world.*
 
 *He took it off again.*
 

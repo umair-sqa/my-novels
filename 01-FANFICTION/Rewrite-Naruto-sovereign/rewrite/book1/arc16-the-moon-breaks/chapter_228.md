@@ -196,7 +196,7 @@ A crack opened in the face of the stone.
 
 It ran straight up from the hand to the carved bone at the top, thin and black and perfect. Then a second crack, sideways. Then a third.
 
-From high above, from the top of the shaft, from somewhere much further away than the top of the shaft, came a sound Sasuke had heard once before, on the moon, eight years ago, standing alone in front of a door. A faint ringing, distant and enclosed.
+From high above, from the top of the shaft, from somewhere much further away than the top of the shaft, came a sound Sasuke had heard once before, on the moon, eight years ago, hanging alone above a door. A faint ringing, distant and enclosed.
 
 The will had gone still. It stood in the water with its arms hanging and its yellow eye fixed on the cracks.
 

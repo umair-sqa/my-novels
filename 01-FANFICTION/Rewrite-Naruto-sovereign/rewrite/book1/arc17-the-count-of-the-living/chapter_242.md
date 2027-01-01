@@ -56,7 +56,7 @@ Karin stared at her.
 
 "Nobody was left to show me."
 
-It came out harder than she meant. She had been eleven when the village in the whirlpool country was a ruin a generation old, and she had grown up on its edges, in other people's camps, with a name that made sensors look twice and medics look away. Orochimaru had wanted her for her nose. Nobody had ever wanted her for her blood, except to bite.
+It came out harder than she meant. The village in the whirlpool country had been a ruin for a generation before she was born, and she had grown up far from it, in other people's camps, with a name that made sensors look twice and medics look away. Orochimaru had wanted her for her nose. Nobody had ever wanted her for her blood, except to bite.
 
 Something passed over Kushina's face, quick, and was gone.
 
@@ -86,7 +86,7 @@ Karin's single chain went where she sent it, wobbling, and wrapped once around t
 
 She felt it bite.
 
-The wood under the chain was warm. That surprised her more than anything. She had thought it would be cold, cold as the white world, cold as the face in the seam had looked from across the field. It was warm as a living body, and it pulsed faintly under the gold links, slow and even, and every pulse went out along forty thousand threads into forty thousand sleeping people.
+The wood under the chain was warm. That surprised her more than anything. She had thought it would be cold, cold as the white world, cold as the face in the seam had looked from across the field. It was warm as a living body, and it pulsed faintly under the gold links, slow and even, and every pulse went out along forty thousand threads into forty thousand people.
 
 ---
 
@@ -102,7 +102,7 @@ She stood in the seam, half out of it, with her pale hands lifted a little at he
 
 "Uzumaki," she said.
 
-Her voice came from everywhere, as before. From the tree. From the walkers lying in the barley. Karin felt it in her own teeth.
+Her voice came from everywhere, as before. From the tree. From the few walkers still lying in the barley. Karin felt it in her own teeth.
 
 "My son's children," Kaguya said. "Still binding things. You were always so fond of binding things."
 
@@ -174,7 +174,7 @@ The chains held for eleven breaths.
 
 Karin counted them afterward, because counting was what this land did now. Eleven slow breaths with her whole weight in the chain, and Kushina's ten chains beside hers, and the tree groaning and straining in them, and the roots heaving.
 
-Okabe kept reading. Karin heard two more names. "Sato Jun, the coast road, forty." "Hana, the mill at Ōmura, seven." Two more people sat up in the barley, a man and a little girl, and the little girl began to wail at once in a high cracking voice that was the best sound Karin had heard all week.
+Okabe kept reading. Karin heard two more names. "Sato Jun, the coast road, forty." "Hana, the mill at Ōmura, ten." Two more people sat up in the barley, a man and a little girl, and the little girl began to wail at once in a high cracking voice that was the best sound Karin had heard all week.
 
 Karin's arms had begun to shake. Her back was a sheet of heat. Beside her Kushina's breath had gone short and hard through the nose, and one of her ten chains had thinned to a gold thread and then gone out, and Kushina had said a word Karin had only ever heard from Suigetsu, and pulled harder with the nine.
 

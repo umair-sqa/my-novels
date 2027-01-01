@@ -66,11 +66,11 @@ He read the next line.
 
 *The old man in Rain's world has a cough. Tell your doctor.*
 
-He had read this part twenty times, too. It took him a while, every time, to understand it. Madara had not been to the land. Madara had not been to Greenreach, or to the green-sky world.
+He had read this part twenty times, too. It took him a while, every time, to understand it. Nobody had seen Madara on the land in a year. Nobody had seen him in Greenreach, or on the green-sky world.
 
 He had been watching them.
 
-Naruto had left nineteen letters on that mat since autumn. He had told Madara about the bull, and the calf, and the first barley, and the forty graves at Ironfall, and the fish man at the ford who sang. He had never once had an answer. Somewhere around Ironfall he had stopped waiting for one. He had kept writing anyway.
+Naruto had left nineteen letters on that mat since last summer. He had told Madara about the bull, and the calf, and the first barley, and the forty graves at Ironfall, and the fish man at the ford who sang. He had never once had an answer. Somewhere around Ironfall he had stopped waiting for one. He had kept writing anyway.
 
 And all that time, the old man had been standing on hills in the dark, checking his work.
 
@@ -130,7 +130,7 @@ Sasuke set his bowl down very carefully.
 
 "No." Naruto put the letter back in his shirt. "Tonight. On the roof. I'll bring the good tea."
 
-Sasuke's eyes went to the black stone, and stayed there.
+Sasuke looked at the black stone, and went on looking.
 
 "All right," he said.
 
@@ -146,7 +146,7 @@ Away to the south, across the plain, the barley stood in its long gold rows and 
 
 He laid his palm flat in the grass and listened.
 
-Everything on the plain was calm. The deer in the river reeds. The big six-legged grazers on the far slopes. The birds. Under them all, the bull's huge, slow, rooted quiet, like the floor of the world.
+Everything on the plain was calm. The deer in the river reeds. The big grazers on the far slopes. The birds. Under them all, the bull's huge, slow, rooted quiet, like the floor of the world.
 
 He listened longer.
 
@@ -198,7 +198,7 @@ Sasuke lowered the letter.
 
 Below them the seven rings hummed on. Far out across the dark land, somebody's dog barked once and was quiet.
 
-"He's never asked me for anything," Sasuke said. "In all these years. Since the summit, he has asked me for nothing."
+"He's never asked me for anything," Sasuke said. "In all these years. Since the war, he has asked me for nothing."
 
 "I know." Naruto took the letter back. He folded it along its soft creases and tucked it away, against his chest.
 

@@ -1,6 +1,6 @@
 # Chapter 237: Down the Thread
 
-*2 July, year twelve. A warm night with no moon to speak of; the long-house well, then the south field.*
+*2 July, year twelve. A warm night, half a moon going down in the west; the long-house well, then the south field.*
 
 Hotaru went back to the stool on the second night because she did not know where else to sit.
 
@@ -18,7 +18,9 @@ It was still empty. She looked anyway.
 
 ---
 
-The long-house yard was quiet. Most of the land was asleep, or trying to be. The bells had stopped two days ago. Out on the field the ropes were still up, and the Purples still knelt in their ring, and the walkers still stood among the roots with their faces lifted. But nobody was walking anymore. The tree had them all, and Madara had the tree.
+The long-house yard was quiet. Most of the land was asleep, or trying to be. The bells had stopped two days ago. Out on the field the ropes were still up, and the Purples still knelt in their ring, and the walkers still stood among the roots with their faces lifted.
+
+But nobody was going anywhere anymore. Their feet scuffed in place, and that was all. The tree had them, and Madara had the tree.
 
 Hotaru could see it from here, over the long-house roof. Everybody could. It was the tallest thing anybody had ever seen. In the dark it glowed a steady soft gold from root to crown, and the light lay over the whole land, faint, so that the yard had shadows in it at midnight.
 
@@ -32,7 +34,7 @@ She put her chin on her knees.
 
 ---
 
-It was Ren who saw her face change. He had come out with a blanket around one o'clock, because she was shivering, and was standing behind her putting it over her shoulders when she went still under his hands.
+It was Ren who saw her face change. He had come out with a blanket around eleven, because she was shivering, and was standing behind her putting it over her shoulders when she went still under his hands.
 
 "Hotaru?"
 
@@ -138,7 +140,7 @@ Ishiki was quiet for a while. His beads clicked once in his fingers and stopped.
 
 "She cannot come down herself," he said at last.
 
-"Her body is still in the room on the moon, behind the door your Uchiha stood in front of eight years ago, and the door holds. But a tree grown from her own husk is a kind of body too." He let out a long breath. "So she is sending down what she can. A little at a time. Down the last thread Hamura's lock left open."
+"Her body is still in the room on the moon, behind the door your Uchiha hung above eight years ago, and the door holds. But a tree grown from her own husk is a kind of body too." He let out a long breath. "So she is sending down what she can. A little at a time. Down the last thread Hamura's lock left open."
 
 "What is it?" said Ren. "What's she sending?"
 
@@ -168,7 +170,7 @@ The beads kept coming. Sixty. Seventy. Bigger now, the last of them as large as 
 
 "Ninety," said Hotaru. Her voice dropped to a thin whisper. "Ninety-one. That's the last one."
 
-It was. She could see the end of it, far up near the moon, where the thread went thin again and empty behind it. One last bead. The biggest. Coming down.
+It was. She could see the end of it, far off over the western hills, where the moon had gone down and the thread went thin again and empty. One last bead. The biggest. Coming down.
 
 Everyone on the field was watching the tree. They couldn't see the thread. But they could see the bud, and the thing in it, glowing brighter and brighter, bright enough now to throw shadows a long way across the field.
 

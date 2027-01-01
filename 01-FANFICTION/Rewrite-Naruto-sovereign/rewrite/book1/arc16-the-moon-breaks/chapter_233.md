@@ -52,7 +52,11 @@ Nanami had no idea. "Enough," she said.
 
 The plan had been made in the dark, by the bench, in the lane, and it was simple.
 
-The ditch was the line. Nothing crossed it. Kaito's bone, which had held three hundred at the north lane for three days, would hold the middle, where the road came over the little bridge. The Purples would hold the rest with Enjin, four to a post, a post every hundred paces. The Reds would walk the line behind them and catch whatever got through.
+The ditch was the line. Nothing crossed it. Kaito's bone, which had held the north lane for three days, would hold the middle, where the road came over the little bridge. Enjin would hold the rest, four to a post, a post every hundred paces.
+
+There were eight Purples on the land, because clause seven said eight. So each post had one Purple to call it and three others kneeling to his count, seal masters from Mist and deep-cave people from Sand who had been learning it in the drill yard since the letters came.
+
+The Reds would walk the line behind them and catch whatever got through.
 
 And everyone who could hold a rope would hold a rope.
 
@@ -72,15 +76,15 @@ When a walker came through the Enjin, it came against a rope. And when it leaned
 
 The Enjin went up at nine.
 
-Nanami saw it from the bridge. Four Purples at each post, kneeling in a square, palms flat on the ground. A low violet light ran out from each post along the ditch, ankle-high at first and then rising, until it stood in a long sheet, waist-high and humming, from one end of the land's south edge to the other.
+Nanami saw it from the bridge. Four at each post, kneeling in a square, palms flat on the ground. A low violet light ran out from each post along the ditch, ankle-high at first and then rising, until it stood in a long sheet, waist-high and humming, from one end of the land's south edge to the other.
 
 The walkers came up against it and stopped.
 
-For an hour it held. They pressed, and leaned, and the light hummed and flickered and held them, and the kneeling Purples sweated and held it. At the bridge Kaito stood with his arms sunk in a fence of white bone that ran from rail to rail, with Masu planted behind him, and the walkers stopped against that too.
+For an hour it held. They pressed, and leaned, and the light hummed and flickered and held them, and the people kneeling sweated and held it. At the bridge Kaito stood with his arms sunk in a fence of white bone that ran from rail to rail, with Masu planted behind him, and the walkers stopped against that too.
 
 Then, around ten, the first post failed.
 
-It wasn't sudden. One of the four at the third post, a woman Nanami knew from the drill yard, simply folded forward onto her hands and stayed there, and the light from that post thinned and frayed, and then there was a gap in it ten paces wide.
+It wasn't sudden. One of the four at the third post, a Sand woman Nanami knew from the drill yard, simply folded forward onto her hands and stayed there, and the light from that post thinned and frayed, and then there was a gap in it ten paces wide.
 
 The walkers poured straight through the gap.
 
@@ -94,7 +98,7 @@ That was what she remembered afterward. The shouting and the confusion went out 
 
 The Reds went into the gap shoulder to shoulder, spears turned flat across their chests, and leaned. Behind them the rope line leaned. The walkers leaned in, with all the weight of their bodies and none of their minds, and for a long heavy moment the whole line bowed in toward the field, boots sliding in the dirt.
 
-Then a second post of Purples came running down the ditch from the reserve, and knelt, and put their hands down. The light came back. The gap closed.
+Then four of the resting hands came running down the ditch, and knelt, and put their hands down. The light came back. The gap closed.
 
 They pulled the ones who had come through gently off the rope and walked them to the fires and sat them down, two people to each. The walkers sat. They kept their eyes on the stone. Their feet went on moving in the dirt.
 
@@ -106,7 +110,7 @@ Sasuke came down the line a little after noon.
 
 He came on foot along the inner bank of the ditch with the cloth still over his left eye, and behind him, at a distance, came Sakura with her bag.
 
-He stopped at every post. He stood behind the kneeling Purples and looked through the light at the walkers on the far side, one at a time, with his right eye. Then he lifted two fingers, and drew them down through the air, short and sharp.
+He stopped at every post. He stood behind the kneeling four and looked through the light at the walkers on the far side, one at a time, with his right eye. Then he lifted two fingers, and drew them down through the air, short and sharp.
 
 Each time he did it, one walker on the other side of the Enjin closed their eyes and sat down in the road and was still.
 
@@ -150,7 +154,7 @@ Over his shoulder, Nanami saw Madara by the stone lift his head and look straigh
 
 ---
 
-It got dark. The Enjin held, mostly. The Purples worked in shifts now, two posts on and one resting, and the light along the ditch went dim and bright and dim again with their breathing. The fires along the land's side of it ran in a long line of orange from the bridge to the birches. People ate where they stood. Masu's forge boys brought round bread in a barrow.
+It got dark. The Enjin held, mostly. The posts worked in shifts now, two on and one resting, and the light along the ditch went dim and bright and dim again with their breathing. The fires along the land's side of it ran in a long line of orange from the bridge to the birches. People ate where they stood. Masu's forge boys brought round bread in a barrow.
 
 Nanami walked the line with Daisuke at her heel. She had stopped feeling her feet at some point in the afternoon and saw no reason to start again now.
 

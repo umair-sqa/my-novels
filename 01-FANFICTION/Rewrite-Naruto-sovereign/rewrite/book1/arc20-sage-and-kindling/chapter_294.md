@@ -52,7 +52,7 @@ He'd seen it a hundred times. Everybody had. He had sat under it himself on Coun
 
 It stood out on the edge of the south fields, enormous and pale and dead, and the Dawn Council met under it and argued at a table cut from its own fallen wood, and children dared each other to touch it.
 
-It had been the last of the great tree that grew out of the husk, the thing Madara had made and then given up. When Madara tore out its root a year ago, to cut the bone clan's mother off from her footing, every leaf it had left had gone white in a night and fallen. It hadn't put out a leaf since.
+It had been the last of the great tree that grew out of the husk, the thing Madara had made and then given up. When Madara tore out its root a year ago, to take the ground out from under Kaguya, every leaf it had left had gone white in a night and fallen. It hadn't put out a leaf since.
 
 Its roots were still there, though. Of course they were. A tree that size.
 

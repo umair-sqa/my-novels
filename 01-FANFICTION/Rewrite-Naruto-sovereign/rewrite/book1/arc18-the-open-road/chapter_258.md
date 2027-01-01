@@ -16,7 +16,7 @@ Sasuke sat on the step beside the pot with a bowl of rice in his lap. He didn't 
 
 "I said come when you can."
 
-"This is when I can." Naruto crouched and put his face down near the leaves. They smelled green and wet, a smell he couldn't place, which was strange, because he knew every plant in the Land of Fire by its smell. Some of them by taste. "Seven days?"
+"This is when I can." Naruto crouched and put his face down near the leaves. They smelled green and wet, a smell he couldn't place, which was strange, because he knew every plant in the Land of Fire by its smell. Some of them by taste. "Six days?"
 
 "Planted it on the third. It was this tall on the fourth." Sasuke held his thumb and finger a short way apart. "It turns at night. Whatever corner of the yard I put it in, by morning it's pointing at the post."
 
@@ -66,7 +66,7 @@ Naruto had an answer ready. He let it go. Kakashi turned a page of his book with
 
 "And me?" Kakashi said mildly.
 
-"You walked her worlds too. You sat ten days in the gray one. And you're the only one at this table who reads a map before he runs off the edge of it."
+"You walked her worlds too. You sat fifteen days in my gray one. And you're the only one at this table who reads a map before he runs off the edge of it."
 
 Kakashi considered that. "Fair," he said.
 
@@ -114,7 +114,7 @@ He came the fast way, which meant one moment the doorway was empty and wet and t
 
 "That's not a letter. That's a weather report." He leaned the umbrella against the wall and sat down, and Naruto got up to find him a cup, because his father was dripping on the table and nobody else seemed about to move. "Tell me what it is."
 
-Sasuke told him. The ice world going dark. The seam. The rain. The seed. He told it flat and short, the same way he gave reports at the Dawn table, and Minato listened with his hands around the cup Naruto had put in front of him and his eyes on the window.
+Sasuke told him. The ice world going dark. The seam. The rain. The seed. He told it flat and short, the way he gave every report, and Minato listened with his hands around the cup Naruto had put in front of him and his eyes on the window.
 
 "Then the Council needs to know," Minato said, when he'd finished. "Before you go."
 

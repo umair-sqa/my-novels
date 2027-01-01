@@ -86,7 +86,7 @@ Everyone in the ring stopped moving.
 
 Kenzō knew the story. Everybody in the land knew it. Thirteen years ago a boy had come up through the floor of the hall at Iron, and the Raikage had broken half the hall trying to kill him, and had lost his arm to black fire before the day was out.
 
-The Raikage stood at the table. Sasuke stood in the door. Neither of them moved. His left eye was clear and steady, the ringed one, faintly purple in the early light.
+The Raikage stood at the table. Sasuke stood in the door. Neither of them moved. His left eye was clear and steady, faintly purple in the early light.
 
 Then the Raikage walked to the bench-house. He walked straight, and his boots were loud on the packed earth, and Kenzō saw Kurogane's hand shift on his spear.
 

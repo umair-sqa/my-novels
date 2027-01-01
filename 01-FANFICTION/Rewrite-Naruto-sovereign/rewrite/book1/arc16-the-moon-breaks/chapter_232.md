@@ -10,7 +10,7 @@ It wanted to go up. That was the first pull, the old one: up, toward the moon, w
 
 They had all turned to look at him.
 
-Four thousand of them, the clerk's paper had said. He could believe it. They stood in a curved line around the old border stone with their bare feet in the trampled barley, and every face was lifted toward the trees, and every pair of open eyes was on him. They had stopped walking the moment he came out of the mist. Their feet had gone still in the same breath.
+Four thousand of them, near enough. They stood in a curved line around the old border stone with their bare feet in the trampled barley, and every face was lifted toward the trees, and every pair of open eyes was on him. They had stopped walking the moment he came out of the mist. Their feet had gone still in the same breath.
 
 Behind them, at the fires, the people holding them had stopped too. Farmers. A woman with a cup. A boy who had been asleep and was now very much awake, sitting up in his mother's lap with his mouth open.
 
@@ -48,7 +48,7 @@ He had pictured something grander. It was barley, mostly, and low roofs, and smo
 
 He found he approved of the washing.
 
-He had walked four days. Out of the high valley where the snow never fully went, down the river, across the north road at night so the farm towns would not see him.
+He had walked two days and two nights. Out of the high valley where the snow never fully went, down the river, across the north road at night so the farm towns would not see him.
 
 He had felt the lock break at the moon's turn. He had felt every brand in the world wake at once, a long sharp pull on a thousand threads he had not known were there, and he had understood, standing alone in the dark on his own mountain, where they were going.
 
@@ -64,7 +64,7 @@ Sasuke came alone, down the south road from the land, at a walk.
 
 He had a cloth tied over his left eye. He wore a dark traveling coat, still dirty at the hem from high valleys and long roads, and a wrapped sword on his back, and he walked across the plowed strips and along the crescent of fires without hurrying and without looking at the walkers. He came to the stone and stopped, with the stone between them, on his own ground.
 
-They were six paces apart. The stone stood between them, waist-high and square, with the dew drying off its top in the sun.
+They were six paces apart. The stone stood between them, chest-high and square, with the dew drying off its top in the sun.
 
 "You're early," Sasuke said.
 
@@ -86,7 +86,7 @@ The boy had always measured people with that quick look, head to foot. Twelve ye
 
 "You've been walking," said Sasuke.
 
-"Four days."
+"Two days."
 
 "From where?"
 
@@ -158,7 +158,7 @@ Sasuke's head came up.
 
 "No."
 
-"And then you told them. Kage, councils, farmers. All of them. I watched it from a long way off. Word went out over the world like a fire through dry grass, and it took eight days."
+"And then you told them. Kage, councils, farmers. All of them. I watched it from a long way off. Word went out over the world like a fire through dry grass, and nothing burned."
 
 He let out a breath. "I did not send that note because I had a plan, Sasuke. I sent it because I knew this morning was coming, and I could not hold it here alone, and I wanted there to be a world awake enough to help when it did."
 
@@ -178,7 +178,7 @@ Then he turned back.
 
 "Cross," he said. "If you're going to hold it, hold it where we can help you."
 
-Madara looked down at the stone between them. It was an ordinary stone. Somebody's grandfather had cut it square and set it in the ditch to say *this is ours, past here*. The land had grown up around it. Now it was a border.
+Madara looked down at the stone between them. It was an ordinary stone. Somebody had cut it square and set it in the ditch to say *this is ours, past here*. The land had grown up around it. Now it was a border.
 
 Nobody had ever asked him across a border before. He had usually just walked over them.
 

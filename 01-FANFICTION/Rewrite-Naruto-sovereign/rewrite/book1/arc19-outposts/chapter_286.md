@@ -1,6 +1,6 @@
 # Chapter 286: Seal-Steel
 
-*2 to 28 May, year thirteen. The land in early summer: the forge Masu keeps behind the cold store, the drill yard with its three gate cradles, and the long road of carts that runs between them.*
+*2 to 31 May, year thirteen. The land in early summer: the forge Masu keeps behind the cold store, the drill yard with its three gate cradles, and the long road of carts that runs between them.*
 
 The first ore from Ironfall came through the ring on the second of May, at six in the morning, on a Stone sledge pulled by two miners and pushed by a third.
 
@@ -46,7 +46,7 @@ Masu nodded once.
 
 Her family had kept a few hundred bars of seal-steel for three generations, hidden from the Count's ships in a frozen cellar in the north. There had never been any more of it. Nobody knew where the old smiths had found it. She had come south with every bar there was.
 
-Now there was a mountain of it, three miles from a swarm.
+Now there was a whole ridge of it, twelve miles from a swarm.
 
 "That's what they were eating," said Kirie. "The beetles."
 
@@ -74,7 +74,7 @@ Masu was hammering. She kept hammering.
 
 Okabe wrote that down too.
 
-She made the rings in pairs. One bar, heated and drawn and folded on itself seven times, beaten round into a hoop the height of a door, then laid on the anvil and cut through clean at its two sides with the cold chisel, so that one ring became two halves of one thing.
+She made the rings in pairs. One bar, heated and drawn and folded on itself seven times, beaten round into a hoop the height of a door, then laid flat on the anvil and split clean round its whole edge with the cold chisel, so that one ring became two, and the two were halves of one thing.
 
 Then Sasuke would come down from the house in the evening, with his left eye open and turning slowly, and draw the formula on each half, waiting for the steel to cool before he set the tiny square in the gap. By the fourth ring his left eye watered red at the corner, and he rubbed a thumb beneath it while the steel hummed under his hand.
 

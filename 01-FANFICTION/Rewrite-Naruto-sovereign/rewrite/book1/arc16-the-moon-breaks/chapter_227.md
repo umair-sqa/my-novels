@@ -14,7 +14,7 @@ She had learned that in the Count's deep shaft, across eleven years, without kno
 
 *Two hundred and ninety-one.*
 
-The water was the same cold it had always been. She had stopped feeling her feet in April. The ring Masu had made her sat heavily in her stomach, small and hard and cold, and it had not warmed in eighty days.
+The water was the same cold it had always been. She had stopped feeling her feet in May. The ring Masu had made her sat heavily in her stomach, small and hard and cold, and it had not warmed in eighty days.
 
 Her brand lay quiet on her left shoulder under her wet shirt, and every so often she put her hand there to feel that it was still quiet.
 
@@ -48,7 +48,7 @@ Haruka lifted her chin toward the noise.
 
 The hands set him down in the water on her left, an arm's length off. He went to one knee. She heard him get his other foot under him, and fail, and stay where he was, breathing.
 
-She knew the breathing. She had stood on a porch and listened to it count to sixty on the long-house ladder every evening for a month.
+She knew the breathing. She had sat on a porch and listened to it count paces across the drill yard every evening for a winter.
 
 "Daichi," she said.
 

@@ -16,7 +16,7 @@ At the base of the tree, Madara stood with his palms pressed to the trunk and hi
 
 It pooled there under his palms, bright as a fire behind paper. Then he leaned on it, and it went back down.
 
-"He's drinking it," said Kurama.
+*He's drinking it,* said Kurama.
 
 ---
 
@@ -56,7 +56,7 @@ He stood on the edge of the circle with both eyes wide open and his right arm ou
 
 "He can't keep it up."
 
-"I know." Sasuke kept his eyes on the field. "Go."
+"I know." Sasuke cut another root. "Go."
 
 Naruto went.
 
@@ -152,7 +152,7 @@ The walkers stood in the field around it with roots across their feet, swaying, 
 
 Sasuke came and stood on Madara's other side in the afternoon.
 
-He had Sakura's dressings on both eyes now and his sword unslung and planted point-down in the dirt. He didn't touch either of them. He stood guard. Once a root broke the surface near Madara's foot, pale and quick, and Sasuke's hand moved and it fell in two pieces.
+He had Sakura's dressings on both eyes now and his sword unslung and planted point-down in the dirt. He didn't touch either of them. He stood guard. Once a root broke the surface near Madara's foot, pale and quick, and Sasuke's head turned at the sound, and his hand moved, and it fell in two pieces.
 
 "You'll ruin your eyes," Madara said, without looking.
 

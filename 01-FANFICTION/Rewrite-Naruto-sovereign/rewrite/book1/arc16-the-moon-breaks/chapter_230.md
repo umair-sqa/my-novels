@@ -42,7 +42,7 @@ Kenzō stood on his step with the brand burning under his cuff and watched them 
 
 He ran.
 
-The drill yard was half full when he got there. Whites, mostly, with their spears, and some of the older Reds who had stayed behind, and Karin in her apron with her glasses crooked, and Kakashi at the center of it all, hands loose at his sides, shoulders level, giving orders in a low voice that carried.
+The drill yard was half full when he got there. Whites, mostly, with their spears, and some of the old drill line who had no red cord, and Karin in her apron with her glasses crooked, and Kakashi at the center of it all, hands loose at his sides, shoulders level, giving orders in a low voice that carried.
 
 "Don't hurt them," Kakashi was saying. "Don't cut anything. Rope, hands, bodies. Stand in front of them, take their arms, walk them back. If they won't walk back, sit them down. If they won't sit, sit on them." He saw Kenzō. His eye went to Kenzō's cuff. "Holding?"
 
@@ -102,7 +102,7 @@ They held the north lane for an hour.
 
 It wasn't holding. It was a slow, quiet, endless struggle in the lamplight, lane-wide.
 
-Whites and Reds and anybody who could stand, each with their arms round a neighbor, walking them backward, losing them, catching them again. Karin went down the lane with a lamp checking necks and wrists for brands and calling the names out, and Kakashi wrote them down.
+Whites and clerks and anybody who could stand, each with their arms round a neighbor, walking them backward, losing them, catching them again. Karin went down the lane with a lamp checking necks and wrists for brands and calling the names out, and Kakashi wrote them down.
 
 Masu came out of the forge with an armful of cuffs she had not finished, raw, unfiled, and started snapping them on wrists wherever she could reach one. Every cuff she snapped on, the walker went limp and sat down in the lane and wept, with no idea why.
 

@@ -54,7 +54,7 @@ They went.
 
 ---
 
-It was raining again in Greenreach, warm and straight, and it stopped half an hour after they came through, exactly as it had the first time. The bull had moved twenty paces off, among the first trees, and stood there chewing, watching them with its small brown eyes. Jūgo stayed by it. The rest of them gave it a wide berth.
+It was raining again in Greenreach, warm and straight, and it stopped an hour after they came through, exactly as it had the first time. The bull had moved twenty paces off, among the first trees, and stood there chewing, watching them with its small brown eyes. Jūgo stayed by it. The rest of them gave it a wide berth.
 
 Suigetsu tipped his head back and opened his mouth to the last of the rain.
 

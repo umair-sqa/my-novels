@@ -62,7 +62,7 @@ Minato sat down. He turned his head toward the door.
 
 The door opened, and Sasuke came in, and behind him two of the Leaf's jōnin brought in the monk.
 
-Kenzō had seen Jigen every day for five weeks, sitting cross-legged in his lean-to at the border stone with a Red on each side of him and his beads in his lap. He had not got used to him.
+Kenzō had seen Jigen every day for five weeks, sitting cross-legged in his lean-to at the border stone with a White on each side of him and his beads in his lap. He had not got used to him.
 
 Nobody had. Even now, in the bright room, with the sun on his bare cracked feet, there was something about the monk that made Kenzō's skin draw tight on the back of his neck.
 
@@ -74,7 +74,7 @@ Gaara's head came up slowly. The sand in his gourd shifted, a dry hiss. Darui's 
 
 "Sit down, please," Minato said to the monk, and to Sasuke, "Sit down."
 
-The monk sat in the ninth chair with his beads in his hands and his eyes lowered. Sasuke stayed on his feet. He stood behind the tenth chair with his hands on the back of it, and Kenzō saw that his knuckles were as white as Chōjūrō's.
+One of the jōnin drew the ninth chair back from the table and set it by the door. The monk sat there with his beads in his hands and his eyes lowered. Sasuke stayed on his feet. He stood behind the tenth chair with his hands on the back of it, and Kenzō saw that his knuckles were as white as Chōjūrō's.
 
 "That," Sasuke said, "is the second half of what I'm here to tell you. I'll start with the first half."
 
@@ -82,11 +82,11 @@ The monk sat in the ninth chair with his beads in his hands and his eyes lowered
 
 He told it standing.
 
-Kenzō had heard it from Naruto on the road. He had heard it from Okabe at the wall of numbers. He had heard pieces of it in the yard for five weeks. He had never heard Sasuke tell it, and he found that he leaned forward in his chair like a child at a storyteller's knee, and made himself lean back.
+Kenzō had heard it from Naruto on the road. He had heard it from Okabe at the wall of numbers. In April he had heard Sasuke get three sentences out in the drill yard before the shouting started. He had never heard him tell it through, and he found that he leaned forward in his chair like a child at a storyteller's knee, and made himself lean back.
 
 Sasuke did not tell it well. He told it as he did everything, short and flat, no wasted words, as if every sentence cost him something. But he told all of it.
 
-Eight years ago he had followed a thread of light to the moon. He had gone up alone. He had walked across it. There was a seal up there, cut into the white ground, as wide as a country. At the center of it there was a hollow, and under the hollow, deep down, a room.
+Eight years ago he had followed a thread of light to the moon. He had gone up alone, and hung above it, and never set a foot down. There was a seal up there, cut into the white ground, as wide as a country. At the center of it there was a hollow, and under the hollow, deep down, a room.
 
 He had looked into the room.
 
@@ -158,7 +158,7 @@ Kenzō felt it in his teeth, a change in the weather. Along the wall, Homura's h
 
 "Madara," said Kurotsuchi.
 
-She had not said a word since the monk came in. She said it now low and flat, and her eyes, which were her grandfather's eyes, small and dark and hard, went from Sasuke to Naruto to Minato and back to Sasuke again.
+She had been silent since she asked what the monk was. She said the name low and flat, and her eyes, which were her grandfather's eyes, small and dark and hard, went from Sasuke to Naruto to Minato and back to Sasuke again.
 
 "Madara knew," she said. "The man who put the whole world to sleep. The man who killed my grandfather's friends and broke my village's wall and still lives in a hole somewhere in the mountains because two boys from the Leaf decided he should. He knew."
 

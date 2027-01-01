@@ -144,7 +144,7 @@ Akane stood over them until it was done. Then she went on down the line.
 
 The cane tapped on the frozen ground in front of her. It had been her mother's for nine years. Haruka had walked the drill yard with it every morning, blind, tapping out the lines of the Reds and the Purples and knowing by the sound of their feet who was tired and who was lying about it.
 
-Akane had never wanted to carry it. She carried it now because her hand had found it in the mud the night of the stone and would not let go.
+Akane had never wanted to carry it. She carried it now because her hand had found it in the mud the night of the hands and would not let go.
 
 She tapped down the line and knew, by the sound of their breathing, who was tired. All of them. Nobody was lying about it.
 

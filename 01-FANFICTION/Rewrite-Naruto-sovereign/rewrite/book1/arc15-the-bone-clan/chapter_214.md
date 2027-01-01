@@ -12,7 +12,7 @@ Minato studied the monk for a long moment. Then he nodded.
 
 "Bring his chair to the table," he said.
 
-The two jōnin hesitated. One of them glanced at Homura along the wall, and Homura's mouth went tight, and the jōnin picked up the monk's chair anyway and carried it round to the gap between Mifune and the empty seats.
+The two jōnin hesitated. One of them glanced at Homura along the wall, and Homura's mouth went tight, and the jōnin picked up the monk's chair anyway and carried it back to the gap it had come from, beside Sasuke's.
 
 The monk walked behind it. He was tall and thin and moved slowly, the gray robe swinging round his bare ankles, and when he sat he laid his hands together on the wood and turned the string of beads once with his thumb.
 

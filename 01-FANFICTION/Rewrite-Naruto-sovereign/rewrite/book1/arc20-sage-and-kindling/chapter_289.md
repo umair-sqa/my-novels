@@ -10,7 +10,7 @@ Kōta came through behind him and fell over. The boy had run the whole way from 
 
 "Sit," he said. "You did it. Sit."
 
-Kōta sat on the ring's stone lip with his chest going in and out and pointed north with his whole arm.
+Kōta sat down against the ring's cradle with his chest going in and out and pointed north with his whole arm.
 
 Naruto went.
 

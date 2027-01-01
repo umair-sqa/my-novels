@@ -136,7 +136,7 @@ Okabe had stopped writing. His pencil hung over the page.
 
 Chōjūrō took his glasses off and rubbed his eyes. Gaara had his hands steepled under his chin. Mifune hadn't moved at all.
 
-It was the Rain envoy who spoke next, for the first time at any table in four months.
+It was the Rain envoy who spoke next. In three months at the table she had said one thing, which was that Rain would watch.
 
 "Then you keep it in this room," she said. Her voice was small and dry. "The stone. This paper. Who walked it. If it goes out of this room, every village in the world will be digging its own tunnels by spring and none of them will be digging the same way."
 

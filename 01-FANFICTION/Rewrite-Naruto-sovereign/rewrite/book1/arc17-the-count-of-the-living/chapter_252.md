@@ -234,9 +234,9 @@ Akane sat down in the grass and put her face against her second's shoulder and s
 
 Naruto looked up.
 
-The sky was clear and pale. The moon was still there, very low in the west, going faint in the morning light. He reached for the thread with the last of the light still prickling in his palm.
+The sky was clear and pale. The moon had gone down behind the western hills while it was still dark. He reached for the thread with the last of the light still prickling in his palm.
 
-He found it. It ran from the white dead tree to the moon, a line finer than a hair.
+He found it. It ran from the white dead tree out over the hills to where the moon had set, a line finer than a hair.
 
 Nothing moved on it.
 

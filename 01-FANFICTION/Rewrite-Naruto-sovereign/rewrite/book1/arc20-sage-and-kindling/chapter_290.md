@@ -36,7 +36,7 @@ His arm went cold to the elbow. Then hot. The skin of his fingers went rough and
 
 "Jūgo!"
 
-A hand closed on the back of his collar. Behind him, very close, Naruto was a great warm glow of orange, a lantern in the green, and he could feel the boy's whole body leaning back, braced, ready to tear him off the bull and throw him across the clearing.
+A hand caught the back of his collar. Behind him, very close, Naruto was a great warm glow of orange, a lantern in the green, and Jūgo could feel his whole body leaning back, braced, ready to tear him off the bull and throw him across the clearing.
 
 "Wait," Jūgo said. His voice was strange. Thick. "Wait. Please."
 

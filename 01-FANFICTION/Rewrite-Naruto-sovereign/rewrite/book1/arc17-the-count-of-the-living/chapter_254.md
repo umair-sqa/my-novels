@@ -20,7 +20,7 @@ He looked at the second heading for a long time before he dipped the pen again.
 
 Sasuke came at sunrise, his daughter riding his shoulders and Sakura at his elbow.
 
-He set the girl down on the grass and she sat there in the dew, picking at her toes, while her father walked to the middle of the trodden ground in front of the tree. His left eye was clear again. Okabe could see that even from the table. Clouded at the edges, slow, but clear.
+He set the girl down on the grass and she sat there in the dew, picking at her toes, while her father walked to the middle of the trodden ground in front of the tree. His eyes were clear again. Okabe could see that even from the table. The left was clouded at the edges, and slow, but it was clear.
 
 "A thousand," Sakura said. "Then you rest. Then a thousand. Then you rest. I'll tell you when you're done for the day."
 
@@ -28,7 +28,7 @@ He set the girl down on the grass and she sat there in the dew, picking at her t
 
 "You don't know. You've never known. So I'm staying."
 
-Sasuke turned the eye.
+Sasuke turned the right one.
 
 The air in front of him folded open, a door of gray light as tall as a house. Cold breathed from it, smelling of stone. And then, through the door, blinking in the sun, a woman in a blanket with a child on her hip.
 
@@ -124,7 +124,7 @@ She knew before he said anything. He watched her know it. Her chin came up. Her 
 
 "Did anybody. Was anybody with him. At the end."
 
-"There were forty thousand people with him," Okabe said. "And all of us, here. Every night. We read his name aloud at the tree, twice, to call him, and once more after, so that it was said."
+"There were forty thousand people with him," Okabe said. "And all of us, here. Every night. We read his name aloud at the tree, to call him, and once more after, so that it was said."
 
 She looked past him at the white tree in its crater.
 
@@ -136,7 +136,7 @@ She nodded once and walked away down the south road, very straight, with her han
 
 ---
 
-It rained on the night of the eighth.
+It rained on the eighth night.
 
 It came hard and sudden after a week of heat, and the families in the fields ran for the bench-house and the long-house and the barns, and every house on the land opened its doors to strangers.
 

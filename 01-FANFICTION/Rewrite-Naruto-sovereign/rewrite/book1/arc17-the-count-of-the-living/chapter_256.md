@@ -26,7 +26,7 @@ The tree stood over the crater like something drawn in chalk on the night.
 
 It had not fallen. Masu said it would take years to fall.
 
-Its trunk went up out of the hole in the earth, thick as a house and white all through, and its branches spread out over the border stone and the white table and the south road and half the field beyond, and every branch, every twig, every split bit of bark was the same dead pale color under the moon.
+Its trunk went up out of the hole in the earth, thick as a house and white all through, and its branches spread out over the border stone and the white table and the south road and half the field beyond, and every branch, every twig, every split bit of bark was the same dead pale color under the stars.
 
 Nothing moved in it. It held no leaves, and no bird had come to it, and even the night insects stayed out of it.
 
@@ -48,7 +48,9 @@ Sasuke made a sound that in anybody else would have been a laugh.
 
 They sat a while.
 
-Above them the moon hung low over the hills. Even from here the two scars on its face were plain, the long pale one and the dark one, lying side by side where the old seal had held. Naruto had grown up under that moon. He had never noticed before how close the two scars ran.
+There was no moon. It was the dark of the month, and Naruto found he was looking for it anyway, over the hills, where it ought to have been.
+
+In the week after the sealing it had stood up there full, with the two scars plain on its face, the long pale one and the dark one, lying side by side where the old seal had held. He had grown up under that moon. He had never noticed before how close the two scars ran.
 
 His right palm itched. He rubbed it on his knee.
 
@@ -110,7 +112,7 @@ Kurama shifted, a slow cold coil low in Naruto's belly.
 
 "For what?"
 
-"At first, for my strength to come back. Later, for her to die. Later still, for someone strong enough to stop her." His eyes went to each of them in turn, and his face in the moonlight was the old monk's face, lined and plain and tired. "You were later than I hoped. You came, though."
+"At first, for my strength to come back. Later, for her to die. Later still, for someone strong enough to stop her." His eyes went to each of them in turn, and his face in the starlight was the old monk's face, lined and plain and tired. "You were later than I hoped. You came, though."
 
 Naruto started to speak, and found he had nothing to say.
 
@@ -166,7 +168,7 @@ Naruto came back and stood in front of them both.
 
 The monk thought about it honestly. Naruto could see him doing it.
 
-"Most of them, weaker," he said. "A few of them, about the same. And the Ten..." He stopped. He turned his face up to the moon for a moment, the scarred moon, low and gold over the hills.
+"Most of them, weaker," he said. "A few of them, about the same. And the Ten..." He stopped. He turned his face up for a moment, to the black place over the hills where the moon should have been.
 
 He didn't finish.
 
@@ -184,7 +186,7 @@ Sasuke's head turned.
 
 Ishiki was a long time answering. When he did, his voice was so quiet that Naruto had to lean in.
 
-"We had been together since before your sun was lit," he said. "After so long I can't say what that word means. I know I wanted her to sleep. I know I'm glad she is sleeping." His fingers moved on the beads once, and stopped. "I know I have looked at that moon every night for longer than your clan has had a name."
+"We had been together since before your sun was lit," he said. "After so long I can't say what that word means. I know I wanted her to sleep. I know I'm glad she is sleeping." His fingers moved on the beads once, and stopped. "I know I have looked for that moon every night for longer than your clan has had a name."
 
 ---
 
@@ -200,6 +202,6 @@ The monk waited.
 
 "She's on the moon. She's sealed. She can't come back." Naruto heard his own voice and didn't like how it sounded. "Right? So it's over. With her. She's not one of you anymore."
 
-Ishiki looked up at the moon a long time.
+Ishiki looked up at the dark sky a long time.
 
 "She was one of us," he said. "The rest of us will want what she stole."

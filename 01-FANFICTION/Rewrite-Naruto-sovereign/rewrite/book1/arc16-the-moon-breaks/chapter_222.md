@@ -206,7 +206,7 @@ Ren stopped at the gate and bent double, hands on his knees.
 
 Sasuke was already moving. Naruto dropped off the post and was beside him in a step.
 
-The long-house well stood in its yard at the end of the lane. Hotaru was on the low stool, as she had been for seventy-seven days, by the well's lip, with the slate on her knees and the chalk in her fingers, and her eyes on the empty air above the dark water, where only she could see the thread.
+The long-house well stood in its yard at the end of the lane. Hotaru was on the low stool, as she had been for eighty-two days, by the well's lip, with the slate on her knees and the chalk in her fingers, and her eyes on the empty air above the dark water, where only she could see the thread.
 
 She did not look up when they came in. She held up one hand, palm out, the way her mother did during a count.
 

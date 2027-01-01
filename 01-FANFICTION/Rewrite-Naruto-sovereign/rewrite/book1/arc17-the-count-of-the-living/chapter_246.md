@@ -34,13 +34,13 @@ Naruto's coat of chakra jerked toward her.
 
 ---
 
-He watched it happen with the Byakugan. The fox's chakra was a great hot river inside Naruto, coiled round his belly, and now a part of it was bending. Pulled. Stretching out through the boy's skin toward her hand in a long red thread, and the thread was getting thicker.
+He watched it happen with the Byakugan. The fox's chakra was a great hot river inside Naruto, coiled round his belly, and now a part of it was bending. Pulled. Stretching out through his skin toward her hand in a long red thread, and the thread was getting thicker.
 
 Naruto went down on one knee. His face had gone white under the orange.
 
 "Kurama," he said. "Kurama, hold on."
 
-*I'm holding.* Neji could not hear the fox, but he saw its answer in the chakra: the river clenching, digging in, the thread going thin and then thick again. *She's strong. She's really strong.*
+Neji could not hear the fox, but he saw its answer in the chakra: the river clenching, digging in, the thread going thin and then thick again. It was strong. It was not as strong as she was.
 
 Hinata's hand closed on Neji's sleeve.
 
@@ -62,7 +62,7 @@ When he was a boy, there had been a weight there in every hard fight. It was rar
 
 Now there was nothing there. Only the wind off the barley on his bare skin.
 
-He remembered the morning he first knew it. He had woken on a cot in a tent full of the newly living, after the war, with no idea yet how long he had been gone. Hinata had been sitting by the cot. She had said nothing about the war, nothing about Obito or the dead.
+He remembered the morning he first saw it. He had woken on a cot in a tent full of the newly living, after the war, with no idea yet how long he had been gone. Hinata had been sitting by the cot. She had said nothing about the war, nothing about Obito or the dead.
 
 She had held up a small round hand mirror, the kind girls carried, and turned it to face him.
 
@@ -156,7 +156,7 @@ She was the heiress of the clan and a grown woman and the best sensor of bark an
 
 It was the wrong side. He would think about that later, a great deal, on a cot with his arm on fire. He would go over it the way he went over every fight, step by step, and find the place where he had chosen badly, and know that the choice had been made by a man still listening, out of habit, for a weight that was gone.
 
-He saw that the instant before Kaguya did, and then he saw Kaguya see it. The pale eyes turned. Away from Naruto, this time. To the girl on the open ground who was telling the clones where to hit.
+He saw that the instant before Kaguya did, and then he saw Kaguya see it. The pale eyes turned. Away from Naruto, this time. To the woman on the open ground who was telling the clones where to hit.
 
 Her good hand came up.
 

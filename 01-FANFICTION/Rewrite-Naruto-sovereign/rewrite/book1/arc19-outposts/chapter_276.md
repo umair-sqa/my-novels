@@ -16,7 +16,7 @@ She read it twice more. Then she turned round and found that she was not the fir
 
 There were eleven of them, standing in the square in the dark with their breath going up white. A man and a woman with a sleeping boy on the man's back. Two old women sharing a blanket.
 
-A young man with a hoe over his shoulder, as if he meant to start this morning. An ox, which belonged to a widow from the hill farms, and the widow, and two sons, one nearly as tall as she was and one half that.
+A long thin boy with a hoe over his shoulder, as if he meant to start this morning. An ox, which belonged to a widow from the hill farms, and the widow, and two sons, one nearly as tall as she was and one half that.
 
 They watched her pin the notice. When she stepped back, they all leaned forward together to read it.
 
@@ -68,7 +68,7 @@ Okabe chewed on that for a long breath. Then he nodded at Hibiki, and Hibiki wro
 
 The two old women under the blanket were sisters, Fumiko and Setsu, from Mist, from a fishing village on an island that no longer had a fishing village. They wanted to live by a river. They wanted, Setsu said, to die by one, in about twenty years, and not before.
 
-The young man with the hoe was named Ryō. He was from the land. He had been carried in on somebody's back in the first winter, three years old, and he remembered nowhere else.
+The boy with the hoe was named Ryō. He was fifteen, and he was from the land. He had been carried in on somebody's back in the first winter, three years old, and he remembered nowhere else.
 
 "Somebody has to be first," he said, when she asked him why.
 
@@ -138,7 +138,7 @@ Hibiki wrote the next name. The ink stayed where she put it.
 
 ---
 
-A little after ten, a farmer's widow from the barley country signed the book. Her name was Hanae. She had a sack of seed on her shoulder and nobody with her. A quarter of an hour later she was back at the table with her ears red, asking how a person got her name off again.
+Before the table was quite steady, a farmer's widow from the barley country signed the book. Her name was Hanae. She had a sack of seed on her shoulder and nobody with her. A quarter of an hour later she was back at the table with her ears red, asking how a person got her name off again.
 
 "You've changed your mind?" said Hibiki.
 
@@ -152,7 +152,7 @@ Shinjirō was standing two paces behind her with the sack of seed in his arms. H
 
 Hibiki ruled a line through the name, very neatly, and wrote *staying* beside it. Okabe leaned over to look. He read it twice, and he did not ask for the column to be changed.
 
-Sakura came down from the hospital a little before eleven with two of her medics and a second table, and set it up beside theirs.
+Sakura came down from the hospital a little after eleven with two of her medics and a second table, and set it up beside theirs.
 
 She had her own paper, and she pinned it to the white tree under Hibiki's notice. It was short. It said that every soul who meant to cross would be seen at the hospital first. That nobody with a fever crossed, or a cough that would not go.
 

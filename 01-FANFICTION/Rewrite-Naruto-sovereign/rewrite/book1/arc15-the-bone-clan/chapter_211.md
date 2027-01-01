@@ -26,7 +26,9 @@ Naruto watched the moon go down. It sat on the far ridge for a moment, a sliver 
 
 ---
 
-"We have to tell them," Naruto said.
+"We have to tell the Kage," Naruto said.
+
+The land had known for three weeks. Past the border stone, nobody did.
 
 He had said it before. Over eight years he had said it a dozen times, maybe twenty, up here on this roof. The first time had been a week after Sasuke came back from the moon, when Sasuke had still been gray in the face and not sleeping.
 
@@ -66,7 +68,7 @@ Konoha was two days' run from Kōgetsu and a day from Suna by the new road, and 
 
 "The old man won't like it," Naruto said.
 
-*The old man* was not Minato. It had not been Minato for twelve years. It was Homura, who had sat on Konoha's council since before either of them was born and who had never once in twelve years forgiven Kōgetsu for existing.
+*The old man* was not Minato. It was Homura, who had sat on Konoha's council since before either of them was born and who had never once in twelve years forgiven Kōgetsu for existing.
 
 "The old man doesn't call summits," said Sasuke. "The Hokage does."
 

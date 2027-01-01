@@ -140,7 +140,7 @@ Naruto lay on his back on the bench of the twelfth halt with his arms behind his
 
 "Is there?"
 
-"In the long-house well there's a cracked one." She ran her thumb along the cane. "He fell off it, in March."
+"In the long-house well there's a cracked one." She ran her thumb along the cane. "He came off it, the first week."
 
 Naruto turned his head on the bench to watch her. She had Haruka's long jaw and Haruka's way of sitting very still. She held the fork in her right hand, loosely, thumb resting easy on the worn shaft.
 

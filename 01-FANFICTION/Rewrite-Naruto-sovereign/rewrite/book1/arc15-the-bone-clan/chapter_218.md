@@ -146,7 +146,7 @@ Kaito was waiting outside the bench-house when Kenzō came back from settling th
 
 He stood under the eaves out of the drip, both sleeves tugged low to hide the bone guards, his hair plastered flat to his skull. He had a sheet of Kirie's counts folded in one hand, soft from handling.
 
-"They're making a list," Kaito said. "At Iron. Who goes down."
+"They're making a list," Kaito said. "Who goes down."
 
 "They will."
 

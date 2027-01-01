@@ -86,7 +86,7 @@ He stood in the ring with his hands clasped behind his back, and he did not make
 
 A woman on the moon. A lock with two halves. A shaft under the north mountains, four hundred and twelve rungs deep, and at the bottom an old woman sitting on a stone and counting. A will that wanted her to stop counting.
 
-"The lock breathes once a month," Minato said. "At the turn of the moon. The last breath was the twenty-seventh of May. The next falls on the night of the twenty-fifth, going into the twenty-sixth. Five nights from now." He looked round the ring. "We're going down before it breathes."
+"The lock breathes once a month," Minato said. "At the turn of the moon. The last breath was the twenty-seventh of May. The next one comes late on the twenty-fifth, going into the twenty-sixth. Five nights from now." He looked round the ring. "We're going down before it breathes."
 
 Kurotsuchi had her elbows on her knees. "Who's we?"
 

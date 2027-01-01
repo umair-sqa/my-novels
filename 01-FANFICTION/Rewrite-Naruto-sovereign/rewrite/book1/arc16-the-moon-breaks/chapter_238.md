@@ -24,7 +24,7 @@ The sound came first: a long dry scrape, and then a soft sound, a body going dow
 
 "Hey," Naruto said. "Hey. Hey."
 
-Madara's eyes were open. The rings in them had gone dim. He was breathing, short and shallow, and the raw wound in the middle of him had begun to bleed again in the dark.
+Madara's eyes were open. The rings in them had gone dim. He was breathing, short and shallow, and the raw wound in his side had begun to bleed again in the dark.
 
 "It is finished," he said.
 
@@ -46,7 +46,7 @@ He heard it start at the near rope and run outward. A long soft rushing sound, l
 
 The people holding them went down with them, catching them, easing them. A woman at the north rope sat down hard with a stranger's head in her lap. Old Hiroshi on his bucket leaned forward, rope still wrapped round his fist, and caught a falling boy against his chest.
 
-The feet had stopped. That was what Sasuke noticed. For seven days there had been the sound of feet, always, everywhere, the soft endless shuffle of thousands of people walking toward something they couldn't see. He had stopped hearing it after the second day.
+The feet had stopped. That was what Sasuke noticed. For seven days there had been the sound of feet, always, everywhere, first the walking, and then the scuff of thousands of people swaying where they stood, leaning toward something they couldn't see. He had stopped hearing it after the second day.
 
 Now it had stopped, and the silence it left was the loudest thing he had ever heard.
 

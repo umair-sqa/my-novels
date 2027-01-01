@@ -198,11 +198,11 @@ He tied it on himself. He went down to the bottom and up again with Akane callin
 
 ---
 
-The thread woke again on the evening of the twenty-seventh.
+The thread woke again at dusk on the twenty-seventh.
 
 Akane was in the yard with the Reds, doing the seventh round. Ren came running from the porch. He came straight across the wet ground and caught her sleeve and pulled, and Akane went.
 
-On the porch Hotaru was kneeling up on her pallet with both hands pressed flat to her chest. Kirie had the brush ready over a clean sheet. Okabe was there, and Naruto in the doorway, and Sasuke beyond the desk with his left eye open and the rings turning slowly.
+On the porch Hotaru was kneeling up on her pallet with both hands pressed flat to her chest. Kirie had the brush ready over a clean sheet. Okabe was there, and Naruto in the doorway, and Sasuke beyond the desk with the rings turning slowly in both eyes.
 
 Hotaru's lips were parted. She wasn't saying anything.
 

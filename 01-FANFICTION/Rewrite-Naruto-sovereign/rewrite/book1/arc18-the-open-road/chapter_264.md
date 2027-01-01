@@ -8,7 +8,7 @@ He sat at the small writing table set a little apart from the big one, in the sh
 
 It suited them both. Kirie hated sums, and he hated other people's sentences.
 
-Kenzō's people had moved the big table down into the middle of the crater, out of the wind. Masu's boys had made ten proper chairs to go round it, cut from the same pale limb, with the bark left on the legs. The seats were sanded smooth, and they were cool to sit on, even in August.
+Kenzō's people had moved the big table down onto the floor of the crater, between two of the great roots, out of the wind. Masu's boys had made ten proper chairs to go round it, cut from the same pale limb, with the bark left on the legs. The seats were sanded smooth, and they were cool to sit on, even in August.
 
 Okabe wrote the date. Under the date he wrote: *Matter: the door in the drill yard. Called by: the Hokage.*
 
@@ -72,11 +72,9 @@ Chōjūrō wanted numbers. How wide was the door. How many people could pass in 
 
 Gaara asked one question, quietly, in the middle of the noise. "Whose is it?"
 
-Nobody answered him.
+For a breath nobody answered him.
 
-Mifune answered first.
-
-He said that in Iron, by the old law, a land with no lord belonged to whoever first planted a banner on it and held it through a winter. Kurotsuchi said that sounded fair.
+Mifune was the first. He said that in Iron, by the old law, a land with no lord belonged to whoever first planted a banner on it and held it through a winter. Kurotsuchi said that sounded fair.
 
 The Raikage said that it sounded like Stone's tunnelers planting a banner in a field by Thursday. Saeko said that in Frost the old law was that the land belonged to whoever had been buried in it, and since nobody had been buried in it yet, it belonged to nobody, and could they please stop shouting.
 

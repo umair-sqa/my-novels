@@ -28,7 +28,7 @@ Minato took a lacquered case from inside his coat and opened it.
 
 The paper inside had gone the color of weak tea. The formula on it was his own, drawn at nineteen, in a hand he barely recognized: the center, the three rings, the eleven strokes that ran out from the center and through the rings and stopped. In the third ring, where the strokes met it, was the gap. You could only see it if you knew to look.
 
-"Kushina kept this in her sewing box," he said. "For twenty-odd years. Nobody thought to look under the thread."
+"Kushina kept this in her sewing box," he said. "Under the Hokage Rock, in the vault, with her wedding things. Twenty-odd years. Nobody thought to look under the thread."
 
 He laid it on the table and weighted the corners with four stones.
 

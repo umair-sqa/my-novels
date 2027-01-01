@@ -24,7 +24,7 @@ He reached for the nearest mark.
 
 He had put marks on all of them in the night. He had gone round the ring between flickers with a brush and a pot of ink and painted the formula on the inside of every wrist, every collar, every belt, while Kirie read.
 
-Akane had held out her arm without a word. Okabe had asked what the formula meant and then let him do it. And he had given a marked kunai to each of the guard, three-pronged, to wear at the belt.
+Akane had held out her arm without a word. Okabe had asked what the formula meant and then let him do it.
 
 Every one of those marks had just gone very far away.
 
@@ -134,7 +134,7 @@ Nanami was a small steady woman who had held the south ditch for a week. She loo
 
 "She would." Nanami's fingers scraped on the stone. "Go on, then. Fast."
 
-He took her by the wrist and reached for the door.
+He took her by the wrist. The ink he had painted there was a smear; the rock had scraped it off her. He reached for the door.
 
 It was harder this time. Far harder. The world was smaller now. Folding. He could feel the edges of it drawing in, and the closer they came, the heavier everything got. He pushed. He felt the formula catch and hold, and then begin to give way under him.
 
@@ -158,7 +158,7 @@ He came out on the bench-house step on his hands and knees.
 
 He was alone. He had carried nobody. He knelt there in the sun gasping, blood in his mouth, and reached at once for the way back, the small bright tug of a mark that had his own hand in it somewhere.
 
-There was none. He had given away his anchor. The last kunai. He had nothing on him now that was marked to that black world, no road back except through it.
+It was there. He threw himself at it, and the weight on the other side threw him off it, flat on the step, as a shut door throws off a shoulder. He reached again. Nothing in him would lift.
 
 Behind him, the bench-house door banged open.
 
@@ -198,7 +198,7 @@ Akane had got as far as her knees. She was staring at the empty place in the gra
 
 "When the world stops folding." He turned his head toward the trunk, toward the woman standing gray-faced at its foot. "When she lets go of it. When she has nothing left to hold it with."
 
-Akane got up. She took the cane in both hands and leaned on it and stood there, very straight, looking at the trunk.
+Akane got up. She put both hands on the cane and leaned on it and stood there, very straight, looking at the trunk.
 
 "Then let's take away what she holds it with," she said.
 

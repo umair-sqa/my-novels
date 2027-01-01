@@ -8,7 +8,9 @@ He had been told to. Naruto had said it the night before, at the bench-house, wi
 
 Now he stood on the Greenreach side of the ring, ten paces off, with water running off the brim of his hat and down the back of his neck, and the warm green dark of the forest all round.
 
-The ring stood upright in its cradle on the bare earth behind the flat stone, humming, and through it he could see the drill yard: frost on the fence, lanterns, breath going up white, and the people waiting in a line that went out of the yard and up the hill road and out of sight.
+The ring stood upright in its cradle on the bare earth behind the flat stone, humming. It was the fifth pair, and it had not shut since the last day of November.
+
+Through it he could see the drill yard: frost on the fence, lanterns, breath going up white, and the people waiting in a line that went out of the yard and up the hill road and out of sight.
 
 Hibiki stood at the head of the line on that side with the new blue book open against her chest. Kakashi stood at the ring's far edge with his hand on the steel.
 
@@ -28,7 +30,7 @@ Kenzō said nothing to any of them. He stood where they could see him. When they
 
 He counted them as they passed. He had not meant to. Aoi and her sons and the ox Bō, who stopped in the ring with all four feet planted and had to be talked through it by Kōta, one hoof at a time. The sisters from Mist, arm in arm under one oiled umbrella, which they closed at once and did not open again.
 
-Ryō with his hoe. The boy from the mill, carrying another family's baby because its mother had her hands full of hens. The weaver and her daughters and the loom in pieces on its cart, which stuck in the ring by one wheel until Kakashi lifted the corner and the whole cart jolted free.
+Ryō with his hoe. The boy from the mill, carrying another family's two-year-old because her mother had her hands full of hens. The weaver and her daughters and the loom in pieces on its cart, which stuck in the ring by one wheel until Kakashi lifted the corner and the whole cart jolted free.
 
 By the time the light came, gray-green and slow through the canopy, he had counted two hundred and six.
 
@@ -108,7 +110,7 @@ Her sons were watching her. She opened her hand and let the earth fall and wiped
 
 They sowed the first row by hand, all of them who wanted to, standing along the furrow with the rain on their backs.
 
-Kenzō took a handful from the sack and walked the furrow with the rest and threw it in arcs, as his grandmother had done in a field in the Land of Iron fifty years ago, a little at a time, left to right. The barley went down gold into the black. The children came behind and pressed it in with their bare feet.
+Kenzō took a handful from the sack and walked the furrow with the rest and threw it in arcs, as his grandmother had done in a field in the Land of Iron forty years ago, a little at a time, left to right. The barley went down gold into the black. The children came behind and pressed it in with their bare feet.
 
 When it was done, Kenzō went down to the ford.
 

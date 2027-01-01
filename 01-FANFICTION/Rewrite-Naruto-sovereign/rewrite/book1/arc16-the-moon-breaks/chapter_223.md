@@ -78,7 +78,7 @@ He read it that night by lamp.
 
 The bench-house had a back room with a cot in it for whoever kept the night watch on the register, and Kakashi took the night watch, because Kaito slept two doors down in the long-house with Masu across his threshold, and from the bench-house window Kakashi could see both doors.
 
-Outside, the land was very quiet. The column would be at the shaft by now, asleep in the pines, a day and a half up the north road, and the moon over the cold store was thin and late, four nights short of its turn. He had stopped looking at it much since June. So had everyone on the land.
+Outside, the land was very quiet. The column would be at the shaft by now, asleep in the pines, a day and a half up the north road, and the moon over the cold store was thin and late, four nights short of its turn. He had stopped looking at it much since the notice went up. So had everyone on the land.
 
 He sat on the cot with the lamp on the floor and the book on his knee, and read every line.
 
@@ -154,7 +154,7 @@ Kakashi opened the door. Daichi stood on the step in his work clothes with both 
 
 "Then twelve."
 
-Kakashi leaned on the doorframe and looked down at him. At the guards on both arms, scorched black on the outer face from March. At the pack. At the jaw.
+Kakashi leaned on the doorframe and looked down at him. At the guards on both arms, the rivets still bright. At the pack. At the jaw.
 
 "Why?" Kakashi said.
 

@@ -64,7 +64,7 @@ She had read that ring a thousand times since the winter. In the Count's books, 
 
 *Counted. Held. Ours.*
 
-Three words in the old script, running round in a circle, each one leaning into the next. And at the place where the circle closed, a small tight hook of a mark that she had always read as a full stop.
+Three words in the old script, running round in a circle, each one leaning into the next. And at the place where the circle closed, a small tight hook of a mark, with no dot under it, that she had always read as a full stop.
 
 She stared at the hook now, glowing on her palm, and something in the back of her head went cold and clear.
 
@@ -94,7 +94,7 @@ The girl was behind her in the doorway, with Ren. She had been there since the b
 
 Hotaru had seen them since the spring, since the first night by the long-house well, when her mother's had come up out of the water warm and low. Nobody else on the land could see them bare-eyed. Hinata and Neji needed the Byakugan, and Sasuke needed the eye that cost him.
 
-Hotaru saw them the way other children saw the weather. She had stopped telling people about it, because they went quiet and stepped back from her whenever she did.
+Hotaru saw them the way other people saw the weather. She had stopped telling people about it, because they went quiet and stepped back from her whenever she did.
 
 "Yes."
 
@@ -198,7 +198,7 @@ He put one finger on the page.
 
 "Yes," said Kirie.
 
-"Then this," said Okabe, "is a list of where to cut." He looked up at Sasuke. His face was very pale above his gray beard, and his hands on the book had begun to shake.
+"Then this," said Okabe, "is a list of where to cut." He looked up at Sasuke. His face was very pale, and his hands on the book had begun to shake.
 
 Sasuke did not answer at once.
 
