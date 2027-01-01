@@ -6,8 +6,6 @@ Shikamaru had slept four hours in six days and he could feel every one of the ho
 
 He had taken the head of the table, his notebook shut before him and a cup of tea going cold beside it. He waited for the room to fill. It filled slowly.
 
-Half the people coming in were bandaged. Darui came with his left arm strapped across his chest and sat down without a word. Minato had the sling off now and kept rolling the shoulder when he thought nobody saw. Gaara walked in beside Temari, and Kurotsuchi came in last with her coat wet from the rain and nodded to nobody.
-
 Sasuke came in on Naruto's arm.
 
 The bandage was still over his eyes, a clean white band from temple to temple. He walked straight and didn't stumble, and when Naruto steered him to a chair at the side of the room he sat and folded his arms and turned his face toward the windows as if he could see out of them.
@@ -15,10 +13,6 @@ The bandage was still over his eyes, a clean white band from temple to temple. H
 Ishiki was carried up the stairs on a chair by two of Tane's men, at his own insistence, against Tane's direct order. Tane came behind him with her green book and a face like a closed door.
 
 Madara had come up before anyone. He sat by the far window, as he had since before Shikamaru arrived, with his stick between his knees, watching the rain.
-
-Toki came in last of all, shook the water off his collar, and counted the room under his breath.
-
-"Twenty-three," he said, and sat down.
 
 ---
 
@@ -70,9 +64,7 @@ The rain had thickened. It ran down the east windows in long gray sheets and blu
 
 Shikamaru got up and crossed to the east window. His back ached. He leaned his hands on the sill and looked down at the black curve where the crescent had stood six days ago, and at the river beyond it, and at the low hills going away east into the rain.
 
-"So," he said, without turning round. "We can't watch every sky. There's too much of it. We could put a sensor on every roof in five nations and it wouldn't be enough, because by the time anybody on a roof feels them coming they're already through. Thirty-eight people found that out."
-
-Behind him the room was very quiet.
+"So," he said, without turning round. "We can't watch every sky. There's too much of it. By the time anybody on a roof feels them coming they're already through. Thirty-eight people found that out."
 
 "Every army I've ever studied," said Shikamaru, "every war my father ever fought, every war in the old books, the same thing decided it. High ground. Whoever has the hill sees the other side coming. Whoever has the hill chooses where the fight happens."
 
@@ -126,8 +118,6 @@ He turned his head toward Sasuke.
 
 His ringed eyes went round the table, over the bandaged faces. "It's how the moon was put there. I'd think the people who did it had the same idea."
 
-Nobody said anything.
-
 "Even if we built them," said Gaara slowly. "Twelve houses in the dark. Twelve rocks, with sensors on them. They'd still come. We'd only see them sooner."
 
 "Sooner is everything," said Shikamaru. "Sooner means the children are in the cellars before the sky opens. Sooner means the line's standing when they land and not still pulling its boots on. Sooner means Naruto and Sasuke are already there."
@@ -150,7 +140,7 @@ He closed the notebook.
 
 Toki raised his hand.
 
-He hadn't said anything since he counted the room. He sat in the second row, at its far end, with his notebook on his knee and the burn going up his neck pale in the gray light.
+He hadn't said anything all afternoon. He sat in the second row, at its far end, with his notebook on his knee and the burn going up his neck pale in the gray light.
 
 "The prisoner," said Toki. "When he came. Six days ago. He fell a long way before he landed, the whole field saw it." He looked up from his notebook. "Where did he open the sky?"
 

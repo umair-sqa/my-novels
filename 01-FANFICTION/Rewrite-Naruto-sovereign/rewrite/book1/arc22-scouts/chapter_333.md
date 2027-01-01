@@ -4,9 +4,7 @@
 
 The cell had been a root store until the tenth of April.
 
-Tane had kept potatoes in it herself the winter before, and carrots in sand.
-
-There had been the big crocks of pickled cabbage that Okabe's housekeeper made every autumn and nobody but Okabe could eat, too. On the afternoon of the ninth, with the meadow still smoking, Minato's people had carried all of that up the stairs and out into the yard.
+Tane had kept potatoes in it herself the winter before. On the afternoon of the ninth, with the meadow still smoking, Minato's people had carried them up the stairs and out into the yard.
 
 Karin had spent four hours on her knees on the clay floor with her chains and her brushes, and by evening there was a door on it with iron bars and a ring of black script round the frame that hummed if you put your hand near it.
 
@@ -62,8 +60,6 @@ Sasuke's blade had gone in under the ribs and out at the back and missed everyth
 
 She washed it with salt water and packed it and put her green light into it for an hour, steady and slow, and felt the pale flesh under her hands take the light and begin, slowly, to close.
 
-It healed faster than a man's would. She wrote that down.
-
 He said nothing. His face stayed to the wall. When she lifted his head to give him water he drank it, and when she put the cup of barley porridge to his mouth he turned his head an inch away, and she set the cup on the stool and went upstairs.
 
 On the eleventh she tried again with the porridge. On the twelfth too.
@@ -87,10 +83,6 @@ Darui was a burn and something worse than a burn. The black lightning had come b
 "It'll come back," said Tane. "Slowly. Next year, maybe."
 
 Darui nodded once, as if she had told him what time it was.
-
-Lee was in the next bed with his right forearm in splints and his left leg in a frame, grinning at her every time she came past.
-
-On the second day he was trying to do push-ups on one hand until Gai, two beds along, told him to stop because he was making Gai want to do them too. Chōjūrō was sitting up by the twelfth. Minato's shoulder knit in four days.
 
 Ishiki was at the end of the ward by the window, propped on pillows, with his ribs strapped and both forearms bandaged to the elbow, and he slept a great deal and woke up mild and polite and asked how everybody else was.
 

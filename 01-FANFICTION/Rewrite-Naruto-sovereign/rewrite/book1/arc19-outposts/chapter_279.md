@@ -6,8 +6,6 @@ Mifune's knees told him the weather before the window did.
 
 He woke at four in the small room behind the summit hall, where he had slept on the nights before summits for forty years, and lay still on the mat with his hands on his chest and listened to them. Snow, and plenty of it, and more coming. He had known it from the ache in the left one before he opened his eyes.
 
-He got up slowly. He washed in cold water, because the brazier had gone out, and dressed in the plain gray armor that was all he wore now, and tied his hair, and went out into the corridor with a lamp.
-
 The hall was dark and very cold. Kurogane's men had swept it the night before and laid the long table down the middle, twelve chairs and a thirteenth at the end for the witness, and set braziers along the walls ready to light. The floor shone. The pillars went up into the dark, and somewhere up there the snow was hissing on the roof tiles.
 
 Mifune stood in the doorway, his lamp raised toward the east wall.
@@ -28,9 +26,7 @@ He went down the hall and lit the braziers one by one with his lamp, and then st
 
 They came up the mountain road in the snow, one party after another, and Kurogane met each at the gate and brought them in.
 
-Kurotsuchi first, stamping, with snow in her hair and two Stone clerks behind her carrying a chest of papers between them on poles. The Raikage, by lightning, who arrived in a burst of steam on the top step and shook himself like a dog.
-
-Gaara and his sister. Chōjūrō with his glasses frosted white. Saeko, in furs, who looked slowly up at the bare high beams and gave a single nod, her chin lifting. The Rain envoy under a paper umbrella heavy with snow, which she closed on the step and shook out and propped against a pillar.
+Kurotsuchi first, stamping, with two Stone clerks behind her carrying a chest of papers on poles. The Raikage, in a burst of steam on the top step. Gaara and his sister. Chōjūrō with his glasses frosted white. Saeko, in furs. The Rain envoy under a paper umbrella heavy with snow, which she closed on the step and propped against a pillar.
 
 Okabe and Kirie, with their books. The monk, who had walked the last mile barefoot in the snow and whose feet, Mifune saw with a jolt, were not red at all.
 
@@ -86,8 +82,6 @@ Kurotsuchi wanted the fifth reduced to a tenth after five years; she had a sheet
 
 They went at each other for an hour, figure against figure, with the whole table watching, until Gaara leaned forward and suggested a fifth for five years and a tenth for five more, and both of them stopped, and bent over their sheets, and agreed it in the same breath.
 
-The Raikage wanted to know what *under arms* meant. Chōjūrō wanted to know whether a sea counted as a world or as part of one. Saeko wanted the held-back seat to be held back for coasts as well as small nations, and argued it well, and lost it, and did not seem to mind.
-
 The monk asked nothing at all. He sat with his bare white feet side by side on the cold floor and listened to every word with a small attentive smile.
 
 Naruto argued for clause five as if his life hung on it. Twice Kurotsuchi tried to soften it, *ask* to *inform*, *abide by* to *consider*. Twice Naruto stood up.
@@ -124,8 +118,6 @@ Kirie had written out thirteen copies of the terms on the best paper Iron could 
 
 They signed in order of seats, and Mifune watched each hand.
 
-Kurotsuchi signed fast, hard, as she did everything, and blotted it before the ink was dry. The Raikage gripped the brush in his one hand as if it might get away from him. Gaara's characters were small and very neat. Chōjūrō's sloped off the line. Saeko signed with a flourish and then added, under it, in smaller letters, *for the coasts.* Nobody stopped her.
-
 The Rain envoy took a long time. She held the brush over the paper for so long that Kirie leaned over to see whether she had understood. Then she wrote a single character, and set the brush down.
 
 Minato signed for the Leaf.
@@ -139,8 +131,6 @@ Naruto signed first, big and untidy, his brush running dry at the end of the las
 Mifune took it, and bent, and signed at the foot of every copy, one after the other, all the way down the table: *Witnessed. Iron.*
 
 When he straightened, his back cracked. Somebody laughed. Then they were all laughing, the whole cold table, even the Raikage, even Kurotsuchi with her hand over her face.
-
-The monk did not laugh. He sat smiling at the thirteen copies laid out down the table in the lamplight, the ink drying on them.
 
 ---
 

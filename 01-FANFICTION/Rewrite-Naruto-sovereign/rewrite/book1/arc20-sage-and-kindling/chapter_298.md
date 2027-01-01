@@ -56,22 +56,6 @@ They took a hundred. That was Tane's number.
 
 So the line was longer than the number, and every morning for four days Hibiki and Okabe sent people home.
 
-Some went easily. A porter from the river road with no drill card said he'd get one at the next drill and wanted to know the date, and Hibiki gave it to him. Two Grass women who had come through the ring together just to watch sat on the well wall and watched the whole morning, sharing a bag of roasted chestnuts.
-
-The boy at the end of the first morning did not go easily, and neither did his mother.
-
-"He's quicker than I am," the mother said. She had her hand flat on the table between the two books. "He can climb the barn roof without the ladder. He's strong."
-
-"He's nine," said Hibiki.
-
-"He's nearly ten."
-
-"The keepers didn't carry a child away from the ground before ten," said Hibiki. "Jūgo has it in his mother's book. They knew things about this that we're only finding out. Until Tane says otherwise, I'm going by them."
-
-The mother kept her hand on the table a while longer. The boy watched Hibiki's hands, and the dry leaf lying by the inkstone, and said nothing at all.
-
-Then they went.
-
 A young man from the north paddocks came at midday on the third morning, tall and sunburned, with a straw hat pushed back on his head. Hibiki knew him. Hiroki, Daigo's son, who drove the second ox cart at harvest and sang the whole way to the ring and back.
 
 "I've got the stance," he said, before he'd even sat down. "I've practiced it every night since August. Ask my father."
@@ -96,15 +80,7 @@ Hiroki looked at her for a long moment. He had his father's broad jaw and he set
 
 The White training came first, for those who had it, again. Tane would have no one sit under the tree who had not stood in the stance on the drill yard the week before, while a medic put two fingers on their wrist and counted.
 
-So for a week the drill yard was full of farmers.
-
-They stood in rows with their knees bent and their arms out, the old and the young together, in the cold of the early mornings. Kenzō walked the rows with his sword through his sash and corrected elbows. He said very little.
-
-Now and then he stopped beside someone and pushed gently on their shoulder with two fingers, and they swayed, and he waited until they had found their feet again, and moved on.
-
-Hibiki stood in the back row with the rest, because she had said she would.
-
-Her own network hummed under her ribs when she held the stance long enough. It was like hearing a kettle in another room.
+So for a week the drill yard was full of farmers, old and young together, standing in rows with their knees bent and their arms out, and Kenzō walking the rows with two fingers to push on a shoulder here and there.
 
 On the sixth morning she noticed the watchers.
 
@@ -142,15 +118,13 @@ Then the long part. Sitting.
 
 The medics walked the ring with their lanterns low, looking at fingertips. Tane walked behind them with her hands in her apron pocket. When a flare came, a hand going stiff, a breath going ragged, Tane would crouch and take that person's hand and press it flat to the root under them, and Jūgo at the trunk would breathe once very deeply, and it would pass.
 
-Hibiki wrote the times. All night, every night. The time of the spark. The time of each flare. The time of first light, when they stood up stiff and cold and went home to sleep.
-
 ---
 
 Ninety-seven took.
 
-Three did not.
+Three did not. One took the spark and lost it before morning, and nobody knew why. One was an old man from the hill farms who simply said, at about midnight, that he'd changed his mind and would rather not, and went home to bed. Hibiki wrote *withdrew before spark* and underlined it once, because it had been in the paragraph and he had used it.
 
-The first was a porter called Ikuo, from the river road, who sat under the tree all night with his eyes shut, and opened them at dawn, and held out his palm with a leaf on it. The leaf lay there.
+The last was a porter called Ikuo, from the river road, who sat under the tree all night with his eyes shut, and opened them at dawn, and held out his palm with a leaf on it. The leaf lay there.
 
 Naruto tried him again the next night. Nothing. He tried a third time, and Tane put her hand on his arm and said, "Two is the rule. We made it two."
 
@@ -159,12 +133,6 @@ Naruto tried him again the next night. Nothing. He tried a third time, and Tane 
 "Two."
 
 Naruto sat back on his heels. Ikuo turned his palm to the lantern, and then he closed his hand round it and put it in his pocket, and stood up, and thanked them, every one of them, by name, and walked home across the frost.
-
-The second was an old man from the hill farms who simply said, at about midnight, that he'd changed his mind and would rather not, and Naruto took his fingers away and the old man went home to bed. Hibiki wrote *withdrew before spark* and the hour, and underlined it once, because it had been in the paragraph and he had used it.
-
-The third was Fumi's cousin from the Mist refugees, who took the spark and lost it before morning. Tane sat with her three hours, holding her wrist and saying nothing. At sunrise the girl's hands were as warm as anyone's and the leaf on her palm did not move, and nobody knew why.
-
-Tane wrote that last one herself. She took the brush out of Hibiki's hand to do it.
 
 ---
 

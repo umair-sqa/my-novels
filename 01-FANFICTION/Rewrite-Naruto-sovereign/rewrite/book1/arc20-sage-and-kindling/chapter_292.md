@@ -26,15 +26,7 @@ The old toad had been looking at it for a quarter of an hour. Once he'd reached 
 
 "Tell it again," he said at last. "The night it came. From the beginning."
 
-Naruto told it again. The birds going over. Kōta at his door. The wall. The grazer going green and still with its mouth open.
-
-The bull putting its roots down and drinking, and Jūgo kneeling with his bare feet in the dirt, letting it go down through him into the ground, and his arms gray to the shoulders. The morning, the gray plain to the north, the jungle to the south.
-
-Sakura told the part after. The grazer's heart, one beat in ninety breaths. The ground full under the gray. The green shoots coming up through the cracks.
-
-The grazer's eye opening on the fifth of July, and the crust cracking off its face, and how it had stood there for the rest of that day, gray and stiff and blinking, while she and Tane fed it water by the cupful.
-
-The next morning it had taken one slow step, and by the eighth had walked off south into the forest dragging its stone tail, the gray flaking off its flanks behind it like old paint.
+Naruto told it again, all of it, from the birds going over to the gray plain in the morning. Sakura told the part after: the grazer's heart, one beat in ninety breaths, and the eye opening on the seventh day, and how it had walked off south into the forest dragging its stone tail, with the gray flaking off behind it like old paint.
 
 "And Jūgo?" Fukasaku said.
 
@@ -109,10 +101,6 @@ They sat on the training rock in the afternoon, the three of them, with the oil 
 "Because it kills crowds." Fukasaku pointed his staff down at the terraces without looking. "Because that's what a crowd looks like, after."
 
 Naruto looked down at the field. From up here the statues looked small. There were a lot of them.
-
-He sat with his hands between his knees and the rock warm under him, and for a moment he was sixteen again, on this exact spot, with oil on his arms and the staff waiting, and Pervy Sage only a week dead and the whole world gone too big.
-
-He'd come up the mountain to get strong enough that nobody else would die. He'd sat here and let it fill him, a little at a time, with an old toad watching his face.
 
 One student. One toad. One month.
 

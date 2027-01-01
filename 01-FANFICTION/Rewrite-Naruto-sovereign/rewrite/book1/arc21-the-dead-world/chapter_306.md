@@ -26,8 +26,6 @@ She had seen the lines a thousand times.
 
 She had learned them first from the inside of her own palm, upside down, as a girl in the Matron's house, before she knew they were letters. Later she had learned them from the Count's ledgers on the land, a page at a time, with Sasuke reading ahead of her and Okabe writing down what the two of them agreed.
 
-She taught them now, two mornings a week, to the clerks of the five villages, who came to the land and sat on benches in the cold and copied.
-
 She knew these three. She would have known them in the dark by touch.
 
 *Counted. Held. Ours.*
@@ -60,8 +58,6 @@ This road had nothing in common with Madara's. His had felt to Kirie like a plan
 
 There were no stars over it either.
 
-They walked. She found that she was counting again. She stopped herself and then let herself go on, because the counting was something to do with her mind, and an empty mind was no use to her out here.
-
 At a thousand and twelve paces there was another post.
 
 It rose at the left edge of the road, black, waist-high, exactly like the first. *Counted. Held. Ours.* And under the three words a different number, thirty-nine, and a sign she didn't know, and no cut.
@@ -83,10 +79,6 @@ Kirie stared into the black and saw only black.
 "To a world. Thirty-nine." He let his hand fall. "Forty was the one we just left. They count them along the road. Like a farmer counting his fields from the lane."
 
 "And no cut means they haven't eaten it."
-
-"Yet."
-
-Behind them Madara said, "Walk while you think. I won't stand here."
 
 ---
 
@@ -169,8 +161,6 @@ Then Sasuke walked forward to it, slowly, and crouched.
 Kirie went up beside him.
 
 It was the size of a large man, or had been. It was white and hollow, and split open all along its back from the neck to the base of the spine, and empty inside: a shell, thin as paper in places, with the shape of arms and legs and a head.
-
-Its face was only a face in outline. Two shallow dents for eyes. No nose. A long slit for a mouth that had never opened.
 
 Kirie had seen the white ones only in drawings. Okabe kept a folder of them from the great war, sketched by Leaf scouts who had fought them by the thousand. They had looked very like this.
 

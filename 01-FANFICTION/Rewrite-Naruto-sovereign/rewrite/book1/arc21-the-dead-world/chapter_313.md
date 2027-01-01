@@ -28,8 +28,6 @@ Okabe put a hand flat on the nearest shelf and kept it there.
 
 "Kirie's copying those," said Natsu quietly.
 
-"I know." He took his hand away. "Somebody wrote all of it out with care, and somebody else came afterward and wrote over the top with a chisel. I've kept records for forty years, Natsu. I know which of those two I'd rather have been."
-
 The monk was waiting outside on the steps. He had his patched robe tucked up into his belt and his bare feet set together on the stone, and he nodded to Okabe as if they met at the market every week.
 
 "You'll want to count them," said Ishiki.
@@ -49,6 +47,8 @@ He had imagined them, from Kirie's notes. He had imagined something like a viney
 They ran away from him in a straight line until his eyes couldn't separate them any longer, and on each side of that line was another, and another, out across the plain until the plain went pale and stopped.
 
 Most of the hands were empty. In some of them a white shape lay curled on its side. They were smaller than the ones by the stump that Kirie had drawn. The field had been sown more than once, Ishiki said, and the last sowing had been in a hurry.
+
+"They were laid flat," the monk said, when he saw Okabe looking. "The root shrinks as it dries. The hand closes."
 
 "Nobody touches the husks," said Sasuke behind him. "Stakes go in the ground between cradles. Chalk goes on the root. Nothing goes on them."
 
@@ -92,39 +92,19 @@ Okabe wrote it in his own book, under the date. *First square, near the town. On
 
 ---
 
-In the afternoon they measured a row.
-
-Sasuke went with them, and Ishiki, and four of the Whites with the cord. They walked it end to end, laying the cord out and pegging it and lifting it and laying it again, and Natsu counted the lengths aloud. The light didn't move. Okabe had read that in Kirie's notes, too. A dead world kept a dead sky, gray and even, with no shadow under anything.
+In the afternoon they walked a row end to end, laying the cord out and pegging it and lifting it and laying it again, and Natsu counted the lengths aloud. The light didn't move. A dead world kept a dead sky, gray and even, with no shadow under anything.
 
 The row ran eleven thousand paces before it stopped at a ditch of bare earth. Past the ditch the next field began.
 
 "It's all the same field," said the monk. "The ditch is only for walking."
 
-Okabe stopped at the ditch and leaned on his knees to get his breath. "How much further?"
-
-Ishiki lifted one thin arm and pointed past the ditch, and then past that, and then turned slowly round, pointing, until he faced the great gray wall of the stump behind them. "Right round," he said. "It's a ring. They always plant in a ring."
-
-Sasuke said nothing. He walked to the nearest of the great roots where it rose from the plain like a hill, and went up the bark in five long steps, and stood on top with his cloak hanging still in the dead air. He stayed up there. His face was set hard when he climbed back down.
-
-"He's right," Sasuke said. "It goes round."
+Okabe leaned on his knees to get his breath. Ishiki had lifted one thin arm and was turning slowly with it, pointing, until he faced the great gray wall of the stump behind them. "Right round," he said. "It's a ring. They always plant in a ring."
 
 ---
 
-They camped that night in the library, on the stone, with a charcoal fire in an iron pan because nothing on the dead world would burn. The Whites slept in a row along the shelves like a ward of patients. Natsu sat up with the slates and a lamp.
-
-Okabe lay awake and listened to Natsu's brush.
-
-On the second day they counted two more squares, one halfway out and one at the far edge of the ring, beyond the ditch, where the rows grew ragged and the ground was cracked in long lines. Sasuke took them there and back through a small fold of his own, because the walk would have taken a day and the Whites wouldn't have lasted it.
-
-The middle square came out at one in nineteen. The far square at one in seventeen, with more torn cradles than the others and a wide lane trodden flat through the middle of it, toward the road.
+On the second day they counted two more squares, one halfway out and one at the far edge of the ring. The middle one came out at one in nineteen. The far one at one in seventeen, with a wide lane trodden flat through the middle of it, toward the road.
 
 "They agree," said Natsu.
-
-"Near enough," said Okabe. "Write down that they're near enough, and write down how near."
-
-Natsu wrote it.
-
-The Whites paced out the width of the ring at three places, and Sasuke went up the roots twice more to see where it curved.
 
 By the end of the afternoon the youngest White couldn't stand, and two of his friends carried him back to the library between them with his arms over their shoulders, and Okabe called the counting finished. He sent the twelve of them home through the eighth bay ahead of him, with a note for the medics.
 

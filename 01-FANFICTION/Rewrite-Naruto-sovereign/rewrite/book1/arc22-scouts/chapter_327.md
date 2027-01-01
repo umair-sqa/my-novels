@@ -4,11 +4,7 @@
 
 Suzu told it standing up, in front of every Kage alive, and her voice didn't change once.
 
-Kakashi watched the room while she talked. He had learned that a long time ago. You could hear a story later from the clerk's copy. What the room did while it was told, you only saw once.
-
-The Raikage leaned forward over his big knotted hands. Gaara sat stone still.
-
-Kurotsuchi had her arms folded high on her chest, and when Suzu came to the ice wall flying across the burning town to the young man's palm, the arms tightened.
+The Raikage leaned forward over his big knotted hands. Kurotsuchi had her arms folded high on her chest, and when Suzu came to the ice wall flying across the burning town to the young man's palm, the arms tightened.
 
 Mei sat beside Suzu's empty chair in her plain gray cloak with her eyes on the floor the whole time, on one board, and never lifted them.
 
@@ -74,13 +70,7 @@ Kakashi's glance went to the back wall. Sasuke's face hadn't moved. His hands ha
 
 "Suzu hit the little one."
 
-"With her ice."
-
-"She kept it on her."
-
-They were both right. Kakashi let them go another round. It was the right argument, and it needed to be had out loud, by people who would be standing in the field.
-
-Then he put his hand up. The room turned.
+Kakashi put his hand up. The room turned.
 
 "What isn't thrown?" he said.
 
@@ -88,13 +78,9 @@ He stood up so they could see him.
 
 "Everything Ishiki says he takes is something we send away from ourselves," Kakashi said. "So what don't we send away? A fist. A blade in a hand. A thrown kunai is steel; there's nothing in it for him to drink. Gai's legs. Lee's legs." He turned his head. "Suzu's ice. She didn't throw it. It stayed on her, wound round her arms, and he couldn't find the end of it."
 
-He held up his own right hand.
-
-He had been doing it in the drill yard for years, on and off, since the summer of clause nine, when a strike had gone out of him on the north road and a little of it had stayed behind.
+He held up his own right hand. He had been doing it in the drill yard for years, on and off, since the summer of clause nine, when a strike had gone out of him on the north road and a little of it had stayed behind.
 
 It came up now at the edges of his fingers, at the knuckles, a fine bright crackle of lightning that ran over the skin and stayed there, thin as a hair, never more than a hand's width out.
-
-It stayed on him. It always had. No amount of trying had ever made it leave him; that had always been its weakness.
 
 "I can do this for about a minute," he said. "Then I can't feel my hands for an hour. I've always thought of it as a failure. A Chidori that never got thrown." He let it go out. "I think I've been wrong."
 
@@ -137,8 +123,6 @@ Naruto had his eyes half closed. Kakashi could see him listening inward, the loo
 ---
 
 Shikamaru waited until they had finished, and then he laid it out.
-
-He held a sheet of paper and never once glanced down at it.
 
 "He'll come here," he said. "To the land. He told Kenzō he'd come to see the rest, and this is the rest. The gates are here. The man who cut his thread is here. And he wants to see what Naruto is, because he counted chakra at Greenreach and he'll have felt Naruto from the other side of the plain."
 

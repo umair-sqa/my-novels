@@ -6,7 +6,7 @@ There were forty-one letters, and Okabe had read every one of them twice.
 
 He had them in four piles on his kitchen table at five in the morning, by the lamp, with his tea going cold at his elbow. Stone, eleven. Cloud, nine. Mist, seven.
 
-The rest in a heap: Sand, Frost, two from the Daimyō of Fire's treasurer, one from a merchant house in Tanzaku that he had never heard of, one from a village headman in the Land of Rice written in a hand so careful it must have taken all night.
+He had them in four piles on his kitchen table at five in the morning, by the lamp, with his tea going cold at his elbow. Stone, eleven. Cloud, nine. Mist, seven. The rest in a heap.
 
 They all asked the same thing in different words. The ring in the drill yard. The country on the other side of it. Was it true. Could they have one.
 
@@ -18,9 +18,7 @@ Okabe sat back and rubbed his eyes. Then he took a clean sheet of paper and bega
 
 He had the sum by eight. He set his pencil down beside the last column and stared at the page without moving.
 
-Greenreach had been sown three times now. The calf had stripped the first sowing; the second had come up whole, and Kenzō's people had fenced it with hazel, and the bull had watched them do it and let it be.
-
-By the end of February, if the rain held, those strips would feed the outpost. By midsummer they would feed it twice over. If there were twenty outposts on twenty worlds, every one of them as rich as that black ground by the ford, then nobody in the world would go hungry again.
+By midsummer the strips at Greenreach would feed the outpost twice over. If there were twenty outposts on twenty worlds, every one of them as rich as that black ground by the ford, then nobody in the world would go hungry again.
 
 And every grain of it would come through a ring. And every ring, in the end, came through one man's left eye.
 
@@ -60,8 +58,6 @@ Okabe had not expected it. He put his pencil down very carefully and took the fo
 
 "Each pair takes Masu a week at the forge. Each pair takes Kakashi or the Hokage at the far end on the day it opens. And each pair takes Sasuke, with the eye open, for the last mark." He laid the paper flat. "We can make maybe one pair a month. Two, if nobody sleeps."
 
-There was a silence.
-
 "Then teach it," said Kurotsuchi. "Give Stone's sealers the formula. We've got good sealers. We'll make our own."
 
 "No," said Minato.
@@ -85,8 +81,6 @@ He put his one hand on the table. It was a big hand, and it was shaking very sli
 "We fought a war to stop one Uchiha deciding what the whole world gets to have. I lost my arm to another one before it had even started. And now we sit here on cushions and we pass him the same thing on a plate."
 
 The crater was very quiet. Snow slid off a branch of the white tree and fell in a soft lump on the table.
-
-Naruto had gone still against the trunk. Minato had his eyes on his son. The monk was smiling at nothing, his hands in his lap.
 
 Sasuke stood up.
 
@@ -168,11 +162,9 @@ It was Mifune who spoke next.
 
 All morning he had kept silent. He sat on the west side of the table in his plain armor with his hands on his knees, an old man with a white topknot and snow on his shoulders, and when he cleared his throat the whole table turned to him as if he had struck a bell.
 
-"A thing this size," he said, "should not be agreed in a hole in the snow, with everyone cold and half the table watching your eye." He inclined his head to Sasuke, very slightly. "Forgive me. I mean no offense."
+"A thing this size," he said, "should not be agreed in a hole in the snow, with everyone cold and half the table watching your eye."
 
-"None taken."
-
-"It should be written down. All of it, the terms, the shares, the seat held back, the bull the size of a hill. Written down slowly, by people who have had a night's sleep, in a room with a fire."
+"It should be written down. Slowly, by people who have had a night's sleep, in a room with a fire."
 
 Mifune's gaze went slowly round the ten chairs, stopping on every face. "Iron has kept the neutral ground for a hundred years. We kept it through four wars. I would like to keep it through this."
 

@@ -10,8 +10,6 @@ He opened his left eye wide.
 
 The road showed then. It ran ahead of them, a band of faint gray ripples, no wider than a cart track, laid across nothing. At its edges the ripples thinned and frayed and stopped. Past the edges there was only the dark.
 
-He searched it for stars and found none. In the summer, up on the Gate Hall's roof, he had counted the stars over the land until Naruto fell asleep against his arm. Here there was nothing to count. The black went on in every direction and had no bottom.
-
 "Keep to the middle," said Madara, ahead of him. "Both of you."
 
 His voice sounded close and flat, with no echo. He was walking at the pace he walked to the drill yard every evening, his stick tapping on a floor that made no sound, the blanket round his shoulders.
@@ -30,9 +28,7 @@ This was something else. This was a corridor, and it had length.
 
 They walked. Kirie began counting her steps under her breath, a clerk counting coins, and stopped at four thousand and began again. Sasuke kept his eye on Madara's back.
 
-The old man rested twice. He didn't sit, because there was nothing to sit on, but he stopped and leaned on his stick with both hands and stood with his head down, breathing, and Sasuke and Kirie stood behind him and waited. The cold was dry. It cracked Sasuke's lips. It got into the joints of his fingers.
-
-"You walked this alone," Sasuke said, at the second rest.
+"You walked this alone," Sasuke said, the second time the old man stopped to lean on his stick.
 
 "Twice."
 
@@ -53,8 +49,6 @@ Madara stopped at the edge of it and turned round.
 The air on the other side smelled of dust and old grass.
 
 They came out onto a road. A real one, made of fitted gray stones, each one cut square and set flat, with a gutter running down one side. Weeds grew between the stones. A dry wind was blowing along it, carrying grit, and the light was the low orange light of the end of a day.
-
-Sasuke turned in a circle.
 
 A town lay round them. Houses of pale brick with flat roofs and round windows, set along the paved road in rows.
 
@@ -134,7 +128,7 @@ He weighed it in his hand and put it in his coat.
 
 ---
 
-The sun went down behind the purple hills while they sat by the stump and ate the rice balls Naruto had given them. They were cold and too salty. Naruto always made them too salty. Kirie ate two. Madara ate one, slowly, and then sat with his hands round a cup of water Sasuke had drawn from the well.
+The sun went down behind the purple hills while they sat by the stump and ate the rice balls Naruto had given them. They were too salty. Naruto always made them too salty.
 
 When it was full dark the stars came out over the eaten world.
 

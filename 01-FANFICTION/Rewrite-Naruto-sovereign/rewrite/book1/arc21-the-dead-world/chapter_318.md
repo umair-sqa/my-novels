@@ -16,11 +16,7 @@ The Council's law had gone out on the fourth of January, eight copies in Natsu's
 
 By February the line was three hundred long every morning, and it was not the medics.
 
-Tane walked down it in the lantern light with her book, as she did every morning. She knew some of the faces by now. Most she didn't.
-
-A big Cloud farmer in a sheepskin, with a paper from his village headman pinned to his coat so that he wouldn't lose it.
-
-Two sisters from the Stone quarries with the gray dust still in the creases of their knuckles. A Sand porter.
+Tane walked down it in the lantern light with her book, as she did every morning. A big Cloud farmer in a sheepskin, with a paper from his village headman pinned to his coat so that he wouldn't lose it. Two sisters from the Stone quarries with the gray dust still in the creases of their knuckles.
 
 A woman from a Mist fishing village with a baby inside her coat, who had walked four days to reach the ring and would have to be told that she couldn't sit the night with the baby and couldn't leave it, and who would cry, and then would come back in the spring.
 
@@ -38,13 +34,11 @@ Tane read the paper twice. Then she wrote him into the book, *Hidemi, Leaf, 71, 
 
 ---
 
-The numbers wore on Okabe. Tane could see it on him by the middle of the month, in the long room, when she brought the night's book in and laid it on his table. He would turn the pages with one finger and his lips would move.
-
 There were two people in the world who could light a network. Naruto, and Karin.
 
 The law said twenty. For February, and only February, the bench had signed a paper that let Naruto do forty, if he was careful and Tane stood at his elbow and stopped him.
 
-Karin could do twenty, and slept until noon afterward with her hand pressed flat over her own breastbone, and wouldn't talk to anybody before she'd eaten. Sixty a night. Four nights a week, because Tane wouldn't let either of them go more than that, and nobody, not even Naruto, argued with Tane about the green book.
+Karin could do twenty, and slept until noon afterward with her hand pressed flat over her own breastbone, and wouldn't talk to anybody before she'd eaten. Sixty a night, four nights a week.
 
 Two hundred and forty a week.
 
@@ -81,8 +75,6 @@ Hinata came on the seventeenth, with two of her cousins, a quiet young man calle
 They sat in the third ring through a whole night with their eyes open and the veins standing out at their temples, watching Karin light twenty farmers from Fire Country one at a time.
 
 Tane sat with them, with the green book. Toward two in the morning the cold got into everybody's feet, and Tokuma went to fetch tea from the shed, and came back with it, and handed the cups round without taking his eyes off Karin's hands.
-
-Nobody spoke much. When Karin finished with each farmer she would lean back on her heels and breathe, and wipe her palms on her coat, and say "Next," and the next one would come and lie down on the stone.
 
 At four in the morning Rinko said, very quietly, "I can see where she opens it."
 
@@ -170,9 +162,7 @@ He nodded once, hard, and stepped out of the line, and walked off up the south l
 
 On the twenty-sixth she sat late in the shed with the lamp turned down and Okabe's pen, and made the list for the spring.
 
-Everyone who had come in February and been turned back for the cold. Everyone who'd been told to come again when the weather turned. Everyone on the villages' papers who hadn't yet had a night.
-
-The Mist woman with the baby. The two quarry sisters, who had come together and wanted to sit together. The old man from the Leaf, who'd had his first night on the eighth and his second on the twenty-second and could light his own stove now, and who'd brought his granddaughter's name in on a slip of paper because she was fifteen and wanted to come too.
+The two quarry sisters, who had come together and wanted to sit together. The Mist woman with the baby. The old man from the Leaf, who could light his own stove now, and who'd brought his granddaughter's name in on a slip of paper.
 
 She wrote it all out by hand, as she wrote everything, and numbered every line.
 

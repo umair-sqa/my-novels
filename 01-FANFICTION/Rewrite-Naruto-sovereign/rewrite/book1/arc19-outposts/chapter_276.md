@@ -24,8 +24,6 @@ They watched her pin the notice. When she stepped back, they all leaned forward 
 
 "It rained the whole time I was there," said Hibiki. "Three days. It's warm. You can stand in it."
 
-The woman turned to her husband. They said nothing to each other. He shifted the boy higher on his back.
-
 At half past six Okabe backed out through the bench-house door with the long table on his shoulder, and Hibiki ran to take the other end.
 
 ---
@@ -50,7 +48,7 @@ She sat down. Her hands were cold, so she put them between her knees for a momen
 
 His name was Daisuke. His wife was Rin, and the boy was Tōru, aged four, and they came from a village in the Land of Earth that had been under the Stone's quarries before the war and under the war after that. They had come to the land in the fourth year. They had worked the bean fields on the south slope ever since.
 
-"Why do you want to go?" Hibiki asked. It was not on the form. Okabe had not told her to ask. She asked anyway, because she wanted to know.
+"Why do you want to go?" Hibiki asked. It wasn't on the form.
 
 Daisuke did not answer right away. His wife answered for him.
 
@@ -66,8 +64,6 @@ The widow with the ox was called Aoi. She came from the Land of Wind, from a far
 
 Okabe chewed on that. Then he nodded at Hibiki, and Hibiki wrote *Bō, ox,* under the sons.
 
-The two old women under the blanket were sisters, Fumiko and Setsu, from Mist, from a fishing village on an island that no longer had a fishing village. They wanted to live by a river. They wanted, Setsu said, to die by one, in about twenty years, and not before.
-
 The boy with the hoe was named Ryō. He was fifteen, and he was from the land. He had been carried in on somebody's back in the first winter, three years old, and he remembered nowhere else.
 
 "Somebody has to be first," he said, when she asked him why.
@@ -76,9 +72,7 @@ The boy with the hoe was named Ryō. He was fifteen, and he was from the land. H
 
 By nine o'clock, under a sharp north wind, the line went right across the square and down the hill road past the cold store.
 
-Hibiki stopped looking up to see how long it was. She looked at the person in front of her, and wrote, and said the next name. She had a trick she had kept since she was six: she said every name back to the person who gave it, once, out loud, so that it went in. It slowed her down. It meant she never had to ask twice.
-
-A family of five from Sand, a weaver and her husband and their three daughters, who brought a loom in pieces on a handcart. A blacksmith from Stone, who had a burn scar up one side of his neck and asked if Greenreach had iron.
+A family of five from Sand, a weaver and her husband and their three daughters, who brought a loom in pieces on a handcart. A blacksmith from Stone, who asked if Greenreach had iron.
 
 A boy of fourteen, alone, who said his parents had sent him to sign for them because they were at the mill, and who turned out to have no parents and to work at the mill himself. Okabe sat back and studied him. Then he said, "Put him down as his own household," and Hibiki did.
 
@@ -154,21 +148,13 @@ Hibiki ruled a line through the name, very neatly, and wrote *staying* beside it
 
 Sakura came down from the hospital a little after eleven with two of her medics and a second table, and set it up beside theirs.
 
-She had her own paper, and she pinned it to the white tree under Hibiki's notice. It was short. It said that every soul who meant to cross would be seen at the hospital first. That nobody with a fever crossed, or a cough that would not go.
-
-That babies under one year would wait for spring. That there would be a medic living on the far side from the first night, and that the first medic would be Sakura's own choosing, and would not be argued with.
-
-A man in the line said, loudly, that the rain was warm and his mother's cough would get better over there.
-
-Sakura went and found him in the line and talked to him for a while, standing close, with one hand on his arm. Hibiki could not hear what she said. When she came back to her table, the man was still in the line, but his mother had gone home.
+She had her own paper, and she pinned it to the white tree under Hibiki's notice. It was short. Every soul who meant to cross would be seen at the hospital first. Nobody with a fever crossed. There would be a medic on the far side from the first night, and the first medic would be Sakura's own choosing, and would not be argued with.
 
 ---
 
 Naruto came down at noon with Sasuke a pace behind him.
 
 The line saw them and changed. People straightened. A few of the children pointed. Naruto waved at the children and pulled a face at one of them, and the child shrieked and hid behind her father.
-
-Sasuke stopped by the ledger and read down the open page, fast, his eyes running down the names like rain down a gutter. Then he looked up at Hibiki and nodded, very slightly, once.
 
 "How many?" said Naruto.
 
@@ -200,7 +186,7 @@ The line did not end at dusk.
 
 Okabe lit a lantern and hung it from the lowest branch of the white tree, and Sakura's medics lit another, and they went on. Kenzō kept his seat at the table's far end and asked each household one question, the same one every time: *What can you do?* People answered him.
 
-Farmers, mostly. A potter. Two carpenters. A woman who could set bones. A man who said he could sing, and who sang, there in the dark square, half a verse of something from the coast, until his wife pulled him away by the sleeve.
+Farmers, mostly. A potter. Two carpenters. Two old sisters from Mist, Fumiko and Setsu, who wanted to live by a river and, Setsu said, to die by one, in about twenty years, and not before.
 
 At nine o'clock the last family signed. The square was empty except for the three of them and the lanterns and the white tree.
 

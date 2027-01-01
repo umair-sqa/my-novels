@@ -24,15 +24,9 @@ She sat down at it that night and wrote six hundred names.
 
 ---
 
-The watch was six.
-
-Kirie and Toma, because the land had asked them and they had said yes the same evening without needing to talk about it first.
-
-Then four Purples from Akane's guard, who came in pairs and went in pairs: Shōta and Bunta, who had been on the Greenreach survey together and argued about it still; and Haru and Noriko, who had come up through the White ranks the same year and finished each other's sentences when they were tired.
+There were six of them on the watch. Kirie and Toma, because the land had asked them and they had said yes the same evening, and four Purples from Akane's guard, who came in pairs and went in pairs and argued in pairs.
 
 They kept the land's time by Okabe's clock, a fat brass one on a shelf above the stove box, because the dead world kept none of its own. The gray light overhead never changed. No dawn came, and no dusk. After the first week Kirie stopped looking up when she went out. The clock said when it was morning. The clock said when to sleep.
-
-The Purples did two hours on the door, two hours in the watch room on Toma's boards, and went home through the bay every second day to sleep in a bed and eat something hot.
 
 Kirie and Toma stayed four days at a time. On the land they lived above the chandler's. Here they lived in a room the size of a ferry cabin, with a desk and a stove box and a cot Toma had slung from the wall on ropes, so that it swung when either of them turned over.
 
@@ -49,10 +43,6 @@ That was the strange part. She had thought the dead world would always raise the
 She copied. She went down the shelves one tablet at a time, as in January, and turned each one over, and read the edges in the people's hooked script that she could read on her own now, slowly.
 
 She wrote the names into the blue books in the land's script. Asel's lists, and Hem's. Long lists of the river houses and the high fields and places she had no word for yet. Potters, weavers, a family who kept bees, a whole street of fishermen, the old and the young and the babies who weren't named yet.
-
-By the tenth of March she had filled four blue books and started a fifth.
-
-The Purples brought her more paper through the bay. Natsu sent the paper, and a note with it in his small square hand: *Okabe says copy everything twice. One for the land's shelf.* So Kirie copied everything twice.
 
 Ishiki came most days. He would sit in the doorway of the watch room with his feet out on the stone and read the hard places for her, the cramped corners where the scratches ran together.
 
@@ -92,13 +82,9 @@ They began because of the stakes. Chōjūrō had written to the land after the C
 
 So they walked.
 
-The first night all six of them went together, with two lamps, because nobody wanted to be first. They went out past the barley and the river houses and into the rows, and walked a long loop out to Okabe's middle square and back, and found nothing but their own old prints and the Whites' and the chalk marks on the cradle roots, gone faint.
+The first night all six of them went together, with two lamps, because nobody wanted to be first. They found nothing but their own old prints and the Whites', and chalk marks gone faint. The second night two of the Purples went, and came back quiet.
 
-The second night Shōta and Bunta went, and came back arguing about whether one of the full cradles had been nearer the lane than before.
-
-The third night Haru and Noriko went, and came back quiet.
-
-The fourth night Toma went by himself.
+The third night Toma went by himself.
 
 Kirie hadn't known he was going to. She looked up from the desk and the lamp was gone from its hook, and the door was shut, and through the gap under it she could see the light going away across the library floor toward the steps.
 
@@ -122,13 +108,9 @@ She didn't argue with him. She had learned, over the years, which of Toma's idea
 
 After that he went most nights.
 
-He'd sit with her until ten by the clock, while she wrote, mending something or carving something or doing nothing much. Then he'd get up, roll his shoulders, and take the lamp down off its hook.
-
-He told her about the rounds when he came back, in a few words, as he used to tell her about the river after a day on the boat.
-
 The chalk on the cradle roots in Okabe's first square had almost worn away now; he'd marked it again with a lump of chalk from his pocket. The barley was nearly ripe again. The lanes toward the road were still trodden flat, and nothing new in them. Most nights, nothing.
 
-He had a habit, she found out, from Haru. He touched each cradle as he passed. Only the root, never what lay in it. Just his fingertips on the edge of the wood, one after another, as he walked along a row, without slowing.
+He had a habit, she found out, from one of the Purples. He touched each cradle as he passed. Only the root, never what lay in it. Just his fingertips on the edge of the wood, one after another, as he walked along a row, without slowing.
 
 "Why?" Kirie asked him.
 

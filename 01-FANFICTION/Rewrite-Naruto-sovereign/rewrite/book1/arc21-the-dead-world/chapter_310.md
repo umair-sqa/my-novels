@@ -44,10 +44,6 @@ He felt the pull at once.
 
 It rose into his heels from the floor, slow and steady and endless. Sasuke had warned him. He had still not been ready for it. He had less chakra than anybody in this hall except perhaps Kirie. He had always had less, from boyhood on, and he had spent thirty years learning to spend it as a miser spends coins.
 
-Now he felt it going out of him through his feet, a little at a time, steadily, as heat goes out through a crack under a door.
-
-He shifted his weight and set his teeth and began, without thinking about it, to count.
-
 "You feel it?" said Naruto, beside him.
 
 "Yes."
@@ -84,19 +80,7 @@ He turned instead, and walked out of the hall through the openings at its front,
 
 They followed him.
 
-He went slowly. He went down the widest street between the stone houses with their carved lintels, and never raised his eyes to them. He crossed the square where the dry basin stood and gave it no glance.
-
-He walked with his head a little bowed and his hands folded, and his bare feet made small soft sounds on the clean stone, and every so often he stopped and stood still for a moment and then went on.
-
-Naruto was at Kakashi's shoulder. He kept opening his mouth and shutting it again.
-
-"Where's he going?" he said finally, low.
-
-"Out," said Kakashi.
-
-"Out where?"
-
-Kakashi kept quiet. He thought he knew.
+He went slowly. He went down the widest street between the stone houses with their carved lintels, and never raised his eyes to them.
 
 The monk came to the end of the town, where the two great roots began to part, and walked out between them onto the open plain.
 
@@ -128,7 +112,7 @@ He went on walking. Naruto stopped dead in the dust and let him go ahead, and Ka
 
 It took the rest of the morning to reach the stump.
 
-The roots grew bigger as they came nearer to it, until each one was a wall of gray dead wood higher than the Hokage's tower, curving away overhead. The pull grew stronger. Kakashi stopped counting his breaths and started counting his steps instead, because his steps were what he had to keep doing. Kirie was very white. Sasuke had dropped back beside her. Naruto had gone quiet.
+The roots grew bigger as they came nearer to it, until each one was a wall of gray dead wood higher than the Hokage's tower, curving away overhead. The pull grew stronger. Kirie was very white. Sasuke had dropped back beside her. Naruto had gone quiet.
 
 The monk walked at the same pace as he had walked out of the hall. He hadn't stopped once since the town.
 
@@ -157,8 +141,6 @@ He stood there with his hands folded. Then he unfolded them, and stepped forward
 Kakashi stopped ten paces back. The others stopped with him.
 
 The monk stood with his palm on the stump and his eyes closed.
-
-Nothing happened. The gray sky lay flat over the plain. Behind them the rows ran away and away into the light. The pull came up steady through Kakashi's feet.
 
 Then the monk's shoulders moved. Once, a small hitch, as a man's shoulders move when he has been holding his breath and lets it go.
 

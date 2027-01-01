@@ -6,13 +6,9 @@ The ink had frozen in the stone again.
 
 Okabe breathed on it, and rubbed it with his thumb, and set the stone on the edge of the hearth where the coals had gone gray overnight, and sat back to wait.
 
-It was four in the morning on the first of December. The long room was dark except for his lamp. The ledgers stood along the wall in their rows, forty years of them now, counting the ones he'd brought from the old village in a handcart.
+It was four in the morning on the first of December. The long room was dark except for his lamp.
 
-On the boards before him lay a single sheet with three lines written on it.
-
-The basket at his feet held seventeen more sheets, crumpled.
-
-He took his spectacles off and polished them on his sleeve, which they did not need, and put them back on. Then he read the three lines again.
+On the boards before him lay a single sheet with three lines written on it. The basket at his feet held seventeen more, crumpled.
 
 *Of the waking of chakra in a person by another person's hand, which the land calls the Kindling.*
 
@@ -50,8 +46,6 @@ They had never held a hearing in the long room with the shutters open. They did 
 
 Five chairs at the table. Okabe in the middle. Mori on his left, gray and narrow, with his hands folded over his cane. Ukai on his right, who had been a fishmonger and still smelled faintly of it. Kenzō at the far end. The fifth chair stayed empty, because its judge was sick with the winter fever and had sent word that the others should not wait.
 
-Natsu sat at the corner with the record. Ren sat behind him, quietly, watching faces. That was his work for the bench now.
-
 Okabe laid the draft on the table and read it out, clause by clause. Then he put it down, and folded his hands, and said, "Who wants to be heard?"
 
 ---
@@ -88,7 +82,7 @@ Naruto spoke to who may kindle.
 
 He stood in front of the table with his hands shoved in his pockets, which was where he kept them when he didn't trust what they'd do. He hadn't lit anybody since the twenty-seventh of November. Everybody in the room knew it.
 
-"It isn't hard to push chakra into someone," he said. "That's the part that keeps me up. Lots of people could do it. A medic could, a strong one. Most jōnin could, if they tried."
+"It isn't hard to push chakra into someone," he said. "That's the part that keeps me up. Most jōnin could, if they tried."
 
 His eyes dropped to the floorboards. "It's hard to do it right. You have to feel the knot. You have to knock. If you shove, it breaks. Karin can feel it. Karin watched me three nights before she tried, and she's the best sensor I know."
 
@@ -157,8 +151,6 @@ He read it through one last time by lamplight on the morning of the tenth, with 
 *7. Before any person sits, the clerk reads them this: Hiroki, son of Daigo, of the north paddocks, was kindled at Greenreach on the twenty-seventh of November, year thirteen. He had not done the week, and his heart could not carry it, and he did not wake. The week is for your heart. If anything has ever been wrong with it, say so now.*
 
 He set the brush down.
-
-Mori had signed the evening before, with his cane against the table. Ukai had signed, his tongue poking from one corner of his mouth. The sick judge had signed in bed, by Natsu's lamp, and sent the sheet back down with him. Kenzō had signed last night, very slowly, every stroke.
 
 There was one line left.
 

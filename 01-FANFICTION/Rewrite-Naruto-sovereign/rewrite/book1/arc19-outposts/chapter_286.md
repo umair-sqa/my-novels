@@ -72,8 +72,6 @@ Masu was hammering. She kept hammering.
 
 "She buried forty men for it," she said, between strokes.
 
-Okabe wrote that down too.
-
 She made the rings in pairs. One bar, heated and drawn and folded on itself seven times, beaten round into a hoop the height of a door, then laid flat on the anvil and split clean round its whole edge with the cold chisel, so that one ring became two, and the two were halves of one thing.
 
 Then Sasuke would come down from the house in the evening, with his left eye open and turning slowly, and draw the formula on each half, waiting for the steel to cool before he set the tiny square in the gap. By the fourth ring his left eye watered red at the corner, and he rubbed a thumb beneath it while the steel hummed under his hand.
@@ -89,8 +87,6 @@ The cold world, under its small blue sun, was the land's own.
 Hisame had found it in March, scouting with Sasuke, a white country under a small blue sun, so cold that the air hurt your teeth and the snow squeaked like a dry hinge. There were no beasts in it that anyone had seen. There was nothing in it but ice, a sky the color of a knife, and silence.
 
 "It's a larder," Hisame had told the Council. "The whole world's a larder."
-
-The Council had argued for an evening about whether the land could bid for a world when the land had promised to bid for nothing but its outposts, and Okabe had stood up at last and said, "It's an outpost. It's a cellar. Nobody lives in it." And Gaara had said, "Then it's a cellar," and that was the end of it.
 
 Masu brought the cold ring through herself, on her back, on the fourteenth of May.
 
@@ -111,28 +107,6 @@ Masu put her bare palm on the ice of the nearest door. It was so cold that her s
 She peeled her hand off and nodded.
 
 "Good doors," she said.
-
----
-
-On the twentieth, the barley came from Greenreach.
-
-Masu heard it before she saw it: a creak of wheels, a great many wheels, and a man singing out of tune, and then the first cart came through the big ring in the drill yard pulled by the ox Bō, with the widow Aoi walking at its head with the lead rope and her two boys sitting on the sacks.
-
-Behind it came another cart. And another. Nine carts, in a line, piled high, and the dust of them hanging gold over the yard.
-
-The houses emptied. They came down from the fields. They stood along the edges of the drill yard and watched the carts come through, one after another, out of nothing.
-
-Kenzō walked behind the last one, sleeves pushed up and arms brown from the sun, and Hibiki beside him with her blue book under her arm. When the last cart was through, Hibiki opened the book on her forearm and read out, in her clear schoolroom voice, the yield of the first Greenreach harvest.
-
-Masu did not catch the number. It was a big number. Okabe, beside her, closed his eyes for a moment when he heard it.
-
-Kenzō came over to her afterward and showed her his palm. In it was a single gray seal-steel pin, the one that held Kaji's board to the bench at the ford.
-
-"It's working loose," he said. "The ground's softer over there. Can you make me one that holds?"
-
-Masu took it, weighed it, and dropped it in her apron pocket.
-
-"Thursday," she said.
 
 ---
 
