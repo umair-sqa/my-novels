@@ -4,17 +4,17 @@
 
 The flame went out.
 
-Kesh held her jaws open under the grate and breathed through the raw place in her throat. Smoke drifted between the bars and thinned into the cold beyond. The nearest scratched stone had split across its middle, and its hum was gone.
+Kesh held her jaws open under the grate and drew cold air through the raw place in her throat. Smoke drifted between the bars and thinned into the cold beyond. The nearest scratched stone had split across its middle, and its hum was gone.
 
-The bar beside it was hot. She touched it with the edge of her muzzle and pulled back. The iron smelled sharp and scorched, with something bitter under it.
+The bar beside it was hot. She touched it with the edge of her muzzle and jerked away. The iron smelled sharp and scorched, with something bitter under it.
 
 The other stones still hummed.
 
-Her throat worked once, and a dry scrape came up from deep in her chest. There was no more heat in it.
+A dry scrape came up. There was no more heat in it.
 
 She climbed down.
 
-Her claws found the holds in the dark, and her belly brushed the walls past the squeeze and the loose slab where Wisp had once been pinned. At the bottom the warm air of the gallery moved over her scales, and with it came the smell of Mother's shoulder. Sour meat, old blood, and under them the thin hum.
+Her claws found the holds by feel, and her belly brushed the walls past the squeeze and the loose slab where Wisp had once been pinned. At the bottom the warm air of the gallery moved over her scales, and with it came the smell of Mother's shoulder. Sour meat, old blood, and under them the thin hum.
 
 Kesh went to the runnel and drank until her belly was tight. Then she lay down against Mother's flank and slept as if something had struck her.
 
@@ -22,21 +22,21 @@ Kesh went to the runnel and drank until her belly was tight. Then she lay down a
 
 Two sleeps later she climbed again.
 
-The air under the grate smelled of snow. She set her forefeet on the shelf and raised her head to the bars. The split stone was silent. The others shivered in their scratches.
+The air under the grate smelled of snow. She set her forefeet on the shelf and faced the bars. The split stone was silent. The others shivered in their scratches.
 
 She drew in air.
 
-The heat came faster this time. It rose from deep in her chest and ran up her throat and gathered behind her teeth, and her neck tightened, and her nostrils went wide.
+The heat came faster this time. It rose from deep in her chest and ran up her throat and gathered behind her teeth, and her nostrils went wide.
 
 Fire struck the bars.
 
-It ran along the iron in a short orange sheet, bright in the dark chimney. Kesh held it until her breath broke and the flame fell apart. The stone beside the first one gave a sharp crack, and its hum stopped.
+It ran along the iron in a short orange sheet, bright against the chimney walls. Kesh held it until the flame broke and fell apart. The stone beside the first one gave a sharp crack, and its hum stopped.
 
-She hung her head with her mouth open. A little smoke came out with each breath. When the shaking in her neck had settled, she climbed down and drank, and drank again after she rested, and slept hard.
+She hung with smoke coming from her nostrils. When the shaking had settled, she climbed down and drank, and drank again after she rested, and slept hard.
 
 After that she climbed whenever the heat gathered.
 
-She learned the holds by the feel of her claws, and the places where the rock bit her belly. She learned where to set her hind feet so the iron stayed in front of her mouth.
+She learned the holds by the feel of her claws, and the places where the rock bit her belly. She learned where to set her hind feet so the iron stayed in front of her.
 
 Each time the fire came a little sooner. Each time she held it a little longer. And each time she came down with her throat raw and her legs trembling, and drank until her belly pressed the floor.
 
@@ -54,7 +54,9 @@ She put her nose to it. The stone was wet and warm and smelled of burning.
 
 She breathed again, and another piece fell.
 
-So the cold wet rock broke under her heat. Kesh learned that the way she had learned where the bats roosted, by watching it happen. After that she moved her head as she breathed, from one side to the other, and let the flame wash over the stones and the rock that held the iron. The bars glowed dull red in places. The rock hissed. Frost burst out of it.
+So the cold wet rock broke under her heat. Kesh learned that by watching it happen, the same way she had learned where the bats roosted.
+
+After that she moved as she breathed, from one side to the other, and let the flame wash over the stones and the rock that held the iron. The bars glowed dull red in places. The rock hissed. Frost burst out of it.
 
 Her throat stayed rough for a whole sleep now after every climb. She kept climbing.
 
@@ -62,17 +64,17 @@ Her throat stayed rough for a whole sleep now after every climb. She kept climbi
 
 The deep gallery grew quieter.
 
-Mother's breath had changed. It came in heavy pulls, each one ending in a wet sound. The swelling around the wound had pushed the scales apart, and the smell reached the far wall.
+Mother's breathing had changed. It came in heavy pulls, each one ending in a wet sound. The swelling around the wound had pushed the scales apart, and the smell reached the far wall.
 
 She no longer rose when the young came near.
 
-Rook stayed against her side. He slept with his head across her foreleg, and when Kesh came close he lifted his muzzle and watched her and put it down again. He did not hunt. He did not climb.
+Rook stayed against her side. He slept with his head across her foreleg, and when Kesh came close he lifted his head and watched her and set it down again. He did not hunt. He did not climb.
 
-Wisp still went up the walls. When the bats were gone she went to the foot of the chimney, where snow had drifted down through the bars and lay in a small gray heap, and took it in her mouth and carried it across the gallery. She laid it against Mother's lips.
+Wisp still went up the walls. When the bats were gone she went to the foot of the chimney, where snow had drifted down through the bars and lay in a small gray heap, and took it up and carried it across the gallery. She laid it against Mother's nose.
 
 Mother licked it.
 
-Wisp went back for more. The mouthfuls grew smaller, and Mother's tongue moved slower over them, and sometimes her head settled to the floor before Wisp had finished.
+Wisp went for more. The mouthfuls grew smaller, and Mother's tongue moved slower over them, and sometimes her head settled to the floor before Wisp had finished.
 
 Kesh watched. Then she went to the squeeze.
 
@@ -84,7 +86,7 @@ The passage narrowed there between two walls of black stone. The loose slab stoo
 
 The way out was up, and Mother could not go up through this.
 
-Kesh put her shoulder to the slab and pushed. It ground against the wall and settled back.
+Kesh put her shoulder to the slab and pushed. It ground against the wall and settled again.
 
 She opened her jaws.
 
@@ -96,7 +98,7 @@ Over the sleeps that came after, she burned the squeeze and the grate in turn. S
 
 The last stone went silent at dim time.
 
-Kesh had climbed up after sleeping against Mother's side, and the air at the shelf stung her nostrils with cold. One stone still hummed. She raised her head and opened her jaws, and the heat came at once.
+Kesh had climbed up after sleeping against Mother's side, and the air at the shelf stung her nostrils with cold. One stone still hummed. She faced the bars and opened her jaws, and the heat came at once.
 
 A bright crack split the stone's scratched face. Its hum broke into a ragged shiver and stopped.
 
@@ -106,7 +108,7 @@ The rock under the iron had gone black and soft. Flakes fell away from the bars 
 
 Kesh put her shoulder under the bars and pushed up.
 
-The grate groaned. Dust and grit fell into her eyes. She braced her hind feet on the shelf and drove upward, and felt the iron bite into her back.
+The grate groaned. Dust and grit fell into her eyes. She braced her hind feet on the shelf and drove upward, and felt the iron bite into her scales.
 
 The corner moved.
 
@@ -114,27 +116,27 @@ She dropped, drew in air, and breathed fire into the black rock around the pins.
 
 She pushed again.
 
-The corner tore free. The grate tipped up and away from her, and she drove her head and shoulders into the gap and heaved, and the whole frame slid off the lip of the hole and went over. It struck the slope outside and slid, scraping and ringing, down through the snow, and the sound of it went away into the dark.
+The corner tore free. The grate tipped up and away from her, and she drove into the gap and heaved, and the whole frame slid off the rim of the hole and went over. It struck the slope outside and slid, scraping and ringing, down through the snow, and the sound of it went away down the mountain.
 
 Then the wind came.
 
-It poured down through the open hole, full of snow and pine. It struck her face and lifted the loose scales along her neck.
+It poured down through the open hole, full of snow and pine. It struck her face and lifted the loose scales along her crest.
 
-Kesh climbed over the burned edge and pushed her head out.
+Kesh climbed over the burned rim and pushed her head out.
 
-Cold covered her muzzle. Snow touched her nose and melted there. The dark spread wide in every direction, and the stars burned over the crag. She breathed, and the air went deep into her chest, wet earth under the snow, pine bark, old leaves, water moving far away.
+Cold covered her. Snow touched her nose and melted there. The dark spread wide in every direction, and the stars burned over the crag. She breathed, and the air went deep into her chest, wet earth under the snow, pine bark, old leaves, water moving far away.
 
 She stood on the snow under the stars.
 
-Then she turned and climbed back down.
+Then she turned and climbed down.
 
 ---
 
 She went past the leaning slab and down into the gallery to the hollow.
 
-Mother lay on her good side. Rook was curled against her belly. Wisp sat by Mother's muzzle with a little snow still on her chin.
+Mother lay on her good side. Rook was curled against her belly. Wisp sat by Mother's head with a little snow still on her scales.
 
-Kesh pressed her nose to Mother's neck.
+Kesh pressed her nose to Mother.
 
 *Come.*
 
@@ -144,9 +146,9 @@ Kesh went round to her face and pressed against the scarred skin.
 
 *Come.*
 
-Rook got up. He put his head under Mother's jaw and pushed, gently and then harder, leaning his whole weight into her neck while his stiff foreleg slid on the stone.
+Rook got up. He put his head under Mother's and pushed, gently and then harder, leaning his whole weight into her while his stiff foreleg slid on the stone.
 
-Mother's claws moved. She dragged one foreleg under her chest and lifted her head, and her wounded side sagged, and her muzzle went down to the floor again.
+Mother's claws moved. She dragged one foreleg under her and lifted her head, and her wounded shoulder sagged, and her head went down to the floor again.
 
 Kesh went to the foot of the chimney and called from there.
 
@@ -154,7 +156,7 @@ Kesh went to the foot of the chimney and called from there.
 
 Mother raised herself.
 
-Her hind legs straightened first, then her good foreleg. She stood with her head low and her wings hanging at her sides and the wounded shoulder high and swollen under its lifted scales. Then she took one step toward Kesh, and another.
+Her hind legs straightened first, then her good foreleg. She stood with her wings hanging at her sides and the wounded shoulder high and swollen under its lifted scales. Then she took one step toward Kesh, and another.
 
 ---
 
@@ -162,55 +164,55 @@ The chimney was black and cold, with the wind coming down it.
 
 Wisp went first. Her narrow body slipped up through the crack, and her crooked foot found the holds without looking. Kesh climbed above Mother, turning at every narrow place to look down. Rook came last, below Mother's tail.
 
-Mother went in headfirst. Her shoulders filled the passage. The stone pressed her wings flat against her back, and her claws scraped and caught along the rising floor.
+Mother went in headfirst. Her shoulders filled the passage. The stone pressed her wings flat, and her claws scraped and caught along the rising floor.
 
-At the first ledge she set her good forefoot on a ridge and hauled her chest up. Her hind claws scrabbled on the lower stone, and Rook put his broad head against her haunch and shoved.
+At the first ledge she set her good forefoot on a ridge and hauled herself up. Her hind claws scrabbled on the lower stone, and Rook set his broad head against her haunch and shoved.
 
 Mother came up onto the ledge.
 
 Her wounded shoulder struck the wall.
 
-The iron inside it hummed, and a sound came out of her that filled the chimney and shook dust from the roof. She stopped with her head against the rock.
+The iron inside it hummed, and a sound filled the chimney and shook dust from the roof. She stopped against the rock.
 
-Kesh came down one hold and pressed her muzzle to Mother's cheek.
+Kesh came down one hold and pressed her nose to Mother's scarred hide.
 
 *Up.*
 
 Mother moved again.
 
-At the squeeze she pushed her head past the leaning slab, and her shoulders jammed. She set her forefeet against the wall above and pulled. Her wounded side ground against the burned seam, and the iron sang, and she struck the wall with her good foreleg, and black stone broke away.
+At the squeeze she pushed her head past the leaning slab, and her shoulders jammed. She set her forefeet against the wall above and pulled. Her wounded shoulder ground against the burned seam, and the iron sang, and she struck the wall with her good foreleg, and black stone broke away.
 
 The slab shifted under her shoulder. A crack ran across it.
 
-Kesh found a ledge above Mother's head, braced her hind feet, and leaned down and pushed against the ridge of Mother's neck. Below, Rook set his chest against Mother's haunches and drove.
+Kesh found a ledge above Mother's head, braced her hind feet, and leaned down and pushed. Below, Rook set himself against Mother's haunches and drove.
 
 Mother heaved forward.
 
-The slab broke. It tore out of the wall and dropped past Rook, and he flattened himself against the floor as it struck the passage below him in a burst of fragments. One piece hit his back and spun away into the dark. He got up and pushed again.
+The slab broke. It tore out of the wall and dropped past Rook, and he flattened himself against the floor as it struck the passage below him in a burst of fragments. One piece hit him and spun away down the chimney. He got up and pushed again.
 
 Mother's shoulder came free.
 
-She dragged herself through. Her belly scraped over the broken floor with a long rasp of scales. One foreleg reached the upper shelf, and her claws caught a crack, and she pulled until her chest cleared the squeeze. Then her hind claws found the slope beyond, and she drove with them, and the whole chimney shuddered under her weight.
+She dragged herself through. Her belly scraped over the broken floor with a long rasp of scales. One foreleg reached the upper shelf, and her claws caught a crack, and she pulled until she cleared the squeeze. Then her hind claws found the slope beyond, and she drove with them, and the whole chimney shuddered under her weight.
 
-Cold air struck her muzzle. Her head came up toward it.
+Cold air struck her face. Her head came up toward it.
 
 ---
 
-Wisp was already outside, standing in the snow with her head up into the wind.
+Wisp was already outside, standing in the snow, facing into the wind.
 
-Kesh climbed out after her and turned at the lip.
+Kesh climbed out after her and turned at the rim.
 
-Mother's head came up through the hole, then her shoulders. Her chest caught on the burned edge. Her wings dragged behind her, still pinned by the walls.
+Mother's head came up through the hole, then her shoulders. She caught on the burned rim. Her wings dragged behind her, still pinned by the walls.
 
-She pulled. The wounded shoulder struck the lip, and she cried out again, raw and short. Her good foreleg reached over the edge into the snow, and her claws dug into the rock under it.
+She pulled. The wounded shoulder struck the rim, and she cried out again, raw and short. Her good foreleg reached over into the snow, and her claws dug into the rock under it.
 
-Rook came up behind her, pushing with his chest.
+Rook came up behind her, pushing.
 
-Her hindquarters rose. Her body slid forward over the stone, and for one breath her belly lay across the edge. Then her hind claws found the rock outside, and she pulled herself clear and went down on her side in the snow.
+Her hindquarters rose. Her body slid forward over the stone, and for one breath her belly lay across the rim. Then her hind claws found the rock outside, and she pulled herself clear and went down on her side in the snow.
 
 Steam rose off her.
 
-Rook came out last, dragging his short hind leg over the lip. He shook himself once and went straight to Mother's neck and lay against it.
+Rook came out last, dragging his short hind leg over the rim. He shook himself once and went straight to Mother and lay against her.
 
 ---
 
@@ -224,14 +226,14 @@ Kesh stood by her head.
 
 The eastern sky grew gray.
 
-Mother lifted her head. Her nostrils widened, and she drew in the wind from the high valleys, the snow packed in their hollows, the frozen streams, the bare ridges swept clean.
+Mother raised her head. Her nostrils widened, and she drew in the wind from the high valleys, the snow packed in their hollows, the frozen streams, the bare ridges swept clean.
 
 Then a sound came up from somewhere down the slope.
 
 One sharp bark.
 
-Kesh turned her head.
+Kesh turned toward it. The next gust brought wet fur and human leather with the cold.
 
-A second bark answered it, and another, from farther off. Mother's claws pressed into the snow.
+A second bark answered it, and another, from farther off among the pines. Mother's claws pressed into the snow.
 
-The whole slope below them filled with barking.
+The barking spread through the trees below the crag, nearer and then farther, until the whole slope filled with it.

@@ -4,7 +4,7 @@
 
 Varro came into the record tent without waiting to be asked.
 
-She did not take off her gloves. She stood over the table and read the new entry from the first line to the last, and then her eyes went back to the empty countersign line under it, and then to the bolt head on its cloth beside the lamp.
+She did not take off her gloves. She stood over the table and read the new entry from the first line to the last, and then her eyes went to the empty countersign line under it, and then to the bolt head on its cloth beside the lamp.
 
 "Who found it?"
 
@@ -26,7 +26,7 @@ She folded the cloth over the iron and took it up under her arm.
 
 "And me?"
 
-"The March's officer needs a recorder whose entries he signs." Varro went to the flap and stopped with her hand on the canvas. "You have a habit of writing down what you see, Marr. Keep it. It's a useful habit." She looked back. "As long as you remember who reads the book."
+"The March's officer needs a recorder whose entries he signs." Varro went to the flap and stopped with her hand on the canvas. "You have a habit of writing down what you see, Marr. Keep it. It's a useful habit." She looked at Edda. "As long as you remember who reads the book."
 
 Then she was gone, and the lamp flame steadied.
 
@@ -44,7 +44,7 @@ Corrick had chosen the ground. They could see the valley from it without standin
 
 The nights stayed hard. Frost grew on the inside of the canvas, and the fire sank to coals by midnight. By day the sun struck the snowfields so hard that water ran down every channel in the rock, and the grass in the valley grew thicker every week.
 
-Corrick spent the mornings on the ridge with his glass, and the afternoons walking the slopes below. Sometimes he came back with a feather or a bone or a broken branch, and said little about it.
+Corrick spent the mornings on the ridge with his glass, and the afternoons walking the slopes below. Sometimes he returned with a feather or a bone or a broken branch, and said little about it.
 
 Brisk kept the licence in its leather case under his bedding and read Edda's entries every evening before he signed them. Hask mended tack and stacked wood. The two guards took turns watching the lower approach.
 
@@ -60,7 +60,7 @@ Corrick stopped by the water.
 
 "Here."
 
-What was left of a red deer hind lay half in the stream. The ribs stood bare. The skull had been dragged against a rock, and one hind leg hung by a strip of hide. Birds had picked the joints white.
+What was left of a red deer hind lay half in the stream. The bones stood bare. The skull had been dragged against a rock, and one hind leg hung by a strip of hide. Birds had picked the joints white.
 
 "Wolves?" said Brisk.
 
@@ -68,7 +68,7 @@ What was left of a red deer hind lay half in the stream. The ribs stood bare. Th
 
 He walked along the gully wall.
 
-"See the stones scraped here, and here. The herd came through fast. They were driven down from the top of the valley." He nodded up toward the far end. "The dam showed herself upwind, and they ran from her into this neck."
+"See the stones scraped here, and here. The herd came through fast. They were driven down from the top of the valley." He nodded up toward the far end. "The dam showed herself upwind, and they ran from her into this pinch."
 
 He stopped at a low shelf of rock behind a patch of grass.
 
@@ -76,7 +76,7 @@ He stopped at a low shelf of rock behind a patch of grass.
 
 Edda looked. The grass behind the shelf was pressed flat in two long shapes.
 
-Corrick went back to the stream and pointed at churned mud where the stones had been scoured clean. A deep groove ran from it toward the bank.
+Corrick went to the stream and pointed at churned mud where the stones had been scoured clean. A deep groove ran from it toward the bank.
 
 "She went down there. They pulled her down in the water. Somebody had her by the leg." He moved on a few paces, to where the stones had been shoved aside in a wide, deep trampling, with a smear of dried blood on a shelf of rock. "And here an antlered stag stood over something and fought it. There's a lot of weight gone into these stones."
 
@@ -98,7 +98,7 @@ The Company book had the account. The brown book had the place.
 
 The weeks went by in the tally.
 
-The grass reached the lower stones, and the old snow drew back from the upper slopes. Edda found and recorded three more kills along the valley's lower edge: a red deer, a mountain goat, and one too scattered to name beyond its size.
+The grass reached the lower stones, and the old snow drew off the upper slopes. Edda found and recorded three more kills along the valley's lower edge: a red deer, a mountain goat, and one too scattered to name beyond its size.
 
 Corrick found fresh digs among the boulders where marmot burrows had been torn open. Rain softened the tracks, and dry wind filled them with dust. Some weeks the family passed along the far ridge and never came down at all.
 
@@ -112,7 +112,7 @@ Edda knew the hand before she opened it. Rafe's writing leaned hard to the right
 
 No greeting. No name at the bottom.
 
-She read it twice and folded it into the back of her brown book, and did not show it to anyone.
+She read it twice and folded it into her brown book, and did not show it to anyone.
 
 ---
 
@@ -142,7 +142,7 @@ The rope drew tight through Corrick's hands. "Then she'll want it renewed."
 
 "No," said Corrick. "She walked out."
 
-Brisk folded the licence and put it back in its case and buckled the strap.
+Brisk folded the licence and put it in its case and buckled the strap.
 
 Edda looked at Corrick across the coals. "What will you do if it isn't renewed?"
 
@@ -168,7 +168,7 @@ He did not look at her again. The fire sank lower.
 
 ---
 
-Edda woke at dawn to a hand on her shoulder.
+Edda woke at dawn to a hand on her arm.
 
 Corrick was crouched beside her bedding, dark against the pale canvas.
 
@@ -196,4 +196,6 @@ Edda lowered the glass.
 
 Corrick was standing beside her with his eyes on the place where it had gone.
 
-"That's the dark one," he said, and took the glass back out of her hands. "She's flying."
+"That's the dark one," he said, and took the glass out of her hands.
+
+"She's flying."

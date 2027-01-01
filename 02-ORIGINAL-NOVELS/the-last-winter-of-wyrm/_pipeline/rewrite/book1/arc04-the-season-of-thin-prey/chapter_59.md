@@ -4,7 +4,7 @@
 
 The rain followed them all the way down the road into Hearthmere.
 
-It ran off the horses' manes and darkened the shoulders of their coats, and it pooled in the ruts between the cobbles. In the square, carts stood under dripping awnings, piled with apples and wool bales and sacks of grain, and two merchants argued over a broken wheel while a boy dragged a handcart round them through the mud.
+It ran off the horses' manes and darkened their coats, and it pooled in the ruts between the cobbles. In the square, carts stood under dripping awnings, piled with apples and wool bales and sacks of grain, and two merchants argued over a broken wheel while a boy dragged a handcart round them through the mud.
 
 The town climbed up from the river in narrow streets. The March's hall stood above the water on a broad stone platform, gray and plain, with narrow windows and a square tower at one end. Rain poured off its roof into channels cut along the steps.
 
@@ -18,11 +18,11 @@ Edda's ankle held on the stairs, though the damp had set the old break aching in
 
 The anteroom had a long bench under its windows and a table covered in old notices.
 
-Rafe stood by the far window with four Ashbarrow men. Their coats were soaked at the shoulders, and their boots were caked to the ankle.
+Rafe stood by the far window with four Ashbarrow men. Their coats were soaked, and their boots were caked to the ankle.
 
 Edda stopped.
 
-Her brother looked older than he had at the inquiry. The white scar along his jaw stood out against skin the weather had darkened. His hair was cut shorter. His coat had been patched at one elbow.
+Her brother looked older than he had at the inquiry. The white scar along his face stood out against skin the weather had darkened. His hair was cut shorter. His coat had been patched at one elbow.
 
 His eyes went to her Company coat. To the badge, the dark buttons, the strap of the writing case.
 
@@ -38,7 +38,7 @@ Edda looked at his hands. They were broad and rough, with small cuts across the 
 
 "That's what I said."
 
-She moved the Company book against her ribs. His eyes went to it.
+She shifted the Company book. His eyes went to it.
 
 "Eleven sheep in a week," he said. "Three nights out of seven they came. And a dog. Mine. We found him under the high wall with his neck broken."
 
@@ -58,7 +58,7 @@ Edda looked down at the badge on her own coat.
 
 "No."
 
-He came a step closer, and the scar along his jaw pulled as his mouth worked. "You came down off that mountain with them. You wear their coat. You carry their book."
+He came a step closer. "You came down off that mountain with them. You wear their coat. You carry their book."
 
 "I know what I carry."
 
@@ -66,7 +66,7 @@ He came a step closer, and the scar along his jaw pulled as his mouth worked. "Y
 
 A door opened, and a clerk came in with a stack of papers and said the Warden was ready.
 
-Rafe stepped back. "We'll see what you write," he said, and turned toward the hall.
+Rafe stepped aside. "We'll see what you write," he said, and turned toward the hall.
 
 ---
 
@@ -88,7 +88,7 @@ Rafe stood up.
 
 "And I ask for Ashbarrow's right to kill any dragon found on our ground. Any of them."
 
-Varro turned her head. "You want leave to kill animals your men have hardly seen."
+Varro turned. "You want leave to kill animals your men have hardly seen."
 
 "I want leave to keep what's ours."
 
@@ -120,7 +120,7 @@ Corrick set both hands on his stick.
 
 "Will they stay with her?"
 
-"Another year, maybe two. Then they'll leave her and scatter, the way young animals do. After that nobody will hold them."
+"Another year, maybe two. Then they'll leave her and scatter. After that nobody will hold them."
 
 "Could they be taken now?" said Fenn.
 
@@ -154,17 +154,17 @@ Fenn looked at her over the table.
 
 The room went quiet. The rain went on against the glass.
 
-"Not once since the breach, Warden," said Edda. "Every record shows them moving away from men. They've never come near the Company camp or a search party. When the Ashbarrow men came out of the hut with lamps, the dam stood and looked at them, and they stopped, and she went."
+"Not once since the breach, Warden," said Edda. "Every record shows them moving away from men. They've never come near the Company camp or a search party. When the Ashbarrow men left the hut with lamps, the dam stood and looked at them, and they stopped, and she went."
 
 Varro was watching her. Edda kept her eyes on the page.
 
 "Those are the recorded observations," she said, and sat down.
 
-Rafe's eyes stayed on her for a moment. Then they went back to the Warden.
+Rafe watched her a moment. Then he looked at the Warden.
 
 ---
 
-Fenn read for a long time.
+Fenn read.
 
 The clerks waited with their pens wet. Varro sat with her hands folded beside her gloves. Rafe's wrapped hand lay on his knee.
 
@@ -182,7 +182,7 @@ He turned to Rafe.
 
 "The March will not grant any man a general licence to kill dragons. Your request is refused."
 
-Rafe's jaw set.
+Rafe went still.
 
 Fenn laid both hands flat on the table.
 
@@ -206,7 +206,7 @@ Varro inclined her head.
 
 The rain was still coming down when they came out onto the steps.
 
-The Ashbarrow men had already gone down to the square. Varro stopped under the stone arch, and Corrick came out and stood beside her, rubbing the rain out of his beard with the back of his hand.
+The Ashbarrow men had already gone down to the square. Varro stopped under the stone arch, and Corrick stepped out and stood beside her, rubbing the rain out of his beard.
 
 Varro spoke without looking at him.
 
@@ -218,7 +218,7 @@ Corrick said nothing.
 
 "Find me when the Stonewake crew comes," said Varro, and went down the steps into the rain.
 
-Corrick looked back at Edda. "Come on," he said.
+Corrick turned to Edda. "Come on," he said.
 
 ---
 
@@ -238,10 +238,10 @@ He saw her coming and pulled the strap tight.
 
 "They've been there, Rafe."
 
-"I know where they've been." He swung up into the saddle, and the rain ran off his hat brim, and the white line along his jaw showed under it. "That's why we're going."
+"I know where they've been." He swung up into the saddle, and the rain ran off his hat brim. "That's why we're going."
 
 "Rafe."
 
 He gathered the reins and looked down at her.
 
-"We'll sit up with them," he said.
+He said, "We'll sit up with them."

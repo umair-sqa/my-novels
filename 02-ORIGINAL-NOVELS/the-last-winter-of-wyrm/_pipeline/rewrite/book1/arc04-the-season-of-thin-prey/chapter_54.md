@@ -2,7 +2,7 @@
 
 *The Cinderfall rift camp. Thaw, CR 618.*
 
-Ten days after the grate, the snow had drawn back from the rift camp and left the ground soft enough to swallow a boot.
+Ten days after the grate, the snow had drawn off the rift camp and left the ground soft enough to swallow a boot.
 
 Meltwater ran under the tents. It cut narrow channels through the mud and carried ash from the cookfires down to the mule lines, where the animals stamped and pulled at their ropes and shed their winter coats in clumps.
 
@@ -14,13 +14,15 @@ Corrick had brought the dog down the evening before, in a sack. It was what he h
 
 Holloway tipped the sack into the hole and laid the empty collar on top of it.
 
-One of the handlers began to say something. Holloway shook his head and filled in the hole with his spade, and tamped it, and walked away down the slope without looking back.
+One of the handlers began to say something. Holloway shook his head and filled in the hole with his spade, and tamped it, and walked away down the slope.
 
 Edda went into the tent.
 
 ---
 
-Varro had ordered the chimney filled. A work party had hauled broken stone up the slope for three days and tipped it into the outlet until the hole was buried to the lip. Edda had recorded it.
+Varro had ordered the chimney filled. A work party had hauled broken stone up the slope for three days and tipped it into the outlet until the hole was buried to the rim. Edda had recorded it.
+
+A runner from Varro's tent had come at dawn with a second order. The upper slope was to be searched again, and anything iron found in a dragon lie was to be brought to the Factor before it went into the book.
 
 ---
 
@@ -46,7 +48,7 @@ The grate's entry was already in the book. Edda added Ashe's words under it, as 
 
 Every evening Lieutenant Brisk came to the record tent and countersigned her entries.
 
-He sat at the narrow table with his gloves folded beside the inkpot and his finger moving under each line as he read. He never hurried. If a word was unclear, he had her write it again. If a measurement lacked a reference point, he sent her back to supply one.
+He sat at the narrow table with his gloves folded beside the inkpot and his finger moving under each line as he read. He never hurried. If a word was unclear, he had her write it again. If a measurement lacked a reference point, he sent her to supply one.
 
 That evening he read the page about the hound twice.
 
@@ -74,7 +76,7 @@ Edda blotted the page and closed the book. The lamp burned low.
 
 Corrick came after the camp had settled into its evening work.
 
-She heard his stick on the packed ground before he lifted the flap. He had gone up the slope alone every day since the grate was found. Varro had told him to stay with the search parties. He had gone anyway, and come back each evening with nothing to say.
+She heard his stick on the packed ground before he lifted the flap. He had gone up the slope alone every day since the grate was found. Varro had told him to stay with the search parties. He had gone anyway, and returned each evening with nothing to say.
 
 His beard was damp tonight, and snowmelt darkened the hem of his coat. He carried a small bundle wrapped in brown cloth.
 
@@ -94,7 +96,7 @@ She set the lamp down.
 
 "Where?"
 
-"The shelter under the crag." Corrick lowered himself onto the other stool with his bad leg stretched under the table. "Blood all over the floor. Old blood and new. What was left of Holloway's dog. And this, pushed out over the lip into the snow, like something put out of the house."
+"The shelter under the crag." Corrick lowered himself onto the other stool with his bad leg stretched under the table. "Blood all over the floor. Old blood and new. What was left of Holloway's dog. And this, pushed out over the rim into the snow, like something put out of the house."
 
 "Tracks?"
 
@@ -118,9 +120,13 @@ Neither of them said anything for a moment. Outside, water ran in the channels u
 
 "The licence was spent on that." He nodded at the iron. "Varro went to the March and said the dam would kill men, and the March gave her a year to do it. She did it with a bolt she said would finish the job. And here's the bolt, out on the snow."
 
+"If she sees this," said Edda, "she'll say the dam can still be finished."
+
+"She will." Corrick kept his voice low. "And she'll send the hounds up that slope again before the week is out."
+
 ---
 
-Edda wrapped the cloth back over the point without touching the metal.
+Edda wrapped the cloth over the point without touching the metal.
 
 "Why bring it to me? Why not Varro?"
 
@@ -132,7 +138,7 @@ Edda wrapped the cloth back over the point without touching the metal.
 
 He scratched the side of his beard.
 
-"They put it in a pit with stone walls and an iron gate. Fed it. Kept the rain off it when somebody remembered. Eleven years." His thumb moved along the head of his stick. "I went to see it once. It had worn the fur off its shoulders pacing against the wall.
+"They put it in a pit with stone walls and an iron gate. Fed it. Kept the rain off it when somebody remembered. Eleven years." His thumb moved along the head of his stick. "I went to see it once. It had worn the fur off its hide pacing against the wall.
 
 It knew the keeper's boots. It stood up when he came and sat down when he went. The duke's men called it the bear. They couldn't have told you which bear. They'd forgotten it was ever a cub on a mountain."
 
@@ -166,7 +172,7 @@ He took his stick and stood, and at the flap he stopped.
 
 "One thing. That morning at the grate. Which way did your bearing point?"
 
-Edda kept her hands flat on the table. Pell's compass sat in her coat against her ribs.
+Edda kept her hands flat on the table. Pell's compass sat in her coat.
 
 She said nothing.
 
@@ -188,8 +194,6 @@ Under it she left the countersign line empty for Brisk.
 
 The iron lay in the lamplight with a thin strip of yellow running along one edge. She reached out and put her fingers on it, and felt it tremble against her skin like something small and alive in her hand.
 
-Boots stopped outside the tent.
+Boots stopped outside the tent. The canvas shifted. Whoever stood there did not lift the flap.
 
-"Is the recorder still awake?"
-
-It was Varro's voice.
+Varro said, "Is the recorder still awake?"

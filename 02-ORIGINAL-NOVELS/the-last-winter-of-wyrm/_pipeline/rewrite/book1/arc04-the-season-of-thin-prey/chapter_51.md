@@ -4,19 +4,19 @@
 
 The hounds had the smell before the men had the tracks.
 
-They pulled on their leashes among the black pines with their noses low and their paws slipping in the wet snow. There were three of them, and two handlers, and the handlers leaned back against the leather and swore at them in low voices.
+They pulled on their leashes among the black pines with their noses low and their paws slipping in the wet snow. There were three of them, and two handlers, and the handlers leaned against the leather and swore at them in low voices.
 
 Edda climbed behind Corrick.
 
 Her right ankle had begun to ache before the first stand of pines. The old break stiffened in the cold, and every step on the hidden stone under the snow was a small argument between her boot and the slope. She kept her hands free and put her feet where Corrick put his stick.
 
-The slope rose toward the crag in a long shoulder of dark rock. Black pines grew wherever the mountain gave them a crack of soil, and their lower branches sagged with wet snow that fell in soft loads whenever the wind touched them.
+The slope rose toward the crag in a long ridge of dark rock. Black pines grew wherever the mountain gave them a crack of soil, and their lower branches sagged with wet snow that fell in soft loads whenever the wind touched them.
 
-Far below, the rift cut its dark wound into the mountain, and the Company's camp lay beside it in a scatter of canvas and smoke. The new mule road ran pale along the mountain's flank and bent out of sight behind a shoulder of rock.
+Far below, the rift cut its dark wound into the mountain, and the Company's camp lay beside it in a scatter of canvas and smoke. The new mule road ran pale along the mountain's flank and bent out of sight behind a fold of rock.
 
-Lieutenant Brisk came behind her with his leather case under his arm. Hask followed with a coil of rope over his shoulder.
+Lieutenant Brisk came behind her with his leather case under his arm. Hask followed with a coil of rope.
 
-The dogs had been barking at the crag since before dawn. Nobody had gone up in the dark.
+The dogs had been barking at the crag since before dawn. Nobody had gone up while it was still night.
 
 ---
 
@@ -24,7 +24,7 @@ The grate lay thirty paces below the chimney, half buried in wet snow.
 
 One end had caught between two rocks, and the rest lay across the slope with its bars twisted out of line. A corner of the frame was gone. Where the pins had torn out of the rock, the iron ended in jagged stubs.
 
-Corrick reached it first and stood over it with his stick planted beside it. His eyes went along the bars, then to the torn corner, then up the slope to the black mouth under the overhang.
+Corrick reached it first and stood over it with his stick planted beside it. His eyes went along the bars, then to the torn corner, then up the slope to the black opening under the overhang.
 
 Hask crouched by the bars. The ward stones Ashe had set along them were split, every one. Some lay in two halves, black at the edges. Others had shattered into small pieces that glittered in the snow.
 
@@ -34,7 +34,7 @@ Hask crouched by the bars. The ward stones Ashe had set along them were split, e
 
 They climbed to the hole. The rock around it had gone black, and its surface had split into thin plates that curled away from the stone beneath, like the crust on a burned loaf. Water had collected in the cracks, and a faint steam rose where the warm stone met the snow.
 
-Hask put his gloved fingers to it, and the rock crumbled under them. He pulled his hand back and looked at the black grit on the leather.
+Hask put his gloved fingers to it, and the rock crumbled under them. He drew his hand away and looked at the black grit on the leather.
 
 "It's warm."
 
@@ -62,7 +62,7 @@ Below a low pine the snow had gone dark. Blood had soaked into it and frozen in 
 
 "She lay here." Corrick pointed with his stick at a long hollow pressed down to the stone. One side of it was black. "Shoulder. Left."
 
-Small claw marks crossed the edge of the stain. One of the young had stood in the blood beside the dam. Another had lain against her back, where the snow was flattened in a curve.
+Small claw marks crossed the stain. One of the young had stood in the blood beside the dam. Another had lain against her, where the snow was flattened in a curve.
 
 Corrick straightened.
 
@@ -72,11 +72,11 @@ Brisk wrote, and looked up. "You can't establish that from a trail."
 
 "She's got Ashe's iron in her shoulder, and it won't let the wound close. She's leaving blood and pus on the snow, and she's dragging a wing." Corrick tapped the ground. "She came out dying."
 
-He looked back up at the black hole under the crag.
+He turned toward the black hole under the crag.
 
 "The small dark one burned that grate," he said. "Nobody taught her that."
 
-Hask turned his head toward the chimney. "How do you know which one?"
+Hask turned toward the chimney. "How do you know which one?"
 
 "Not the biggest. The heavy one drags a hind foot, and his prints never go past the first ledge. The pale one toes in on the front.
 
@@ -88,7 +88,7 @@ Edda thought of the drawing in her brown book. The notch in the crest. The eyes 
 
 Varro came up before the men had finished marking the trail.
 
-Her mule climbed with its head low and its ears flat back, and her clerk came behind on foot with a map case under his arm. She got down beside the grate and looked at it without touching it.
+Her mule climbed with its muzzle low and its ears flat, and her clerk came behind on foot with a map case under his arm. She got down beside the grate and looked at it without touching it.
 
 "Show me."
 
@@ -126,7 +126,7 @@ She looked at him.
 
 "She'll lie up close. She can't go far with that shoulder. A hollow, an overhang, somewhere out of the wind. The young will hunt for her, and they'll come and go from the same place. Find the place. Then you do it once and do it clean."
 
-Varro looked at the yellow stain in the snow for a long moment.
+Varro looked at the yellow stain in the snow.
 
 "How long before she stops moving?"
 
@@ -140,9 +140,9 @@ Brisk shut his case. "Within it. The pines are still Cinderfall ground, Factor. 
 
 The men went down toward the pines with the trail, and the slope behind them emptied.
 
-Edda went back up to the hole.
+Edda went up to the hole.
 
-She stood at the burned rim and looked down. The chimney dropped away steeply into the dark, narrowing a short way below, and warm air came up out of it in slow breaths. It smelled of burned stone and of something older, from deep inside the mountain.
+She stood at the burned rim and looked down. The chimney dropped away steeply, narrowing a short way below, and warm air rose out of it in slow breaths. It smelled of burned stone and of something older, from deep inside the mountain.
 
 The heat touched her face.
 
@@ -150,19 +150,19 @@ Ashe's stones had stopped the dam. They had burned her muzzle to the meat at the
 
 Edda took Pell's compass out of her coat.
 
-The brass was warm from her body. She opened the lid with her thumb and let the needle settle, and turned until the sight lay along the four tracks where they went into the pines and bent along the mountain's upper shoulder, toward the high valleys.
+The brass was warm from her body. She opened the lid with her thumb and let the needle settle, and turned until the sight lay along the four tracks where they went into the pines and bent along the mountain's upper ridge, toward the high valleys.
 
 She read the bearing twice.
 
 Then she took out the small brown book, its corners soft from handling, and wrote the bearing on a clean page under the date. The Company book stayed shut in her satchel.
 
-She put the brown book back under her coat.
+She put the brown book under her coat.
 
 ---
 
 Corrick's stick crunched in the snow behind her.
 
-He stopped at the edge of the burned rock and looked down the chimney. Melted snow beaded in his beard.
+He stopped at the burned rock and looked down the chimney. Melted snow beaded in his beard.
 
 "That compass still true?"
 
@@ -172,7 +172,7 @@ He stopped at the edge of the burned rock and looked down the chimney. Melted sn
 
 "He gave it to me before he left."
 
-Corrick nodded. He did not look at her coat, where the book was. He did not ask what she had written. He stood there in the warm air coming out of the mountain for a while, saying nothing.
+Corrick nodded. He did not look at her coat, where the book was. He did not ask what she had written. He stood there in the warm air rising from the mountain for a while, saying nothing.
 
 "Do you know what a fever smells like on an animal?" he said.
 
@@ -200,9 +200,9 @@ He started down the slope. Edda stood a moment longer at the hole, then followed
 
 ---
 
-The handlers had stopped at the edge of the pines, and the hounds were pulling toward the trees.
+The handlers had stopped at the pines, and the hounds were pulling toward the trees.
 
-The biggest of the three, a gray-and-brown dog with a brass ring on its collar, had its nose pointed into the dark gap between two rocks. A low sound came out of its chest.
+The biggest of the three, a gray-and-brown dog with a brass ring on its collar, had its nose pointed into the gap between two rocks. A low sound rose from it.
 
 "Easy," said its handler.
 
@@ -210,7 +210,7 @@ The dog bayed.
 
 The sound broke through the pines and rolled down the mountain, and the other two answered it. The big dog threw its weight against the collar. The handler planted his boots and pulled, and the collar slid up over the dog's ears, and the dog was gone into the trees with the empty collar swinging from the leash in the man's fist.
 
-"Bring him back!" Corrick called.
+"Get him!" Corrick called.
 
 The baying went up through the pines, loud and steady, farther and farther, toward the crag.
 
@@ -218,6 +218,8 @@ Then, among the trees, something heavy struck the snow.
 
 The baying stopped.
 
-Nobody on the slope moved. The other two dogs stood with their hackles up and their mouths shut, staring into the dark between the trunks.
+Nobody on the slope moved. The other two dogs stood with their hackles up, staring into the trees.
 
 The silence went on.
+
+Corrick said, "Nobody goes in after him."

@@ -8,7 +8,7 @@ She spread her wings and let the sun-heated stone breathe up under her. The risi
 
 Below her the valley opened.
 
-The black pines shrank to dark marks. The stream became a bright thread between the rocks. The cave mouth was a small shadow under the crag, and the ridges beyond it lay in long folds of green and gray.
+The black pines shrank to dark marks. The stream became a bright thread between the rocks. The cave was a small shadow under the crag, and the ridges beyond it lay in long folds of green and gray.
 
 She circled higher.
 
@@ -18,37 +18,37 @@ Above the warm air, the cold touched her face. Her nostrils filled with thin far
 
 She crossed the valley.
 
-The far ridge came toward her and slid under her wings. The speed pressed the scales flat along her neck. The tips of her wings trembled in the moving air, and she turned them a little until the trembling stopped.
+The far ridge came toward her and slid under her wings. The speed pressed the scales flat along her sides. The tips of her wings trembled in the moving air, and she turned them a little until the trembling stopped.
 
 She reached the far side with height to spare, and landed badly.
 
-A gust struck her as she came down. She turned too sharply, and one wing caught the wrong air, and her hind feet hit the rock sideways. Her shoulder struck the ground. She rolled once and came up with a mouthful of grit, and shook herself, and spread her wings again to see if anything pulled wrong. Nothing did.
+A gust struck her as she came down. She turned too sharply, and one wing caught the wrong air, and her hind feet hit the rock sideways. She struck the ground and rolled once and came up with grit on her muzzle, and shook herself, and spread her wings again to see if anything pulled wrong. Nothing did.
 
-She climbed back to the edge, opened her wings, and jumped.
+She climbed to the drop, opened her wings, and jumped.
 
 ---
 
 She had dropped on whistling animals from the air three times since the snow went, and caught none.
 
-The first had gone down its hole before her shadow reached it. The second she had come at with the sun behind her, and she had struck the ground a body's length short and skinned her chin on the rock. The third she had pinned under one forefoot, and it had twisted out from under her claws while she was still folding her wings.
+The first had gone down its hole before her shadow reached it. The second she had come at with the sun behind her, and she had struck the ground a body's length short and scraped her muzzle on the rock. The third she had pinned under one forefoot, and it had twisted out from under her claws while she was still folding her wings.
 
 The high meadow lay beyond a broken line of stone, and a herd of grazers fed across its lower end.
 
 One young one stood a little apart, its legs still thin under its body.
 
-Kesh circled over the slope. The warm air carried her across them, and she watched their heads go down into the grass and come up. The young one lifted its muzzle once and went back to feeding.
+Kesh circled over the slope. The warm air carried her across them, and she watched their heads go down into the grass and come up. The young one lifted its muzzle once and went to feeding.
 
 She folded her wings and dropped.
 
-The air roared past her head. The meadow came up too fast. She opened her wings to slow herself, and the wind shifted along the slope, and her left wing caught first and rolled her sideways.
+The air roared past her. The meadow came up too fast. She opened her wings to slow herself, and the wind shifted along the slope, and her left wing caught first and rolled her sideways.
 
-She hit the young grazer across the back.
+She hit the young grazer across the hide.
 
 It screamed and ran.
 
-Kesh struck the ground behind it and tore through grass and earth and stumbled and came on. She caught its hind leg. It kicked her in the chest, and she lost her grip and rolled. It went on, dragging the leg.
+Kesh struck the ground behind it and tore through grass and earth and stumbled and came on. She caught its hind leg. It kicked her and she lost her grip and rolled. It went on, dragging the leg.
 
-She sprang again and caught it by the throat.
+She sprang again and caught it.
 
 They went down together. Its legs beat the grass. She held until they slowed and stopped.
 
@@ -56,9 +56,9 @@ Up the meadow, the rest of the herd stood with their heads high and their bodies
 
 She dragged the young one under a low shelf of rock and ate it alone.
 
-The meat was warm, and the hide tore easily. She ate until she was full and lay with her wings half open in the sun and licked the blood off her teeth.
+The meat was warm, and the hide tore easily. She ate until she was full and lay with her wings half open in the sun and licked the blood off her muzzle.
 
-The wind brought her family's smells across from the cave country, old and faint along the high paths. Mother, with Wisp. And Rook, who went off alone now too, and came back with blood on his jaws, and never called Kesh to follow him.
+The wind brought her family's smells across from the cave country, old and faint along the high paths. Mother, with Wisp. And Rook, who went off alone now too, and returned with blood on him, and never called Kesh to follow him.
 
 She looked toward the north crags. The warm air rose there too.
 
@@ -66,7 +66,7 @@ She looked toward the north crags. The warm air rose there too.
 
 The north crags stood over the lower slopes in broken walls of stone, and Kesh came at them from the west, riding the afternoon lift.
 
-She circled over a high shoulder of rock and looked down.
+She circled over a high shelf of rock and looked down.
 
 There were sheep under the crags.
 
@@ -80,7 +80,7 @@ Greased leather. Old blood. A narrow body and a stiff leg.
 
 The human with the stick.
 
-Kesh knew it in her jaws. She had had its leg between her teeth on the high slope in the dark, and its arm, and it had made one low sound and stayed where it was while the others ran.
+Kesh knew it. She had held its leg once on the high slope, and its arm, and it had made one low sound and stayed where it was while the others ran.
 
 It stood beside the hut now, leaning on its stick, looking up at the rocks where the iron was going.
 
@@ -110,11 +110,11 @@ She passed over a high saddle where the wind split round two stone peaks, and th
 
 She did not know the smells below. No sheep. No human smoke. No old trail of the family. Only stone and sun and the faint traces of animals that had crossed this high ground long before.
 
-A broad bare ridge rose ahead with a broken shelf of rock along its western edge. She circled it and came down, and slid across loose stones, and caught herself with her claws near the edge.
+A broad bare ridge rose ahead with a broken shelf of rock along its western side. She circled it and came down, and slid across loose stones, and caught herself with her claws near the drop.
 
 The air here tasted different.
 
-She raised her head.
+She raised her muzzle.
 
 A smell lay on the rock. Old, but strong.
 
@@ -138,11 +138,11 @@ But the smell had faded at its edges. It had gone on.
 
 Kesh stood by the grooves for a long time.
 
-The wind moved over her back. There was no sound on the ridge, no claws on stone, no breath in the hollow, only the thin whistle of the air through the broken slab.
+The wind moved over her. There was no sound on the ridge, no claws on stone, no stir in the hollow, only the thin whistle of the air through the broken slab.
 
 The smell went on west along the ridge, down into a narrow valley and up the far side. She followed it a few body lengths and stopped.
 
-Then she went back to the slab and set her forefeet against it and reached up as high as she could.
+Then she went to the slab and set her forefeet against it and reached up as high as she could.
 
 Her claws reached only partway up the face.
 
@@ -150,7 +150,7 @@ She scratched. Stone dust fell against her forelegs. She dragged her claws down 
 
 Her marks sat far below the others.
 
-She stepped back and smelled them. The old dragon's smell still filled the stone above hers.
+She stepped away and smelled them. The old dragon's smell still filled the stone above hers.
 
 She stayed there until the sun went off the ridge.
 
@@ -158,23 +158,23 @@ She stayed there until the sun went off the ridge.
 
 The warm air had weakened when she turned for home, and the cold was spilling down the slopes.
 
-She jumped from the ridge and crossed the narrow valley in one glide. She caught a weak lift over the next slope and climbed, but it broke apart before she reached the top, and she had to beat her wings twice, hard, and the effort pulled at her shoulders. She came down on a shelf and rested, and pushed off again.
+She jumped from the ridge and crossed the narrow valley in one glide. She caught a weak lift over the next slope and climbed, but it broke apart before she reached the top, and she had to beat her wings twice, hard, and the effort pulled at her. She came down on a shelf and rested, and pushed off again.
 
 It took many circles. She climbed wherever the rock still held its warmth and dropped when the cold air pulled her down. Twice she lost height too fast and had to flap to reach the next ridge.
 
 The home mountain came up out of the evening.
 
-She crossed the last valley as the light thinned, with her wings aching and her chest working, and came down toward the ledge by the cave, and a crosswind lifted one wing, and her feet struck the rock sideways. She scraped along the ledge on her shoulder and stopped against the stone.
+She crossed the last valley as the light thinned, wings aching, and came down toward the ledge by the cave, and a crosswind lifted one wing, and her feet struck the rock sideways. She scraped along the ledge and stopped against the stone.
 
-When she got up, Rook was standing at the cave mouth.
+When she got up, Rook was standing at the cave entrance.
 
-His head lifted.
+His crest lifted.
 
 Kesh took a step toward him. The wind came across the ledge from behind her, and the smell of the far ridge came off her scales and her wings and the dust on her claws.
 
 Rook came to her.
 
-He put his muzzle to her shoulder and smelled her. Slowly he went along her side, under her wing, round her neck. He stopped at the scraped stone dust on her forefeet and drew in a long breath.
+He put his muzzle to her and smelled her. Slowly he went along her side, under her wing, round her. He stopped at the scraped stone dust on her forefeet and drew in a long breath.
 
 Kesh held still.
 
@@ -182,7 +182,7 @@ He had not come so close since the gully.
 
 His crest lifted a little. Then he looked west.
 
-Kesh went into the cave. Mother lifted her head at the back of it and smelled the air and watched her cross the floor. Wisp was curled at her side.
+Kesh went into the cave. Mother stirred in the dry chamber and smelled the air and watched her cross the floor. Wisp was curled at her side.
 
 Rook stayed out on the ledge until the dark had covered the western ridges.
 
@@ -198,10 +198,10 @@ His body went low.
 
 *Stay.* Mother's call came from the cave behind them.
 
-Rook stepped to the edge of the crag, where the scree path went down.
+Rook stepped to the drop, where the scree path went down.
 
 *Back.* Sharper now.
 
-Rook did not turn his head.
+Rook did not turn.
 
-He went over the edge and down the scree in long sliding strides, and the stones poured after him.
+He went over and down the scree in long sliding strides, and the stones poured after him.

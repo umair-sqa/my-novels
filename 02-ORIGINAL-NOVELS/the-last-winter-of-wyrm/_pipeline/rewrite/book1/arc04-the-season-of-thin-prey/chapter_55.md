@@ -10,9 +10,9 @@ The wind pressed against her chest.
 
 She opened her wings.
 
-The skin pulled tight between the long bones. Her left wing caught the air first, and her right followed, trembling at the tips. The pressure pushed at her shoulders and lifted the loose scales along her neck.
+The skin pulled tight between the long bones. Her left wing caught the air first, and her right followed, trembling at the tips. The pressure pushed at her shoulders and lifted the loose scales along her crest.
 
-Her chest came up a little. Her hind claws scraped. She leaned into the air and let it press harder, and then she folded her wings and dropped back onto the shelf, and the stone clicked under her feet.
+She rose a little. Her hind claws scraped. She leaned into the air and let it press harder, and then she folded her wings and dropped onto the shelf, and the stone clicked under her feet.
 
 She did it again.
 
@@ -22,9 +22,9 @@ She opened her wings into it, and her body went light. Her forefeet hardly touch
 
 ---
 
-She came back the next bright time, and the one after.
+She came the next bright time, and the one after.
 
-The shelf smelled of droppings and old blood, and black feathers were caught in the cracks along its edge. The birds nested below it, on ledges too narrow for her, and their cries broke apart in the wind. After a while they stopped screaming at her and only watched with their heads turned sideways.
+The shelf smelled of droppings and old blood, and black feathers were caught in the cracks along its rim. The birds nested below it, on ledges too narrow for her, and their cries broke apart in the wind. After a while they stopped screaming at her and only watched with their heads turned sideways.
 
 Each time she let the wind take a little more of her.
 
@@ -34,29 +34,29 @@ The next time the air held her for three breaths.
 
 She learned to wait for the rise, and to spread her wings before it reached her. When it came weakly, she folded them and waited. When it came hard, she let it lift her and did not fight.
 
-She did not go off the edge.
+She did not go off the drop.
 
 ---
 
 On the third bright time Rook came and watched.
 
-He stood behind her on the shelf with his broad chest low and his stiff foreleg set carefully on the rock. The wind flattened the scales along his back.
+He stood behind her on the shelf, broad and low, his stiff foreleg set carefully on the rock. The wind flattened the scales along his sides.
 
 Kesh opened her wings. The air took her. Her forefeet rose, and she hung above the stone with her tail swinging slowly until the gust weakened, and then she settled on all four feet.
 
-Rook came forward beside her and spread his wings. They were shorter than hers and thick at the shoulders, and one tip was torn from an old scrape.
+Rook came forward beside her and spread his wings. They were shorter than hers and thick at the roots, and one tip was torn from an old scrape.
 
 The wind struck.
 
-Rook leaned into it. His chest lifted, and he beat his wings once, hard and uneven, and the gust caught all that broad surface and rolled him over sideways.
+Rook leaned into it. He lifted, and he beat his wings once, hard and uneven, and the gust caught all that broad surface and rolled him over sideways.
 
-His short hind leg hit the rock first. He came down with a heavy crack, his shoulder scraping along the shelf and one wing folded under him.
+His short hind leg hit the rock first. He came down with a heavy crack, scraping along the shelf and one wing folded under him.
 
-He dragged the wing free and stood and shook himself. A low sound came out of his throat.
+He dragged the wing free and stood and shook himself. A low sound rose from him.
 
-He looked at the drop. He looked back at his hind leg. Then he turned and walked away toward the pines, and he did not come back to the edge again.
+He looked at the drop. He looked at his hind leg. Then he turned and walked away toward the pines, and he did not come to the drop again.
 
-Later Wisp went past below, down the cliff face along the narrow ledges, setting her crooked forefoot carefully. She took a bird from a nest and came back up with it held crosswise in her jaws.
+Later Wisp went past below, down the cliff face along the narrow ledges, setting her crooked forefoot carefully. She took a bird from a nest and climbed with it held crosswise in her jaws.
 
 The wind lifted one of Kesh's wings. She let it.
 
@@ -66,11 +66,11 @@ That evening Mother came to the cliff.
 
 She walked slowly. The wound had closed along its edges, but the skin around it was thick and dark, and she favored the left foreleg where the ground sloped down. Kesh moved aside for her.
 
-Mother stood at the edge facing the valley. She lifted her good wing, and then the torn one, as far as it would go. The torn one did not open true. Its outer bones were bent wrong, and the skin between them hung slack in one place.
+Mother stood at the drop facing the valley. She lifted her good wing, and then the torn one, as far as it would go. The torn one did not open true. Its outer bones were bent wrong, and the skin between them hung slack in one place.
 
 The wind ran under both.
 
-Mother's chest rose. She leaned forward with her claws gripping the rock, and the wind filled the skin of her wings with a low shudder, and her eyes half closed.
+Mother rose. She leaned forward with her claws gripping the rock, and the wind filled the skin of her wings with a low shudder, and her eyes half closed.
 
 She stood like that for a long time, open to the air.
 
@@ -78,7 +78,7 @@ She could not fly. Kesh smelled it in the torn wing, the old hurt under the cold
 
 At last Mother lowered it.
 
-She stayed at the edge, looking down over the valley. Kesh opened her own wings beside her, and the wind pressed under them both.
+She stayed at the drop, looking down over the valley. Kesh opened her own wings beside her, and the wind pressed under them both.
 
 ---
 
@@ -86,7 +86,7 @@ The gale came up out of the valley before the first light reached the high rocks
 
 It roared up the face and struck the cliff hard enough to tear feathers out of the nests. Grit skipped across the shelf. Kesh felt it against her chest before she opened her eyes.
 
-She went to the edge.
+She went to the drop.
 
 The valley lay far below, pale with scree and old snow, and the far ridges were dark under a low bank of cloud. The birds clung to their ledges with their heads tucked down. Mother and Rook and Wisp were behind her on the ridge.
 
@@ -112,7 +112,7 @@ The world tilted.
 
 Her body slid sideways, and the wind hit the top of her right wing, and her tail whipped round. The drop opened under her, wider than it had ever looked from the shelf.
 
-She spread her left wing farther. The air caught it, and she rolled back level, and then she tipped the other way. The low wing had gone too low. The pressure went out from under it all at once, and she slid toward the valley with her shoulder twisted.
+She spread her left wing farther. The air caught it, and she rolled level, and then she tipped the other way. The low wing had gone too low. The pressure went out from under it all at once, and she slid toward the valley with her shoulder twisted.
 
 A rough call tore out of her throat.
 
@@ -156,7 +156,7 @@ The wind moved over the drift. Stones clicked down the slope and settled against
 
 She pulled her head out of the snow.
 
-The air smelled of cold stone and bird nests, and her own blood. It ran warm under the scales of her shoulder, and she tasted it when she opened her mouth.
+The air smelled of cold stone and bird nests, and her own blood. It ran warm under the scales of her shoulder, and she tasted it.
 
 She tried to rise. Her forelegs shook. The bent wing dragged against the ground, and she pulled it free with a short cry and pushed herself up.
 
@@ -166,7 +166,7 @@ She opened the wing. It hurt, but it opened. The long bones moved, and the skin 
 
 Then she lifted her head.
 
-The cliff rose over her, a great dark wall. The shelf where she had stood was a small notch far up near the sky, and three small shapes stood on its edge.
+The cliff rose over her, a great dark wall. The shelf where she had stood was a small notch far up near the sky, and three small shapes stood on its rim.
 
 Mother. Rook. Wisp.
 
@@ -176,7 +176,7 @@ Kesh opened her jaws.
 
 Her call went up the cliff face, thinned by the wind, and broke against the rock.
 
-A sound came back.
+A sound answered.
 
 *Here.*
 
@@ -190,23 +190,23 @@ The slope was steep, but the stones were big enough to grip. She climbed on all 
 
 A slab blocked the gully halfway up. She went along its lower edge until she found a crack and hauled herself over it. Her claws slipped twice, and twice she caught the rock before she fell.
 
-At a shelf where meltwater ran under a crust of ice, she drank, and rested with her chest against the stone.
+At a shelf where meltwater ran under a crust of ice, she drank, and rested against the stone.
 
 She climbed through the dim time. Once loose scree slid away under her hind feet, and she hung by her foreclaws from the wall until the stones had finished falling below her.
 
-Near the top the wind came back. It smelled of Mother and Rook and Wisp.
+Near the top the wind returned. It smelled of Mother and Rook and Wisp.
 
 The first light was reaching the ridge when she found the last slope. Her legs had gone stiff. Her claws were worn with grit. The bent wing pulled every time she lifted her body.
 
-She reached the lip and dragged herself over it.
+She reached the rim and dragged herself over it.
 
 Mother was there.
 
-She stood at the far side of the ridge with her head raised and her nostrils open. Rook crouched on the stone behind her. Wisp stood up on a higher rock with her narrow head lifted.
+She stood on the far side of the ridge with her head raised and her nostrils open. Rook crouched on the stone behind her. Wisp stood up on a higher rock with her narrow head lifted.
 
 Mother did not turn to Kesh.
 
-The wind had changed in the night. It came over the ridge now from the next valley, and under the cold it was warm, and it carried a smell Kesh had not found in the high country since they came out of the mountain.
+The wind had changed in the night. It came over the ridge now from the next valley, and under the cold it was warm, and it carried a smell Kesh had not found in the high country since they left the mountain.
 
 Warm hide. Wet breath. Grass torn and chewed. Many bodies, moving together.
 

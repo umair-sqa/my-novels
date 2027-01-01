@@ -4,35 +4,29 @@
 
 The thaw came into the rift camp as brown water.
 
-It ran under the tent ropes and gathered in the wheel ruts and carried ash and dung and old straw down to the ditch. Snow still lay on the high shelves above the mine, and meltwater dripped off the black rock in slow taps.
+It ran under the tent ropes and gathered in the wheel ruts. Snow still lay on the high shelves above the mine, and meltwater dripped off the black rock.
 
 Edda stood by the store tent with the Company book open when the Stonewake wagon came up the mule road.
 
-Six men came with it. Two walked at the horses' heads, leading them round the deepest ruts. The rest followed on foot with tools and bundles wrapped in oiled cloth. The wheels sank to the hubs, and the axles groaned under the load.
+Six men came with it. The wheels sank to the hubs, and the axles groaned under the load.
 
 The load was a cage.
 
-It stood bolted to the wagon bed, built of iron sections joined with thick pins and crossbars, with a heavy roof and a narrow door at one end and a sliding bolt on the outside. Scratches ran along every bar, long ones and short dark ones, where the iron had been struck and sung. Edda knew the work. She had watched Corvin Ashe make those marks on the grate.
+It stood bolted to the wagon bed, iron sections joined with thick pins, a heavy roof, a narrow door, a sliding bolt on the outside. Scratches ran along every bar, where the iron had been struck and sung. Edda knew the work. She had watched Corvin Ashe make those marks on the grate.
 
 The cage smelled of forge smoke and oil.
 
-A Stonewake man climbed down with a red scarf round his neck and a split through one eyebrow and handed her a delivery sheet.
+A Stonewake man climbed down with a split through one eyebrow and handed her a delivery sheet.
 
 "Weight's on there."
 
 Edda checked the figures and wrote the arrival into the book. *Six men, one wagon, one sectional iron cage, warded, from Stonewake. Weight as declared.* She left a line for the receiving signature.
 
-The men gathered round the cage. One ran his hand along a bar. Another tried the door bolt. A third crouched to look at the pins where the roof met the sides.
-
-"How long to put it up?" said Edda.
-
-"Half a day if the ground's level." The man with the split eyebrow looked north, toward the crags. "Longer if we have to carry it."
-
 "Where's it going?"
 
 "Where we're told."
 
-Across the camp, Corrick stood by the mule picket with his stick against his shoulder. He had grown thin over the winter. His beard had gone rough and uneven, and the greased leather of his coat was black with damp. He saw her looking, and lifted two fingers, and looked back at the cage.
+Across the camp, Corrick stood by the mule picket, stick planted. He had grown thin over the winter. He saw her looking, and lifted two fingers, and looked at the cage.
 
 ---
 
@@ -40,29 +34,25 @@ A clerk had left a bundle of Company papers on her table to be copied: the Stone
 
 She opened the lease.
 
-The holding was called Hollin. It lay below the north crags, on the upland side of the mountain: a farmhouse, a stone byre, three grazing fields, a spring, and a strip of rough ground running up toward the crags. The owner was a widow.
-
-Her husband had died the winter before. The roof wanted repair, and the east wall of the byre had fallen. The holding was leased to the Crownspine Survey and Delvers' Company for grazing and storage for a term of three years.
+The holding was called Hollin. It lay below the north crags: a farmhouse, a stone byre, three grazing fields, a spring, and a strip of rough ground running up toward the crags. The owner was a widow. The holding was leased to the Crownspine Survey and Delvers' Company for grazing and storage for three years.
 
 On the second sheet, the Company had bought forty sheep. Their cost, their carriage, their feed, all charged against the lease.
 
 Edda read the boundary twice.
 
-She took the Company's field plan from the chest and unrolled it and laid the lease beside it. The north crags ran along the top edge in a faded brown line. Hollin's boundary climbed the lower slope toward them, close under the ridge where Corrick had stood with his glass all through the autumn.
+She took the Company's field plan from the box and unrolled it and laid the lease beside it. Hollin's boundary climbed the lower slope toward the north crags, close under the ridge where Corrick had stood with his glass all through the autumn.
 
 The sheep would be Company stock. The ground would be Company ground for three years. Anything that came onto it among the flock would be among the stock.
 
 Varro had signed it. The Company's seal sat under her name, pressed deep.
 
-Edda dipped her pen.
-
-She copied the first paragraph. Then the boundary, slowly, checking every turn of the line against the plan. At the grazing clause she stopped and read it again, and then went on and copied it exactly, every word, and blotted it, and laid the copy beside the original.
+Edda copied the lease, checking every turn of the boundary against the plan, and blotted it.
 
 Outside, iron clanged as the cage door was tried and shut.
 
 ---
 
-They were putting the cage together on a patch of firm ground above the camp when she went out. One panel lay flat in the mud, and another leaned against timber blocks, and a man was driving a pin through two joined bars with a short hammer.
+They were putting the cage together on firm ground above the camp when she went out. A man was driving a pin through two joined bars.
 
 Corrick stood watching them.
 
@@ -72,7 +62,7 @@ Corrick stood watching them.
 
 "You've found where they wintered."
 
-"From the ridge, with the glass, on a clear morning. A cave under a shelf of rock below the north crags. Narrow mouth, deep back. Four of them." He tapped the cage frame with his stick. "And she flies now. The dark one. I've watched her cross the high ridges on her own. She goes off hunting without the dam."
+"From the ridge, with the glass, on a clear morning. A cave under a shelf of rock below the north crags. Narrow entrance, deep chamber. Four of them." He tapped the cage frame with his stick. "And she flies now. The dark one. I've watched her cross the high ridges on her own. She goes off hunting without the dam."
 
 The hammer drove the pin home, and the joined bars gave a low ring.
 
@@ -84,9 +74,9 @@ The hammer drove the pin home, and the joined bars gave a low ring.
 
 "I know the Company has leased a widow's farm and bought forty sheep."
 
-"Fenn wrote the ruling," said Corrick. "Varro read it." He said the next part slowly, the way a man reads off a measure he's used a hundred times. "Any holding. Its own stock. Its own ground. In the act.
+"Fenn wrote the ruling," said Corrick. "Varro read it."
 
-By any means. A net's a means. A cage is a means. One of them comes down among the Company's sheep on the Company's lease, and we take it. Nobody's killed. There's nothing to report to the March."
+He said the next part slowly. "Any holding. Its own stock. Its own ground. In the act. By any means. A net's a means. A cage is a means. One of them comes down among the Company's sheep on the Company's lease, and we take it. Nobody's killed. There's nothing to report to the March."
 
 "And the sheep are there to bring it down."
 
@@ -116,9 +106,9 @@ Corrick set both hands on top of his stick.
 
 "You want my name on it."
 
-"I want somebody there who knows what she's looking at." His eyes stayed on her. "You've been close to them. You know the dam's walk and the young one's track. You had Ashe's iron in your own hands with that young one's teeth marks on it."
+"I want somebody there who knows what she's looking at." His eyes stayed on her. "You've been close to them. You know the dam's walk and the young one's track. You had Ashe's iron in your own hands with that young one's marks on it."
 
-Edda's fingers closed on the edge of the book.
+Edda's fingers closed on the book.
 
 "The family's gone thin through the winter," he said. "They have to eat. That young one hunts alone now, and she'll come for easy meat. She's near grown." He shifted his weight off his bad leg.
 
@@ -128,7 +118,7 @@ Edda's fingers closed on the edge of the book.
 
 "I'm telling you what he'll do."
 
-Behind him the Stonewake men called for another pin and fitted it through the bars and began to tighten the bolt.
+Behind him the Stonewake men called for another pin and fitted it through the bars.
 
 Edda shut the book.
 
@@ -142,9 +132,9 @@ He watched her a moment. His thumb moved along the worn place on his stick.
 
 "I'll do it without you, then," he said. "It'll be rougher. For the animal. For the men. For anyone who's close."
 
-He turned back to the crew.
+He turned to the crew.
 
-Edda stood by the cage a little longer. The bars were nearly all upright now. A man crawled underneath to fit the bottom bolts, and two more brought up the door section. The door was big enough for a young dragon to walk through with its wings folded.
+Edda stood by the cage a little longer. The door was big enough for a young dragon to walk through with its wings folded.
 
 She left before they hung it.
 
@@ -152,21 +142,21 @@ She left before they hung it.
 
 By evening the camp had gone quiet.
 
-A low mist lay on the road, and meltwater dripped from the edges of the canvas into the mud. The cage stood finished on the firm ground with its roof bolted on and a lantern burning beside it. One of the Stonewake men sat against a wagon wheel and watched its empty door.
+The cage stood finished on the firm ground with its roof bolted on and a lantern burning beside it. One of the Stonewake men sat against a wagon wheel and watched its empty door.
 
 Edda tied the tent flap shut.
 
-She put the Company book and the copied lease to one side and took out the brown book. Its pages had gone soft at the corners, and some were stained with rain. She turned to the morning of the grate.
+She put the Company book and the copied lease to one side and took out the brown book. She turned to the morning of the grate.
 
 The bearing was there in her own hand.
 
-She unwrapped Pell's compass from its cloth and set it on the table. Its glass had a scratch across one edge. The needle trembled, and settled.
+She unwrapped Pell's compass and set it on the table. The needle trembled, and settled.
 
 She unrolled the field plan.
 
 The grate's position was marked with a small cross below the crags. She laid a straight edge on the cross and turned it until it lay along the bearing in the brown book, and drew the line in pencil, lightly.
 
-It ran north. Across the steep ground, past the black pine shelf, up to the lower shoulder under the north crags.
+It ran north. Across the steep ground, past the black pine shelf, up to the lower slope under the north crags.
 
 Hollin.
 
@@ -180,7 +170,7 @@ She read it once and closed the book and set the compass on top of it.
 
 ---
 
-Rafe would put Ashbarrow's flock back on the high grazing as soon as the snow was off it. He had said so on the steps at Hearthmere, in the rain. *We'll sit up with them.*
+Rafe would put Ashbarrow's flock on the high grazing as soon as the snow was off it. He had said so on the steps at Hearthmere, in the rain. *We'll sit up with them.*
 
 Edda took a clean sheet from the writing box and dipped her pen.
 
@@ -190,7 +180,7 @@ Then she wrote:
 
 *The Company has leased Hollin.*
 
-The ink spread a little where the damp had got into the paper.
+The ink spread a little where the damp had soaked the paper.
 
 She stopped.
 
@@ -206,6 +196,12 @@ Then she lifted the sheet by one corner and held it to the lamp. The flame took 
 
 She took a second sheet. His name. The date. The thaw, and the state of the road, and a line asking after the lambing.
 
-She folded it and sealed it and wrote *Ashbarrow* on the outside, and in the gray before dawn she gave it to the courier at the mule lines with her own hand.
+She folded it and sealed it and wrote *Ashbarrow* on the outside.
 
 It said nothing at all.
+
+In the gray before dawn the courier was already mounted at the mule lines. Edda put the letter in his hand.
+
+"Anything I should tell them?"
+
+Edda said, "No."
