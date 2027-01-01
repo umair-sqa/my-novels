@@ -44,7 +44,7 @@ Okabe stood. He read the count in the dry voice of a man reading a list of grain
 
 Eating a fruit given by an enemy of the realm. Painting the sign on forty doors. Drawing chakra without leave from the north lane, the Gate Hall sensors and the east bay. Taking eleven Mist hulls. Aiding the man called the fisherman, whose name was Urashiki, now dead. The death of a Leaf sensor taken in the reed beds, and of a second.
 
-He had heard them already. One at a time, every day for three weeks, in the bench house, with a witness at each elbow and the right to answer. He had said in February that he would. Today was only for the sentence.
+He had heard them already. One at a time, every day for three weeks, in the bench-house, with a witness at each elbow and the right to answer. He had said in February that he would. Today was only for the sentence.
 
 Kenzō had sat in on some of those. He kept thinking of one, the younger of the wash-house sisters, a woman of forty with cracked red knuckles.
 

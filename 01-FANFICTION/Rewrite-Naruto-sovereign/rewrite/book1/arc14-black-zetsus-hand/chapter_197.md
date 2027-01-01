@@ -64,18 +64,6 @@ Suzu had come back with a second bucket, this one full of water. She bent to see
 
 Masu tossed it on the scrap pile. Suzu tipped her bucket in, and the ice in the trough cracked with a low knock.
 
-"Hisame says there's ice in the cold store for another month," Suzu said.
-
-"Then we have a month."
-
-Suzu wiped her palms down her coat. "Saeko wrote that you'd be difficult."
-
-"Saeko writes too much."
-
-"She wrote that you'd say that."
-
-Masu turned back to the hearth so the girl would not see her mouth.
-
 ---
 
 By the second morning the forge had a roof over the anvil. Masu had found two beams in the repair yard and cut them down herself, and a strip of old canvas hung over the open side against the wind.
@@ -96,8 +84,6 @@ Hisame laughed and went back in. Suzu drank her cup standing.
 
 The first real bar took most of the morning. Masu brought it to yellow, drew it out, folded it back on itself and hammered the seam shut, again and again, keeping the edges square. When it was done she made a second.
 
-Two strips, curved round a wooden form, with a gap left for a hinge and a slot for a locking pin. The inside had to be smooth as river stone. A raised edge would open skin.
-
 By midday her hammer arm had gone stiff to the shoulder. She set the work down and opened and closed her right hand. The old burn across the thumb had split where the handle rode it.
 
 "Your hand," Suzu said.
@@ -113,8 +99,6 @@ Suzu nodded at the unfinished cuff. "That's for Kenzō."
 "He came back from Iron last night." Suzu glanced up the yard. "He's kept that hand shut since the wells filled."
 
 Masu picked up the hammer. "Then he can open it here."
-
----
 
 The first cuff failed at the hinge. She had left too little room for the pin, and when she bent the steel round the form the joint bound and complained. She forced it once, heard it, and stopped. A hairline split sat beside the hinge.
 
@@ -166,19 +150,9 @@ He tried. The fingers moved a little. The thumb stayed folded, and under the ski
 
 "Sometimes."
 
-"That's a bad answer."
-
-"It's all I've got."
-
 She took his wrist, turned the hand over and eased his fingers apart. The brand sat in the middle of the palm, a narrow ring, and fine black lines went up from it toward the wrist and under his sleeve.
 
 "This may hold it," she said, laying the cuff beside his hand.
-
-"May?"
-
-"I make steel. I don't make promises about marks."
-
-"Put it on."
 
 She opened the cuff round his wrist, seated the hinge on the outside and pushed the pin through. It clicked.
 

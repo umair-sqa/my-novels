@@ -44,7 +44,7 @@ Kenzō looked at the stone under the toad. The clear-wax letter was long gone no
 
 ---
 
-Kenzō took the scroll to the bench house without running.
+Kenzō took the scroll to the bench-house without running.
 
 Okabe sat at the long table with the custody book open. Mori stood by the window with a cup. Ukai had a stack of ferry tallies and ink on his thumb.
 
@@ -160,7 +160,7 @@ Kenzō stood in the shed shade until his hands stopped shaking on the spear. The
 
 ---
 
-At the bench house he dictated while Okabe wrote.
+At the bench-house he dictated while Okabe wrote.
 
 The reply went onto a fresh scroll in Okabe's square hand: marks on the doorframes, yes; empty circles, yes; Karin counting threads north; Kenzō at the stone; Akane informed. He gave Okabe her last words exactly. *If they find her, they don't leave her in a cellar for the season. They bring her or they burn the house trying.* Kenzō signed under it with a spear-callused thumb and the name Iron had once struck off a roll.
 
@@ -168,7 +168,7 @@ Kenzō spent the afternoon at the stone.
 
 Toward evening the heat broke a little, and cicadas started in the trees. He was still on his feet when the Konoha hawk came in from the east.
 
-It was a dark bird with a message cylinder on its leg, Leaf seal clear even at distance. It circled the bench house once, then the stone, and dropped to the rail beside Kenzō with a neat, tired fold of wings.
+It was a dark bird with a message cylinder on its leg, Leaf seal clear even at distance. It circled the bench-house once, then the stone, and dropped to the rail beside Kenzō with a neat, tired fold of wings.
 
 Kenzō untied the cylinder. The hand inside was a clerk's hand, neat and without flourishes. Homura Mitokado's name sat at the foot above the Hokage office mark.
 

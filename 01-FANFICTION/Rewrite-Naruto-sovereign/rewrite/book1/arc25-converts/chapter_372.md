@@ -1,6 +1,6 @@
 # Chapter 372: Gray Rice
 
-*27 January, year sixteen. Okabe's upstairs room at the bench house in Kōgetsu at first light, then the winter kitchen where the north lane meets the river road, then the north lane itself in new snow until noon.*
+*27 January, year sixteen. Okabe's upstairs room at the bench-house in Kōgetsu at first light, then the winter kitchen where the north lane meets the river road, then the north lane itself in new snow until noon.*
 
 Natsu brought the kitchen book up with the tea, which meant he wanted it read before the tea went cold.
 
@@ -194,7 +194,7 @@ Okabe stood there in the warm room with no fire and listened to it. Five people 
 
 He had judged men for twenty-six years. He knew what a room sounded like when everyone in it was holding the same secret, and this room sounded like that. He also knew, from the same twenty-six years, that an old man alone could not open a door that five people were holding shut.
 
-"Natsu," he said, without turning. "Go down to the bench house. Tell the runner to find Sakura. Then the Gate Hall."
+"Natsu," he said, without turning. "Go down to the bench-house. Tell the runner to find Sakura. Then the Gate Hall."
 
 He heard Natsu's feet on the step and the door bang, and then the boy's boots going down the lane fast, sliding in the snow.
 

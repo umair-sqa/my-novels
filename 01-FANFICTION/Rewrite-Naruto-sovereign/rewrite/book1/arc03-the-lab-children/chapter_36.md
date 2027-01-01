@@ -2,7 +2,7 @@
 
 *February. Kōgetsu.*
 
-February held Kōgetsu in deep snow, with paths dug shoulder-high between the tents and the bench house. Mori Tetsu kept the docket, and the docket for the children's case filled up in four days.
+February held Kōgetsu in deep snow, with paths dug shoulder-high between the tents and the bench-house. Mori Tetsu kept the docket, and the docket for the children's case filled up in four days.
 
 He had a clean sheet for it, ruled in his own hand. A line for each claimant. A column for what they asked. A column for who brought it, and one for what they brought with them, because Okabe said that column mattered more than the court liked to admit.
 

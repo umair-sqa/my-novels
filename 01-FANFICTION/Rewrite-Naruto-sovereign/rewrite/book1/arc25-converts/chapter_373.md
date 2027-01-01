@@ -112,7 +112,7 @@ The woman turned her head. It was Mitsu. Kirie had copied her line into Okabe's 
 
 "Go back to sleep, clerk," Mitsu said.
 
-"Come with me to the bench house. Okabe only wants to talk."
+"Come with me to the bench-house. Okabe only wants to talk."
 
 "Okabe wants to write." Mitsu set the brush in the pot. "You can't write this. You never had it to start with. They burned yours out of you on the stairs when you were small, and you never knew what you had."
 
@@ -128,7 +128,7 @@ Kirie didn't follow. Her legs wouldn't. Behind her in the shed, Shun was snoring
 
 Toma had built her a boat the first autumn they lived on the east bank. It was a small flat thing, wide in the beam, with a single oar at the stern that she could scull with one hand, and a plank bench across its middle where she sat to work it.
 
-Every morning she crossed to the bench house and every evening back. Toma said she rowed like a heron walking. She took that as praise.
+Every morning she crossed to the bench-house and every evening back. Toma said she rowed like a heron walking. She took that as praise.
 
 He met her at the landing on the seventh with a lantern, as he always did, and took the bow rope and pulled her in.
 
@@ -162,11 +162,11 @@ On the eighth the sign went up on a house on the east bank, a fisherman's family
 
 She stood with her tea, the burned palm held hard to her ribs.
 
-On the ninth she stayed at the bench house until after dark. Okabe had sent word to the Gate Hall at noon and Shikamaru had sent word back that the Council would sit. All day the long table lay covered in slates, and lists, and Shun's chalk map of the north lane with its forty doors marked in red.
+On the ninth she stayed at the bench-house until after dark. Okabe had sent word to the Gate Hall at noon and Shikamaru had sent word back that the Council would sit. All day the long table lay covered in slates, and lists, and Shun's chalk map of the north lane with its forty doors marked in red.
 
 Kirie copied the day's sign count onto clean paper three times, for the Council and for Sasuke and for Okabe's own book. Her brush hand ached. Her other hand would not stop itching.
 
-It was full dark and very cold when she came down the bench house steps to the river. The landing lamp had gone out. She could hear the water going past in the black, quick and low, and the ice at its edges ticking as it set.
+It was full dark and very cold when she came down the bench-house steps to the river. The landing lamp had gone out. She could hear the water going past in the black, quick and low, and the ice at its edges ticking as it set.
 
 Her boat was where she had tied it. She found the rope by touch and pulled the bow in and stepped down, and her boot came down on something on the bench that crackled.
 

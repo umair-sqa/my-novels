@@ -64,7 +64,7 @@ He rubbed the dust off his finger onto his robe. "Hamura made it hard to open. H
 
 Sasuke sat back on his heels.
 
-He thought about the wall of numbers in the bench house. Four hundred and twelve rungs down. One long pulse. The rings in his own eyes, and the room on the moon that he had looked into eight years ago, hung on a thread above the white dust, alone under a sky black and close and full of hard white stars.
+He thought about the wall of numbers in the bench-house. Four hundred and twelve rungs down. One long pulse. The rings in his own eyes, and the room on the moon that he had looked into eight years ago, hung on a thread above the white dust, alone under a sky black and close and full of hard white stars.
 
 He had seen a woman asleep, eight years ago. White hair. Horns. Eyes shut. He had watched her through his eye, and she had not moved, and he had felt the room look back.
 

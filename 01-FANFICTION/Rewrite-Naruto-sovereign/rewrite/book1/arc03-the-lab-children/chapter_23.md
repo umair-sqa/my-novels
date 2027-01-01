@@ -162,7 +162,7 @@ The rider was the last one through. By morning, the pass had shut.
 
 ---
 
-Nine days later, Mori Tetsu opened his letter at the bench house window. Frost lay white on the ground outside, and the dawn rows stood in their places, palms flat over the dirt.
+Nine days later, Mori Tetsu opened his letter at the bench-house window. Frost lay white on the ground outside, and the dawn rows stood in their places, palms flat over the dirt.
 
 He read the renewal through twice before carrying the second letter out to the ronin, who stood at the head of the rows with the rice jar, running the morning exercise while the keeper was away.
 

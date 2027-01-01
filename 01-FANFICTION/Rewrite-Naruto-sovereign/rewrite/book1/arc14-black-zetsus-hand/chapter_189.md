@@ -18,16 +18,6 @@ A White guard stood beside the first rope with his spear tucked under one arm. H
 
 "Since the change of watch."
 
-"Has anyone come close?"
-
-"Two farmers. One wanted to know if he could draw water now the lid was off. The other wanted to see what was happening."
-
-"What did you tell them?"
-
-"That the cutter had forbidden it."
-
-Natsu nodded and added a mark to his slate.
-
 This was the one Sasuke had dragged the lid off in the night. The granite cover still lay on the ruts where he'd let go of it, with frost growing up its edge.
 
 The well sat inside its wooden barrier. Its granite collar was black with moisture. He had held the lantern over it in the small hours and could have sworn not a drop had moved since. Frost covered the stones around it. The dark surface stayed open.
@@ -46,10 +36,6 @@ The guard shook his head.
 
 Natsu took the bucket from its hook.
 
-The guard straightened. "The cutter said nobody touches it."
-
-"I'm touching the rope."
-
 He leaned across the rope and held the bucket over the collar. The guard watched his hands.
 
 Natsu lowered it.
@@ -65,32 +51,6 @@ He lowered it again, this time keeping the rope taut, and lifted it slowly the m
 Dry.
 
 He wrote the result on his slate.
-
-An old man had stopped beyond the barrier with a sack of turnips across his shoulder. He stood watching the bucket.
-
-"There's water in there," the farmer said.
-
-"Yes."
-
-"Then why does the bucket come up empty?"
-
-"I don't know."
-
-"Can we use the other well?"
-
-"Nobody draws from any of them."
-
-The farmer shifted his sack. "My trough is frozen."
-
-"Use the stream below the mill."
-
-"That stream has ice on it."
-
-"Break the ice."
-
-The old man grunted and walked away.
-
-Natsu hung the bucket back on its hook. His thumb found the bottle cap through the cloth of his pocket and rolled it once.
 
 A pebble lay beside his sandal. He picked it up and dropped it into the well.
 
@@ -114,69 +74,13 @@ Frost still glazed the wheel ruts as the eastern lane filled with ordinary morni
 
 A cart creaked past the granary. Someone called for a missing goat. Two women carried baskets toward the kitchen sheds, and the cook at the long-house sent a boy back for another bundle of firewood.
 
-The ropes changed the paths people walked. Farmers crossed behind the storage sheds, mothers called children away from the well yard, and the Whites moved their patrol line closer to the fence.
+He walked the other five ropes. At the third well a woman with a bundle of washing was talking at the White posted there.
 
-Work went on.
+"The stream's too far with a full basket," she told Natsu, when he came up. "Is the water dangerous?"
 
-Natsu left the lantern with the guard and carried his slate to the second well. A pair of men were repairing a wagon wheel beside the lane. They had set their tools on a wooden box and a pot of hot water near the axle.
+Natsu looked toward the collar. "I can't tell you," he said.
 
-One of them nodded toward the rope.
-
-"Can we put a cover over the first one?"
-
-"Why?"
-
-"Keep the snow out."
-
-"The water is already at the collar."
-
-"Then a board across it."
-
-"Ask Sasuke."
-
-The man wiped his hands on his apron. "He's at the south yard."
-
-"Then ask him there."
-
-At the second well the rope ran between two posts, and the guard had hung a warning board lettered in large black characters. Natsu tested the knots and found them firm.
-
-At the third, a woman stood with a bundle of washing under her arm, talking at the White posted there.
-
-"I used to wash here before they sealed this one," she said. "The stream is too far with a full basket."
-
-"The order covers this well."
-
-"I can see that."
-
-"Then you understand."
-
-She turned when Natsu came up.
-
-"You work for the clerk."
-
-"Yes."
-
-"Tell him the washing sheds need water."
-
-"I can tell him."
-
-"Tell him today."
-
-Natsu wrote the request on the back of his slate. Okabe would ask for the household count and the number of buckets. He would also want the request entered before anyone changed the water allowance.
-
-The woman shifted her bundle.
-
-"Is the water dangerous?"
-
-Natsu looked toward the collar.
-
-"I don't know."
-
-She pressed her lips together and walked toward the long-house.
-
-A little farther down, two children were building a wall of snow beside the granary. One had stuck a wooden soldier into the top. The other was trying to balance a stone on its head.
-
-Natsu stepped around their wall. He walked the two ropes along the lane and the one beside the granary before turning back toward the south yard.
+She pressed her lips together and took her washing back the way she had come.
 
 ---
 
@@ -210,25 +114,15 @@ Sasuke handed the slate back.
 
 "Keep it that way."
 
-"Should the guards test the other wells?"
-
-"No."
-
 Sasuke turned toward the yard. Two Blacks were carrying a coil of rope between the fence posts. Another pair had brought timber for more barriers.
 
 "All the wells stay closed," he said. "Double the rope. Keep people outside the marked ground. Nobody lowers a bucket, drops anything in or puts a hand over the surface."
 
 One of the Blacks raised his hand.
 
-"What about the old shafts outside the settlement?"
-
-"Send a team to rope those off. If a collar is broken, send for me."
-
 Naruto tightened the last strap.
 
-"And nobody goes down alone," he added. "Find a broken seal, you yell for help. Don't try to be clever."
-
-A White turned and ran toward the eastern lane.
+"And nobody goes down alone," he said. "Find a broken seal, you yell for help. Don't try to be clever."
 
 Sasuke turned back to Natsu. "You have the measurements?"
 
@@ -241,10 +135,6 @@ Natsu nodded.
 Karin came over from the fence. "Hotaru is still on the clinic roof. She wants another look before noon."
 
 "Tell her to stay inside her limit," Sasuke said.
-
-"I already did."
-
-"Then tell her again."
 
 Naruto squinted at the eastern sky. "I need to be on the Leaf road before the snow gets worse."
 
@@ -270,17 +160,13 @@ The five slips from the night were pinned in a row over the desk. A line or two 
 
 The first came from the Leaf, on a hawk with its feathers wet beneath the wings under a clear sky. The keeper at the roost bench took the tube and carried it straight to Natsu.
 
-The seal bore the village mark.
-
 Natsu slit it with a small knife and flattened the paper under his palm.
 
 The northern border cistern had been measured. It was eleven paces deep, and dry in every record since the First. The guards had lowered a lamp on a cord. The flame went under, and it was still burning when they pulled it up.
 
 He read it twice. Then he entered the arrival time, the village and the condition.
 
-The second hawk came from Sand before the Leaf messenger had left.
-
-Its tube carried ochre wax. A goat had got past the barrier at the old bore where water seeped through the seal and put its nose down to drink. It had stood like that until dawn. It would not lift its head, and nobody would go near enough to lift it.
+Sand's tube carried ochre wax. A goat had got past the barrier at the old bore where water seeped through the seal and put its nose down to drink. It had stood like that until dawn. It would not lift its head, and nobody would go near enough to lift it.
 
 The third came from Cloud.
 
@@ -296,29 +182,13 @@ Chōjūrō's seal was pressed into blue wax. He had stood the last watch at the 
 
 Natsu set all five reports in a row.
 
-He checked the dates. He checked the seals. He checked the written measurements.
-
 Every report agreed on the bones of it. Water at the collar. Seals whole. Frozen ground. No rain. And all five had stopped rising within the same quarter hour.
 
 The roost keeper waited beside the bench while Natsu copied the final line.
 
-"Is there a reply?"
-
-"Tomorrow, when Okabe has read it."
-
-"Chōjūrō-sama asked for word that Kōgetsu received it."
-
-"I'll send it."
-
-Natsu wrote the receipt, sealed it with the land's mark and gave it to Shun for the return flight.
-
 The birds kept coming through the short afternoon.
 
-One carried a correction from the Leaf about the cistern's depth. Another brought a second note from Cloud: both watchmen could feel their fingers again. A runner from the eastern road delivered word from a small settlement whose old well had filled in the night.
-
 Natsu entered each paper. He made separate stacks for the five villages, then a sixth for the smaller settlements and the land's own outlying farms. Every sheet got an arrival mark and a line in the daily register.
-
-He wrote small. His letters stayed inside their ruled spaces even when his hand began to stiffen.
 
 At the roost bench, Shun brought him a cup of hot tea.
 
@@ -331,18 +201,6 @@ At the roost bench, Shun brought him a cup of hot tea.
 Natsu took the cup.
 
 Shun leaned against the timber post and looked at the stacks.
-
-"Same everywhere?"
-
-"Same condition."
-
-"Any broken seals?"
-
-"None reported."
-
-"Any explanation?"
-
-Natsu shook his head.
 
 "There was one for me," said Shun.
 
@@ -374,25 +232,13 @@ He went off to the eastern watch, with the letter inside his shirt.
 
 ---
 
-The afternoon brought a short thaw along the southern lane. Snow slid from the roof edges and dropped in heavy clumps beside the long-house.
-
-The well yard stayed roped.
-
-A woman carried a kettle from the kitchen to the guard post. Two boys hauled firewood along the western path. Hayato sent a pair of Whites to mend a section of fence where a cart had knocked a post loose.
-
 Outside the bench-house, Kenzō sat on a low bench in the weak sun.
-
-His right hand rested beneath his cloak.
 
 Natsu passed with another stack of reports and stopped to bow.
 
 "Kenzō-sama."
 
 Kenzō lifted his chin.
-
-"How many?"
-
-"Five long reports, three from the smaller settlements, and two corrections."
 
 "All wells?"
 
@@ -434,55 +280,19 @@ Okabe came in from the rear office carrying a narrow box of sealing wax. His squ
 
 Okabe set the box down and looked over the stacks.
 
-"Arrival times?"
-
-"All of them."
-
-"Seals?"
-
-"Checked."
-
-"Good."
-
 He lifted the first report and read it from top to bottom. His finger followed the lines and stopped at the sentence about the cistern.
 
-"Have you compared the wording?"
-
-"They all report water at the collar."
-
-"That is a condition. I asked about the wording."
-
-Natsu passed him the copies. Okabe read each one.
-
-"Keep the originals together," he said. "We will need them."
-
 He moved to the table's other end and uncovered the register. Its leather cover had been mended twice, and the brass corners had gone dark from years of handling.
-
-"Bring the correspondence ledger before supper," Okabe said. "We will check which households have sent their winter letters."
-
-"All of them?"
-
-"All of them."
-
-Natsu opened his mouth, then closed it. The register held hundreds of names. Checking every household would take days.
-
-Okabe dipped his pen.
-
-"Begin with the Rice country households. I want the monthly returns ready before the next courier leaves."
 
 Natsu took the bottle cap from his pocket and set it on the loose papers to hold them flat.
 
 Outside, a hammer struck timber. Someone called for a second rope. The yard carried on under the pale sky.
-
----
 
 Dusk came early, a little after four.
 
 Frost crept back along the eastern fence, and the last daylight faded off the snow banked against the well barriers. The guards lit their lamps and checked the knots before taking their evening posts.
 
 Natsu finished the last arrival entry and sanded the page.
-
-He counted the reports again. Ten received. Five full village reports. Three local confirmations. Two corrections.
 
 He wrote the totals at the foot of the sheet and carried it to Okabe.
 

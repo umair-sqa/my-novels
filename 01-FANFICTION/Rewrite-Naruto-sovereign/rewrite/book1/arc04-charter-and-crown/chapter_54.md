@@ -80,7 +80,7 @@ He turned on his heel and strode out through the open stable door before either 
 
 ---
 
-At dusk, seven council seats filled the bench house, with the wide plank door hooked back so the crowded yard outside could hear every line. Woodsmoke drifted past the lintel, mixing cold October dirt with dry pine ash.
+At dusk, seven council seats filled the bench-house, with the wide plank door hooked back so the crowded yard outside could hear every line. Woodsmoke drifted past the lintel, mixing cold October dirt with dry pine ash.
 
 Sasuke stood in front of the table and laid down three terms off the tongue. No long speech, no bargaining.
 

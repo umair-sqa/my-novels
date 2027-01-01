@@ -8,19 +8,13 @@ On a bright April morning under the awning of Kōgetsu's bench yard, Ren sat whe
 
 Under the awning the five judges had their brushes ready. Mori at center. Okabe to the right with ink already staining the first knuckle. Ukai with his fisherman's hands flat on the table. The Mist chair, a woman named Sora who wrote small and never blinked first. The Sand chair, quarry-scarred, waiting without hurry.
 
-Natsu sat at Okabe's elbow with the count of the living open on a slanted board. Bottle caps long gone from his pouch. Ink and names now. He made a small mark whenever a citizen spoke, and another when a stranger did. Ren watched his hand as much as he watched the traders. Counting and reading were sibling work.
-
 The Grass family stood to the left of the table. Mother, father, a boy of twelve with millet dust in his hair. Their complaint was simple on paper: a Leaf grain trader had taken seed the previous spring on credit against an autumn return, then claimed the weight short at the border scale and kept a third of what he owed.
 
 The Leaf trader stood to the right. Clean coat. Soft hands for a man who claimed to haul sacks. He smiled at Sora and at Mori and never quite at Ren.
 
 Ren read hands first. Faces lied with practice. Hands forgot.
 
-Spring air moved the canvas. Somewhere past the clinic a drill shout rose and fell. Toki's Cloud riders were still on the land, watched since March. Ren kept them at the edge of his attention. Today belonged to millet and chalk.
-
 He had woken early and walked the guest strip once before the awning opened. Names. Entry posts. Dates. The Leaf trader's line sat clean in late winter ink with Cloud's south post stamped beside it. Ren had put a finger on that stamp and taken his hand away. Hands in the sitting would tell him more than stamps.
-
-Before the chairs filled he watched Okabe set brushes and Natsu set the count board. Okabe's scarf was still too bright. Natsu's ink thumb was already stained. Ren took his seat and emptied his face. Reading worked better when the room forgot he was a person and treated him as a mirror.
 
 ---
 
@@ -32,15 +26,9 @@ The trader spread his fingers. "Damp seed. Spoilage. The border Red can speak to
 
 Ukai clicked his tongue. "Reds speak to spears. Scales speak to chalk. Where is your chalk?"
 
-The trader produced a strip. Numbers in a Leaf clerk hand. Ren watched the man's thumb as he held it. The thumb pressed the edge too hard. The nail bed went white, then pink, then white again. A man sure of his numbers kept a loose thumb.
-
 Natsu wrote *Leaf trader, chalk strip, thumb press* in the margin of the count without being asked. Okabe let him write. Okabe had learned that Natsu's margins saved hearings.
 
 Ren let his eyes travel the trader's cuffs. Clean. Too clean for April mud on the old road. The Grass boy's sleeves carried real dirt. The trader's carried soap and a careful roll.
-
-The Grass mother set a second slate on the table. "Karin checked the seed the same day. She said damp, yes. She said a tenth if you are unlucky and lazy with the cover. She said a third is a story told by a man who likes stories."
-
-Sora wrote that down. The Sand chair tipped his head. Mori's face stayed fixed.
 
 "Bring the Red's noon note," Mori said.
 
@@ -66,15 +54,9 @@ Ren nodded once. "Hands first. Papers after."
 
 Natsu tapped the watched guests column with one ink-stained finger. "I started this column after Toki's tenth rider. Akane told me to. Guests who smile too much get a line."
 
-"Keep the line," Ren said.
-
-Natsu went back to Okabe. Ren went back to his place. The Grass boy watched him with wide, unblinking eyes, leaning forward on his toes. Ren gave the boy a small tip of the chin. The boy straightened until his shoulders found a soldier's line.
-
 During the tea break Ren stepped to the stone path and watched a Red take a scale chalk from a White and wipe it clean for the next cart. Ordinary border work. The trader had tried to borrow that ordinary for a lie. Ren walked back under the canvas.
 
 Sora asked him, mild, whether he trusted Karin's tenth over the trader's third. Ren said Karin measured seed with a surgeon's eye for waste. Sora wrote that without smiling. Mori heard it and kept silent. Ukai muttered that surgeons and fishers both knew spoil when they smelled it.
-
-The Grass father spent the break standing with his slate hugged to his chest. The mother braided the boy's dusty hair with quick fingers and told him to keep quiet when the chairs returned. The boy nodded and glanced at Ren again. Ren kept his face empty and gave the boy nothing to perform for.
 
 When the sitting resumed, Ren spoke because Mori flicked two fingers at him. That was the arrangement: Ren read, the bench ruled, nobody pretended the land still ran on three chairs and a stable.
 
@@ -106,19 +88,11 @@ The trader rested that palm on the oak beside the page, then curled his right ha
 
 Natsu's eyes flicked to Ren. Ren skipped the nod. He already knew. He had seen the fist close.
 
-The trader finished the signature. Ink shone wet. He pulled his sleeve down hard. He bowed to the chairs with the smile put back on, thinner now, and turned toward the inn road with his clean cuffs and his careful hands and the pale ring hidden against his thigh.
-
 The Grass family bowed properly. The mother touched Ren's sleeve once in thanks and pulled her hand back before it became a conversation. The boy grinned with millet still in his hair. They left with their slates and the ruling sanded dry.
 
 After the Grass family left, a White asked Ren whether the guest strip mark meant spears at the trader's heels. Ren said it meant ink first and spears if the ink failed. The White nodded and went back to the lane. Ren preferred that order. Ink that worked kept blood off the packed dirt.
 
 Natsu blew on his own copy of the watched guest line. "I will match him against the east row when I finish the count," he said. "If twelve newcomers share a cut, I want the posts."
-
-"Start with Cloud south," Ren said. "His stamp is already loud."
-
-Ren stayed in his chair until the last of the onlookers left. Mori spoke to Sora about the next docket. Ukai cracked his knuckles. The Sand chair drank the last of his tea. Ordinary bench noise. Ordinary April.
-
-Akane had already gone back toward the yard. Ren would find her after. She would want the scar in plain words, and she would want the Cloud south post named in the same breath. He kept both ready.
 
 He sat still while the ink dried, hands flat on his knees, stacking the details in order: white thumbnail on chalk, a dry swallow at the Red note, soap on his cuffs, a smile aimed only at the chairs, a fist shut over a pale ring. Grain went back to a Grass slate. A cut brand went into Natsu's count.
 

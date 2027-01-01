@@ -146,7 +146,7 @@ His mouth moved at one corner. He stepped aside so she could see the judges.
 
 ---
 
-The court went out to deliberate before the sun was high, in the bench house, with the door shut and a kettle going.
+The court went out to deliberate before the sun was high, in the bench-house, with the door shut and a kettle going.
 
 Okabe wanted the ruling on paper before anyone said a word about it aloud. Ukai wanted to know what would happen to Kurogane's men, the hundred, who had only done what they were told. Mori listened to both of them and wrote.
 
@@ -160,7 +160,7 @@ Nobody laughed. The clerk wrote her name in the tally. Mio's ears went pink, and
 
 East won by one.
 
-Mori watched her go. She had come to the court with a pebble and walked out having cast a vote that changed where forty-one people would draw water. He returned to the bench house.
+Mori watched her go. She had come to the court with a pebble and walked out having cast a vote that changed where forty-one people would draw water. He returned to the bench-house.
 
 Okabe had his ruling drafted. Ukai had made him add a line about the hundred men, and Mori read it through before they agreed.
 

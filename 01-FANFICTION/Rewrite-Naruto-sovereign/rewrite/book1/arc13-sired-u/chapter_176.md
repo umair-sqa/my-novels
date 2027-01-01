@@ -8,8 +8,6 @@ The first cool morning of October laid a thin mist over the roofs of Kōgetsu, a
 
 He carried two document cases and a pine box tied in the court's red cord. The box had come from the custody room under his own hand and his own count. He set the cases at the far end of the long table and the box in the middle and stood back from it.
 
-The room smelled of old paper, lamp oil and the damp wool coats on the pegs by the door. Wind moved the curtain in the east window and let it fall.
-
 Natsu was already there.
 
 He sat across the table with his slate, three pencils sharpened to the same length, and a fresh sheet ruled into columns. He had counted the register before Okabe arrived and written the total twice, once in each corner.
@@ -20,10 +18,6 @@ He sat across the table with his slate, three pencils sharpened to the same leng
 
 "Which total did you check?"
 
-"Both. Twice."
-
-"Separately?"
-
 He turned the slate so Okabe could see both columns, one counted first and the other counted again an hour later.
 
 Okabe set down his gloves. "Good."
@@ -31,8 +25,6 @@ Okabe set down his gloves. "Good."
 He bent over the box and looked at the seal. Two loops, a square knot, the bench mark pressed deep enough to leave a clean edge in the wax. The number on the seal matched the release order. He checked it against the copy in his case. Then he checked the date on the release order against the date in the custody book.
 
 Only then did he sit.
-
-"The second case."
 
 Natsu slid the smaller case across the table.
 
@@ -94,11 +86,7 @@ Natsu leaned over it. His pencil stopped moving.
 
 "With the certificate."
 
-"Yes."
-
 Okabe slid a clean white sheet beneath it so the faint marks would show. He opened his working index beside it.
-
-"Read from the top," he said. "Slowly."
 
 Natsu read. Okabe followed each line with the blunt end of his pencil, the index on one side and the original on the other. Lamp oil. A number. A hill. A number. Months that held only a tick. He had read all of it before, that November, and copied it, and put it away.
 
@@ -136,16 +124,6 @@ The second check was custody.
 
 Okabe opened the envelope of loose pieces. Two fragments of a torn page. A strip with half a date. A scrap of the same brown paper with three words on it in the narrow counting-house hand. He laid the fragments edge to edge, and the torn fibers met.
 
-He compared the counting-house hand with the chart. They were different. The chart's letters were narrow and upright, the numbers made with a hard point. The counting-house hand leaned and looped.
-
-"So Root copied the place from the house's own book," Natsu said.
-
-"The chart shows a place. It doesn't show where the writer got it."
-
-Natsu rubbed out what he had started to write.
-
-Okabe checked the packet numbers against the court's index a second time. Page after page sat where the custody book said it should. The Yuki entry belonged to this packet by the court's own numbering. The transfer to Rice in the margin followed the chart's Shiohama month by the right number of seasons.
-
 "Second check," he said. "The court's index agrees with itself. Write only that."
 
 Natsu wrote only that.
@@ -157,16 +135,6 @@ For the third check he turned the gray sheet toward the window and counted month
 The months ran in order. One place to each. The Shiohama line held its month and no other. The page knew one cellar and one coast. The line after it named the far spit and a number, and Okabe kept his finger on that line longer than he needed to.
 
 He checked his own working copy, made that November, against the original. Every word matched.
-
-Then he checked the dates once more, against the court's calendar table, with the salt house's way of counting seasons set aside. The answer stayed where it was.
-
-"Three checks," Natsu said.
-
-"Three separate checks."
-
-"Dates. Custody. The chart's own order."
-
-"Yes."
 
 Okabe laid the chart beside the Yuki page and lined up their lower edges. He moved the chart a finger's width to the left so that both entries showed at once.
 
@@ -194,8 +162,6 @@ He sanded it a second time, though the ink had already taken.
 
 ---
 
-They put the papers away in the order they had come out.
-
 Natsu counted the loose pieces back into the envelope, four, and said the number aloud. Okabe slid the gray chart back into its own sleeve and the sleeve into its own case. The packet went into the pine box. Natsu tied fresh cord, and Okabe pressed the bench seal into new wax and wrote the handling date in the custody book.
 
 Natsu drew the living count from beneath his slate.
@@ -217,8 +183,6 @@ Okabe's hand stayed on the lid of the box.
 "Then which is it?"
 
 He did not answer at once. Outside, the mist had burned off the lane. Someone was calling for Ren by the awning. A cart creaked to a stop by the storehouse, and a sack thumped onto the boards.
-
-Okabe took the living-count book from Natsu's hands and opened it on the table himself. He found Suzu's page. He found the line. He read the word *unknown* in Natsu's tiny hand.
 
 He set his brush beside the page. He checked the ink in the dish. He checked the page number against the index.
 

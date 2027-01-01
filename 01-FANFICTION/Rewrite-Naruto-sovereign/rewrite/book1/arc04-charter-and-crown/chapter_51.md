@@ -4,7 +4,7 @@
 
 The knock came a little after midnight, and Tane was already awake, because babies kept their own hours and so did she.
 
-She opened the bench house door with a lamp in one hand. A blond boy stood in the rain, soaked to the skin, steam coming off his shoulders in the cold. He was breathing hard. Behind him, the mud of the road shone in the lamplight with one line of footprints running straight toward the door.
+She opened the bench-house door with a lamp in one hand. A blond boy stood in the rain, soaked to the skin, steam coming off his shoulders in the cold. He was breathing hard. Behind him, the mud of the road shone in the lamplight with one line of footprints running straight toward the door.
 
 "Nobody's dead," said the clone of Naruto. "I'm supposed to say that first."
 
@@ -32,7 +32,7 @@ She glanced at the wet footprints behind him. The boy had come straight from the
 
 Two of the land's three judges were home that night. The third was asleep in a samurai's guest room two hundred miles north. Tane fetched both of them, and she fetched Kenzō as well, because he was the heir and because she wasn't going to sit through this as the only council seat in the room.
 
-Kenzō came first, in his coat with his hair still flat on one side. Okabe came second, fully dressed, with his ink stone in a cloth under his arm. Mori Tetsu came last, from the far end of the bench house where Iron's magistrates slept. He had a pen behind his ear before he sat down.
+Kenzō came first, in his coat with his hair still flat on one side. Okabe came second, fully dressed, with his ink stone in a cloth under his arm. Mori Tetsu came last, from the far end of the bench-house where Iron's magistrates slept. He had a pen behind his ear before he sat down.
 
 The clone told it plainly. Kurogane's hundred under red banners. Cloud's sixty across the snow. Two men in the thorn with a white sheet over them, twelve tags, and the cloak. A gray coat who had paid them on the Iron road and then gone somewhere nobody could feel him.
 

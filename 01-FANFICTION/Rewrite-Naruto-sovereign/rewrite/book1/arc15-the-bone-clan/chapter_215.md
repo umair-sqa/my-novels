@@ -32,7 +32,7 @@ It went on all day.
 
 Akane stayed on the porch. She sat on the top step with her back to the post and the fork across her knees and listened to Hotaru say *three* and *stop*, *three* and *stop*, until the word lost its shape and became a sound like water dripping in a cellar.
 
-Ren sat two steps down from her with his chin on his fists. Okabe came up from the bench house at noon with bread nobody ate.
+Ren sat two steps down from her with his chin on his fists. Okabe came up from the bench-house at noon with bread nobody ate.
 
 Kirie filled six sheets with threes.
 

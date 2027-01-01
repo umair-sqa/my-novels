@@ -102,7 +102,7 @@ Suzu came closer. "What is that."
 
 "Tally," Hisame said.
 
-"Karin said there were more up by the bench house."
+"Karin said there were more up by the bench-house."
 
 Suzu's chin came up. "How do you know."
 

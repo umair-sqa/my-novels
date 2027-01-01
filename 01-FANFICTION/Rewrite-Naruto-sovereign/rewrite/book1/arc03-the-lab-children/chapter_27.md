@@ -44,7 +44,7 @@ From the doorway, Akane watched him through the whole meal.
 
 ---
 
-The bench house sat with its shutters closed against the wind. Damp wool hung from the pegs, and two braziers burned at either end of the room.
+The bench-house sat with its shutters closed against the wind. Damp wool hung from the pegs, and two braziers burned at either end of the room.
 
 The Rain speaker wanted the strips for spring planting. Grass answered that its families had cut the millet, carried it in, and fed everyone with it. Then the fisherman leaned forward.
 
@@ -88,7 +88,7 @@ Okabe stopped beside her. "It is."
 
 "You live here," Okabe said. "That paper never asks who you belong to. It asks where you sleep." He tucked his brush case under his arm. "Read it carefully. Somebody will try to use it. Be the first one who knows what it says."
 
-He went down the steps. Akane stayed under the lamp, moving her lips over the words, until Mori turned the key in the bench house door.
+He went down the steps. Akane stayed under the lamp, moving her lips over the words, until Mori turned the key in the bench-house door.
 
 ---
 

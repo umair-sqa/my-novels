@@ -146,7 +146,7 @@ Kakashi opened the door. Daichi stood on the step in his work clothes with both 
 
 "I want to go north," Daichi said.
 
-"The column left two days ago."
+"The column has a day and a half on you."
 
 "I know. I can catch them. I'm fast. I can be at the shaft in a day and a night, without sleeping." He swallowed. "Haruka taught me the count too. I was in the first drill line. I can do the four hundred and twelve blind."
 

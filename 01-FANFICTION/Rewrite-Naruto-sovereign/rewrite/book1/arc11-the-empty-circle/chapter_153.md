@@ -14,8 +14,6 @@ Ren counted the missteps under his breath. Natsu dropped a bottle cap, picked it
 
 Haruka sat on a stool by the yard fence where the sun hit first. Empty cup at her knee. Face tipped toward the scrape of sandals. Hands folded in the same latch-wait angle Akane used on doors.
 
-Akane saw that they matched. She kept her eyes on the line.
-
 "Begin," she called.
 
 The line moved. Dust rose. A White overcommitted and caught his own spear butt on packed dirt. Akane walked the row without raising her voice, correcting wrists with two fingers and stance with the side of her boot.
@@ -42,23 +40,15 @@ They ran the form twice more.
 
 Haruka named two more faults by sound alone: a heel that slapped, a spear that hummed wrong when the grip was too tight. Both times she landed true. Both times Akane felt the yard's attention slide toward the stool.
 
-She wanted correctness to live in her own mouth. Hearing it arrive from a half-blind woman on a borrowed seat put heat under her collar she refused to show.
-
 "Break," Akane said. "Water. Then pairs."
 
 The line scattered toward the trough. Ren brought Haruka a ladle without being asked and reported the count of drinkers with inventory calm. Hotaru stayed on the rail. The melon seed went into her palm and stayed there.
-
-Akane walked to the stool and stopped at a distance that kept dignity.
 
 "You are undercutting me in front of my guard."
 
 Haruka's ruined eyes stayed on the dust. "I am keeping them alive when their feet lie."
 
-"I keep them alive."
-
-"Then hear the lie sooner."
-
-Akane's thumb found the fork tine. Metal clicked.
+Akane walked to the stool. Her thumb found the fork tine, and metal clicked.
 
 "Root trained you to correct. This is not Root. This is my yard."
 
@@ -69,8 +59,6 @@ Ren, returning with an empty ladle, glanced between them and said nothing, which
 "Pairs," Akane called to the yard, louder than needed. "Whites with strip hands. Blunted tips. If you draw blood I will file your pay into the goat fund."
 
 Hayato snorted. The goat fund was real. The goat knew it.
-
-Akane rolled her shoulders once and checked the chalk scuffs with the side of her boot. Dust clung to the damp edge of the trough. Somewhere a granary door banged and settled. Ordinary strip noise tried to claim the drill back, and she let it for three breaths only.
 
 ---
 
@@ -91,8 +79,6 @@ Akane stopped mid-form. The blunted tip hovered. Heat crawled up her neck.
 She faced the stool. "Say that where I can answer."
 
 "I am saying it to your feet," Haruka said. "Your face is already correct. Correct is separate from planted."
-
-The yard went quiet with the hush that arrives when a fight wears work clothes.
 
 Akane planted the spear, walked to Haruka, and held out her empty hand.
 
@@ -124,27 +110,7 @@ Kushina passed the fence once with a basket of rice balls and left them on the t
 
 ---
 
-They trained through the hard light and into the softer afternoon.
-
-Akane stopped announcing Haruka's corrections as interruptions and started translating them into orders.
-
-"Heel. Grip. Wait for the ground."
-
-The yard learned the new rhythm. Hayato's Whites stopped glancing at the stool for permission and glanced at Akane again, which was the only permission that mattered.
-
-Ren kept score of falls. Natsu kept score of nothing useful and still somehow boosted morale by cheering at the wrong moments. Hotaru's seed shells made a small line on the rail, then a second line, then she brushed both away when a White looked too long.
-
 Between sets Akane brought Haruka water and left their matched fingers on the ladle uncommented. Haruka drank, tipped her face toward the annex for a breath, and came back to the yard sounds on purpose.
-
-"Sasuke walked the wall this morning," Ren reported, unasked. "He lasted three minutes in the sun before the wrap went back on. Progress by his count. Still short by his mouth."
-
-"Ren," Akane said.
-
-"Reporting," Ren said. "You like reports."
-
-Haruka's chin turned toward the annex a fraction. "Let him grind his teeth at the pieces. Pieces still add."
-
-Akane didn't answer. Filing stayed safer than agreeing where anyone could hear.
 
 When the light went long and copper, she dismissed the yard. Spears stacked. Dust slapped from clothes. Hayato took his Whites toward the sealed well for the evening check.
 
@@ -152,15 +118,11 @@ The nine drifted: Ren with his slate, Natsu with caps, Hotaru already gone from 
 
 Akane offered her arm. Haruka took it for the walk back, then let go at the long-house steps with the same clean break she had used on the road weeks ago.
 
-On the porch rail a single melon seed waited in a crack, missed by Hotaru's sweep. Akane flicked it into her palm, then into the dirt, and wiped her fingers on her trousers until only dust remained.
-
 ---
 
 Inside, the kettle found its center. Akane washed grit from her hands and listened to Haruka settle into the chair by the shutter with the practiced economy of someone who had learned rooms by bruise and echo.
 
 She set out a second cup beside Kushina's porcelain without announcing the gesture. Water first. Talk later. That order had kept the nine alive through worse Octobers than this one.
-
-Outside, Hayato's stick tapped the chalk for evening posts. A White coughed. Somewhere near the granary Natsu argued with Ren about whether bottle caps counted as inventory. Ren said yes. Natsu said art. She would settle that after dark.
 
 "You were right about the third White," Akane said to the basin. "And the left turn."
 
@@ -174,12 +136,6 @@ Akane dried her hands harder than the cloth required. "I do not share command."
 
 "I never asked for command. I asked your heel to tell the truth."
 
-They sat with that until the lamp needed lighting. Akane lit it. Haruka's face took the glow in smear and heat. The fork went onto the table between them, filed edge catching lamp light in a thin line.
-
-Akane cleaned the tine with a rag anyway, though it was already clean. Work for the hands. Work that kept talk from running ahead of what the day had earned.
-
-She thought of the road in September, of the cup Kushina had pressed into Haruka's fingers, of "Strangers. Same hands." spoken soft enough for dirt and dust. The yard today had put those hands on the same chalk. Matching still was not the same as knowing. Knowing could wait for more mornings like this one.
-
 Akane stopped the rag on the tine. "You said spring."
 
 Haruka turned her face toward the lamp heat. "I still say spring. Frost has barely touched the porch."
@@ -187,14 +143,6 @@ Haruka turned her face toward the lamp heat. "I still say spring. Frost has bare
 "You remember what I asked."
 
 "I remember every line I push past winter," Haruka said. "Keep your heel planted. Spring will bring the rest."
-
-"Tomorrow," Akane said. "You sit the stool again. You speak when feet lie. You stay quiet when you only want to prove you can."
-
-"Bargain," Haruka said. "Accepted."
-
-Akane almost left it there. Almost put the day away under drills and water and ugly turns that kept people standing.
-
-She checked the long-house latch twice from habit, then left it as she had promised herself earlier: workable from inside, unread from the porch. The girl on the rail needed air more than walls.
 
 Outside the shutter, full dark settled. Soft feet found the porch under Haruka's window. A sleeve brushed siding. Breath shortened into the listening quiet Hotaru used when rooms were traps and rails were safer.
 

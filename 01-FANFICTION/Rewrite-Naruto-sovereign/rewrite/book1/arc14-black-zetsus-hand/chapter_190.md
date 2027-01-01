@@ -10,8 +10,6 @@ Okabe laid the register of the living across the central table.
 
 Its leather spine had softened with use. The corners were worn, and several pages carried faint brown marks of old sealing wax. He had built it from the Count's house rolls, then spent years correcting names, places and family ties as people were freed and settled across the land and beyond it.
 
-Every entry had a place. Every place had a household. Every household had a line of letters.
-
 He lifted the protective sheet and turned to the Rice country section again.
 
 Three names carried the same blank in the monthly return column.
@@ -44,31 +42,11 @@ Okabe wrote the address on a separate sheet.
 
 Okabe added the third address.
 
-"Check the incoming letters again."
-
-"I already checked November and December."
-
 "Check the courier receipts."
 
 Natsu pulled the narrow ledger closer. Pages turned under his fingers. He shifted the bent red cap from corner to corner to hold each sheet flat.
 
 "Nothing," Natsu said.
-
-"The local messenger book."
-
-Natsu reached for another volume. It held deliveries carried by the land's own riders, each with a departure date, a destination and the name of whoever had accepted the letter.
-
-He read the Rice country section twice.
-
-"No deliveries."
-
-"Returned letters?"
-
-"No."
-
-"A request to change an address?"
-
-"No."
 
 Three families. Three separate roads. Three missing monthly returns.
 
@@ -110,14 +88,6 @@ Okabe read the report twice.
 
 "The district magistrate."
 
-"Was the well examined?"
-
-"The officer checked the stone. The collar was whole. He didn't touch the water."
-
-"Was the ring measured?"
-
-Natsu found the last paragraph. "One hand's width from the outer edge. White chalk."
-
 "Enter the household as unaccounted for. Attach the magistrate's report. Keep the original return mark."
 
 Natsu wrote the entry.
@@ -134,13 +104,9 @@ He slid the report into a separate folder.
 
 "Wait for the other two."
 
----
-
 The second report came the next evening by rider.
 
-The man came in from the western road with a sealed packet under his coat. Snow had caked along the horse's neck, and his gloves were stiff with ice.
-
-Natsu checked the seal. "Rice country."
+---
 
 Okabe cleared the space beside the first report.
 
@@ -152,39 +118,17 @@ Their tools hung under the eaves. A pair of winter sandals stood inside the door
 
 Okabe set the sheet beside the Yorikawa report.
 
-"Same district?"
-
-"No. The reed farms are west of the eastern canal."
-
-"Same village office?"
-
-"Different."
-
-"Same mark on the well?"
-
-"According to the officer, yes."
-
 Okabe read the account again.
 
 "Open the register."
 
 Natsu turned to the Shimada household. The name stood beneath its old house-roll heading, with its seventh-month release date and the address entered after the family settled.
 
-Okabe compared the two pages and laid a thin strip of paper beside each name.
-
-"Two households," Natsu said.
-
-"Two reports."
-
 Okabe ran his finger down the original house-roll reference. In the working register the two families sat pages apart. In the old numbering they sat close.
 
 He wrote both numbers on a loose sheet.
 
 "Bring the original house rolls from the lower cabinet."
-
-Natsu stood. "All of them?"
-
-"Rice country first."
 
 ---
 
@@ -204,21 +148,11 @@ He opened the register. The Morita household was entered under a Leaf village he
 
 He copied the number.
 
-"Bring the other reports."
-
 Natsu fetched them, and Okabe laid all four sheets in a line.
 
 "Read the names."
 
-"Yorikawa. Shimada. Fujino. Morita."
-
-"Now the house-roll numbers."
-
-Natsu read them.
-
 Okabe set the original roll beside the working register and turned the old pages slowly. His pen stopped.
-
-The old ledger kept a separate run of entries for each district, copied from purchase lists, release orders and the Count's household accounts. Okabe had kept the old numbers when he built the register of the living, so every person could be traced back to a source page.
 
 He had never meant those numbers to matter again.
 
@@ -252,8 +186,6 @@ Kirie arrived after the evening meal.
 
 She wore a dark wool coat, and her burned hand stayed tucked inside its sleeve. A narrow book was strapped under her other arm.
 
-Okabe rose from his chair. "Thank you for coming."
-
 Kirie's eyes went over the papers. "How many?"
 
 "Seven confirmed reports. More are being checked."
@@ -270,11 +202,7 @@ Okabe passed her the oldest roll. Kirie read the headings, then the small marks 
 
 "Yes."
 
-"You kept them."
-
-"I kept every number."
-
-"Good."
+She traced the first mark. "This opens the section. The next mark points to the following page." She turned the leaf. "And this one follows it."
 
 Okabe laid the reports in front of her. "Can you confirm the order?"
 
@@ -294,63 +222,29 @@ Kirie tapped the margin.
 
 Okabe leaned in. "Can you read them?"
 
-"Yes."
-
-She traced the first mark. "This opens the section. The next mark points to the following page." She turned the leaf. "And this one follows it."
-
 She checked the names against the reports.
 
 "Yorikawa first. Shimada next. Fujino after them. Then Morita."
 
 "And the others?"
 
-Okabe arranged the Stone, Cloud and Mist sheets.
-
 Kirie read each reference. "Same section."
-
-"All of them?"
-
-"All seven."
 
 Natsu brought the register closer. "So the families are going in the order they were written down."
 
 Kirie kept her fingers on the old roll.
 
-"That's the order the reports came in. I want the last day each family was seen."
-
-The room held the faint scrape of snow on the shutters and the small crackle of the lamp wick.
-
-Okabe took a fresh sheet. "Bring me the next house roll."
-
 ---
 
 Later that sixth evening, with snow pressed against the shutters, Okabe checked the sequence three times.
 
-The first time, he used the old house-roll numbers. He placed every missing household beneath its page reference and followed the old entries from the first mark to the last.
-
-The order held.
-
-The second time, he used the working register. He set the reports aside, opened the register at each missing household and compared release dates, settlement records and family references.
-
-The last sightings the riders had collected ran in the same order, two of them on the same day. He marked those two with a bracket.
-
-For the third, he set the names aside and used only the numbers. He copied each onto a clean sheet. Natsu read them aloud while Kirie followed the references in the old roll.
+Okabe checked the sequence three times, by the old numbers, by the register, and by the last day each family had been seen. Every number led to the next missing entry.
 
 Every number led to the next missing entry.
-
-There were other households between them in the old ledger: families sold on, moved, or written under separate purchase orders. Some had been freed by the land's work. Some had died before the Count's houses were broken.
 
 The missing households followed the Count's page order. One page after another.
 
 Natsu stood beside the table, both hands flat on its edge. The bottle cap had been pushed aside, and his fingertips had left small ink smudges on the paper.
-
-"Are you sure?" he asked.
-
-"I have checked the numbers against the old rolls, the register and the dates of the letters. I can put five in order. Those two could have gone either way."
-
-"Could the old clerk have made a mistake?"
-
-"One mistake is possible. Seven reports falling in the same order is something else."
 
 Kirie closed the old roll. "These marks are the Count's clerk's. I know his hand."
 
@@ -358,11 +252,7 @@ Kirie closed the old roll. "These marks are the Count's clerk's. I know his hand
 
 "Someone could copy a number. That wouldn't explain why the reports follow the page references."
 
-Okabe picked up the first report.
-
 "Every family here was freed from one of the Count's houses. We wrote down where they went so they could be found."
-
-He set the sheet down.
 
 "The Count's great ledger went into the ground with Zetsu."
 
@@ -374,8 +264,6 @@ Kirie's scarred fingers hooked tight inside the edge of her sleeve.
 
 "Then he's reading from it."
 
-"That is what the paper supports," Okabe said.
-
 He wrote a heading on a new sheet.
 
 **Unaccounted Households, December, Year Eleven.**
@@ -385,12 +273,6 @@ Under it he entered each name, its village, its old roll reference and the date 
 "Should I send this to Sasuke?"
 
 "Yes. One copy to Sasuke, one to Kenzō. The original stays here."
-
-"And the villages?"
-
-"Each receives the names inside its own borders, with an order to keep the reports and keep the wells closed."
-
-Kirie gathered her book.
 
 "What happens when he turns the next page?"
 
@@ -402,23 +284,7 @@ Okabe looked at the old roll.
 
 The snow had deepened by the time both copies were sealed.
 
-Natsu tied the first packet with the land's cord and pressed the clerk's seal into the wax. The second went into a narrow document case for Kenzō.
-
-Okabe checked both addresses, both seals, and the list against the register once more.
-
-"Take these to the watch. Find Sasuke on the eastern line. Put the other in Kenzō's hand."
-
-"Will you keep going tonight?"
-
-"I will."
-
-Kirie stood by the door, her coat buttoned to the throat. "Keep the old roll covered. The ink is old, but it's still clear."
-
-"I will."
-
-She left.
-
-Natsu came back to the table for his bottle cap. Okabe had already opened the roll to the next run of names.
+Natsu sealed both copies and came back to the table for his bottle cap. Okabe had already opened the roll to the next run of names.
 
 The missing households filled a small part of the page. Their names sat among older entries, each in the same careful hand, each followed by a number and a reference to another leaf.
 

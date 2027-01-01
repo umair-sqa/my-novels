@@ -24,10 +24,6 @@ Natsu went to the cabinet. The two books Kirie had copied in her first winter on
 
 "Ten households gone since December," Okabe said. "Counting this one."
 
-"Does that include the Stone family whose father we have in the annex?"
-
-"Yes. We have one of the four. Three are still gone."
-
 Natsu thought about that, and wrote *ten* on the slate.
 
 ---
@@ -72,8 +68,6 @@ The east well stood at the bottom of the slope below the drying sheds, where the
 
 A Red stood at the well with a spear and a lantern that was no use in daylight. Nanami. She had chalked a ring on the flagstones two paces out from the collar, as Hayato's drill had taught every guard since December, and she lifted the lantern to show them the line before they crossed it.
 
-"Nobody's touched it," she said. "Water's up a hand since yesterday."
-
 Okabe knelt on the wet stone with his knees in the slush and put his face close to the collar without touching it.
 
 The old cuts were familiar to him now. He had read them in copies so many times that the real stone felt like a page he had written himself. The names ran round the collar in a spiral, top to bottom. Kaito's sat a little apart from the others. Below it, in a fresh pale groove, ran the three short strokes and the sign.
@@ -82,34 +76,9 @@ The water sat in the strokes. It was black, darker than the stone, and it stayed
 
 He sat back on his heels.
 
-"Has anyone heard it?" he said.
-
-Nanami frowned. "Heard what?"
-
-"The water. A sound."
-
-"No, sir." She thought. "Daisuke said there was a hum at midnight, but it was the wind in the shed roofs. He went and checked."
-
-"Write it down anyway," Okabe said. "Who, when, what he checked. Give it to Natsu."
-
-Nanami's mouth twitched at being told to write. She nodded.
-
 Okabe stood. His knees cracked, and his trousers were soaked through to the skin. He let it be. The collar would not change by being looked at longer, and the warm room had the books.
 
 "Back," he said.
-
-On the climb Natsu said nothing for most of the slope. Near the top he stopped and turned, his boots sinking, and pointed down at the well with his chin.
-
-"If the water fills the new cut all the way," he said, "does that mean it's finished?"
-
-"I don't know."
-
-"Kirie would know."
-
-"Kirie will tell us what the clerks meant thirty years ago," Okabe said. "Nobody can tell us what a thing in the water means now. We write down what it does and when, and we put that beside the rest. Sooner or later the pages agree with each other or they don't."
-
-Natsu thought about that for the rest of the climb, and Okabe could see him thinking it, his lips moving slightly, as if he were copying it out.
-
 
 ---
 
@@ -128,8 +97,6 @@ Kirie laid her copy of the neck mark beside the collar sign. The circle, the thr
 Okabe turned the register over to its own columns. Every freed person who had come to the land, or been settled from the land, had a line: name, village, household, date of release, place now living.
 
 Where they moved, he wrote the new place under the old. Where they died, he wrote the date and the witness. He had kept the Count's old numbers beside every name, because a record without its source was a rumor with good handwriting.
-
-He had never thought the source would become a road.
 
 "The order isn't by village," he said. "It's by the Count's own pages. Families first, the bought and branded, in the order he bought them. Then Kaito, by himself, on his own page."
 
@@ -162,8 +129,6 @@ Natsu took up the chalk and wrote the name on the slate under *key*, in his clea
 ---
 
 Nobody spoke. Water kept dripping off the eaves into the mud.
-
-Okabe laid the copies one more time end to end. Families. Then the body. Then the key. Ten households gone through the black water in the Count's order. A sleeping man in the annex with *the body* cut into his neck. A woman on the long-house porch who heard every footstep in the yard, who had sat eleven years at the bottom of a shaft listening to the water sing.
 
 "He tried for the body first," Kirie said slowly. "At the new moon. He didn't get it."
 

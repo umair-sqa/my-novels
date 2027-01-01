@@ -1,6 +1,6 @@
 # Chapter 359: Twelve Stones
 
-*3 September, year fifteen. The Gate Hall at dawn, then Station Two and Station Three above the air, then Okabe's room over the bench house in Kōgetsu after dark. With the summer's register between.*
+*3 September, year fifteen. The Gate Hall at dawn, then Station Two and Station Three above the air, then Okabe's room over the bench-house in Kōgetsu after dark. With the summer's register between.*
 
 Okabe had wrapped the register in oilcloth twice and tied it with string, and he was still holding it against his chest with both arms.
 
@@ -16,7 +16,7 @@ They stood together on the mark at the center of the Gate Hall floor, a ring of 
 
 Sakura was there with her bag, because a medic went with every first trip. Two of Masu's boys were there with a crate of bolts. Nobody else had come to see a clerk go up.
 
-Okabe was sixty-seven. He had never been higher than the roof of the bench house, and that once, to fix a slate.
+Okabe was sixty-seven. He had never been higher than the roof of the bench-house, and that once, to fix a slate.
 
 "Breathe out first," said Sakura. "All the way out. Then in, when your feet are on the floor up there. Your ears will hurt. Swallow."
 

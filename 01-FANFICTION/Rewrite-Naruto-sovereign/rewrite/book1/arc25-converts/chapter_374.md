@@ -1,6 +1,6 @@
 # Chapter 374: Kirie's Test
 
-*9 to 10 February, year sixteen. Kirie's boat at the bench house landing on the west bank, then the river in the dark, then Sasuke and Sakura's kitchen on the hill road, in the small hours.*
+*9 to 10 February, year sixteen. Kirie's boat at the bench-house landing on the west bank, then the river in the dark, then Sasuke and Sakura's kitchen on the hill road, in the small hours.*
 
 The leaf was a broad one, from the river willow that grew wild in the reed beds below the ferry. Someone had pressed it flat and dried it, and written on the pale underside with a fine brush.
 
