@@ -12,15 +12,15 @@ A small board stood at the head of each. TEAGUE MALLON. OSK BRAY.
 
 She checked the spelling against the boards and added the date and the place.
 
-Pell stood beside her with his hat in both hands. Behind him the men stood in a loose line, and nobody spoke.
+Pell stood beside her with his hat held low. Behind him the men stood in a loose line. The wind moved over the grass, and that was all.
 
-Teague Mallon had come back. His mates had dragged him out through the breach with his neck already broken against the gallery wall, and Edda had watched them carry him down the stair, wrapped in canvas on a hurdle.
+Teague Mallon had been dragged out through the breach with his neck already broken against the gallery wall, and Edda had watched them carry him down the stair, wrapped in canvas on a hurdle.
 
-Osk Bray had not come back. The dam had killed him before the timbers went in, and the men behind the wood had heard what she did with him after. Under the second cairn lay his spare coat and his cap and a board with his name burned into it.
+Osk Bray had stayed in the gallery. The dam had killed him before the timbers went in, and the men behind the wood had heard what she did with him after. Under the second cairn lay his spare coat and his cap and a board with his name burned into it.
 
 The four men who had worked his shift stood a little apart from the rest now. One stared at his boots. One kept his face turned toward the camp the whole time.
 
-Not one of them looked up at the mountain.
+Their faces stayed on the grass.
 
 "That's the record," said Edda, and closed the book.
 
@@ -32,7 +32,7 @@ The wind came over the grass with the smell of dust from the rift. Jory's stones
 
 The warden came before noon.
 
-Aldous Fenn rode up from Hearthmere with two clerks and four garrison men, as the charter let him after a death below ground. He was the same thin gray man Edda remembered from the hall, with ink on the fingers of his right hand and the same tired fur collar, and he looked a long while at the rift before he turned to Varro.
+Aldous Fenn rode up from Hearthmere with two clerks and four garrison men, as the charter let him after a death below ground. He was the same thin gray man Edda remembered from the hall, ink still dark on his right cuff, the same tired fur collar. He studied the rift a long while before he turned to Varro.
 
 "Two dead."
 
@@ -44,11 +44,11 @@ He held his inquiry in the map tent. He sat at the head of the table with a cler
 
 The map showed the old pool bed, the bridge at the black water, the new gallery, and a fresh red line where it broke through into the deep.
 
-Varro put her finger on the red line.
+Varro tapped the red line.
 
 "The dam killed two Company men in the breach. She attacked the party when they were well into the chamber. The wardsmith's apprentice saw her eat one of the dead after the others got out."
 
-One of the clerks looked up. "Eat him."
+One of the clerks sat up. "Eat him."
 
 "Yes." Varro said it as she would read out a tally. "The men were working under Company orders. The breach was necessary to reach the source of the mountain's warm air. While she is in that gallery, it cannot be worked, and we have now buried two men to learn it."
 
@@ -60,35 +60,35 @@ One of the clerks looked up. "Eat him."
 
 "To be taken alive. They are breeding stock. Their study falls inside the Company's work under the charter. We have no wish to destroy them."
 
-Fenn looked at the red line a while. "Bring your witnesses."
+Fenn studied the red line. "Bring your witnesses."
 
 ---
 
-The apprentice came first. He was young enough that his boots still looked new, and his hands shook.
+The apprentice came first. He was young enough that his boots still looked new. He kept wiping his palms on his coat.
 
-"She came out of the dark," he said. His voice caught, and he swallowed. "She hit the men. I dropped my box. The stones went everywhere. She had one man down and the others ran."
+"She came from the dark," he said. His voice caught, and he swallowed. "She hit the men. I dropped my box. The stones went everywhere. She had one man down and the others ran."
 
 "Did she come at them before they came near her?"
 
-The boy looked at Varro, and back at the table. "She waited till we were all the way in."
+The boy glanced at Varro, then at the table. "She waited till we were all the way in."
 
 "And you saw her eat."
 
-"After. Through a gap between the timbers. I saw her drag him off into the dark, and then I heard it."
+"After. Through a gap between the timbers. I saw her drag him off, and then I heard it."
 
 Fenn let him go.
 
-Ashe came next, in his leather apron with the awl still hanging from its loop. He sat down without waiting to be asked and rubbed the side of his thumb, where the steel had worn a shiny patch.
+Ashe came next, in his leather apron with the awl still hanging from its loop. He sat without waiting to be asked.
 
 "Will your lines hold her?" said Fenn.
 
-"They held the breach." Ashe turned his hand over. "They burned her muzzle to the meat, and she pulled the first timber anyway. A line stings by weight, Warden. A beast that size, hungry enough, walks through the sting. I can hold a door. I can't hold a starving dragon."
+"They held the breach. They burned her muzzle to the meat, and she pulled the first timber anyway. A line stings by weight, Warden. A beast that size, hungry enough, walks through the sting. I can hold a door. I can't hold a starving dragon."
 
 "Then what can you do?"
 
-"Iron I've sung over goes in and keeps singing." He said it the way another man might talk about the weather. "Put it inside her, and it doesn't stop."
+"Iron I've sung over goes in and keeps singing. Put it inside her, and it doesn't stop."
 
-Edda wrote it down. Varro did not look at her.
+Edda wrote it down. Varro kept her eyes on the map.
 
 Corrick came in on a stick, his bad leg stiff. The bandages were off his forearm, and a long pale ridge ran across it. He stood without being asked.
 
@@ -98,7 +98,7 @@ Corrick came in on a stick, his bad leg stiff. The bandages were off his forearm
 
 "Tell me her condition."
 
-"Lean." Corrick's eyes were on the map. "Her range is gone. The Company's work has emptied the upper galleries of anything she can eat and taken the mules out of the pool bed. Whatever she's been living on down there is running out."
+"Lean." Corrick kept his eyes on the map. "Her range is gone. The Company's work has emptied the upper galleries of anything she can eat and taken the mules out of the pool bed. Whatever she's been living on down there is running out."
 
 "Does that make her more dangerous?"
 
@@ -112,7 +112,7 @@ Corrick came in on a stick, his bad leg stiff. The bandages were off his forearm
 
 "It is to her."
 
-He answered what he was asked and nothing more. He said nothing about the young one that had taken his leg, or the side of the lamp she had come from. Edda wrote *a starving animal is the most dangerous kind there is* exactly as he said it, and underlined nothing.
+He answered what he was asked and left the rest. The young one that had taken his leg stayed out of it, and so did the side of the lamp she had come from. Edda wrote *a starving animal is the most dangerous kind there is* exactly as he said it, and underlined nothing.
 
 Then Fenn turned to her.
 
@@ -152,7 +152,7 @@ The clerk's pen stopped.
 
 "Yes."
 
-Fenn looked at Varro. "Does the Company dispute any of that?"
+Fenn turned to Varro. "Does the Company dispute any of that?"
 
 "No," said Varro.
 
@@ -162,23 +162,23 @@ Fenn wrote something on his own sheet before he spoke again.
 
 "Yes, Warden."
 
-Edda turned back to her book. Her face was hot. Her hand was perfectly steady.
+Edda went to her book. Her face was hot. The pencil stayed even on the page.
 
 ---
 
 Fenn took the afternoon with the charter and the statements.
 
-He took Rafe too. Her brother had come up the slope at midday with his hat in his fist and two Ashbarrow neighbors behind him, and he stood in the door of the tent while Fenn read the charge for the drain fire.
+He took Rafe too. Her brother had come up the slope at midday with his hat crushed against his coat and two Ashbarrow neighbors behind him, and he stood in the door of the tent while Fenn read the charge for the drain fire.
 
-He did not look at the foot of the table. Fenn fined him forty silver and bound every man of Ashbarrow under bond to keep off Company ground.
+Rafe kept his eyes on Fenn. Fenn fined him forty silver and bound every man of Ashbarrow under bond to keep off Company ground.
 
-Edda wrote the sum into the book in her own hand.
+Edda wrote the sum into the book.
 
 Rafe heard it out. "Kill that thing," he said, "and I'll pay it twice."
 
 "Pay it once," said Fenn, "and go home."
 
-Rafe looked at the map on the table, at the red line through to the deep. His eyes passed over Edda's pen and went on. Then he went. When the light began to soften, he called them back into the tent and stood behind the table with the charter open in front of him.
+Rafe studied the map on the table, the red line through to the deep. His eyes passed over Edda's pen and went on. Then he went. When the light began to soften, Fenn called them in again and stood behind the table with the charter open in front of him.
 
 "The charter allows the Company to defend its workers against immediate danger to life. The deaths in the deep gallery show the dam is that danger to any party going into her chamber. The witnesses agree. The record supports three young."
 
@@ -186,15 +186,15 @@ He turned a page.
 
 "I grant a licence to destroy the dam. It runs for one year from today. It is to be carried out by a named party under the Company's responsibility, with an officer of the March present. It does not extend to the young. They are not to be destroyed. Any attempt to take them is to be made under the charter and under the March's eye."
 
-He looked at Varro over his ink-stained fingers. "The charter is silent on taking. I won't pretend it forbids what it doesn't mention, Factor. But a taking done out of my officer's sight is a breach of this licence, and I will treat it as one."
+He faced Varro across the table. "The charter is silent on taking. I won't pretend it forbids what it doesn't mention, Factor. But a taking done out of my officer's sight is a breach of this licence, and I will treat it as one."
 
 "Understood," said Varro.
 
-Edda wrote it down word for word. When he had finished, she read it back to him. He changed one word, and she changed it. He signed. Varro took the licence and put it in a leather folder.
+Edda wrote it down word for word. When he had finished, she read the licence to him. He changed one word, and she changed it. He signed. Varro took the licence and put it in a leather folder.
 
 That was all.
 
-Edda closed the book and carried it out behind the stores, where two stacks of timber made a strip of shade that nobody used. She stood there with the book shut and held flat against her chest, and the leather of its cover pressed into her arms. Out in the camp a cart rattled, and somewhere down at the drain station a hammer was going.
+Edda closed the book and carried it out behind the stores, where two stacks of timber made a strip of shade that nobody used. She stood there with the book shut and held flat against her, the leather of its cover pressed close. Out in the camp a cart rattled, and somewhere down at the drain station a hammer was going.
 
 She stayed there until the light was gone off the rift.
 
@@ -202,7 +202,7 @@ She stayed there until the light was gone off the rift.
 
 Pell found her at evening by the cairns.
 
-The wind had cooled the slope. She was standing at Jory's stones looking at the two new boards when he came along the track with his hat under his arm.
+The wind had cooled the slope. She was standing at Jory's stones, facing the two new boards, when he came along the track with his hat under his arm.
 
 "You're still out here."
 
@@ -212,7 +212,7 @@ The wind had cooled the slope. She was standing at Jory's stones looking at the 
 
 "Yes."
 
-He looked at the graves. His face had the hard settled lines it wore when he gave orders, and he looked up at the mountain once, and away.
+He faced the graves. His face had the hard settled lines it wore when he gave orders. He glanced once at the mountain, then away.
 
 "I'm leaving at the end of the season," he said.
 
@@ -232,7 +232,7 @@ A survey compass. The brass case was scratched along every edge. There was a sma
 
 "I've used it long enough. Take it, Marr."
 
-She closed her fingers on it.
+She took it.
 
 He watched her a moment. "Varro will get what she wants. She always does. She finds the one line that lets her reach it, and she stands on it till everyone else steps aside."
 
@@ -240,11 +240,11 @@ He put his hat on.
 
 "Decide now which side of that book you're going to be on when she does."
 
-He went back toward the camp. Edda watched him until the dark took him, and the needle in her hand trembled and settled, and pointed north up the mountain.
+He went toward the camp. Edda watched him until the dark took him, and the needle in the compass trembled and settled, and pointed north up the mountain.
 
 ---
 
-The camp went quiet after dark.
+After dark the camp settled.
 
 Edda sat in the map tent going over the day's entries against the inquiry record. The licence lay in its folder on Varro's end of the table, with the copy for Hearthmere beside it.
 
@@ -258,9 +258,9 @@ Corrick took his time. Edda heard the scrape of his stick on the stones.
 
 "You don't go in after a dragon in her own dark," he said. "You make her come out. You give her something she can't say no to, when she's hungriest, in a place where you've already got the ground. And you put iron on it that Ashe has sung over."
 
-Edda's hand had found the compass in her pocket. It closed on it.
+The compass was in Edda's pocket. She closed around it through the cloth.
 
-Varro was quiet a moment.
+Varro waited.
 
 "When?"
 
