@@ -10,7 +10,7 @@ Wisp was high on its face. Kesh saw the pale shape of her pressed into a crack a
 
 At the foot of the pillar were two barking animals and one human.
 
-The human had a long pole in one hand and a line in the other. The line ran to the bigger of the two animals, a dark one with a pale stripe down its back. The second was smaller, with a torn ear, and ran loose. Both stood with their forefeet up on the rock, barking up at the crack.
+The human had a long pole in one hand and a line in the other. The line ran to the bigger of the two animals, a dark one with a pale stripe along its coat. The second was smaller, with a torn ear, and ran loose. Both stood with their forefeet up on the rock, barking up at the crack.
 
 Kesh came down on a shelf on the next pillar, across the gap, and folded her wings.
 
@@ -26,31 +26,31 @@ The sound rang. A piece of white crust fell from the rock and burst on the stone
 
 Wisp did not move.
 
-The human dropped the pole and bent and did something to the dark animal's neck. The line fell away. It pointed up at the crack, and its voice went short and hard.
+The human dropped the pole and bent and did something to the dark animal's collar. The line fell away. It pointed up at the crack, and its voice went short and hard.
 
 The dark animal went at the rock.
 
-It jumped and caught the first ledge with its forefeet and scrabbled with its hind feet and got its chest onto it. It went up a step. Another. The rock was broken there, and there were holds, and it was strong, and it climbed with its claws scraping and its breath coming in grunts.
+It jumped and caught the first ledge with its forefeet and scrabbled with its hind feet and got onto it. It went up a step. Another. The rock was broken there, and there were holds, and it was strong, and it climbed with its claws scraping and its breath coming in grunts.
 
 It came level with the bottom of the slab.
 
-Wisp's head came out of the dark space.
+Wisp's head showed from the dark space.
 
-She looked down at it. She did not hiss. She did not show her teeth. She turned her head a little, the way she did when she was looking at a bird's hole, working out where the bird would come out.
+She looked down at it. She did not hiss. She turned a little, the way she did when she was looking at a bird's hole, working out where the bird would come out.
 
 The animal reached up with one forefoot for the slab.
 
-Wisp went further back into the crack, where only she fitted.
+Wisp went deeper into the crack, where only she fitted.
 
-The animal reached higher. Its hind feet slid. It hung by its forefeet from the edge of the slab, and the slab moved, a little, the way the loose slab in the old chimney had moved over Wisp's foot.
+The animal reached higher. Its hind feet slid. It hung by its forefeet from the lip of the slab, and the slab moved, a little, the way the loose slab in the old chimney had moved over Wisp's foot.
 
-Then the edge broke off.
+Then the lip broke off.
 
-The animal went backward with the piece of rock still in its claws. It struck the ledge below it with its back and turned over once in the air and dropped into the gap between the pillars.
+The animal went over with the piece of rock still in its claws. It struck the ledge below it and turned over once in the air and dropped into the gap between the pillars.
 
 It did not bark again.
 
-The torn-eared one went back from the foot of the rock with its tail down.
+The torn-eared one went from the foot of the rock with its tail down.
 
 ---
 
@@ -60,15 +60,15 @@ Then it picked up its pole and turned, and its eyes came up the next pillar to K
 
 Kesh jumped.
 
-She dropped off the shelf with her wings half shut and came down across the gap at it, and opened her wings at the last moment, and the air thumped under them. She landed in front of it on the broken stones with her forefeet spread and her jaws open.
+She dropped off the shelf with her wings half shut and came down across the gap at it, and opened her wings at the last moment, and the air thumped under them. She landed in front of it on the broken stones with her forefeet spread.
 
 The human swung the pole.
 
-It struck her across the shoulder, hard, and the wood split. She took the broken end in her jaws and pulled, and the human let go and stumbled back against the pillar.
+It struck her across the shoulder, hard, and the wood split. She took the broken end in her jaws and pulled, and the human let go and stumbled against the pillar.
 
 The torn-eared animal came at her side. She knocked it away with her wing.
 
-Heat came up in her chest. It rose in her throat over the raw place the last flame had left, and her jaws opened wider.
+Heat came up in her chest. It rose in her throat over the raw place the last flame had left.
 
 *Here.*
 
@@ -80,27 +80,27 @@ Kesh held the heat.
 
 She swallowed it. It went down like a stone.
 
-The human was crouched against the rock with its arms over its head. It smelled of smoke and sweat and something sour and fresh. Kesh looked at it once. Then she turned her back on it and opened her wings and went up the face of the pillar in two hard beats, to where Wisp waited.
+The human was crouched against the rock with its arms over its head. It smelled of smoke and sweat and something sour and fresh. Kesh looked at it once. Then she opened her wings and went up the face of the pillar in two hard beats, to where Wisp waited.
 
 ---
 
 Wisp was out of the crack now, on a ledge round the far side of the pillar, where the human could not see.
 
-She touched her nose to Kesh's jaw, to the black smudges round Kesh's mouth. She smelled the raw heat in Kesh's breath. Then she turned and went along the ledge and round the back of the pillar.
+She touched her nose to the black smudges round Kesh's muzzle. She smelled the raw heat in Kesh's breath. Then she turned and went along the ledge and round the far side of the pillar.
 
 Kesh followed.
 
-The ledge ran into a crack that went right through the pillar. It was dark inside and smelled of birds and old nests. The walls touched Kesh's shoulders on both sides, and she had to fold her wings tight and go on her belly, pushing with her hind feet. Wisp went ahead easily, low and quick, and stopped and waited each time Kesh caught.
+The ledge ran into a crack that went right through the pillar. It was dark inside and smelled of birds and old nests. The walls pressed Kesh on both sides, and she had to fold her wings tight and go on her belly, pushing with her hind feet. Wisp went ahead easily, low and quick, and stopped and waited each time Kesh caught.
 
-Then light came, and the crack opened on the back of the cliffs.
+Then light came, and the crack opened on the far face of the cliffs.
 
-The back of the cliffs fell away steeply into a deep cut, away from the open slope and the cave and the humans. Below, the cut ran east with a thread of water at its bottom. Beyond it rose the long gray shoulder of the mountain.
+The far face fell away steeply into a deep cut, away from the open slope and the cave and the humans. Below, the cut ran east with a thread of water at its bottom. Beyond it rose the long gray turn of the mountain.
 
 Wisp went out onto the face without stopping.
 
 Kesh saw then what Wisp had found.
 
-A path went down the back of the cliffs. It was so faint that Kesh would not have called it a path. Small hoof marks were pressed into the dust of the ledges. Tufts of pale goat hair hung on the thorn bushes in the cracks. The goats had gone down here, from ledge to ledge and crack to crack, all the way to the water.
+A path went down the far face of the cliffs. It was so faint that Kesh would not have called it a path. Small hoof marks were pressed into the dust of the ledges. Tufts of pale goat hair hung on the thorn bushes in the cracks. The goats had gone down here, from ledge to ledge and crack to crack, all the way to the water.
 
 Wisp knew it. She went down it the way Mother went through the deep galleries, without looking.
 
@@ -112,19 +112,17 @@ The sun was well up and the face was in shadow, cold and still. Wisp went first,
 
 Where the ledges ran on, Kesh walked them behind her. Where they broke off, Wisp climbed down a crack, and Kesh opened her wings and dropped to the next ledge in a short hard glide, and landed with her claws scraping.
 
-Twice Wisp stopped and looked back up the face.
-
 Once Kesh heard barking, far off and above, on the other side of the cliffs. It did not come closer.
 
-Halfway down there was a place where the ledge had fallen away. Kesh stood at the edge. The next ledge was far below and narrow, and the wind came round the face in gusts.
+Halfway down the ledge had fallen away. The next ledge was far below and narrow, and the wind came round the face in gusts.
 
-Wisp went sideways across the bare rock on cracks too small to see, flat to the stone, and came out on the narrow ledge below and stood there looking up.
+Wisp went sideways across the bare rock on cracks too small to see, flat to the stone, and came onto the narrow ledge below and stood there looking up.
 
 Kesh opened her wings.
 
-The gust took her before she had jumped. It shoved her off the edge sideways and spun her, and the face of the cliff came at her, and she struck it with one wing and scraped down it, and the narrow ledge came up under her feet and she caught it with her hind claws and one fore, and hung there.
+The gust took her before she had jumped. It shoved her off sideways and spun her, and the face of the cliff came at her, and she struck it with one wing and scraped down it, and the narrow ledge came up under her feet and she caught it with her hind claws and one fore, and hung there.
 
-Wisp took the edge of her wing in her teeth and pulled.
+Wisp took the tip of her wing in her teeth and pulled.
 
 Kesh got her other forefoot up. She hauled herself onto the ledge and lay flat, breathing hard.
 
@@ -134,59 +132,59 @@ Wisp let go of her wing. She licked the scrape along it once, then went on down.
 
 At the bottom of the cut the water ran over stones, cold and loud.
 
-Kesh drank. Her throat took the cold and burned less. Wisp stood on a rock in the stream and smelled the wind, turning her head slowly from the cliffs to the mountain's shoulder.
+Kesh drank. The cold went down and the burn eased. Wisp stood on a rock in the stream and smelled the wind, turning slowly from the cliffs to the mountain's turn.
 
-Then Wisp went east along the stream, at a trot, with her head low.
+Then Wisp went east along the stream, at a trot, low.
 
 Kesh smelled it too, after a while. Blood, and torn earth, and scales. Mother.
 
-The cut bent round a buttress of rock, and there was a hollow under the shoulder of the mountain, sheltered by an overhang. Thorn grew round it. Mother lay under the overhang with her back against the stone.
+The cut bent round a buttress of rock, and there was a hollow under the turn of the mountain, sheltered by an overhang. Thorn grew round it. Mother lay under the overhang against the stone.
 
-Her chest was going up and down hard and fast. Her left shoulder was black with blood. The old seam had broken open in the climb, and blood had run down her foreleg and dried and run again. Splinters of rock were caught in the scales along her flank, where the iron had burst the stone beside her. Her torn wing lay out on the earth.
+She was breathing hard and fast. Her left shoulder was black with blood. The old seam had broken open in the climb, and blood had run down her foreleg and dried and run again. Splinters of rock were caught in the scales along her flank, where the iron had burst the stone beside her. Her torn wing lay out on the earth.
 
-She lifted her head when they came round the rock.
+She stirred when they came round the rock.
 
-Wisp went to her first. She went in under Mother's jaw and pressed against her neck, and Mother's nostrils went over her, all of her, from crest to tail.
+Wisp went to her first. She went in under Mother's muzzle and pressed against her, and Mother's nostrils went over her, all of her, from crest to tail.
 
 Then Mother looked at Kesh.
 
-Kesh came and stood by her shoulder. Mother smelled the burned breath, and the scrape on Kesh's wing, and the smell of the human on the broken stones. She breathed out slowly over Kesh's head.
+Kesh came and stood by her. Mother smelled the burned breath, and the scrape on Kesh's wing, and the smell of the human on the broken stones. She breathed out slowly over Kesh's crest.
 
-Kesh licked the open seam on the shoulder. Mother let her.
+Kesh licked the open seam. Mother let her.
 
-She pulled two of the splinters out of the scales with her teeth. Wisp brought water in her mouth from the stream, and let it run out over the wound, and went back for more.
+She pulled two of the splinters out of the scales with her teeth. Wisp brought water from the stream, and let it run out over the wound, and went for more.
 
 ---
 
 The sun crossed over the hollow and started down toward the north crags.
 
-Mother slept for a while. Kesh lay across the mouth of the hollow with her head on her forefeet and listened. The barking did not come. Once, very faint, barking came over the mountain from the far side, and then nothing.
+Mother slept for a while. Kesh lay across the opening of the hollow with her forefeet under her and listened. The barking did not come. Once, very faint, barking came over the mountain from the far side, and then nothing.
 
 When the light went yellow, Wisp got up.
 
-She went to the end of the hollow, where the mountain's shoulder rose in broken shelves, and climbed the first of them, and stood and looked back at Mother.
+She went to the end of the hollow, where the mountain's turn rose in broken shelves, and climbed the first of them, and stood and looked at Mother.
 
 *Come.*
 
 Kesh had never heard Wisp call that to Mother.
 
-Mother raised her head.
+Mother raised her crest.
 
-She looked at Wisp. Then she got her right foreleg under her and pushed, and got her hind legs under her, and stood. Her left shoulder shook as it took her weight.
+She looked at Wisp. Then she got her right foreleg under her and pushed, and got her hind legs under her, and stood. Her left foreleg shook as it took her weight.
 
 She went after Wisp.
 
 ---
 
-Wisp led them round the shoulder of the mountain.
+Wisp led them round the turn of the mountain.
 
-She went where the goats went, on the high side, along shelves and through gaps, never out on the open slope. Where the way was too narrow for Mother, she found another one above or below and came back and showed it. Where the shelves broke, she waited. When Mother stopped to breathe, Wisp stopped too and sat on a rock above her and watched the slopes below.
+She went where the goats went, on the high side, along shelves and through gaps, never out on the open slope. Where the way was too narrow for Mother, she found another one above or below and came and showed it. Where the shelves broke, she waited. When Mother stopped to breathe, Wisp stopped too and sat on a rock above her and watched the slopes below.
 
-Kesh walked at the back.
+Kesh walked last.
 
 The sun went down behind them. The cold came out of the rocks. They went on in the blue dark, slowly, and Kesh smelled no human and no barking animal on any of the ground they crossed.
 
-They came round the last of the shoulder and out onto a bare shelf of rock in the first starlight.
+They came round the last of the turn and out onto a bare shelf of rock in the first starlight.
 
 Mother stopped.
 
@@ -198,4 +196,4 @@ The wind came across the valley from it.
 
 Cold stone. Deep water. Old dark.
 
-Mother turned her head toward the hole under the crag, and drew the wind in, and held it, and did not let it go.
+Mother turned toward the hole under the crag, and drew the wind in, and held it, and did not let it go.

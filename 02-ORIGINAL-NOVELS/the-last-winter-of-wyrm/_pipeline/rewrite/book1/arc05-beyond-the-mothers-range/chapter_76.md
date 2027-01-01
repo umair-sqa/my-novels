@@ -4,7 +4,7 @@
 
 Warden Aldous Fenn rode into the rift camp a little before noon, twenty-two days after the fight in the deep, with two clerks and six riders of the March behind him.
 
-The track up from Brackenford was still frozen in the shade and running with meltwater where the sun reached it. His horse was splashed to the girth. He got down by the mess tent without help, slowly, a thin gray man in a heavy coat, and handed his reins to the nearest rider and stood looking up at the black mouth of the rift.
+The track up from Brackenford was still frozen in the shade and running with meltwater where the sun reached it. His horse was splashed to the girth. He got down by the mess tent without help, slowly, a thin gray man in a heavy coat, and handed his reins to the nearest rider and stood looking up at the black opening of the rift.
 
 "Is the deep closed, Lieutenant?"
 
@@ -12,7 +12,7 @@ Brisk came forward. "Since the morning after, Warden. A rope across the adit and
 
 "Good." Fenn pulled off his riding glove. The fingers of his right hand were stained dark with ink to the second knuckle. "Then let us not keep anyone waiting."
 
-Edda stood by the stores hut with the Company book under her arm and the brown book against her ribs.
+Edda stood by the stores hut with the Company book under her arm and the brown book inside her coat.
 
 The camp had been waiting for him for three weeks. The Company letter from Stonewake had come up the road nine days ago, addressed to Varro, and she had read it at her table and put it away in her case without a word. Since then she had worked as she always worked. Half the shelters had come down. The forge was cold. Most of the delvers had gone home.
 
@@ -22,7 +22,7 @@ The hearing sat in the mess tent, at the long table.
 
 Fenn took the end of it with his clerks behind him. One opened a fresh ledger. The other laid out the March seal on a square of cloth, and wax, and a stack of blank notices. Brisk stood at Fenn's right with his leather case open. Varro sat on the long side, alone, with her gloves on the table in front of her.
 
-Edda sat at the far end with the Company book.
+Edda sat at the table's end with the Company book.
 
 Brisk read his report. He read it as he had read it to Varro, in the same voice, without leaving out a word. The cave at Hollin on the boundary of the lease, no stock under attack. The dogs and the springald above the pen and beyond the lease. The party sent into the deep, under a reading of the charter the Warden had never made.
 
@@ -30,7 +30,7 @@ Fenn listened with his ink-stained hand flat on the table and did not interrupt.
 
 "The count," he said, when Brisk had finished. "Recorder."
 
-Edda stood up and read it.
+Edda rose and read it.
 
 "Four men dead. Dace Holloway, dog master. Will Harrow and Davy Pask, of Ashbarrow. Orrin Teal, Company guard. Pask fell into the water under the old gallery. His body was not recovered." She turned the page.
 
@@ -76,7 +76,7 @@ The Company's charter gave it the right to work its surveyed ground. It gave it 
 
 The Company's surface works in the rift, its roads and its other charters in the March were not touched by this order. The deep was.
 
-One half of the Company's bond lodged at Hearthmere was forfeit to the March, to be paid out to the households of the four dead and to Ashbarrow for its sheep. Lieutenant Brisk would ride back to Hearthmere with the Warden and give his evidence to the inquiry in person.
+One half of the Company's bond lodged at Hearthmere was forfeit to the March, to be paid out to the households of the four dead and to Ashbarrow for its sheep. Lieutenant Brisk would ride to Hearthmere with the Warden and give his evidence to the inquiry in person.
 
 "The March will write to the Company's board," said Fenn, "about four men dead and the ruling at Hearthmere set aside." He looked at Varro. "I understand the Company has already written to you."
 
@@ -92,11 +92,11 @@ The clerk sanded the page, and the other clerk took up the seal.
 
 Varro stayed at the table after the others had gone.
 
-Edda came back in for her ink, and found her there, alone, sitting with her hands folded on top of her case.
+Edda came in again for her ink, and found her there, alone, sitting with her gloves still off and her case shut in front of her.
 
-The gloves lay on the table in front of her. Side by side, fingers pointing the same way.
+The gloves lay on the table in front of her. Side by side, pointing the same way.
 
-She looked at them a moment longer. Then she put them on, one finger at a time, and stood up.
+She looked at them a moment longer. Then she put them on, slowly, and rose.
 
 "Marr."
 
@@ -114,13 +114,13 @@ She went to the flap and stopped there, as she had stopped at the flap of the re
 
 Then she went out.
 
-She rode down for Stonewake at first light the next morning, with two Company men and a pack mule. Edda watched her go from the stores hut. She sat her horse very straight, with the reins easy in her gloved hands, and she did not look back at the rift. At the first bend of the track she was gone.
+She rode down for Stonewake at first light the next morning, with two Company men and a pack mule. Edda watched her go from the stores hut. She sat her horse very straight, the reins easy, and she did not turn toward the rift. At the first bend of the track she was gone.
 
 ---
 
 Corrick left two days after her.
 
-He had no stick. He walked with a pine pole he had cut and peeled himself, worn smooth already at the top where his hand went. He had his pack on his back and a coil of rope over his shoulder and nothing else.
+He had no stick. He walked with a pine pole he had cut and peeled himself, worn smooth already at the top. He had his pack on and a coil of rope over one shoulder and nothing else.
 
 Edda found him at the bottom of the camp, by the stores, buckling the pack straps.
 
@@ -132,11 +132,11 @@ He took a long bundle out from under the rope, wrapped in sacking, and unwrapped
 
 The springald bolt.
 
-Its iron head was black and scarred where the stone had broken round it. Near the head, caught on the barb, a rag of dark skin hung, dry and stiff and as long as Edda's hand, with three dark scales still set in it.
+Its iron head was black and scarred where the stone had broken round it. Near the head, caught on the barb, a rag of dark skin hung, dry and stiff and as long as a span, with three dark scales still set in it.
 
 "Cut it out of the gallery wall," said Corrick. "The morning after, before the Lieutenant put the rope up. Took me an hour with a chisel."
 
-He held it out across both hands.
+He held it out.
 
 She took it. It was heavier than it looked. The head was silent now.
 
@@ -164,9 +164,9 @@ He went on down the road, and the pole went tap on the frozen ruts, and then on 
 
 Rafe was sitting on the steps of the stores hut that evening when she came out.
 
-His left arm was strapped across his chest. The new skin showed pink and shiny at the edges of the dressing. He was looking down the track toward Brackenford, where the light was going.
+His left arm was strapped across him. The new skin showed pink and shiny at the edges of the dressing. He was looking down the track toward Brackenford, where the light was going.
 
-Edda sat down on the step above him with the brown book inside her coat.
+Edda sat on the step above him with the brown book inside her coat.
 
 The wind came off the mountain, cold. Below them the empty pens creaked.
 
@@ -184,7 +184,7 @@ A mule called from the picket line. Somebody shouted at it.
 
 "Will's mother sent me a letter," said Rafe. "Thanking me for writing her. About it being quick."
 
-Edda looked at the back of his head.
+Edda looked at his head.
 
 "I told her you saw," he said.
 
@@ -212,7 +212,7 @@ He was alone in the mess tent with one clerk. The lantern was lit. On the table 
 
 "Yes."
 
-"I have read the Company's. I have read the Lieutenant's reports. And I have read Pell's plans, which you copied." He laid his ink-stained hand on the new book. "The inquiry will take a year at least.
+"I have read the Company's. I have read the Lieutenant's reports. And I have read Pell's plans, which you copied." He laid the new book open. "The inquiry will take a year at least.
 
 The Company will send its own men. Ashbarrow will send its own. Someone has to keep the March's record of the mountain while that goes on. What was done here, and what is seen. Kept apart from both."
 
@@ -226,4 +226,4 @@ Fenn looked at it without speaking.
 
 He took up the seal, warmed the wax at the lantern, and pressed it onto the first page of the new book.
 
-"Under my seal," he said.
+Fenn said, "Under my seal."

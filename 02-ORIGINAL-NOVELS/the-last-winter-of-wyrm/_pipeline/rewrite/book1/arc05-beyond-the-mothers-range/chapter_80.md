@@ -176,6 +176,18 @@ The March guard got up from the rope at the adit when he saw their light.
 
 "All well," said Edda.
 
+A rider's horse stood tied at the stores hut, still steaming. The clerk from Hearthmere was inside with a fresh packet, the wax already broken. He held the paper out to her without getting up.
+
+"From Stonewake, by way of the March," he said. "Came up this afternoon. The Warden wants it entered."
+
+Edda read it by the guard's lantern.
+
+The Company had written to the crown's officers at Auren. A young dragon with a notched crest had been seen in the air over the Greywater, and later west of the March roads. The King of Ordel kept a lion in a golden cage in his garden, and the letter asked what the crown would give for a live dragon, young enough to be taught. Until an answer came, the March was to watch the western roads.
+
+She folded the paper and gave it back.
+
+"Enter it," she said. "Word for word."
+
 In her tent she lit the lamp and unwrapped the March record and laid it on the table.
 
 The March's book came first. That was the order she had set herself, and she kept to it.
@@ -183,6 +195,8 @@ The March's book came first. That was the order she had set herself, and she kep
 She wrote the date and the hour they had left and the hour they had come back. The names of the two who had gone. The route, ridge by ridge, with the bearings. The dam alive at the crag above the rift, by glass, with her left wing open and hanging, and the pale young one with her.
 
 The slab on the western ridge, and its three sets of marks, measured. The escarpment. The scrapes at the lip. The flattened grass. The smear, and the scale, which she had left where it was. No track beyond. The bearing.
+
+Then the Stonewake letter, word for word, as the clerk had given it to her.
 
 She read it through twice against her field notes. She found one distance wrong and corrected it, and initialed the correction.
 
@@ -229,6 +243,8 @@ She wrote the date.
 She wrote the dam at the crag, in the sun, with her wing open, and the pale one against her side. She wrote the slab, and the three marks, the old one and the male and the small ones low down.
 
 She wrote the edge of the range and the warm wind coming up over it, and the claw marks at the lip, and the smear on the stone with the scale in it, that she had left there.
+
+Under that she wrote the Stonewake letter, and the crown's cage at Auren, and the order to watch the western roads.
 
 She wrote nothing about what it meant. She had never written that.
 

@@ -4,13 +4,13 @@
 
 Kesh slept at the edge.
 
-The bitten notch on her crest itched. She rubbed it against the rock at the lip until it opened and bled again, and then she put her head down on the stone and left it.
+The bitten notch on her crest itched. She rubbed it against the rock at the lip until it opened and bled again, and then she laid her crest on the stone and left it.
 
 The rock under her belly held the last warmth of the bright time for a while and then let it go. Beyond her forefeet the escarpment dropped away into the dark. The wind came up it all night out of the lowland, warm and wet, and went under her folded wings and over her back, and smelled of water and trees and things she did not know.
 
 The ridge behind her was empty. Mother's smell lay along it, going east, fainter each time the wind turned.
 
-Kesh put her head down on her forefeet. The wind moved the scales of her crest.
+Kesh laid her crest on her forefeet. The wind moved the scales of her crest.
 
 She slept.
 
@@ -26,7 +26,7 @@ Under the towers, rain hung down to the ground in long gray curtains.
 
 The rivers went out one by one under the rain. The lakes went gray, then went. The far pale mountains were gone already.
 
-Kesh stood up.
+Kesh rose.
 
 The wind up the face had changed. It came in gusts now, hard, warm, then cold, then warm again, smelling of rain and lightning and wet earth. One gust lifted her crest straight up. The next pushed her back a step from the edge.
 
@@ -50,7 +50,7 @@ She twisted. One wing opened. The other was pressed flat against her side by the
 
 She was falling.
 
-The cliff came at her, dark rock streaked with running water. A ledge stuck out of it below her, and she was falling straight at it. She threw her body over and her claws scraped the edge of the ledge as she went past it, and she smelled the wet rock as close as her own breath.
+The cliff came at her, dark rock streaked with running water. A ledge stuck out of it below her, and she was falling straight at it. She threw her body over and her claws scraped the ledge as she went past it, and she smelled the wet rock as close as her own breath.
 
 Then she was below it.
 
@@ -58,7 +58,7 @@ Air roared in her ears. Her wings beat and found nothing to push on. Below her t
 
 She spread both wings as wide as they would go.
 
-The wind struck her belly. It caught, a little, and slowed her. She turned away from the cliff, toward the storm, toward the place where the edge of the nearest tower met a long bank of gray mist, where the air was moving differently.
+The wind struck her belly. It caught, a little, and slowed her. She banked from the cliff, toward the storm, toward the place where the nearest tower's rim met a long bank of gray mist, where the air was moving differently.
 
 It was rising there. She could see it in the mist, going up in long twisting threads.
 
@@ -72,7 +72,7 @@ It held her.
 
 ---
 
-She climbed along the edge of the storm.
+She climbed along the storm's flank.
 
 The gusts still came from every side. One shoved her toward the dark face of the tower. Another threw her away from it. She held her tail and the edges of her wings against them and kept her body turned into the rising air, and it carried her up, and up.
 
@@ -92,7 +92,7 @@ Light flashed somewhere below her. The whole gray went white for an instant. The
 
 She climbed.
 
-Hail came out of the gray at her, small and hard, rattling on her scales like thrown gravel. It struck her eyelids and the soft skin of her wings. She pulled her head down against her chest and held her wings rigid while it beat on them, and the rising air shook under her and dropped her a length, and caught her, and dropped her again, and she held on.
+Hail burst from the gray at her, small and hard, rattling on her scales like thrown gravel. It struck her eyelids and the soft skin of her wings. She pulled her head down and held her wings rigid while it beat on them, and the rising air shook under her and dropped her a length, and caught her, and dropped her again, and she held on.
 
 Then the hail was gone, and she was still climbing.
 
@@ -106,7 +106,7 @@ The gray began to grow light.
 
 ---
 
-She came out of the top of the cloud into the sun.
+She broke through the top of the cloud into the sun.
 
 The light struck her so hard she shut her eyes.
 
@@ -116,7 +116,7 @@ She stopped beating her wings. The last of the rising air held her up, still, as
 
 Below her, a white floor of cloud went out in every direction. It was smooth in places like snow in a hollow, and in places it was heaped up in long rolling ridges like a white range of hills. It went on to the end of everything.
 
-Out of it, here and there, the storm towers stood up, huge, white on their tops where the sun hit them and dark below, their bases sunk in the white floor. Light still moved inside them. From up here she could not hear it.
+Out of it, here and there, the storm towers rose, huge, white on their tops where the sun hit them and dark below, their bases sunk in the white floor. Light still moved inside them. From up here she could not hear it.
 
 Over all of it was the sky, deep and clear and blue, a blue she had never seen, and the sun.
 
@@ -164,7 +164,7 @@ The cloud went past her, gray, and the light went dim. Then she was out of the b
 
 The land under her was high and bare.
 
-Long ridges of dark rock ran away to the west with pale grass in strips between them. There were no forests. No rivers she could see. Far off, against the last of the light, more peaks stood up, and cloud lay on their tops.
+Long ridges of dark rock ran away to the west with pale grass in strips between them. There were no forests. No rivers she could see. Far off, against the last of the light, more peaks rose, and cloud lay on their tops.
 
 She chose a ridge.
 
@@ -190,7 +190,7 @@ The light went out of the west.
 
 She walked along the ridge in the dusk, slowly, smelling. Her legs ached. Her wing joints ached. The ridge narrowed ahead of her toward a high point, and at the high point, against the last gray of the sky, there was a rock.
 
-It stood up out of the ridge on its own, darker than the stone round it, with one broad flat face turned into the wind.
+It rose out of the ridge on its own, darker than the stone round it, with one broad flat face turned into the wind.
 
 She went to it and put her nose to it.
 
@@ -200,11 +200,11 @@ Old. Very old. So faint she breathed in three times before she was sure.
 
 It was in a set of grooves cut deep across the flat face. Rain and wind had worn them smooth at the edges. But the smell of scales was in them still, down deep, where the weather did not reach.
 
-The old male of the slab smelled of scorched stone and old blood. This one smelled of something else. Older. Thinner in the rock. Someone who had stood up against this stone and dragged their claws down it long before the old male, long before Mother, and gone on.
+The old male of the slab smelled of scorched stone and old blood. This one smelled of something else. Older. Thinner in the rock. Someone who had reared against this stone and dragged their claws down it long before the old male, long before Mother, and gone on.
 
 She walked round the rock, smelling the grooves all the way.
 
-Then she stood up against it with her forefeet, below the old marks, where the stone was bare.
+Then she reared against it with her forefeet, below the old marks, where the stone was bare.
 
 She dragged her claws down it. Once. Twice. Three times.
 
@@ -222,7 +222,7 @@ The wind went over the ridge, cold.
 
 Kesh stood by the marked rock with her wings folded. There was no warm seam here. There was no gallery, no hole, no shelf, no breath in the dark beside her.
 
-She lifted her head.
+Her crest came up.
 
 She opened her jaws and breathed out, short, into the dark, just to see it.
 

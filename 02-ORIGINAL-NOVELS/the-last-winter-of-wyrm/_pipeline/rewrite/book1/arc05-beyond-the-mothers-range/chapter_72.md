@@ -4,7 +4,7 @@
 
 Corrick found the tracks under the crag in the first light after the first snow, while the camp fires below were still smoking.
 
-Snow had come down in the night and lay over the broken stone in a thin white skin, enough to hold a mark. Corrick crouched beside the black mouth of the chimney with his stick across his knees. Edda stood behind him with the Company book under her arm and her weight on her left leg, because the right still did not like a slope in the cold.
+Snow had come down in the night and lay over the broken stone in a thin white skin, enough to hold a mark. Corrick crouched beside the black opening of the chimney with his stick across his knees. Edda stood behind him with the Company book under her arm and her weight on her left leg, because the right still did not like a slope in the cold.
 
 "Three," he said.
 
@@ -12,13 +12,13 @@ He laid his finger in the largest print. Four deep claw holes and a broad heel, 
 
 "The dam. That's her wing dragging." He moved to the next set, small and narrow, the toes of one forefoot turned out. "The pale one." Then a third, long and light. "And the dark one."
 
-The furrow ran past the place where the grate had lain all winter, past the bent iron half buried in the drift, up to the mouth.
+The furrow ran past the place where the grate had lain all winter, past the bent iron half buried in the drift, up to the opening.
 
-At the edge of one of the big prints, the snow was pink.
+At the rim of one of the big prints, the snow was pink.
 
 "Bleeding," said Edda.
 
-"Less than she was." He stood up slowly, using the stick. The mouth of the chimney breathed cold air over them both. "They've gone home."
+"Less than she was." He stood up slowly, using the stick. The chimney breathed cold air over them both. "They've gone home."
 
 ---
 
@@ -46,11 +46,11 @@ Brisk looked down at the plan.
 
 "The March must hear this," he said. "It is a new reading of the charter. The Warden should make it, not you and not I."
 
-"Hearthmere is three days there and three back."
+"Hearthmere is three days there and three to return."
 
 "Then send a rider today."
 
-"And the dragons are here now." Varro picked up one of her gloves. "We have argued four days already, Lieutenant. In six more the dam will have fed, and rested, and her shoulder will be closed. Ask Corrick what she is then."
+"And the dragons are here now." Varro picked up one of her gloves. "We have argued four days already, Lieutenant. In six more the dam will have fed, and rested, and her wound will be closed. Ask Corrick what she is then."
 
 Nobody asked Corrick. He stood by the flap and turned his stick slowly in his hand.
 
@@ -68,13 +68,13 @@ She wrote every word, and he signed under it, and Varro read it and signed under
 
 ---
 
-The party gathered at the mouth of the old adit an hour later.
+The party gathered at the old adit an hour later.
 
 Holloway had eight dogs left, on short leads in pairs, and he walked down the line of them and checked every collar himself. They were quiet. They stood with their noses pointed at the dark hole in the rock and their bodies trembling.
 
-"Keep them close until the galleries," he said to his handlers. "Stone carries sound. When they find it, don't let them spread out. They'll go into a crack after her and you'll never get them back."
+"Keep them close until the galleries," he said to his handlers. "Stone carries sound. When they find it, don't let them spread out. They'll go into a crack after her and you'll never get them again."
 
-Rafe stood with his six hill men a little apart, two of them new up from Ashbarrow. They carried boar spears and short blades and bundles of pitch-soaked rag for torches, and each had a fire-cage hung at his belt. Rafe had his crook in one hand and a spear in the other. The white scar along his jaw showed above his collar.
+Rafe stood with his six hill men a little apart, two of them new up from Ashbarrow. They carried boar spears and short blades and bundles of pitch-soaked rag for torches, and each had a fire-cage hung at his belt. Rafe had his crook in one hand and a spear in the other. The white scar showed above his collar.
 
 He looked at the adit. He looked at the dogs. He did not look at Edda.
 
@@ -90,25 +90,25 @@ Hask sat on a crate by the stores with his ribs bound tight under his shirt and 
 
 "You can sit," said Varro. "Hold the camp. If we need rope, we'll send for you."
 
-Hask's mouth went thin. He said nothing else.
+Hask's face went tight. He said nothing else.
 
-Edda checked her pen case and the spare ink in her pocket and the brown book inside her coat. Then she took one of the lanterns from the guard and went to the back of the line.
+Edda checked her pen case and the spare ink in her pocket and the brown book inside her coat. Then she took one of the lanterns from the guard and went to the end of the line.
 
 ---
 
 They went in under the low black arch of the adit, Corrick first with a covered lamp, the rest in single file.
 
-The old cut marks went past on the walls, rounded by damp. The floor sloped down. The air changed as they went, from snow and smoke to wet stone, then to old dust, and then, faint, to burned oil and the sour cold of the deep. The mules' hooves clicked. Somebody coughed and the sound went away down the rock ahead of them and came back.
+The old cut marks went past on the walls, rounded by damp. The floor sloped down. The air changed as they went, from snow and smoke to wet stone, then to old dust, and then, faint, to burned oil and the sour cold of the deep. The mules' hooves clicked. Somebody coughed and the sound went away down the rock ahead of them and returned.
 
 Edda kept one hand on the wall where it narrowed.
 
 She had walked this way three years ago with a pencil and a measuring cord, when the deep was the Company's newest working and there were lamps in every gallery. Now the lamp brackets were empty. The timbers holding the roof in the wider cuts had gone dark with wet.
 
-At the first big gallery Ashe had the springald unloaded. The pieces went onto men's shoulders.
+At the first big gallery Ashe had the springald unloaded. The pieces went onto men's arms.
 
 "We assemble at the water," he said.
 
-Corrick looked back from the next opening. "You won't get the frame through the narrow cut past the crossing."
+Corrick looked from the next opening. "You won't get the frame through the narrow cut past the crossing."
 
 "We'll get it through."
 
@@ -130,7 +130,7 @@ They were quiet now.
 
 "Someone crossed last night," said Varro.
 
-"I did." Corrick held his lamp over the planks. There was a dark scuff on one of them where a boot had slipped. "Came down to look at the crossing after dark. Took the light out halfway and back."
+"I did." Corrick held his lamp over the planks. There was a dark scuff on one of them where a boot had slipped. "Came down to look at the crossing after dark. Took the light out halfway and home."
 
 He swung the lamp toward the far ledge. "They never came near the timbers. Their tracks come down out of the chimney on that side and go on into the old galleries. Away from the work."
 
@@ -138,7 +138,7 @@ He swung the lamp toward the far ledge. "They never came near the timbers. Their
 
 "Smelled them. And heard the dam breathing. She was a long way off."
 
-Rafe came to the edge and looked down at the water. Then across at the far ledge.
+Rafe came to the water and looked down. Then across at the far ledge.
 
 "How far, after?"
 
@@ -148,7 +148,7 @@ Edda looked up. She had copied that plan herself.
 
 The springald went over one piece at a time. The mules could not go on the planks, so the men carried everything, one at a time, a guard with a lantern going first. The bridge sagged and creaked under each of them, and the black water moved under it without a sound.
 
-Rafe went over ahead of her with a crate of bolts on his shoulder. On the far side he set it down and turned and took the end of the springald arm from the man behind him.
+Rafe went over ahead of her with a crate of bolts. On the far side he set it down and turned and took the end of the springald arm from the man behind him.
 
 Edda stepped onto the planks.
 
@@ -172,7 +172,7 @@ Holloway brought the dogs up. They put their noses down to the prints and every 
 
 "Keep them in," said Corrick.
 
-Rafe came behind him with his spear held low and his men in a loose line at his back, fire-cages still shuttered. The guards and Ashe's men carried the springald pieces behind. Edda walked behind the hill men with her lantern and the book.
+Rafe came behind him with his spear held low and his men in a loose line, fire-cages still shuttered. The guards and Ashe's men carried the springald pieces. Edda walked behind the hill men with her lantern and the book.
 
 She could hear Rafe's boots on the stone ahead of her. Once his crook struck the wall, and he shifted it to his other hand. She could have reached out and touched his coat.
 
@@ -188,10 +188,12 @@ Corrick raised his hand.
 
 The line stopped.
 
-Holloway's dogs pulled forward together, all eight, their noses pointed into the dark. One made a small sound in its throat. Another answered it.
+Holloway's dogs pulled forward together, all eight, their noses pointed into the opening. One made a small sound. Another answered it.
 
 "Easy," said Holloway.
 
 They took one more step.
 
-Then all eight dogs went quiet at the edge of the old gallery, and stood there, and would not go on.
+Then all eight dogs went quiet at the old gallery, and stood there, and would not go on.
+
+Holloway said, "Hold them."

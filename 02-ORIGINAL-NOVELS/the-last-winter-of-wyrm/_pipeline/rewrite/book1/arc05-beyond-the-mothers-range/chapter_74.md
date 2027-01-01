@@ -4,15 +4,15 @@
 
 By morning the canvas over the dead had frozen stiff.
 
-Edda stood at the open end of it with the Company book against her chest. Smoke from the cook fires lay low along the ground and went in under the canvas and out again. Men walked past it without looking in. A mule stood by the stores with its head down and its pack saddle still half unbuckled from the night.
+Edda stood at the open end of it with the Company book held close. Smoke from the cook fires lay low along the ground and went in under the canvas and out again. Men walked past it without looking in. A mule stood by the stores with its head down and its pack saddle still half unbuckled from the night.
 
 Dace Holloway lay nearest the opening.
 
-Someone had closed his eyes and straightened his coat and put his hands together on his chest. There was a dark mark round the back of his neck and under his jaw where the dam's swing had snapped him into the wall.
+Someone had closed his eyes and straightened his coat. There was a dark mark round the back of his neck and under his jaw where the dam's swing had snapped him into the wall.
 
 His right hand would not lie flat. It had stayed closed. When they carried him up they had cut the collar strap to get him free of the dog, and the strap was still in his fist.
 
-Beside him lay Will Harrow of Ashbarrow, under a blanket to his chin. The slab from the roof had come down across the spear line on top of him. The blanket did not lie flat over his chest.
+Beside him lay Will Harrow of Ashbarrow, under a blanket. The slab from the roof had come down across the spear line on top of him. The blanket did not lie flat.
 
 Orrin Teal lay at the end, face down on a board because of his back. He had been one of the two guards at the springald, and the fire had gone over him when the frame caught. He had walked up out of the deep on his own feet and talked to the surgeon about his wife in Brackenford, and died a little before the lamps were put out.
 
@@ -26,13 +26,13 @@ Then she wrote the names in a column, and left a space after each one.
 
 ---
 
-The dogs had been counted in the dark before sunrise, by the two handlers who were left.
+The dogs had been counted before sunrise, by the two handlers who were left.
 
-Holloway had taken eight below. Five had died in the old gallery, four in the narrow rocks and the last in the dam's jaws. Three had broken from the line in the fight and run into the galleries, and had not come out. The handlers had stood at the adit mouth half the night calling them.
+Holloway had taken eight below. Five had died in the old gallery, four in the narrow rocks and the last in the dam's jaws. Three had broken from the line in the fight and run into the galleries, and had not come out. The handlers had stood at the adit half the night calling them.
 
-They had laid out the collars they had brought up in a row on the frozen ground by the stores. Five collars. The handler who had laid them there was sitting beside them on a crate with his hands between his knees.
+They had laid out the collars they had brought up in a row on the frozen ground by the stores. Five collars. The handler who had laid them there was sitting beside them on a crate.
 
-*Hounds, Stonewake pack: eight taken below. Five dead, three lost in the galleries.* She wrote it, and under it: *The pack is finished.* Then she struck that out, because it was not a count, and wrote: *No hounds remain at the camp.*
+*Hounds, Stonewake pack: eight taken below. Five dead, three lost in the galleries.* She wrote it, and under it: *The pack is finished.* Then she struck that out and wrote: *No hounds remain at the camp.*
 
 ---
 
@@ -52,7 +52,7 @@ The surgeon finished and tied the last strip.
 
 The surgeon took his bag and went out.
 
-Rafe looked at his arm on the board. He tried to move the fingers of his left hand, and stopped.
+Rafe looked at his arm on the board. He tried to flex the burned arm, and stopped.
 
 "I have to write it," said Edda. "Your arm."
 
@@ -76,15 +76,15 @@ He looked at the canvas wall. Outside, someone dropped an armful of wood.
 
 She did not write that.
 
-After a while he lay back on the cot with the board across his chest and shut his eyes, and she went out.
+After a while he settled on the cot with the board across him and shut his eyes, and she went out.
 
 ---
 
 Brisk had cleared the end of the mess table and set out his papers.
 
-The leather case was open beside his ink. He had written two sheets already, in his narrow upright hand, and was starting a third. When Edda came in he held out his hand for the Company book without looking up.
+The leather case was open beside his ink. He had written two sheets already, in his narrow upright script, and was starting a third. When Edda came in he reached for the Company book without looking up.
 
-He read the count. His finger went down the column of names and stopped at Davy Pask.
+He read the count. He followed the column of names and stopped at Davy Pask.
 
 "Not recovered."
 
@@ -118,7 +118,7 @@ He put the sheet down.
 
 Varro looked at it.
 
-Then she took off her gloves, one finger at a time, and laid them side by side on the table.
+Then she took off her gloves, slowly, and laid them side by side on the table.
 
 "Give me the pen."
 
@@ -136,13 +136,13 @@ The rider left before noon on the best of the Company horses, with Brisk's packe
 
 Edda watched it to the bend.
 
-The camp was quiet behind her. The men who had come up out of the deep sat in twos and threes round the fires with blankets over their shoulders. One of them had a strip of burned rag in his hands and kept turning it over. Another sat with his boots off and his feet to the fire, still wet from the crossing.
+The camp was quiet behind her. The men who had come up out of the deep sat in twos and threes round the fires with blankets over them. One of them kept turning a strip of burned rag over. Another sat with his boots off and his feet to the fire, still wet from the crossing.
 
-Corvin Ashe had laid what was left of the springald out on a sheet by the workshop tent. Two winch pins. A ring. The iron head of the trough, black and twisted. He had carried them up himself. When he touched one of the spare bolt heads lying among them, it gave a faint hum, and he took his hand away.
+Corvin Ashe had laid what was left of the springald out on a sheet by the workshop tent. Two winch pins. A ring. The iron head of the trough, black and twisted. He had carried them up himself. When he touched one of the spare bolt heads lying among them, it gave a faint hum, and he drew away.
 
-Corrick sat on a stone at the edge of the camp with a rough pole across his knees.
+Corrick sat on a stone at the camp's rim with a rough pole across his knees.
 
-He had come up out of the deep without his stick. Somebody had given him a pole from the stores, and he used it when he stood. There was a cut along his cheekbone and gray rock dust in his beard. He had said nothing to anyone since the bridge.
+He had come up out of the deep without his stick. Somebody had given him a pole from the stores, and he used it when he stood. There was a cut along the side of his face and gray rock dust in his beard. He had said nothing to anyone since the bridge.
 
 Edda went over to him.
 
@@ -156,7 +156,7 @@ He looked up.
 
 "And then?"
 
-"She lay down by the water." He turned the pole in his hands. "Both young were with her. The pale one came down off the roof. The dark one was on the floor."
+"She lay down by the water." He turned the pole. "Both young were with her. The pale one came down off the roof. The dark one was on the floor."
 
 "Your stick," said Edda.
 
@@ -164,31 +164,31 @@ He looked at the pole.
 
 "I put it down," he said.
 
-He got up then, slowly, with the pole, and went off toward the stores. She watched him go. He did not look back.
+He got up then, slowly, with the pole, and went off toward the stores. She watched him go. He did not turn.
 
 ---
 
 They buried the three they had that afternoon, beyond the stores, in ground they had to break with picks. A man from Stonewake made a board for Holloway and cut his name into it with a knife.
 
-Rafe's men stood at the Ashbarrow graves with their hats in their hands. Rafe stood with them, his arm in its sling, and did not speak, and when it was done he went back to the surgeon's tent without stopping.
+Rafe's men stood at the Ashbarrow graves with their hats off. Rafe stood with them, his arm in its sling, and did not speak, and when it was done he went to the surgeon's tent without stopping.
 
 Edda finished the count at the mess table with the lamp lit.
 
 The dead. The missing. The wounded, nine of them, with their hurts. The hounds. The springald, *frame destroyed below; iron fittings recovered.* Equipment lost on the bridge. She checked every line against her morning notes and found nothing wrong.
 
-At the foot of the page she wrote the date. Then she closed the Company book and laid it on the table and put her hand flat on the cover.
+At the foot of the page she wrote the date. Then she closed the Company book and laid it on the table and left it there.
 
 ---
 
 Later, in her own tent, she took the brown book out from inside her coat.
 
-Its corners had gone soft from years against her ribs. Some of its pages were wrinkled from rain and some from the black water. She opened it past the bearing she had taken at the grate, past *Hollin leased by the Company*, past *Clearance ordered. Cave on the line,* to the first clean page.
+Its corners had gone soft from years inside the coat. Some of its pages were wrinkled from rain and some from the black water. She opened it past the bearing she had taken at the grate, past *Hollin leased by the Company*, past *Clearance ordered. Cave on the line,* to the first clean page.
 
 She dipped her pen.
 
 She wrote *Longcold, CR 619. The old gallery.*
 
-Then the names, one under another, slowly, in her own hand, as large as she wanted them.
+Then the names, one under another, slowly, in her own writing, as large as she wanted them.
 
 *Dace Holloway. Will Harrow. Orrin Teal. Davy Pask, in the water.*
 
