@@ -41,6 +41,10 @@ my-novels/
 
 Each manifest retains the prior folder slug as a legacy alias and release-state key. The Release Manager supports both legacy root paths and the new organized paths during the compatibility period. Internal project-relative paths are preserved.
 
+## Portfolio status
+
+For the branch-aware chapter inventory and current project names, see [NOVEL-INDEX.md](NOVEL-INDEX.md). The former World Madara Could Not Control project is archived after the Sovereign rewrite; Madara Wins but Gives Up is an author-designated archived duplicate. Their folders, manuscript bytes, IDs and approval records remain in place for historical reference. Do not schedule new drafting or publication from those projects. Open PR manuscripts are counted separately from main-branch registration; no PR is adopted by the inventory.
+
 ## Indexes
 
 - [Project index](PROJECT-INDEX.json)

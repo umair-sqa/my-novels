@@ -2,7 +2,10 @@
 
 Always use the Auto model for every cloud agent, subagent or helper launched for this repo (omit the model or pass "default"). Never pin a specific named model. Instruction from Umair, Dec 9, 2026.
 
-## Naruto writing pipeline
+## Archived Naruto writing pipeline
+
+**Current author decision (2027-01-01):** `naruto-the-world-madara-could-not-control` is archived and superseded by Uchiha Sovereign (`01-FANFICTION/Rewrite-Naruto-sovereign/`). `naruto-madara-wins-but-gives-up` is an archived duplicate. Do not draft, review for release, promote, or schedule publication for either archived project unless the author explicitly reopens it. The instructions below are retained as historical governance; they do not authorize new work or transfer approval to the rewrite. The author's decision also supersedes references below to a live pipeline.
+
 
 Only `naruto-the-world-madara-could-not-control` uses this pipeline. `the-shadow-that-cultivates` and `wolf-sovereign` are under the author's own rebuild. Do not write, review, or promote in those folders until he says so.
 

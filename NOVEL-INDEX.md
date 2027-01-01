@@ -1,17 +1,34 @@
 # Novel Index
 
-| Novel | Folder | Genre | Status | Progress |
-|---|---|---|---|---|
-| Naruto: Madara Wins but Gives Up | [naruto-madara-wins-but-gives-up/](01-FANFICTION/naruto-madara-wins-but-gives-up/) | Naruto AU / political fantasy / post-war reconstruction | ARCS 1–3 WORKING DRAFT / LATER ARCS IN PLANNING | 46 draft chapters: Arc 1 (5), Arc 2 (21), Arc 3 (20). None is a locked final. |
-| Naruto: The World Madara Could Not Control | [naruto-the-world-madara-could-not-control/](01-FANFICTION/naruto-the-world-madara-could-not-control/) | Naruto AU / post-war political fantasy | DRAFTING / SERIAL RELEASE | 83 `CHAPTER-*` Markdown files were present in `07-CHAPTERS/` at the 2026-12-14 migration inventory; the 2026-12-12 Release Register snapshot records 79 active chapter files. This four-file snapshot difference is not an approval, canon or release decision; Chapters 78–79 individually passed the 12-category gate and were promoted. Their ledger slots are January 2–3, 2027; this does not certify the entire series. |
-| The Last Winter of Wyrm | [the-last-winter-of-wyrm/](02-ORIGINAL-NOVELS/the-last-winter-of-wyrm/) | Grounded draconic fantasy / natural-history chronicle | REVISION / NOT PUBLICATION-READY | Chapters 1–20: PASS WITH SCOPE RESTRICTIONS. Chapters 21–34: PASS WITH WATCHPOINTS for continued development, but remain non-canon continuation drafts. PR #19 merged on 2026-12-12 after focused regression of its revised passages; the merge does not promote Chapters 21–34 to canon. |
-| The Shadow That Cultivates | [the-shadow-that-cultivates/](02-ORIGINAL-NOVELS/the-shadow-that-cultivates/) | Progression fantasy / dark cultivation mystery | PAUSED / REBUILD PLANNED | 23 legacy chapters remain imported. Chapter 1 v3 is an unapproved candidate. The false-claw-mark timing conflict is deliberately deferred to the rebuild; neither timing option is canon-selected. |
-| Ember of the Fallen Leaf | [ember-of-the-fallen-leaf/](01-FANFICTION/ember-of-the-fallen-leaf/) | Naruto × DOTA: Dragon's Blood crossover / cosmic progression fantasy | PAUSED / REBUILD PLANNED | 29 chapters are on main after merged PR #15. Chapter 2 v0.4 is authorized as the reconstruction starting point, but its rebuild is paused; it is not approved manuscript text. Chapters 1, 3 and 4 retain their individual approvals; Chapters 5–29 remain unapproved. |
-| Naruto: The Empty Graves | [naruto-the-empty-graves/](01-FANFICTION/naruto-the-empty-graves/) | Naruto AU / dark research progression / clan restoration | PLANNING / ARC 1 DRAFTING | 17 arcs planned to the migration (about 202 chapters), Arc 1 fully drafted in 15 chapters, no independent review. |
-| Naruto: The Infinite Dream | [naruto-the-infinite-dream/](01-FANFICTION/naruto-the-infinite-dream/) | Naruto AU / dark fantasy / political intrigue | PLANNING | Series bible from draft v0.6; 0 chapters; writing not authorised. |
-| Wolf Sovereign | [wolf-sovereign/](02-ORIGINAL-NOVELS/wolf-sovereign/) | Progression fantasy / Sovereign ascent | DRAFTING / CHAPTER 6 AUTHORITY SET | 6 active chapters. Main's Chapter 6 remains authoritative; a distinct archived rewrite candidate's PASS applies only to that candidate and has not been adopted. |
-| Science-Based Fantasy Worldbuilding | [science-based-fantasy-worldbuilding/](02-ORIGINAL-NOVELS/science-based-fantasy-worldbuilding/) | Fantasy / cultivation, science-grounded | IDEA | Reserved concept; 0 chapters. |
+**Branch-aware manuscript snapshot: 2027-01-01.** The machine-readable [PROJECT-INDEX.json](PROJECT-INDEX.json) describes registered main-branch projects and manifests; this human-readable inventory also includes unmerged manuscript branches. Counts are unique chapter numbers within the current selected manuscript set, not totals of all revisions, planned chapters, inherited copies or archive files. Draft presence, editorial PASS, author approval, canon promotion and publication are different states.
 
-This index reports repository presence and approval state, not publication on an external platform. See [RELEASE-REGISTER.md](RELEASE-REGISTER.md) for the evidence and blockers behind each status.
+## Current projects (by unique drafted chapters)
 
-Update this index whenever a novel is added or its status materially changes.
+| Novel | Unique manuscript chapters | Source | Status / approval boundary |
+|---|---:|---|---|
+| Uchiha Sovereign (Rewrite) | 598 | [main](https://github.com/umair-sqa/my-novels/tree/02b400914cce3c7aa5e7952276324d715c189f06/01-FANFICTION/Rewrite-Naruto-sovereign) | Rewrite Chapters 1–598; publication-pass work in PR #70 and `claude/sovereign-release-211-310` does not establish blanket author approval or publication. Chapter 1 style-reference lock is not series approval. Excluded when comparing other novels. Not yet registered in the main machine catalogue. |
+| New Wolf World (working title: The Packless Wolf) | 100 | [planning/new-wolf-world-foundation](https://github.com/umair-sqa/my-novels/tree/1d744f9e3c996b18934ab092d5f6ea62f30f4767/02-ORIGINAL-NOVELS/new-wolf-world) · [PR #69](https://github.com/umair-sqa/my-novels/pull/69) | Book 1 draft; 100 exact-version AI PASS rows reported by the branch manuscript register, 30 locked copies (4 matching the latest draft, 26 older); no outside acceptance or author publication approval recorded. HOLD FOR PUBLICATION. Main has no chapter files for this project. |
+| The Last Winter of Wyrm | 80 | [main](https://github.com/umair-sqa/my-novels/tree/02b400914cce3c7aa5e7952276324d715c189f06/02-ORIGINAL-NOVELS/the-last-winter-of-wyrm) | Book 1 rewrite, merged as drafts only; none of the 80 rewrite chapters promoted or published according to its README. The separate older 34-chapter sequence retains its own historical gate/canon status (1–20 scoped PASS/canon baseline; 21–34 watchpoints/non-canon). Do not add 34 to 80. |
+| Ember of Konoha (formerly Ember of the Fallen Leaf) | 56 | [rebuild/ember-arc-01](https://github.com/umair-sqa/my-novels/tree/ff15b5a6617da527dc584418d44850a6672d9a73/01-FANFICTION/ember-of-konoha) · [PR #63](https://github.com/umair-sqa/my-novels/pull/63) | v0.10 author review draft; all 56 unapproved. Main retains the older 29-chapter folder and its historical approval records, which do not transfer to this version. One project, not two. |
+| Naruto: The Empty Graves | 15 | [main](https://github.com/umair-sqa/my-novels/tree/02b400914cce3c7aa5e7952276324d715c189f06/01-FANFICTION/naruto-the-empty-graves) | Arc 1 first draft; no independent review recorded. |
+| Naruto: The Infinite Dream | 12 | [planning/naruto-the-infinite-dream](https://github.com/umair-sqa/my-novels/tree/004463ae6b202b9c6fff1d8fc013518d9e74d68f/01-FANFICTION/naruto-the-infinite-dream) · [PR #73](https://github.com/umair-sqa/my-novels/pull/73) | Arc I v4; independent review and prose approval pending. Main remains planning-only. |
+| Uchiha Werewolf | 12 | [writing/uchiha-werewolf](https://github.com/umair-sqa/my-novels/tree/4c7b4a8944edf951577d5ba33458cad843454cbb/01-FANFICTION/uchiha-werewolf) · [PR #74](https://github.com/umair-sqa/my-novels/pull/74) | Arc 1 locked manuscript copies on branch; author public-release approval pending. Not yet registered on main. |
+| Science-Based Fantasy Worldbuilding | 0 | [main](02-ORIGINAL-NOVELS/science-based-fantasy-worldbuilding/) | Idea only. |
+
+## Paused / rebuild projects (retained, not counted as active production)
+
+| Novel | Retained current/legacy chapter numbers | Status |
+|---|---:|---|
+| [The Shadow That Cultivates](02-ORIGINAL-NOVELS/the-shadow-that-cultivates/) | 23 | Legacy import; paused. Chapter 1 v3 is an unapproved rebuild candidate, not an additional chapter. False-claw-mark timing remains deferred. |
+| [Wolf Sovereign](02-ORIGINAL-NOVELS/wolf-sovereign/) | 6 | Main Chapter 6 authoritative; archived alternate candidate PASS does not apply to it. Under author-controlled rebuild; no new drafting or promotion. |
+
+## Archived / duplicate projects (excluded from active rankings)
+
+| Novel | Historical manuscript evidence | Status |
+|---|---|---|
+| [Naruto: The World Madara Could Not Control](01-FANFICTION/naruto-the-world-madara-could-not-control/) | 83 distinct numbered files in `07-CHAPTERS/` | Archived, superseded by Uchiha Sovereign rewrite per author decision. Historical gate records retained; not an active release queue. |
+| [Naruto: Madara Wins but Gives Up](01-FANFICTION/naruto-madara-wins-but-gives-up/) | 82 numbered files across arc folders (includes alternate Arc 3 versions); historical index recorded 46 working drafts | Author-designated duplicate in the Sovereign project family; retained for history only. No additional active novel or release. No claim of byte-identical manuscripts. |
+
+**Longest remaining current novel after excluding Uchiha Sovereign:** New Wolf World (100), followed by The Last Winter of Wyrm (80) and Ember of Konoha (56).
+
+See [CHAPTER-INVENTORY-2027-01-01.md](CHAPTER-INVENTORY-2027-01-01.md) for branch SHAs, file filters and reconciliation. See [RELEASE-REGISTER.md](RELEASE-REGISTER.md) for historical approvals and release boundaries. Update this index whenever manuscripts or project status materially change.
