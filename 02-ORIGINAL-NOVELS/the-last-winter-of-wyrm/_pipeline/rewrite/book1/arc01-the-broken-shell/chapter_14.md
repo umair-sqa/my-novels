@@ -4,41 +4,41 @@
 
 The dust was so thick that Kesh breathed more of it than air, and it tasted of broken stone.
 
-She ran into it with her eyes squeezed shut and her mouth clamped, and the floor bucked under her, and she fell, and got up, and ran. Rock fell somewhere to her left with a crash that she felt in her chest.
+She ran into it with her eyes squeezed shut, and the floor bucked under her, and she fell, and got up, and ran. Rock fell somewhere to her left with a crash that she felt through her scales.
 
 The growth under her feet flared green and bright where she trampled it. That was all the light there was. Green, and gray dust, and the black shapes of falling things.
 
 She could not smell Wisp. She could not smell anything but the stone.
 
-She stopped. She stood in the middle of the shaking gallery and opened her jaws and did the only thing she could think to do.
+She stopped. She stood in the middle of the shaking gallery and did the only thing she could think to do.
 
-She made Mother's sound. She did not have the chest for the warning roar, so she made the small one, the short low note that climbed at the end, the one that meant *Come*. It came out of her thin and cracked and far too high, and the mountain's roar swallowed it.
+She made Mother's sound. She did not have the strength for the warning roar, so she made the small one, the short low note that climbed at the end, the one that meant *Come*. It left her thin and cracked and far too high, and the mountain's roar swallowed it.
 
 She made it again.
 
 From somewhere ahead, faint, came a thin piping sound.
 
-Kesh ran toward it.
+Kesh ran toward it. The piping was Wisp. Nothing else in the gallery made that sound.
 
 ---
 
 Wisp was under a rock.
 
-It had missed her. It had come down from the ceiling and landed against the wall at the mouth of the far passage, where the cold air came in, and it had landed crooked. One end was on the floor.
+It had missed her. It had come down from the ceiling and landed against the wall at the far passage, where the cold air came in, and it had landed crooked. One end was on the floor.
 
-The other leaned on the wall above. Under it, between the rock and the wall, there was a narrow dark space like the space under a lifted wing, and Wisp was in it, pressed flat, with her eyes wide and dust caked white on her face.
+The other leaned on the wall above. Under it, between the rock and the wall, there was a narrow dark space like the space under a lifted wing, and Wisp was in it, pressed flat, dust caked white on her face.
 
 Kesh got in with her.
 
-It was a tight fit. The rock was cold and rough against her back, and her wings were crushed against her sides, and Wisp's narrow body was wedged against her chest so hard that she could feel Wisp's heart going like the small quick things in the room of hanging teeth.
+It was a tight fit. The rock was cold and rough against her scales, and her wings were crushed against her sides, and Wisp's narrow body was wedged against her so hard that she could feel Wisp's heart going like the small quick things in the room of hanging teeth.
 
-Outside, the mountain went on roaring. Rock went on falling. A piece the size of Kesh's head bounced off the top of their rock with a crack, and the whole rock shivered, and grit poured down between it and the wall onto their backs.
+Outside, the mountain went on roaring. Rock went on falling. A piece the size of Kesh's skull bounced off the top of their rock with a crack, and the whole rock shivered, and grit poured down between it and the wall onto them.
 
-Kesh pressed her face against Wisp's neck and held still.
+Kesh pressed her face against Wisp and held still.
 
 It went on a long time. It went on so long that Kesh stopped knowing it was going on. The shaking became the way the world was. The roaring became the only sound.
 
-The dust in her nose and her mouth and her eyes became the only smell, the only taste. She held still, and Wisp held still, and they breathed together in short shallow breaths, and the rock above them shivered and held.
+The dust in her nose and her eyes became the only smell, the only taste. She held still, and Wisp held still, and they breathed together in short shallow breaths, and the rock above them shivered and held.
 
 Then it slowed.
 
@@ -46,7 +46,7 @@ The roar sank down into the rock and became a groan, then a grumble. The shaking
 
 Then nothing.
 
-The dust hung in the dark. Kesh could hear it settling, a faint hiss like breath. She could hear Wisp's heart. She could hear her own.
+The dust hung around them. Kesh could hear it settling, a faint hiss like breath. She could hear Wisp's heart. She could hear her own.
 
 She could hear nothing else at all.
 
@@ -56,11 +56,11 @@ When they crawled out, the gallery had changed.
 
 The glow of the growth was dim and patchy. Much of it was buried. The floor was heaped with broken rock, some pieces as big as Mother, and the dust lay over all of it in a thick gray skin.
 
-The far end, where the herd had fed, was gone under a slope of rubble that reached the ceiling. Somewhere under that slope, a grazer was making a sound, a slow grunting groan, over and over.
+The far slope, where the herd had fed, was gone under a pile of rubble that reached the ceiling. Somewhere under that pile, a grazer was making a sound, a slow grunting groan, over and over.
 
 The near end was gone too.
 
-Kesh walked there. She walked over the broken rock, slipping, with Wisp close behind her, to the place where the passage had opened, the passage that went back to the fork and the nest and Mother. A wall of fallen rock, jagged and gray, filled the opening from the floor to the ceiling.
+Kesh walked there. She walked over the broken rock, slipping, with Wisp close behind her, to the place where the passage had opened, the passage that went to the fork and the nest and Mother. A wall of fallen rock, jagged and gray, filled the opening from the floor to the ceiling.
 
 She put her nose against it and breathed in.
 
@@ -80,11 +80,11 @@ Now the herd was gone, or buried, and the growth was buried, and the cold came d
 
 They pressed together against the fallen wall where Mother's smell came through.
 
-Wisp's right forefoot was hurt. Kesh found it when they lay down. A stone had come down on it in the dark, and two of the claws were split, and the foot was swollen and hot. Wisp held it off the ground. When Kesh licked it, she flinched, and then let her.
+Wisp's right forefoot was hurt. Kesh found it when they lay down. A stone had come down on it while the rocks were falling, and two of the claws were split, and the foot was swollen and hot. Wisp held it off the ground. When Kesh licked it, she flinched, and then let her.
 
-The grazer under the rubble at the far end stopped groaning.
+The grazer under the rubble stopped groaning.
 
-Kesh lay against the rocks and listened to the silence where it had been. Her belly was full. They had eaten well before the mountain fell. But it would not stay full. She knew that the way she knew the shape of the nest. Sooner or later, the hollow under her ribs would come back.
+Kesh lay against the rocks and listened to the silence where it had been. Her belly was full. They had eaten well before the mountain fell. But it would not stay full. She knew that the way she knew the shape of the nest. Sooner or later, the hollow under her would come again.
 
 The grazer was under the rubble. It was meat, and it was dead, and it was there.
 
@@ -96,17 +96,17 @@ Kesh got up.
 
 She dug.
 
-She dug at the fallen wall first, where Mother's smell was. She found a place where the rocks were small, and she pulled at them with her forefeet and her teeth, one at a time, and threw them back between her legs.
+She dug at the fallen wall first, where Mother's smell was. She found a place where the rocks were small, and she pulled at them with her forefeet, one at a time, and threw them between her legs.
 
-Some came out. Most did not move. When she pulled at a big one, the ones above it shifted and grated, and a little slide of grit came down on her face, and she stopped.
+Some came free. Most did not move. When she pulled at a big one, the ones above it shifted and grated, and a little slide of grit came down on her face, and she stopped.
 
-She went to the far end and dug there instead, at the edge of the rubble, where the grazer had been groaning.
+She went to the far slope and dug there instead, where the grazer had been groaning.
 
-The rocks there were looser. It took a long time. Her claws split. The heat in her throat came back, the small warm ache under her jaw, and it grew warmer the harder she worked, until her breath was hot coming out of her mouth and steam rose from it in the cold air. She dug.
+The rocks there were looser. It took a long time. Her claws split. The heat under the plates of her snout came again, the small warm ache, and it grew warmer the harder she worked, until her breath was hot coming out and steam rose from it in the cold air. She dug.
 
-Wisp lay against the fallen wall and watched her. Once, she got up and limped over on three legs and dug beside her for a while, with her narrow snout pushing the small stones aside. Then the hurt foot gave, and she sat down hard, and went back to the wall.
+Wisp lay against the fallen wall and watched her. Once, she got up and limped over on three legs and dug beside her for a while, with her narrow snout pushing the small stones aside. Then the hurt foot gave, and she sat down hard, and went to the wall.
 
-When Kesh found the grazer, it was a young one, crushed from the hips down. She dragged out what she could reach. She did not know how to open the hide. She chewed at the soft places, the ears and the lips and the belly between the hind legs, until she got through, and then she brought the first pieces to Wisp at the wall.
+When Kesh found the grazer, it was a young one, crushed from the hips down. She dragged out what she could reach. She did not know how to open the hide. She chewed at the soft places, the ears and the belly between the hind legs, until she got through, and then she brought the first pieces to Wisp at the wall.
 
 They ate. They slept, pressed together against the rocks. They woke cold and ate again.
 
@@ -132,13 +132,13 @@ The scraping on the other side grew louder. Rocks fell inward, away from them. A
 
 Light came through. Orange light, seam-light. And through the gap, filling it, Mother's eye. Behind her, low down past her forelimb, a blunt snout pushed at the rubble and squealed. Rook.
 
-It was a long time after that before the gap was big enough. Mother widened it from her side with her forefeet and her jaws and her shoulder, grinding the rocks away, and Kesh and Wisp pulled the small ones out from theirs. Then the gap was big enough for Wisp, and Wisp went through, and Kesh went after her.
+It was a long time after that before the gap was big enough. Mother widened it from her side with her forefeet and her weight, grinding the rocks away, and Kesh and Wisp pulled the small ones out from theirs. Then the gap was big enough for Wisp, and Wisp went through, and Kesh went after her.
 
-Mother's jaws closed on the back of Kesh's neck.
+Mother's bite closed on Kesh's scruff.
 
-They closed hard. Harder than they had ever closed on Kesh before. Mother lifted her off the ground by the neck and held her there, dangling, her teeth pressing in so far that Kesh felt the points of them through the scales, and a growl came out of Mother's chest that Kesh had never heard her make at any of them.
+They closed hard. Harder than they had ever closed on Kesh before. Mother lifted her off the ground by the scruff and held her there, dangling, the points pressing in so far that Kesh felt them through the scales, and a growl rose from Mother that Kesh had never heard her make at any of them.
 
-She shook Kesh, once, the way she had shaken the pale thing.
+She shook Kesh, once, as she had shaken the pale thing.
 
 Then she set her down and stood over her, breathing hard, and her nostrils went over Kesh from the notch in her crest to the tip of her tail. Then over Wisp. Then over Kesh again.
 
@@ -148,10 +148,14 @@ Kesh lay still and let her.
 
 Partway through, Mother stopped.
 
-Her head came up. Her nostrils turned past them, past the broken gallery, toward the far passage, the one that went up, the one she would not take.
+She rose. Her nostrils turned past them, past the broken gallery, toward the far passage, the one that went up, the one she would not take.
 
-Kesh turned her head and looked too.
+Kesh turned and looked too.
 
 Down the far passage, where for all her life there had been only dark and cold air falling, a light was coming. It was pale and gray and it did not flicker. It lay on the walls of the passage like water. It had none of the orange of the seams and none of the green of the growth.
+
+Kesh held still. The light had no heat she knew. It did not smell of seams or of growth. It smelled of the cold draft, thin and wide, and it came from above, from a place the mountain had never shown her.
+
+Her crest rose. She did not go toward it. Mother's nostrils were still turned that way, and the light was new, and new things in this gallery had already fallen.
 
 The mountain had cracked open, somewhere far above. And the light that came through the crack was the light of the sky.

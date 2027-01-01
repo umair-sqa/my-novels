@@ -10,7 +10,7 @@ She was sixteen, and she had been an apprentice of the Crownspine Survey and Del
 
 Doran Pell did not look up from his map. He was a broad, slow man of fifty with a gray beard cut square and a face like a weathered fence post, and he was holding the map flat on his knee with one hand and a stub of pencil in the other. "What is."
 
-"The hole." Edda pointed with her chin up the slope behind them, where the fresh scar of the rockfall ran up into the dusk. At the top of it, black against the gray, was the mouth that the winter's quake had torn open in the mountain. "Every so often the air comes out of it warm. I can smell it from here. Like a kitchen."
+"The hole." Edda pointed with her chin up the slope behind them, where the fresh scar of the rockfall ran up into the dusk. At the top of it, black against the gray, was the mouth that the winter's quake had torn open in the mountain. "Every so often the air pushes out of it warm. I can smell it from here. Like a kitchen."
 
 "It's a hot spring," said Jory. He was sitting across the fire with his pike across his knees, sharpening the head of it with long, loud strokes of the whetstone. "Whole mountain's full of them. That's why the stone glows."
 
@@ -24,7 +24,7 @@ Pell finished the line he was drawing, folded the map in quarters, and put it in
 
 Edda wrote it down.
 
-"What about Brannick?" said Tobin. He was rubbing the copper charm he wore on a cord at his throat, the way he had rubbed it every hour since they left Brackenford.
+"What about Brannick?" said Tobin. He was rubbing the copper charm he wore on a cord, the way he had rubbed it every hour since they left Brackenford.
 
 Nobody said anything for a while. The fire popped.
 
@@ -50,7 +50,7 @@ It grew warmer and wetter and thicker, until Edda was sweating inside her coat, 
 
 At the bottom, the stone glowed.
 
-She had heard about it. Everyone had. The miners in Brackenford said the deep rock of the Crownspine glowed like coals, and nobody believed them. Edda stood on the last step of the stair with her lamp in her hand and her mouth open. The rock walls of the cave were seamed with orange light. And the floor was green.
+She had heard about it. Everyone had. The miners in Brackenford said the deep rock of the Crownspine glowed like coals, and nobody believed them. Edda stood on the last step of the stair with her lamp in her hand. The rock walls of the cave were seamed with orange light. And the floor was green.
 
 "Lampmoss," said Pell behind her. He sounded pleased. "That's worth money by itself."
 
@@ -72,7 +72,7 @@ You mapped a cave from its edge. She paced. She held the lamp high and looked at
 
 She started at the foot of the stair. There was a long bare patch on the floor there, where the moss would not grow. She touched it. It was cold, colder than the rest of the floor. The light from the sky had come down there, she guessed. All winter.
 
-She noted that too. Behind her, the men ate, and Jory kicked a crust he had dropped away into the dark. Then the hammer rang on the wall, and rang again, and the cave boar broke and stampeded away out of the far end of the cave, and Jory laughed.
+She noted that too. Behind her, the men ate, and Jory kicked a crust he had dropped away across the floor. Then the hammer rang on the wall, and rang again, and the cave boar broke and stampeded away out of the far side of the cave, and Jory laughed.
 
 Edda went along the rubble.
 
@@ -88,7 +88,7 @@ There was a dragon in the gap.
 
 It was small. That was the first thing, and it was so strange that she could not think past it. She had grown up on the songs, like everyone, and the dragons in the songs were the size of churches.
 
-This one was the size of a large dog. It lay flat on its belly in the narrow gap with its chin on the ground, and the lamplight was full in its face, and it was looking at her.
+This one was the size of a large dog. It lay flat on its belly in the narrow gap, snout on the ground, and the lamplight was full in its face, and it was looking at her.
 
 It was dark, nearly black, with a faint sheen to the scales where the light caught them. It had a ridge along the top of its skull, a crest, like a row of overlapping plates. Near the front of the crest, there was a notch. A little V, cut into the edge, as if something had bitten it.
 
@@ -104,11 +104,11 @@ Behind her, very far away, Pell said, "Marr?"
 
 Edda did not answer. She could not. She stood with the lamp held up and her other hand still wet with its blood, and it lay in the gap with the light in its eyes, and neither of them moved.
 
-Then something came out of the dark behind the rubble at a run.
+Then something burst from behind the rubble at a run.
 
 ---
 
-It was another one. Bigger, heavier, with a broad blunt head and a crest standing straight up, and it came fast, low, skipping on one hind leg, and its jaws were open and its throat was glowing orange like a lamp, and it went straight past the gap and straight at Edda.
+It was another one. Bigger, heavier, with a broad blunt head and a crest standing straight up, and it came fast, low, skipping on one hind leg, and an orange glow showed in it like a lamp, and it went straight past the gap and straight at Edda.
 
 She fell over backward. The lamp flew out of her hand and smashed on the rocks and went out.
 
@@ -118,11 +118,11 @@ Jory came in from the side with the pike. He did not stab. He swung the shaft lo
 
 The crossbow snapped. The bolt went across the dragon's left shoulder and skipped off the rock behind it in a spray of sparks, and the dragon let go of Jory and squealed, high and broken, and spun.
 
-Then the one with the notch came out of the gap.
+Then the one with the notch left the gap.
 
-It came out low and fast, faster than Edda would have believed anything could move, and it did not come at her. It went past her, a hand's width from her boots.
+It came low and fast, faster than Edda would have believed anything could move, and it did not come at her. It went past her, a hand's width from her boots.
 
-It caught the bigger one by the loose skin at the back of its neck, the way a cat carries a kitten, and threw its whole body backward, and the two of them went tumbling together into the dark behind the rubble. Claws skittered on stone. Then nothing.
+It caught the bigger one by the loose skin at the scruff, the way a cat carries a kitten, and threw its whole body backward, and the two of them went tumbling together behind the rubble. Claws skittered on stone. Then nothing.
 
 Lamps swung toward her. Hask had her by the arm and was hauling her up. Jory was on the ground, holding his leg with both hands, and blood was coming out between his fingers, a lot of blood, black in the lamplight.
 
@@ -134,7 +134,7 @@ Lamps swung toward her. Hask had her by the arm and was hauling her up. Jory was
 
 From somewhere deep under their feet, under the cave and the rubble and the whole mountain, came a sound.
 
-It was a roar. It was so low that Edda felt it in her stomach before she heard it, and it went on, and on, and the orange seams in the walls flickered with it, and dust came down from the ceiling in long gray threads. It came up out of the dark at the far end of the cave, where the cave boar had gone. It came closer.
+It was a roar. It was so low that Edda felt it in her bones before she heard it, and it went on, and on, and the orange seams in the walls flickered with it, and dust came down from the ceiling in long gray threads. It rose from the far side of the cave, where the cave boar had gone. It came closer.
 
 "Up," said Pell. "Now."
 
@@ -174,8 +174,8 @@ Pell was on his feet. He was looking at the hole. His face had no color in it at
 
 Out of the black mouth of the mountain, into the first light of morning, came a head.
 
-It was the size of a cart. It was dark, so dark that it seemed to drink the dawn. It rose out of the hole on a neck as thick as a tree, and turned, slowly, and its nostrils opened, and Edda felt the air of the whole slope move toward it as it breathed in.
+It was the size of a cart. It was dark, so dark that it seemed to drink the dawn. It rose out of the hole, and turned, slowly, and its nostrils opened, and Edda felt the air of the whole slope move toward it as it breathed in.
 
 Then it found them.
 
-"Run," said Pell.
+Pell said, "Run."
