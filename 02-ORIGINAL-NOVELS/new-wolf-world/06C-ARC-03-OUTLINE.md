@@ -1,5 +1,7 @@
 # Arc 3 outline: Oath Day (Chapters 66 to 100)
 
+> **Out of date since 2027-01-01.** This belongs to the first version of the book, which Umair scrapped. It is kept as a record and for ideas, and links in it to chapters no longer open. The plan that is waiting for Umair's word is [05-NEW-ARC-PLAN.md](05-NEW-ARC-PLAN.md).
+
 > The chapters have moved on from this outline in 75, 76, 78 and 90. Where they differ, the chapters are right. See [the chapter map](12-STUDIO/09-CHAPTER-MAP.md).
 
 **Status: written from by Claude, 2026-12-30.** Umair: "Write Arc 3". The arc plan is in [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md). What came before is in [ARC-02-STATE.md](08-CONTINUITY/ARC-02-STATE.md). It is the end of Book 1.

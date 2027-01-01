@@ -1,5 +1,7 @@
 # Arc 2: Fourteen Fires
 
+> **Out of date since 2027-01-01.** This belongs to the first version of the book, which Umair scrapped. It is kept as a record and for ideas, and links in it to chapters no longer open. The plan that is waiting for Umair's word is [05-NEW-ARC-PLAN.md](05-NEW-ARC-PLAN.md).
+
 **Status: being written (Claude, 2026-12-30).** Umair asked for it: "Write Arc 2". It follows Arc 2 in [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md). Chapters 31 to 65, 2,000 to 2,500 words each. Day 22 to the spring thaw. Close third person on Rusk.
 
 **What the arc is about:** they reach for him and he lets go. Sixty-one people pay for it. He spends the rest of the winter learning to let people hold on.

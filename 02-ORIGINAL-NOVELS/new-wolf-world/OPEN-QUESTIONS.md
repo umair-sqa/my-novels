@@ -4,11 +4,11 @@ Updated by Claude, 2026-12-30. Settled answers live in [DECISIONS.md](DECISIONS.
 
 **Only Umair can answer**
 
+- Whether the [new arc plan](05-NEW-ARC-PLAN.md) is right, with the new power, the earlier first rise and the four deaths in it.
 - Why the two Cosmic Wolves fought.
 - Whether the writing contract may have exceptions.
 - How the One Howl works. He said "later". There is a [proposal](12-STUDIO/01-WORLD-MECHANICS.md) in section 13, and it is needed before Arc 6.
 - The other two empires. There is a [proposal](12-STUDIO/04B-THE-OTHER-EMPIRES.md), and it is needed before Arc 7.
-- Whether Rusk's first rise may stay as late as Chapter 29.
 
 **Open on purpose, until an arc needs them**
 

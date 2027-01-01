@@ -1,8 +1,8 @@
 # New voice: Chapter 1, written fresh
 
-**Started by Claude, 2027-01-01. This is a proposal. The book's chapters haven't changed.**
+**Started by Claude, 2027-01-01. The old chapters are gone, and this voice is the one the new book is written in.**
 
-Umair sent in an outside review (made with Grok) and then said why: "I am unable to read even 10 lines of this that's why I had it reviewed". That outranks every score an AI reader gave Book 1. So the first job was a page that Umair would happily keep reading. That page is here now. The rest of the book, and Arc 4, wait for Umair's word.
+Umair sent in an outside review (made with Grok) and then said why: "I am unable to read even 10 lines of this that's why I had it reviewed". That outranks every score an AI reader gave Book 1. So the first job was a page that Umair would happily keep reading. That page is here now. 
 
 - [chapter-001-opening-sample-v1.md](chapter-001-opening-sample-v1.md): the start of Chapter 1, written fresh. Same chase, same box, same three wolves, same reason for running. Asked "Would you keep reading after this new first page?", Umair wrote **"Yes, keep going"** (2027-01-01). **This page is the voice reference.**
 - [chapter-001-the-box-v1.md](chapter-001-the-box-v1.md): all of Chapter 1 in that voice, about 2,030 words. It opens with the approved page, word for word. The rest is waiting for Umair to read it.
@@ -48,12 +48,8 @@ Every event of the current chapter is there, in the same order: the border stone
 - The whistle belongs to Oldroot, Rusk's village, so it means that somebody from there is alive.
 - The last choice has a price on both sides: full pay up the hill, or the door he might never find again.
 
-## If the book is redone
+## What happens next
 
-1. Write each chapter fresh from its events, as Chapter 1 was. Line-editing the old one keeps the old voice.
-2. Keep the plot, the canon and the clues. Before a chapter is written, list what its old version plants and pays, and check the new one against the list.
-3. Give each person a way of talking that the others don't share. In the old version nearly everybody sounds like the narrator.
-4. Work in Arc 1 first, in order, and stop for Umair after each stretch.
-5. The new chapters stay here as copies until Umair accepts them. Then each one becomes the next version in 11-REVISION, and has to be read by somebody who didn't write it.
+Umair scrapped the old chapters on 2027-01-01 and asked for new arcs. The plan is in [05-NEW-ARC-PLAN.md](../05-NEW-ARC-PLAN.md). Chapter 1 here fits it as it is. Each new chapter is written from its plan, in this voice, and each person gets a way of talking that nobody else shares.
 
 **Canon kept:** Red against Orange (about 2 times a normal human against 5 to 7), the closed pasture, the law of the road, the black wolf in the deep snow, the quick young one who burns out, the old grey one who doesn't hurry, the strap in his teeth, 204 people on sledges, Ivo aged six, Rusk aged 13. **New to this page:** the reader hears about the village now. In the current draft that comes in Chapters 2 to 5. Nothing about the howl, his guilt or his old name is given away.

@@ -106,7 +106,7 @@ Asked "Should I put the 90 corrected chapters into the book?", Umair wrote **"Pu
 
 Asked "Should I keep Rusk's first rise in rank in Chapter 29?", Umair wrote **"Keep it in Chapter 29"**. NWW-PAC-005 is accepted.
 
-After that, new versions of 41 chapters took out the 28 named feelings that Reader 38 had listed, because his contract says never, and mended small slips. Nothing in the plot changed. What changed is in [CHANGES-2.md](PROPOSED-REVISION/CHANGES-2.md).
+After that, new versions of 41 chapters took out the 28 named feelings that Reader 38 had listed, because his contract says never, and mended small slips. Nothing in the plot changed. What changed is in CHANGES-2.md.
 
 ### 2027-01-01: the voice, and the rule on feelings
 
@@ -114,7 +114,15 @@ Claude told Umair that an outside review wanted "your no-named-feelings rule loo
 
 - **The rule is loosened.** Narration may name a feeling when that is the plainest way to share it. This changes rule 2 of the writing contract in [01-STYLE-GUIDE.md](01-STYLE-GUIDE.md). Nothing was said about the other rules or about Chapter 29, so those stand.
 - **The book as written doesn't work for Umair.** That outranks every score an AI reader gave it. It is NWW-CLR-006 in [findings.json](12-STUDIO/findings.json), and it holds all of Book 1.
-- **The new voice.** Claude wrote a fresh first page and asked "Would you keep reading after this new first page?" Umair wrote: **"Yes, keep going"**. That page is the voice reference, and the rest of Chapter 1 is written the same way in [NEW-VOICE](NEW-VOICE/README.md). The chapters in 11-REVISION haven't changed. Redoing the rest of the book, and Arc 4, still wait for Umair's word.
+- **The new voice.** Claude wrote a fresh first page and asked "Would you keep reading after this new first page?" Umair wrote: **"Yes, keep going"**. That page is the voice reference, and the rest of Chapter 1 is written the same way in [NEW-VOICE](NEW-VOICE/README.md). What happened to the rest of the book is in the next entry.
+
+### 2027-01-01: the first version is scrapped
+
+Asked "Should I rewrite Chapters 2 to 30 the same way?", Umair wrote **"Ok scrape all chapters."** and then **"Both the revisions as well as the chapters, let’s replan the arcs a new"**.
+
+- **The old 100 chapters and every revision are out.** The files in 07-CHAPTERS, 11-REVISION, PROPOSED-REVISION and READING-COPY are removed. They are still in the repository's history, in commit 9c84109d.
+- **The arcs are planned again from zero.** The proposal is [05-NEW-ARC-PLAN.md](05-NEW-ARC-PLAN.md). Until Umair says yes to it, no chapter is written.
+- **Claude's reading, for Umair to correct:** the world, Rusk and his backstory, the title, the eye colors, the ending without a white wolf, and the new first page all stay, because Umair approved each of them by name. Everything marked "Decided by Claude" above belongs to the old book and no longer holds. "Keep it in Chapter 29" was about the old book too, and the new plan asks again.
 
 ## Title check (2026-12-30)
 
