@@ -1,5 +1,9 @@
 # Chapters
 
-Empty. Umair scrapped the first version of the book on 2027-01-01. Chapters come here again once the [new arc plan](../05-NEW-ARC-PLAN.md) is approved. The opening in the new voice is in [NEW-VOICE](../NEW-VOICE/README.md).
+**Arc 1, The Box from the King: the prologue and Chapters 1 to 25, drafted 2027-01-02.** Nothing here is locked.
 
-The old chapters are still in the repository's history, in commit 9c84109d.
+- [CHAPTER-0000.md](CHAPTER-0000.md) is the prologue.
+- [CHAPTER-0001.md](CHAPTER-0001.md) is Umair's own chapter, word for word, with "Townsfolk" spelled right. It keeps its dashes. Don't edit it.
+- Chapters 2 to 25 are written by Claude, from the [arc plan](../05-NEW-ARC-PLAN.md). What is true after each one is in [NEW-ARC-01-STATE.md](../08-CONTINUITY/NEW-ARC-01-STATE.md).
+
+The first version of the book was scrapped by Umair on 2027-01-01. It is in the repository's history, in commit 9c84109d.

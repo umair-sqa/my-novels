@@ -3,7 +3,7 @@
 - **Folder:** `new-wolf-world`
 - **Working name:** `new-wolf-world`
 - **Title:** New Wolf World: The Packless Wolf (Umair's pick, 2026-12-30)
-- **Status:** the world, the lead and the writing style are approved. The first version of the book was scrapped by Umair on 2027-01-01, and a new arc plan is waiting for approval
+- **Status:** the world, the lead, the writing style and the [new arc plan](05-NEW-ARC-PLAN.md) are approved. The prologue and Arc 1 (Chapters 1 to 25) are drafted
 - **Type:** original novel
 - **Draft progress:** Chapter 1, in the new voice
 
@@ -14,7 +14,7 @@ This folder is a new original novel. The lead is Rusk, a packless carrier lookin
 
 ## Project map
 - [Decisions, settled and open](DECISIONS.md) (start here)
-- **[New arc plan](05-NEW-ARC-PLAN.md)** (proposed, waiting for Umair)
+- **[New arc plan](05-NEW-ARC-PLAN.md)** (approved 2027-01-01)
 - [New voice](NEW-VOICE/README.md): the first page Umair liked, and all of Chapter 1
 - [Style guide](01-STYLE-GUIDE.md) (Umair's contract, with the rule on feelings loosened)
 - [Story book](02-STORY-BOOK.md) (Umair's world)
