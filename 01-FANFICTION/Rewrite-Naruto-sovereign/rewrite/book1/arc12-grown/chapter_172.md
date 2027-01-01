@@ -10,7 +10,7 @@
 
 She just looked at him.
 
-It was the hottest part of the afternoon. The clinic roof ticked. Up on the ridge of it Hotaru was sitting with her knees drawn up and her new eyes on the north, as still as a weathercock. She'd seen a man up there at sunset, two valleys off. He'd been watching the land.
+It was the hottest part of the afternoon. The clinic roof ticked. Up on the ridge of it Hotaru was sitting with her knees drawn up and her new eyes on the north, as still as a weathercock. She'd seen a man up there at sunset, two valleys off. He'd been watching the land. For two weeks she had watched him come and go. Last night Akane had sent Blacks around the far side of the ridge. Today she meant to close the gap.
 
 Akane had spears lying down in the ditch and spears lying down in the scrub, and she'd drawn it all on a board, and there wasn't a Naruto on it.
 
@@ -44,13 +44,13 @@ He ate a dumpling. He held out the box, and she thanked him and said she'd had h
 
 Then he had a go at being quiet.
 
-It was a thing he had worked at. He'd sat for a whole week once on a spike of rock, with toads. You had to stop pushing. You let yourself get as big as the afternoon, and let it all go by in the middle of you, the flies and the hammering at the cooper's, and the boy who was swinging on the gate. 
+It was a thing he had worked at. He'd sat for a whole week once on a spike of rock, with toads. You had to stop pushing. You let yourself get as big as the afternoon, and let it all go by in the middle of you, the flies and the hammering at the cooper's, and the boy who was swinging on the gate.
 
 After a while you got the people, too. He didn't get what they thought. It was more like walking past a house and smelling what was for supper.
 
 What came off Fusa was looking.
 
-He'd never felt anything like it. She sat there with her eyes on her basket, and all of her was *looking*, every bit, every minute, and so hard that it hurt his teeth. Each time somebody came through the gate it jumped. A carter came in. It jumped, and it sank down again. Then it was two girls with a pail. Then an old man.
+He'd never felt anything like it. She sat there with her eyes on her basket, and all of her was *looking*, every bit, every minute, and so hard that it hurt his teeth. Each time somebody came through the gate a pulse of dread reached him through Kurama. A carter came in. It jumped, and it sank down again. Then it was two girls with a pail. Then an old man.
 
 She never raised her head. She was listening to their feet.
 
@@ -80,7 +80,7 @@ A fly was walking on the dumplings. Neither of them moved it.
 
 "That's as far as it goes."
 
-He couldn't say anything. There was something in his throat. He was thinking of a story Karin had told him, a long time ago, about two brothers and a hot day. He'd been on the ice when it happened. *It's always one thing*, the woman had said. *It's whatever the thread was tied to.*
+He couldn't say anything. There was something in his throat. He was thinking of a story Karin had told him, a long time ago, about two brothers and a hot day. He'd been away in the north when it happened. *It's always one thing*, the woman had said. *It's whatever the thread was tied to.*
 
 "I know that it's one person," Fusa said. "I know, because I'd packed for two. I'd a second pair of shoes in my bundle, when I came to look. They're small. They're about so big." She showed him with her hands. "I've still got them. I look at people's feet."
 
@@ -128,7 +128,7 @@ The porter shifted his feet. "Only then he was killed for it. So we thought we'd
 
 It was almost dark when he came pelting up the lane to the bench-house, with a list on the lid of a dumpling box. He had forgotten all about the net.
 
-He remembered it when he met it. There was a shout from the scrub, and then a lot of feet. Hayato's stick cracked on something. By the time Naruto had got there it was finished. Six Blacks stood round in a ring with their spears down, and Akane was in the middle with one boot on a man's sleeve.
+He remembered it when he met it. A signal went up on the northern ridge. Naruto left the box lid with the White at the ditch and took off across the two folds of ground. A shout came from the scrub ahead, and then a lot of feet. Hayato's stick cracked on something. By the time Naruto had got there it was finished. Six Blacks stood round in a ring with their spears down, and Akane was in the middle with one boot on a man's sleeve.
 
 "I said *quiet*," she said, without turning round.
 
@@ -136,7 +136,7 @@ The man lay on his back in the dust and hummed. He was thin and ragged, with a t
 
 It was one low note, and then another, and Naruto felt the skin crawl on his neck; for he had last heard that tune on a quay in the fog, when he was nineteen years old, coming out of forty mouths.
 
-"Three tips of the chin," said Hotaru. She'd come down off the roof. Her face was gray, and very proud. "He ran for the Cloud road. I told them before he knew it himself."
+"Three tips of the chin," said Hotaru. She'd left the roof and come out with the second line. Her face was gray, and very proud. "He ran for the Cloud road. I told them before he knew it himself."
 
 "You did," said Akane. "Get some water. Sasuke, can you read him? No cutting."
 
@@ -156,7 +156,7 @@ Hotaru had come back with the water. She knelt down and held it to the man's mou
 
 "So it isn't us he was watching," said Akane slowly.
 
-Naruto had turned round. From here, over the roofs, you could just see the west gate. There was a light in the reed shed, low down. She'd be sitting there with her work between her feet. She'd be listening to who came in.
+Naruto had turned round. From the rise he could just make out the west gate beyond two folds of ground. He pictured a light in the reed shed, low down. She'd be sitting there with her work between her feet. She'd be listening to who came in.
 
 "What's he looking at them *for?*" he said. "They haven't got anything left. He took it already, whoever he is. He took it when they cut the thing off."
 

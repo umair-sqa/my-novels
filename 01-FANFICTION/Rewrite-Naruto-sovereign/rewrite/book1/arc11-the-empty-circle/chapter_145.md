@@ -30,7 +30,7 @@ Full sun cleared the alder and laid heat over the benches around the stone. Okab
 
 Raised children into clerks. Wrote rings into palms. Sold names into decades. Kept a Well that counted sleep.
 
-Fled south in a cord and arrived on a farm cart. Papers seized. Copies made. Buyer seals intact enough to argue over wax.
+Brought south in a cord and arrived on a farm cart. Papers seized. Copies made. Buyer seals intact enough to argue over wax.
 
 The charge used no long words. He had put that rule into the draft the night before. A farmer ought to hear the crime and recognize which crime it was.
 
@@ -70,7 +70,7 @@ A reheated seal Okabe had already flagged on the eleventh sat among them. He not
 
 Child lists followed. The Sand jurist's jaw tightened. The Mist judge's good hand closed on his knee.
 
-Naruto's face went loud without a word. Sasuke's jaw moved under the linen. Akane kept station by the nine with both arms crossed until Mori told her the guardian's place was still a place.
+Naruto's face went loud without a word. Sasuke's jaw moved under the linen. Akane kept station by the other children with both arms crossed until Mori told her the guardian's place was still a place.
 
 Okabe kept the brush moving. Faces belonged on people. Columns belonged on paper.
 
@@ -86,7 +86,7 @@ By midmorning, dust hung dry over the benches and the three flags barely stirred
 
 Kanoe walked to the mark with Whites at either shoulder and stopped a pace from the Matron without turning her head. Salt-white hair pinned high. Coat buttoned to the throat. Eyes on the three foreign chairs and then on Okabe's open sheet.
 
-"I kept salt books for forty years," Kanoe said. "I carried crates for buyers. I sold those books to the people in them and took a chair in a mud court for the cost."
+"I kept salt books for forty years," Kanoe said. "I carried crates for buyers. I handed copies to the people in them and took a chair in a mud court for the cost."
 
 She let the sail tick once overhead.
 
@@ -176,13 +176,13 @@ The Sand jurist asked for brand readers who could ride desert days without compl
 
 Sasuke said nothing from the shade. The linen stayed clean. Okabe counted that silence as compliance with Sakura's order and moved on.
 
-He added one more line at the foot of the clean sheet for the villages: brand readers from the land to travel with each sweep; cutter to follow when sight returns; wells to be sealed on sight and left for the land's reading.
+He added one more line at the foot of the clean sheet for the villages: brand readers from the land to travel with each sweep; cutter to follow when the medic clears him; wells to be sealed on sight and left for the land's reading.
 
 Mori read the line over his shoulder and let it stand. Okabe blew on it once more, for luck, which he did not believe in. The clean sheet went under a weight with the date up and the Fire square left empty on purpose for the Leaf chair to fill later.
 
 When the court sat again the Leaf councilor asked whether the land meant to send readers with each village. Mori turned toward Okabe. Okabe kept his eyes on the custody book.
 
-"The land can spare brand readers," Okabe said. "The cutter is still under cloth. Threads wait on his sight. Houses can be taken while palms wait for cutting."
+"The land can spare brand readers," Okabe said. "The cutter is still under cloth. Threads wait until he can tell the hitch from the flesh again. Houses can be taken while palms wait for cutting."
 
 "Write that as provisional," Mori said.
 

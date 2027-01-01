@@ -28,7 +28,7 @@ Funayama talked to him for a long while, too quietly to carry.
 
 The captain lifted a hand. The two lines broke up and went back to their cutters to wait.
 
-Funayama's hooded man went with them. He walked up the cliff road behind the guard, unhurried, the bundle on his back, and Sasuke watched him until the dark took him. Chōjūrō watched too, and kept a hand on his own sword strap.
+Funayama's hooded man slipped away. He walked up the cliff road alone, unhurried, the bundle on his back, and Sasuke watched him until the dark took him. Chōjūrō watched too, and kept a hand on his own sword strap.
 
 Chōjūrō came back up the shingle with the paper and gave it to Sasuke. Sasuke passed it straight to Kanoe.
 
@@ -58,7 +58,7 @@ Naruto swallowed a mouthful too fast. "Yeah. Leaf too. Obviously."
 
 So at noon Sasuke stood on the shingle with the gray sea at his back and Naruto at his shoulder. Darui sat on an upturned boat. Toki stood beside him with a fresh notebook bought that morning in the market, its spine still stiff. Kurotsuchi kept a little apart, arms folded. Half of Salt Town had come down the cliff road to watch.
 
-Sakura had left at first light, north to Iron with the physician and an escort. She'd changed his bandage on the inn step before she went and told him to keep it on until the red cleared.
+Sakura had left at first light, north to Iron with the physician and an escort. She'd changed Sasuke's bandage on the inn step before she went and told him to keep it on until the red cleared.
 
 Toki asked the questions. He asked every one in the settlement's own order, in a voice still rough from the sea.
 
@@ -80,7 +80,7 @@ Toki asked the questions. He asked every one in the settlement's own order, in a
 
 "Who was aboard?"
 
-"Everyone who'd come there to bid against me."
+"Cloud and Mist. Sand and Stone. Kanoe and her crew."
 
 Toki's pencil stopped. He stared at the line he'd written, then up at Sasuke, then went on.
 
@@ -184,7 +184,7 @@ Naruto pulled a face at him and let it go. He watched Kanoe's back for a while, 
 
 "That house," he said. "On the shingle. The one you went quiet at."
 
-"She drew it," Sasuke said. "Years ago. It was pinned over her bunk."
+"I saw a sketch of it," Sasuke said. "Framed above her desk."
 
 Toward noon Kanoe let them catch up. She'd heard. She kept her hands on the cart's handle and her eyes on the road.
 

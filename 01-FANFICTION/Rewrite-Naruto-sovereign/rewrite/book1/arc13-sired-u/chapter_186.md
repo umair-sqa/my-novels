@@ -48,13 +48,13 @@ Chōjūrō walked at her shoulder. Suzu kept three paces behind.
 
 "Yes."
 
-"With my father?"
+"With Shinjirō?"
 
 Chōjūrō turned his head. "Years ago."
 
 "What happened?"
 
-He stepped over a narrow runnel. "We came in through the cave. The tide had filled the lower passage. Your father held a door while we brought the others out."
+He stepped over a narrow runnel. "We went in from the house above the spit. Sasuke found your father up to his chest in seawater."
 
 "Was he here for long?"
 
@@ -80,7 +80,7 @@ Chōjūrō shook his head. "One from the beach. A lower passage connects to the 
 
 "Still open?"
 
-"It was when we came through."
+"Two Wood users plugged it that night. The sea's had ten years to eat through."
 
 "How far down?"
 
@@ -120,7 +120,7 @@ Akane checked the ceiling, then the corners. "From the rescue?"
 
 Suzu came closer. "Where?"
 
-"At the door. The water was coming through the lower passage. He held the frame while we cleared the cells."
+"At the door. The water was coming through the lower passage. Sasuke told me he had both hands on the frame even after they'd sealed the sea gate."
 
 "Was he alone?"
 
@@ -128,7 +128,7 @@ Suzu came closer. "Where?"
 
 Suzu's mouth tightened.
 
-Chōjūrō lowered his hand. "He kept the passage open."
+Chōjūrō lowered his hand. "The first thing he did was tell Sasuke which child needed help."
 
 She looked down at the groove. "Was my mother here too?"
 
@@ -166,7 +166,7 @@ The seal took several minutes.
 
 Chōjūrō traced its old markings, then worked a narrow tool into the gap beside the lock. Akane stood behind him with her fork ready. Suzu waited at the foot of the stair with both hands tucked into her sleeves.
 
-A small metal pin dropped onto the stone. Chōjūrō caught it.
+Chōjūrō caught a small metal pin before it hit the stone.
 
 The iron door shifted inward, and cold air came through the gap.
 
@@ -200,11 +200,11 @@ Chōjūrō tried each of the four rings and the iron brackets under them. He pul
 
 Suzu stood near the slab. "Is she below?"
 
-Chōjūrō stopped. "Yes."
+Chōjūrō stopped. "I hope so."
 
-"How far?"
+"You said this one."
 
-"Below the floor."
+"I know where he told us to look. That's all."
 
 She pulled in a short breath and held it.
 
@@ -214,7 +214,7 @@ Suzu nodded.
 
 ---
 
-The slab came up with a low scrape.
+Chōjūrō broke the second seal at the notch. The slab came up with a low scrape.
 
 A narrow shaft opened underneath. Iron rungs ran down the left wall and vanished into the dark. The air coming up carried salt, old stone and a faint smell of metal.
 
@@ -256,7 +256,7 @@ Akane went down first. She tested each iron rung before she gave it her full wei
 
 She called the rungs out as she went. "Ten. Fifteen. Twenty."
 
-Chōjūrō followed with the second rope. Suzu came last, both hands tight on the iron.
+Chōjūrō followed with the second rope. Suzu tied off the lamp line before she came down.
 
 At the bottom, Akane stepped onto the chamber floor. The ceiling was low, and the walls carried a white crust of salt. A shallow channel ran around the outer edge and ended under the stone shelf.
 
@@ -304,13 +304,13 @@ He crouched over the cradle and tested its joints. "With the sword under it."
 
 "Then make the support."
 
-Chōjūrō unbound Hiramekarei and laid the wrappings on the floor. He let a measured flow of chakra into the sword, and its steel spread into a broad blue surface. He slid it under the shelf's lip without touching the crumbling edges. Akane and Suzu fitted the old cradle around the ice while he held the blade steady.
+Chōjūrō unbound Hiramekarei and laid the wrappings on the floor. He let a measured flow of chakra into the sword, and a broad blue plane of chakra formed over the steel. He slid it under the shelf's lip without touching the crumbling edges. Akane and Suzu fitted the old cradle around the ice while he held the blade steady.
 
 The ice stayed whole.
 
 Suzu knelt at the woman's head with one hand on the wooden edge. "Ready?"
 
-Akane checked the four ropes. "Ready."
+Akane ran the spare rope through the cradle handles and checked the four knots. "Ready."
 
 Chōjūrō lifted his hand, and the blue platform rose a finger's width.
 
@@ -338,7 +338,7 @@ The water climbed past the lowest iron rung. It made no sound now. It slid under
 
 Suzu stood up.
 
-Akane's eyes went over Chōjūrō, the girl, the rope and the rungs, and the long climb to the gray light above.
+Akane's eyes went over Chōjūrō, the girl, the rope and the rungs, and the long climb to the lamp above.
 
 Then she looked down.
 
@@ -364,9 +364,9 @@ The girl was still on the floor. The water was over her ankles. She had bent dow
 
 Frost shot out from her fingers. It skated across the black and stopped, as it had stopped at her mother's ice. For one breath nothing held. Then the white caught on something, an old seam of cold low in the wall that was no work of hers, and it ran round the shaft from there and closed.
 
-Her knees folded. Akane was already coming down. She got a fist in the collar of both coats and pulled.
+Her knees folded. Chōjūrō braced the platform against the shaft wall. Akane slipped the line over a sound rung and swung down past him. She got a fist in the collar of both coats and pulled.
 
-She never could say afterward how they got to the top. She remembered the lamp going out. She remembered counting rungs aloud, and a smaller voice counting with her. She remembered gray light on Chōjūrō's bare, streaming face, and the slab grinding across, and all three of them lying on it with their hearts knocking against the stone.
+She shoved Suzu up onto the rungs under the cradle. Chōjūrō took the weight again. Akane pulled the line free as she climbed. She remembered the lamp going out. She remembered counting rungs aloud, and a smaller voice counting with her. She remembered the scrape as Chōjūrō slid the cradle over the lip, his bare, streaming face, and the slab grinding across, and all three of them lying on it with their hearts knocking against the stone.
 
 The cradle stood by the wall. Inside the ice, the woman's hair had not moved.
 

@@ -66,7 +66,7 @@ Shinjirō stopped walking.
 
 The man with the basket kept coming. A third figure appeared behind them, then a fourth.
 
-Suzu counted. Five.
+A fifth came out from behind the cart. Suzu counted again. Five.
 
 They wore no village headbands. Their clothes were plain and their boots were wet from the road. Each kept one arm close to the body, and each had a pale mark at the wrist where the sleeve moved.
 
@@ -92,7 +92,7 @@ Tadao and Kiku broke from the rear. Tadao hit the third man across the jaw with 
 
 The fifth slipped past the basket carrier and came straight for Suzu.
 
-Hisame shoved her behind a stone post. Suzu's boots scraped over the wet road.
+Hisame pulled Suzu behind a stone post. Suzu shrugged off her pack, boots scraping over the wet road.
 
 The attacker raised his left hand. A short blade gleamed between his fingers.
 
@@ -116,7 +116,7 @@ Blood spread under Shinjirō's jacket. Suzu took one step toward him, and Hisame
 
 "Stay back!"
 
-Akane had both hands on her fork now. She tore it free of the second man's sleeve and turned to face the road. "Two left!"
+Akane had both hands on her fork now. She tore it free of the second man's sleeve and turned to face the road. "Two loose!"
 
 Tadao was fighting beside the cart. His cloak had torn at the shoulder, and blood ran from a cut above his eyebrow. Kiku had one attacker pinned against the wall with her forearm under his chin.
 
@@ -144,7 +144,7 @@ The fog thickened around the road.
 
 Suzu heard the scrape before she saw the thing that made it.
 
-A small iron weight flew from behind the fish stall with a length of cord trailing after it, turning through the air toward the gap between Hisame and Shinjirō.
+The third man broke away from Tadao and ducked behind the fish stall. A small iron weight flew out with a length of cord trailing after it, turning through the air toward the gap between Hisame and Shinjirō.
 
 Her eyes opened red.
 
@@ -154,7 +154,7 @@ Suzu lifted her hand.
 
 Ice ran out of her palm. A thin sheet formed in the air in front of the weight. The iron struck it and stopped inside a clear block, hanging above the stones.
 
-The cord went slack. The thrower stared.
+The cord went slack. The thrower stared until Tadao caught him by the coat.
 
 Suzu's fingers curled. The ice dropped, hit the road, and broke into three pieces.
 
@@ -194,7 +194,7 @@ Akane looked at him. "You're bleeding through your coat."
 
 "Akane."
 
-She turned back to the attackers. The man by the cart had started to crawl. Tadao planted a boot beside his shoulder. "Stay where you are."
+She turned back to the attackers. The man by the cart had started to crawl. Tadao dragged the thrower back to the cart and planted a boot beside the fisherman's shoulder. "Stay where you are."
 
 Kiku twisted her man's arm up behind his back and pushed him down against the wall. His plain sleeve had torn open, and a strip of skin showed beneath.
 
@@ -224,13 +224,13 @@ Akane struck him across the mouth with the handle of her fork. His head snapped 
 
 A shout came from the outer gate. Two harbor guards appeared through the fog with short spears, and behind them a woman in a rain-darkened cloak raised one hand to signal the road patrol.
 
-The attackers heard the voices. The man by the stall twisted free of Tadao's grip and ran for the lower quay. Kiku lunged after him.
+The attackers heard the voices. The thrower twisted free of Tadao's grip and ran for the lower quay. Kiku took a step after him, dragging her prisoner.
 
 "Leave him!" Akane shouted. "Keep the others here!"
 
 Kiku stopped and came back. The fifth man tried to rise, and Tadao put a boot between his shoulders.
 
-The guards reached them.
+The guards reached them. Kiku handed her prisoner over and took the second man from Akane.
 
 "Tie their hands," Akane said. "Keep their sleeves up. Search every pocket."
 
@@ -244,9 +244,9 @@ He gave her a small nod.
 
 ---
 
-The road to the harbor gate ran downhill.
+The clinic road branched off at the harbor gate, downhill from the market.
 
-The guards marched the prisoners toward the watch station while Akane helped Shinjirō along the wall. Hisame kept Suzu close, holding her cold hand between both of her own.
+One patrolman bound a pad on either side of the blade to hold it still. The guards marched the four prisoners toward the watch station while Akane helped Shinjirō along the wall. Kiku carried Suzu's pack as far as the gate and set it down. Hisame kept Suzu close, holding her cold hand between both of her own.
 
 The fog had begun to lift. Ahead, the outer harbor gate stood between two thick stone pillars. Its wooden leaves were raised above the waterline, leaving room for boats to pass under the iron crossbar. A chain ran from the gate to a wheelhouse on the eastern wall.
 
@@ -260,7 +260,7 @@ Hisame noticed. "What is it?"
 
 Suzu stared at the gate.
 
-They had come for her. They had known the road, the hour and the people walking beside her. They had worn the same pale marks under their sleeves. The register had burned in the night, and her name with it.
+They had come for her. They had known the road, the hour and the people walking beside her. They had worn the same pale marks under their sleeves. What if the fire had taken her page too? Hisame had the stamped strip, but the man with the knife hadn't asked to see it.
 
 Under the gate, the water moved dark and restless.
 
@@ -306,7 +306,7 @@ Her fingers moved inside Hisame's grip. Hisame's thumbs pressed down hard on the
 
 The ice stopped.
 
-A crack ran through the frozen chain, then another. The white along the stones began to draw back, slowly, leaving beads of water behind.
+A crack ran through the ice on the chain, then another. The white along the stones began to draw back, slowly, leaving beads of water behind.
 
 Suzu's knees bent. Hisame caught her against her shoulder and kept hold of both wrists.
 

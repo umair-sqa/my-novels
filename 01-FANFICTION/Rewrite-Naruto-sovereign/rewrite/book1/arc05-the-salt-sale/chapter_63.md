@@ -148,7 +148,7 @@ Temari's eyebrows climbed. "That was more or less the reason we came."
 
 "So how?"
 
-Sasuke took the three of them in. Three villages that had each bought from those ledgers for forty years, squeezed onto one bench in a fish town over cold tea, one purse between them and a lot of old shame.
+Sasuke took the three of them in. Three villages that had each bought from those ledgers for forty years, squeezed around one table in a fish town over cold tea, one purse between them and a lot of old shame.
 
 "I can't tell you yet," he said. "When I can, it'll take every one of you."
 

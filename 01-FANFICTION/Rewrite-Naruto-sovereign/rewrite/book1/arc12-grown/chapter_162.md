@@ -52,7 +52,7 @@ She hadn't laughed. He would always give her that. She had bent low over his han
 
 "Then make the window bigger," she'd said.
 
-He'd made it bigger. It rattled in a north wind, and he had never got it to stop. When she was away he missed the rattle, which was stupid, because it went on rattling whether she was there or not.
+He'd made it bigger. It rattled in a north wind, and he had never got it to stop. When she was away he missed the sleepy kick she gave the sill to shut it up. It never worked.
 
 ---
 
@@ -88,7 +88,7 @@ Haruka had her face turned to the sound of the line, and a blanket over her knee
 
 He didn't answer that. The moon had been two days off full. It had come in at the big window about three, and lain across the bed and the empty half of it, and he'd watched it until it reached the wall.
 
-*Asleep. Held. Alive.* Three words. He had brought them down the sky with him when he was nineteen, and told Naruto on the south road, and told Madara at the stone. That was the list. Eight years on, that was still the list.
+*Asleep. Held. Alive.* Three words. He had brought them down the sky with him when he was nineteen, and told Naruto on the south road, and told Madara just past the stone. That was the list. Eight years on, that was still the list.
 
 Every full moon his left eye bled a single line, and Sakura asked him about it. He told her it was the old cutting. She was the best medic alive. She had stopped writing it down.
 
@@ -136,7 +136,7 @@ He walked slowly. It wasn't his usual way of getting anywhere. A Rain grandmothe
 
 The door opened, and Sakura came out with her sleeves pushed up. There was blood to her elbows, and her hair was stuck to her forehead. She was gray with tiredness. She saw the two of them in the road, and something behind the tiredness lit up.
 
-"It turned," she said. "Feet first, the little beast. It's a girl. They're both all right."
+"She came feet first," Sakura said. "Stubborn to the end, the little beast. It's a girl. They're both all right."
 
 "Did you cut?" their daughter asked.
 

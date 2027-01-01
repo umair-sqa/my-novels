@@ -76,7 +76,7 @@ By three o'clock the office held seven people and no spare air.
 
 Homura sat opposite the desk with his glasses folded in his lap. Koharu sat beside him, one hand resting over the other. Tsunade leaned on the bookshelf. Kakashi had the windowsill, one ankle crossed over the other.
 
-Kushina came in last. Naruto came in behind her and stopped dead when he saw the letter on the desk.
+Kushina came in. Naruto came in behind her and stopped dead when he saw the letter on the desk.
 
 "That's it?"
 
@@ -178,7 +178,7 @@ He had written a speech at the kitchen table. Kushina had heard it four times ov
 
 Koharu lifted her chin.
 
-"Those kids already had that." His voice carried to the back wall. "Somebody already had them. They got numbers scratched on a doorframe. Nobody wrote their names. Shikamaru, did you read the heights?"
+"Those kids already had that." His voice carried to the back wall. "Somebody already had them. They got their heights scratched on a doorframe and their numbers on a cot. One kid had to carve her own name. Shikamaru, did you read the heights?"
 
 "All nine."
 
@@ -190,7 +190,7 @@ Naruto's hand closed at his side. "So don't send them home. Don't send them anyw
 
 Gaara lifted one hand. "The Sand keeps its word. We agreed to this on the land, in front of the man who asked it."
 
-Mei set down her cup and raised hers. Darui grunted and raised his. The Iwa delegate coughed into his sleeve and nodded.
+Mei set down her cup and raised hers. Darui grunted and raised his. The Iwa delegate coughed into his sleeve and raised his free hand.
 
 Four hands.
 
@@ -254,7 +254,7 @@ Naruto's hand dropped from the paper.
 
 "And now?" Minato said.
 
-"Now he's out there with nine kids, and our elders want them." His voice cracked up into a yell and came back down. "He's gonna see that stamp. He's gonna think we're the ones who did it."
+"Now he's out there looking for nine kids, and our elders want them." His voice cracked up into a yell and came back down. "He saw that stamp. He's gonna think we're the ones who did it."
 
 Minato had no answer that would hold up. He gave him the one he had.
 
@@ -284,7 +284,7 @@ Naruto lay flat with his fingers laced under his head. Minato sat beside him, an
 
 A tile shifted under his shoulder.
 
-"Today our own office turned out to have stamped a guy dead who wasn't. The council keeps the key to where they did it. And they want the kids back." He turned his head. "How many people have to sign something before it's ours?"
+"Two days ago our own office turned out to have stamped a guy dead who wasn't. The council keeps the key to where they did it. And they want the kids back." He turned his head. "How many people have to sign something before it's ours?"
 
 Minato looked across the valley. The stone faces watched over the village, his own fourth from the left, worn by seventeen years of rain.
 
@@ -316,4 +316,4 @@ His shoulder began to dissolve. Smoke swallowed the bed, and the blanket sank fl
 
 On the pillow, in Naruto's careful capitals, lay a note.
 
-*ONE NIGHT. PROMISE.*
+*ONE NIGHT WITH HIM. THEN STRAIGHT HOME. PROMISE.*

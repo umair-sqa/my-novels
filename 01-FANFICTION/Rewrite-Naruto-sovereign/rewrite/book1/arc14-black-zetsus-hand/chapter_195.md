@@ -30,7 +30,7 @@ Kaito glanced at the gap. Snow had started to pile along its bottom edge.
 
 "So we can hear you."
 
-He stood, lifted the bar off its hooks and pulled the door wider by a hand. Nanami waited outside with her cloak pulled to her chin. Daisuke stood farther back with his spear across his body.
+He stood, lifted the bar off its hooks and pulled the door open a hand. Nanami waited outside with her cloak pulled to her chin. Daisuke stood farther back with his spear across his body.
 
 "Anything?" Kaito asked.
 
@@ -74,11 +74,11 @@ Kaito stood up. The lantern flame inside the shed leaned toward the floor, thoug
 
 Outside, a whistle sounded from the north path. Two short notes. The guard's warning.
 
-He took the iron hook from its nail by the door and stepped out into the snow.
+He jammed his feet into his boots, shrugged into his coat and took the iron hook from its nail by the door. He stepped out into the snow.
 
 ---
 
-Akane stood by the long-house well with her fork in her right hand. Nanami and Daisuke had taken the two sides of the path. Hayato's Whites were already moving toward the east fence, their lanterns swinging.
+Akane stood by the open well nearest the long-house with her fork in her right hand. Nanami and Daisuke had taken the two sides of the path. Hayato's Whites were already moving toward the east fence, their lanterns swinging.
 
 Kaito crossed the yard.
 
@@ -140,7 +140,7 @@ Akane struck the fingers with the flat of her fork. They drew back under the sur
 
 "Get away from him," she said.
 
-The nearest sleepwalker changed direction. His head turned toward Kaito, and then his feet followed his head.
+The second man in the line changed direction. His head turned toward Kaito, and then his feet followed his head.
 
 A White caught his coat. The cloth tore, and the man walked on through it.
 
@@ -156,7 +156,7 @@ He heard the crack before the ground moved.
 
 The back corner of the woodshed lifted. Boards rose off their beams. Something pushed up through the floor from below, and the whole shed leaned.
 
-Kaito ran to the doorway.
+Kaito ran to the doorway. Behind him Nanami drove the second man down onto a patch of clean snow.
 
 A black hand had come up between two planks. Its fingers spread across the floor, leaving wet marks on the wood. He struck the wrist with the hook. The hand folded, and black water ran down between the boards.
 
@@ -192,7 +192,7 @@ The black fingers opened from his ankle and sank.
 
 Kaito dragged himself out through the door and into the yard.
 
-The first sleepwalker broke through the line as he came. The man came straight for him with his arms out.
+The first sleepwalker tore free of the Whites before they could tie him. The man came straight for him with his arms out.
 
 Kaito raised both forearms.
 
@@ -200,11 +200,11 @@ He caught the man's wrist against the plate of his left arm. The spurs held the 
 
 The man struggled without a sound.
 
-A second sleepwalker came at Kaito's back. He turned, trapped the woman's arm between two plates and shoved her sideways. She went into the broken fence, hit the rail with her shoulder and fell.
+The woman came at Kaito's back. He turned, trapped the woman's arm between two plates and shoved her sideways. She went into the broken fence, hit the rail with her shoulder and fell.
 
 Kaito stepped between both of them and the shed.
 
-A third figure came out of the dark with both hands raised.
+The last man came out of the dark with both hands raised.
 
 Kaito took the first blow on his plates. It ran through the bone into his elbows, and his feet slid back. The second came at his head. He ducked under it and drove his shoulder into the man's chest, and they went down together and rolled across the packed snow.
 
@@ -234,7 +234,7 @@ Kaito's jaw set hard. The man's eyes stayed open.
 
 The yard was a field of broken snow and black water.
 
-Akane's Reds held the north path. Hayato's Whites stood in a line between the well and the long-house. Nanami had picked her spear up again and stood by Daisuke over the bound sleepwalkers.
+Akane's Reds held the north path. Hayato's Whites stood in a line between the well and the long-house. Daisuke checked the ropes on the three by the fence. Nanami kept one knee on the man on the clean snow, her spear braced across his shoulders.
 
 The black hands had gone back into the well, all but one. Its fingers rested on the collar stone.
 
@@ -280,7 +280,7 @@ He stood in the open yard. His coat hung in strips from his shoulders, and both 
 
 People had come out along the paths. Workers, guards, the kitchen women with their aprons still on. Ren stood beside Natsu with a slate forgotten in one hand. Hotaru had come out of the long-house and stopped at the foot of the porch steps.
 
-The nine had seen a spur slide out of his cuff when they were small. Sakura had seen it, and Natsu had written it down once and crossed it out. Everyone else had known a quiet man who never rolled up his sleeves.
+The others from the labs had seen a spur slide out of his cuff when they were small. Sakura had seen it, and Natsu had written it down once and crossed it out. Everyone else had known a quiet man who never rolled up his sleeves.
 
 Nobody spoke.
 

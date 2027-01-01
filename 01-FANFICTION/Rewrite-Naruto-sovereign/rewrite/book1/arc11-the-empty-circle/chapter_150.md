@@ -100,7 +100,7 @@ They were tired men. They were slow. The last of them, a gray-haired hammerman w
 
 It split down the middle, neat as bread. The two halves tilted in.
 
-Kurotsuchi had earth up before she'd thought about it, a shelf of yard rock that shot out sideways and caught the near half on its lip. It weighed more than a house. Her heels plowed two furrows in the dust. The far half slid, groaned, and went over into the dark, and she waited to hear it land, and it didn't.
+Kurotsuchi sprang clear and had earth up before she'd thought about it, a shelf of yard rock that shot out sideways and caught the near half on its lip. It weighed more than a house. Her heels plowed two furrows in the dust. The far half slid, groaned, and went over into the dark, and she waited to hear it land, and it didn't.
 
 The gray-haired man was on the piece that hadn't fallen. He was lying on his belly with his fingers hooked over the edge. The pipe had gone.
 
@@ -122,15 +122,15 @@ She looked at the lime. She looked at the hole. Ground water was seeping down th
 
 "Dōzan!" she shouted. "Where d'you keep the burnt lime? All of it! The stuff for the kilns!"
 
-He understood before she finished. He had lived by the stuff all his life. He put his shoulder to the sled that the children were tied to, cut the ropes with one swipe, shoved two of the little ones into the arms of a jonin, and ran the whole load, forty sacks of it, straight down the slope of the yard.
+He understood before she finished. He had lived by the stuff all his life. He cut the two ropes on the sled, shoved the little ones into their mothers' arms, put his shoulder to the runners, and ran the whole load, forty sacks of it, straight down the slope of the yard.
 
-He let go at the last second. She caught the runners in a fist of earth and tipped.
+He let go at the last second. She caught the runners in a fist of earth and tipped the load over the lip. The sled rolled clear.
 
 White went down the shaft like a snow slide, and the water met it.
 
 Quicklime and water don't burn, quite. They boil. The shaft coughed. A pillar of steam came up as high as the terraces, stinking of kettles and wet plaster, and the heat of it knocked her on her back.
 
-She rolled over, spat, slammed both hands on the ground, and brought the quarry down on top: the second half of the slab, the shelf, the rubble, the upper lip of the yard, in, in, until the bowl was a bowl no longer and she couldn't feel her arms.
+She rolled over, spat, slammed both hands on the ground, and brought the quarry down on top: the near half of the slab, the shelf, the rubble, the upper lip of the yard, in, in, until the bowl was a bowl no longer and she couldn't feel her arms.
 
 When she could hear again, she heard children crying.
 
@@ -140,11 +140,11 @@ It was the best noise she'd ever heard. They were awake.
 
 "Two," Dōzan said.
 
-The dust was settling. He sat on the empty sled with Matsu's head on his knee. Matsu was asleep, only asleep, with his mouth open, snoring.
+The dust was settling. He sat on the upturned sled with Matsu's head on his knee. Matsu was asleep, only asleep, with his mouth open, snoring.
 
 "Two before you came. And the clerks, if you want to count them." He wiped his face and left a clean stripe. "Old Genpei makes three."
 
-The gray-haired man. Kurotsuchi had reached for him with the shelf when the near half went, and she'd had him, by the coat, for as long as it took her to think so.
+The gray-haired man. Kurotsuchi had reached for him with a finger of earth when the near half went, and she'd had him, by the coat, for as long as it took her to think so.
 
 She had not been fast enough. Nobody said so. She kept looking at her hand.
 

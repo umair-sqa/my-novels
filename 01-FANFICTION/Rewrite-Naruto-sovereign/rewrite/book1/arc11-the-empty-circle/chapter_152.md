@@ -1,6 +1,6 @@
 # Chapter 152: Strangers
 
-*Long house, Kōgetsu. October, year three.*
+*Long house, Kōgetsu. Late October, year three.*
 
 ---
 
@@ -138,7 +138,7 @@ Haruka heard Akane's fork leave the belt and return, a habit that meant her hand
 
 "To sit," Haruka said. "To hear you. To stop being a rumor that walks."
 
-"And then."
+"And then?"
 
 "And then spring comes. Work comes. Answers that take winter to carry without breaking."
 
@@ -190,7 +190,7 @@ A sleeve whispered. Seed shells scraped as a small hand gathered them.
 
 Feet shifted away along the rail, still on the porch, still refusing the room.
 
-Akane came to the sill behind Haruka. "She does this every dusk. I stopped ordering her in after the second week. Orders make her smaller."
+Akane came to the sill behind Haruka. "She does this every dusk. I was meant to stop ordering her in after the second week. Slipped again this morning. Orders make her smaller."
 
 "Good," Haruka said.
 
@@ -212,7 +212,7 @@ They walked the yard as the light went copper.
 
 Haruka kept Akane's sleeve between her fingers for the first stretch, then let go when the packed dirt became a map of trough, alder root, and the long-house corner post. Ren trailed them and named hazards once each, then shut up when Akane told him the land had no use for a tour guide.
 
-"Clinic annex to your right," Ren said anyway. "Founder still wraps his eyes some mornings. Sight comes back in pieces. He swears at the pieces."
+"Clinic annex to your right," Ren said anyway. "Founder still wraps his eyes some mornings. He takes the sun in pieces. He swears at the pieces."
 
 "Ren," Akane said.
 

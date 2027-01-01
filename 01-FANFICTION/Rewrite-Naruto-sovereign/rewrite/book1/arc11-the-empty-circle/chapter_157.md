@@ -20,7 +20,7 @@ Shikamaru turned Wind first because Wind had answered first months ago and still
 
 ---
 
-Gaara's packet smelled faintly of salt even in leaf country.
+Gaara's packet smelled faintly of salt even in Leaf country.
 
 Caravanserai taken without blood. Drivers branded small on the wrist. Courtyard well cut into black rock. Empty. Fresh tar prints going down. None coming up. Hinata's reader notes listed forty-one palms on Wind ground, the yard and the salt road together, threads humming north until the cutter could ride, children counted twice because Sand refused to lose a name in dust.
 
@@ -34,7 +34,7 @@ He slid Water over Wind.
 
 Mei's hand was warmer on the page than Gaara's, which somehow made the tide marks colder.
 
-Sea caves. Branded children on a boat ready to sail. Kanoe in chains pointing at tunnels she had once owned. Lava glass on wet stone. A loose ledger page in the Matron's hand naming a land child never found. Well under the cave shelf: empty, tar smear, sealed by Mist iron and a land reader's chalk.
+Sea caves. Branded children in the cave. Their coats already aboard a boat ready to sail. Kanoe in chains pointing at tunnels she had once owned. Lava glass on wet stone. A loose ledger page in the Matron's hand naming a land child never found. Well under the cave shelf: empty, tar smear, sealed by Mist iron and a land reader's chalk.
 
 Shun's notes sat in the margin, clerk-clean. Thirty-eight branded on Water ground, caves and quays together. Two dead guards Mist claimed as theirs. No shared command line anywhere in the packet. The treaty had held because nobody shared a chain of command.
 
@@ -56,7 +56,7 @@ Homura's pen scratched. "Root's corpse still writes us problems."
 
 "Root's corpse left a well that matches the other four," Shikamaru said. "That is the problem on this table. History can wait its turn in the archive."
 
-He let the five bare shafts sit in the room's air until even the gift-men stopped shuffling.
+He let the five reports sit in the room's air until even the gift-men stopped shuffling.
 
 Minato's gaze moved from Wind to Fire and back once. He did not smile. He rarely did when holes matched across borders.
 
@@ -92,7 +92,7 @@ A soft yes leaned forward to see. A lean no stayed back and still looked. Gift-m
 
 ---
 
-Shikamaru had seen it first at dawn when the last courier shook ice off his cloak and dropped Fire's copy on the sill.
+Shikamaru had seen it first a week ago at dawn when the last courier shook ice off his cloak and dropped Fire's copy on the sill.
 
 He had lined the rolls on the floor of his office because the table was too clean for this kind of theft. Page numbers jumped. Binding thread showed a cut so fine a clerk might call it wear. The missing leaf in each roll sat behind the summary of outer pens and before the inner well accounts, a hinge nobody was supposed to notice if they read tired.
 
@@ -118,7 +118,7 @@ Same mark. Five times. A circle with a thin break at the south edge and a hook i
 
 Shikamaru kept his voice lazy and let the mark do the shouting.
 
-"Every roll lists the same buyer's mark at the top of the missing page," he said. "I sent the tracing to Wind, Water, Lightning, Earth, and our own registry before this sitting. Answers came back by hawk through yesterday evening."
+"Every roll lists the same buyer's mark at the top of the missing page," he said. "I sent the tracing to Wind, Water, Lightning, Earth, and our own registry a week ago. Answers came back by hawk through yesterday evening."
 
 He tapped the five refusal notes in order.
 
@@ -140,11 +140,11 @@ It was clean in the wrong direction.
 
 Before the sitting he had copied the mark onto scrap and held it beside every crest in the tower registry: Leaf spiral, Sand gourd, Mist arc, Cloud bolt, Stone mountain. No match. He had sent the same scrap to warehouse clerks who lived on buyer seals and got shrugs back, polite and useless.
 
-The strip packet would carry the tracing to Kirie by dusk. Kirie's one good hand still knew clerk habits better than most living registries. If the hook had a cousin in the Matron's papers, she would find it. If it had none, the gap stayed a gap with a face.
+At dusk the tracing would leave for Kirie. Kirie's one good hand still knew clerk habits better than most living registries. If the hook had a cousin in the Matron's papers, she would find it. If it had none, the gap stayed a gap with a face.
 
 Shikamaru preferred gaps with faces to gaps with speeches. Homura preferred speeches. Today Homura had brought a stack of objections and never opened it. That was new.
 
-Homura stacked his objections without filing a new one. That alone told Shikamaru the room had moved. Gift-men stared at the hook inside the broken circle hard enough to tax it. Koharu's finger stayed still.
+Gift-men stared at the hook inside the broken circle hard enough to tax it. Koharu's finger stayed still.
 
 An advisor asked whether to open a joint hunt for the stamp's owner. Shikamaru shook his head once.
 
@@ -152,7 +152,7 @@ An advisor asked whether to open a joint hunt for the stamp's owner. Shikamaru s
 
 Minato's mouth moved a hair. Homura's stayed flat.
 
-Shikamaru left the slate number up when he stood. Two hundred and six. Waiting. He did not add a seventh word about moons or heirs or anything the strip had not put in ink.
+Shikamaru left the slate number up when he stood. Two hundred and six. Waiting. He left the space for a starting date blank.
 
 "Session's totals stand," he said. "Houses down. Shafts cleared. Mark unknown. Cutter follows when the land calls."
 
@@ -170,7 +170,7 @@ He thought of the September packet again: own ground, land readers, cutter later
 
 Outside, wet wool and hawk bells moved through the yard. Inside, the broken circle waited under his palm with its south-edge gap and its private hook. Shikamaru had spent months teaching villages to sweep alone. Now he had to teach them to hunt a stamp alone too, or the next joint motion would die in Homura's sheaf before it learned to walk.
 
-He rubbed a thumb over the Wind tracing until the ink warmed. Same break. Same hook. Five shrugs. The slate still showed two hundred and six in his own hand, waiting on a cutter whose eyes had only just begun to hold faces again.
+He rubbed a thumb over the Wind tracing until the ink warmed. Same break. Same hook. Five shrugs. The slate still showed two hundred and six in his own hand, waiting on a cutter who had bled through his last set of bandages.
 
 Shikamaru stacked the tracings, aligned the broken south edges, and let the table hold the only sentence that mattered.
 

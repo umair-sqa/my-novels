@@ -10,11 +10,11 @@ Iron strokes rolled down the shaft behind the boots. Dust shook loose from the l
 
 Sasuke moved first.
 
-He met the man in the low ceiling with a shoulder and a cut, blade low, no room for a high guard. The point took the guard under the ribs. The body kept coming. Eyes empty. Mouth open on a breath that did not care about pain.
+He met the man under the low ceiling with a shoulder and a cut, blade low, no room for a high guard. The point took the guard under the ribs. The body kept coming. Eyes empty. Mouth open on a breath that did not care about pain.
 
 Thread-pulled. The brand on the palm showed faint under the lamp. The man had no flinch left in him.
 
-Sasuke ripped the blade free and kicked the corpse back into the next two. The kick landed. His heel screamed. The passage was too narrow for the fall to clear. The bodies jammed, and a third climbed over them without looking down.
+Sasuke ripped the blade free and kicked the corpse back into the next two. The kick landed. His heel screamed. The passage was too narrow for the fall to clear. The bodies jammed, and another climbed over them without looking down.
 
 Naruto's gold flared. A Rasengan chewed the jam into stone dust and broken mail. The cost lit his arms to the elbow. He hissed and shook out his fingers.
 
@@ -40,13 +40,13 @@ Second breath. Sasuke drove the coated arm through a guard's spear and felt bone
 
 Naruto shouted something rude and threw a clone into the jam. The clone took a hammer blow meant for Sasuke's skull and popped. The hammer man's eyes never changed.
 
-Third breath. Naruto slammed another clone into the left wall and the real body into the right, pinning two branded wrists. Gold cracked along his forearms. The clones burst. The wrists kept moving until Sasuke's coated blade took both hands off at once.
+Third breath. Naruto slammed another clone into the left wall and the real body into the right, pinning two branded wrists. Gold cracked along his forearms. The clone burst. The wrists kept moving until Sasuke's coated blade took both hands off at once.
 
 The hands kept twitching on the stone. The threads in them tugged toward the shaft even after the arms fell.
 
 Fourth breath. The Susanoo shuddered. Something in Sasuke's pathways pulled wrong, a seam trying to tear from collarbone to hip. His vision went white at the edges. He bared his teeth and kept the coat on.
 
-A fourth guard came low with a short blade and got under the rib plate. Sasuke twisted. The cut opened his side. He answered with the coated fist and put the man into the wall hard enough to crack rock.
+Another guard came low with a short blade and got under the rib plate. Sasuke twisted. The cut opened his side. He answered with the coated fist and put the man into the wall hard enough to crack rock.
 
 Fifth breath. A guard with a hammer got past Naruto's shoulder and swung for Haruka. Sasuke stepped into it. The hammer rang off the rib cage. The shock went through his whole spine. He cut the man's throat on the rebound and felt the armor crack along one plate line.
 
@@ -54,11 +54,11 @@ Haruka's nail flashed once and took another branded wrist that had reached for h
 
 Sixth breath.
 
-He held it. The last guard came up the stair with a spear leveled at Haruka. Sasuke took the point on the violet ribs, drove the coated arm through the man's chest, and held the shoulder plate together one heartbeat longer so Naruto could drag her clear.
+He held it. The last guard came down the stair with a spear leveled at Haruka. Sasuke took the point on the violet ribs, drove the coated arm through the man's chest, and held the shoulder plate together one heartbeat longer so Naruto could drag her clear.
 
 The coat broke.
 
-Violet light blew out of him in shards and left him on one knee with blood in his mouth and both eyes open too wide. The blade in his hand was only Kusanagi again. His coated arm hung numb to the fingers. The cell smelled of ozone and wet iron.
+Violet light blew out of him in shards and left him on one knee with blood in his mouth and both eyes open too wide. The blade in his hand was only Kusanagi again. His coated arm hung numb to the fingers. The passage smelled of ozone and wet iron.
 
 Naruto caught him under the armpit and hauled.
 
@@ -70,7 +70,7 @@ Naruto caught him under the armpit and hauled.
 
 Stone dust sifted from the ceiling. Somewhere above, a counting room's floor joists groaned. The Count's house was answering the fight by trying to swallow its own throat.
 
-Two more branded men pushed through the dust. Sasuke threw fire down the stair without standing. The heat licked their coats and the thread held them upright until Naruto's fist put them down. Sasuke's pathways howled. He got up anyway.
+Two more branded men pushed through the dust. Sasuke threw fire up the stair without standing. The heat licked their coats and the thread held them upright until Naruto's fist put them down. Sasuke's pathways howled. He got up anyway.
 
 ---
 
@@ -130,13 +130,13 @@ One girl blinked. The pole tip trembled. Haruka's hand found the girl's branded 
 
 "Go to the Matron's kitchen and stay there," Haruka said. "Do not come back to this stair."
 
-The children ran. Sasuke watched the threads on their palms twitch and fail to yank them back. For a breath he almost went after the pull to cut it at the source. His side opened wider when he turned. He kept climbing.
+The children ran. Sasuke watched the threads on their wrists twitch and fail to yank them back. For a breath he almost went after the pull to cut it at the source. His side opened wider when he turned. He kept climbing.
 
 ---
 
 They hit the counting rooms.
 
-Paper everywhere. Ink pots tipped. Clerks gone or pressed flat against shelves with their hands up. Sasuke did not slow. Naruto kicked a desk aside and cleared a path. Haruka's right eye tracked the river-side wall by the draft on her cheek.
+Paper everywhere. Ink pots tipped. Clerks gone or pressed flat against shelves with their hands up. Sasuke did not slow. Naruto kicked a desk aside and cleared a path. Haruka turned her cheek into the draft from the river-side wall.
 
 "There," she said. "Two turns past this room. Wet hinge."
 
@@ -150,7 +150,7 @@ The clerk's brand still pulled his empty hand toward Sasuke's throat until Haruk
 
 "Up," she said. "This room is done."
 
-A whole section of ceiling came down between them and the river-side turn. Black stone. Dust. The sticking door vanished behind a new wall of rubble.
+A whole section of ceiling came down between them and the river-side turn. Black stone. Dust. The way to the sticking door vanished behind a new wall of rubble.
 
 Haruka's mouth went flat.
 
@@ -180,7 +180,7 @@ They ran the last turn.
 
 ---
 
-The shaft opened.
+The stair opened onto a covered ramp climbing the inside wall of the bowl. They staggered up it, Haruka between them, until the roof gave way to sky.
 
 Cold air. Moonlight on black stone. The Well's rim was a wide lip under a sky the color of wet iron. Terraces fell away in rings. Lamp children stood frozen on the mid levels with poles held high, faces tipped toward the noise below.
 
@@ -196,7 +196,7 @@ Naruto wiped dust off his mouth on his sleeve.
 
 "Both," Naruto said.
 
-Haruka's right eye narrowed at the open sky. Half of her world was smear. The half that worked took in the rim, the lamps, and a shape that did not move with the wind.
+Haruka's right eye narrowed at the open sky. Her gaze swept the lamps and stopped on the high lip of the rim.
 
 She drew a breath through her nose.
 

@@ -74,7 +74,7 @@ He pinned it back up, took a nail from his pocket, and pinned a scrap beneath it
 
 ---
 
-Thin morning sun slanted across the Hokage's desk in Konoha, while the first thaw dripped loud from the roof eaves. Cedar smoke and fresh ink hung in the air. Across the blotter lay a green flak vest, still creased sharp from the quartermaster's shelf.
+Eleven days after the ruling, thin morning sun slanted across the Hokage's desk in Konoha, while the first thaw dripped loud from the roof eaves. Cedar smoke and fresh ink hung in the air. Across the blotter lay a green flak vest, still creased sharp from the quartermaster's shelf.
 
 Naruto stopped inside the doorway, one dusty boot hanging over the threshold.
 
@@ -84,7 +84,7 @@ Kushina stood beside the low tea shelf with a cloth-wrapped lunch box in her han
 
 Her fingers caught Naruto by both cheeks and tilted his face toward the bright glass. She scanned a wind-burn across his nose, checked the gray slush crusted halfway up his coat hem, and brushed her thumb over a faint smear of red chalk clinging to his left cuff.
 
-"You missed eleven bowls of broth in February," she said, voice tight across the high notes. "And you still look like you slept in a ditch."
+"I lost count of the bowls of broth you missed in February," she said, voice tight across the high notes. "And you still look like you slept in a ditch."
 
 "I'm right here, Mom, dattebayo." Naruto grabbed both her wrists gently and pulled them off his face, grinning crooked until his eyes squinted. "Road was clear past the river."
 
@@ -166,7 +166,7 @@ Homura and Koharu arrived at midday. Homura stayed on his feet. Koharu took a ch
 
 "Then take the council's reply with it." Homura clasped his hands behind his back. "Danzō's last sealed room. You plan to break it open come spring. We will stand against you on that before the daimyō, on the record, and contest every crate you try to carry out."
 
-Naruto watched his father take the blow without blinking. Those crates held names. Minato had been asking for the key every morning since October.
+Naruto watched his father take the blow without blinking. He pictured crates full of names. Forty mornings had bought his father one key, enough to get Akane her folder. For this door he was going to have to fight in public.
 
 Minato wet his brush and signed.
 
@@ -177,6 +177,8 @@ Koharu had not said a word. Her eyes stayed fixed on Naruto by the window, track
 "Carry your letter," she said. "And when you're home, report back to us. Everything you see out there." She stood. "Especially the parts we won't want to hear."
 
 ---
+
+In the weeks that followed the sheet went soft at the folds. Naruto took to wrapping it in the oilcloth his mother had packed around his lunch.
 
 In Suna the wind had dropped for once, and late afternoon light lay orange across the tower walls. Hot dust smelled dry on the steps. Gaara put his seal down at the foot of the stairs, halfway through Naruto's first sentence.
 
@@ -234,7 +236,7 @@ The old man let out a dry huff. "Kurotsuchi. Take him down by the path that isn'
 
 ---
 
-The morning after Sasuke and Sai brought the lockhouse boy home, two envelopes sat on the bench table under Okabe's ink stone. Outside, March sun had begun opening black patches in the snow along the road.
+Back at Kōgetsu the morning after Sasuke and Sai brought the lockhouse boy home, two envelopes sat on the bench table under Okabe's ink stone. Outside, March sun had begun opening black patches in the snow along the road.
 
 Cloud's lightning stamped one; Stone's mountain stamped the other. The words differed and the answer matched: each village took the founder's fifth term and would post watchers to see what the farmers learned. Okabe lined them up edge to edge and rested both palms on top as if they might blow off.
 
@@ -258,6 +260,6 @@ Tane turned toward the board: his six terms, and beneath the old sheet, the scra
 
 "Then we write faster," she said.
 
-The last letter came nine days later, at dusk, carried by a Leaf runner who refused to stay for supper. Five seals crossed the top, the Leaf's first. Under them stood one line in Naruto's crooked handwriting, pressed hard enough to tear the paper.
+The last letter came near the end of March, at dusk, carried by a Leaf runner who refused to stay for supper. Five seals crossed the top, the Leaf's first. Under them stood one line in Naruto's crooked handwriting, pressed hard enough to tear the paper.
 
 *Tell the bench I'm coming. As all five.*

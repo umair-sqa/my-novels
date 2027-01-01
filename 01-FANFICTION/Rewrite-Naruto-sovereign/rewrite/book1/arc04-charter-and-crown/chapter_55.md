@@ -1,6 +1,6 @@
 # Chapter 55: Road Out
 
-*November. The dawn yard, then the south road.*
+*November. The dawn yard, then the road to the border stone.*
 
 Naruto had slept badly above the inn, with nothing to carry and nowhere he had to be, and so he was awake before anyone to watch the dawn yard fill.
 
@@ -14,11 +14,11 @@ He had spent a year living among them. His room was still above the inn, his nam
 
 Akane came last.
 
-Naruto knew where she'd go. He'd seen it at the back of the yard for over a year: the girl with the fork, at the very back, arms crossed, there and taking no part. He'd stopped noticing it, which was probably the point.
+Naruto knew where she'd go. He'd seen it at the back of the yard since spring: the girl with the fork, at the very back, arms crossed, there and taking no part. He'd stopped noticing it, which was probably the point.
 
 She went past the back row.
 
-She went past the next one, and the one after that, with the whole yard pretending very hard not to watch. Then she stepped into a gap halfway along, with Kaito on one side and a Sand girl Naruto half remembered was called Mio on the other, and held her hands out over the frozen dirt, palms down, like everybody else.
+She went past the next one, and the one after that, with the whole yard pretending very hard not to watch. Then she stepped into a gap halfway along, with Kaito on one side and a Sand girl Naruto half remembered was called Mio on the other, and held her hands out over the frozen dirt, palms up, like everybody else.
 
 Nobody said anything. Naruto understood why. The first person to say anything would be the person who made her stop.
 
@@ -182,7 +182,7 @@ Naruto watched his fingers tighten on the strap.
 
 "I'll come back."
 
-"When?"
+"When are you back for good?"
 
 "When I can."
 
@@ -344,9 +344,9 @@ Sasuke stepped back before any of them could catch his sleeve again.
 
 ---
 
-The flats south of Kōgetsu were brown stubble and standing water under a low gray sky. Naruto was sitting on a rock where the old road met the flats when Sasuke came down.
+The flats west of Kōgetsu were brown stubble and standing water under a low gray sky. Naruto was sitting on a rock where the old road met the flats when Sasuke came down.
 
-He got up and fell in beside him without asking. They walked south together through the mud, past the field where two armies had sat a week in the spring snow. It was stubble now, cut and gleaned, and the mud was autumn's.
+He got up and fell in beside him without asking. They walked west together through the mud, toward the field where two armies had sat a week in the spring snow. Mud sucked at their sandals.
 
 "Kakashi-sensei says they'll unseal another room of Danzō's stuff when it thaws," Naruto said. "The council gave up fighting him. Koharu switched her vote."
 
@@ -414,7 +414,7 @@ Naruto stopped. He kept the gold down, but he could feel it waiting close under 
 
 "Watch what?"
 
-"Whether you'd truly go," the woman said. "Whether you'd leave it behind." Her eyes went past them, up the old road, to the land: breakfast smoke rising off six hundred fires, the toll board, the yard where an Iron samurai was drying a rice pot. "You have."
+"Whether you'd truly go," the woman said. "Whether you'd leave it behind." Her eyes went past them, up the old road, to the land: smoke from the cookfires, the toll board, the yard where an Iron samurai was drying a rice pot. "You have."
 
 Naruto took a single step toward the stone. The mud hissed under his heel.
 
@@ -460,7 +460,7 @@ Sasuke halted. Mud to the ankles, the land behind him, the road ahead, and two s
 
 "More than five words," he said, and went on.
 
-He didn't look back. Up the old road behind him the land went about its morning, its rows and wells and quarrels and law, and it had no need of him to hold it up.
+He didn't look back. Up the old road behind him the land went about its afternoon, its rows and wells and quarrels and law, and it had no need of him to hold it up.
 
 Naruto stayed by the stone until the road curved and Sasuke was gone round it. Then he lowered himself onto it, boots in the mud, chin propped on his fists, and waited, for no reason except that somebody ought to.
 

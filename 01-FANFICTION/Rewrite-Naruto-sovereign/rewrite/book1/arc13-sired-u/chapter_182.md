@@ -4,7 +4,7 @@
 
 ---
 
-Late November morning swept sharp sleet across the ruined yard of Shiohama House, while a flat gray tide knocked against the black dock pilings behind it. Broken roof rafters slumped inward over gray ash, dead weeds and rotted salt sacks.
+They had spent a fortnight working south from the cove, asking at each landing for the salt house by its old names. Akane had sent a hawk home from the first port to tell Sasuke why they would miss the three weeks. Now a late November morning swept sharp sleet across the ruined yard of Shiohama House, while a flat gray tide knocked against the black dock pilings behind it. Broken roof rafters slumped inward over gray ash, dead weeds and rotted salt sacks.
 
 The painted shop board lay split in two beside the rutted lane, half swallowed by salt grass. Wind dragged cold brine and old soot smell from the collapsed curing sheds down the quay and rattled the loose slates overhead.
 
@@ -70,7 +70,7 @@ Shinjirō dipped his head one inch, eased the lantern level beside his hip, and 
 
 ---
 
-Midday light barely brightened the barred slit above the Shiohama cellar, and thin tallow smoke curled straight up through the dead stone air.
+The light barely brightened the barred slit above the Shiohama cellar, and thin tallow smoke curled straight up through the dead stone air.
 
 Suzu walked across rough packed salt toward the far wall, careful where the splinter piles hid loose stone edges. To ordinary sight the wall held only dusty chalk crust, crumbling mortar, and salt hairs beaded with damp.
 
@@ -80,11 +80,11 @@ Red poured across both irises. One black tomoe turned sharp and heavy inside eac
 
 The whole cellar snapped inward. Every dust grain above the silt drain sharpened into a white needle point. Soot ribbons spun fast inside the horn pane. High up in the barred window, one water bead stretched, swelled, and slid a hairsbreadth down the rusted iron.
 
-Behind her, Shinjirō's coat sleeve shifted with every slow breath he took. Hot pressure clamped down behind both her brow bones. Suzu swallowed the acid rising along the back of her tongue.
+Behind her, she heard Shinjirō breathing. Hot pressure clamped down behind both her brow bones. Suzu swallowed the acid rising along the back of her tongue.
 
 Drop the lamp smoke. Drop the lint. Akane's sharp voice came back to her from the muddy yard behind the Kōgetsu cold store.
 
-Suzu clamped her teeth together and narrowed both red rings down to the stone bands alone.
+Suzu fixed on the stone bands. She tried to fit what Hisame had told her to the fractures in front of her.
 
 At once two different layers leaped clear across the vault. Thin vertical seams along the low skirting marked ordinary damp winters from decades past. Across them cut thick forked fractures that fanned upward and outward from the center of the room.
 
@@ -100,7 +100,7 @@ Every bursting star line halted against one clean rim close along the baseboard.
 
 Inside those shattered margins sat a bare oval patch barely taller than her own hip. The mortar there lay flat, smooth and whole. Pale amber oil from damp wool had soaked deep into the quiet gray stone.
 
-A body had stayed folded right there against the cold corner. Shoulders curled hard, knees tucked in, chin dropped low. While the ice swelled across the door and burst the masonry outward, living heat had stayed locked inside that small curved pocket.
+She could picture her mother folded right there against the cold corner. Shoulders curled hard, knees tucked in, chin dropped low. While the ice swelled across the door and burst the masonry outward, living heat had stayed locked inside that small curved pocket.
 
 Suzu's ribs pulled tight around a sharp dry breath. Her jaw pressed hard enough that both temples throbbed under the red glare.
 
@@ -108,7 +108,7 @@ She held both eyes open one breath longer, tracing every unbroken grain inside t
 
 ---
 
-Past noon, the cellar held the silence of the sleet above it, and tallow haze pressed low against the vault. Without warning the lamp flare split into two blinding spikes.
+The first ten minutes were nearly gone. Tallow haze pressed low against the vault. Without warning the lamp flare split into two blinding spikes.
 
 The pale salt hairs along all four walls slid sideways at once. The grit seemed to spin slowly straight behind her eyes, burning hot between her sockets while her belly hollowed out with chill.
 
@@ -122,7 +122,7 @@ Suzu wrenched herself away from the smooth bare patch, lurched two uneven paces 
 
 A second dry heave buckled her ribs before her stomach was empty. Sweat ran ice cold down the line of her jaw.
 
-Shinjirō moved without breaking pace. He set the brass lantern upright on a level limestone block, swung off his heavy wool travel coat, and laid its dry warmth over her shaking spine.
+Shinjirō crossed the cellar in three strides. He set the brass lantern upright on a level limestone block, shook the folded coat off his arm, and laid its dry warmth over her shaking spine.
 
 Dropping beside her knee, he closed both broad warm palms around her sleeves and drew her stiff elbows in against her ribs.
 
@@ -148,7 +148,7 @@ She paused, drew two sharp breaths through her nose, and tried again without pul
 
 ---
 
-Late gray afternoon drained the last faint daylight out of the barred slit above the cellar floor. Cold water dripped once from rusted iron onto damp silt over in the rear corner.
+A passing cloud dimmed the barred slit above the cellar floor. Cold water dripped once from rusted iron onto damp silt over in the rear corner.
 
 Far up the stairwell, one sharp boot heel tapped stone twice. That was Hisame's signal from the top of the stair.
 

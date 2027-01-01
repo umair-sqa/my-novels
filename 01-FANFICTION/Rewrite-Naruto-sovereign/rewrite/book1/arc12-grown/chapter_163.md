@@ -10,7 +10,7 @@ Under the awning the five judges had their brushes ready. Mori at center. Okabe 
 
 Natsu sat at Okabe's elbow with the count of the living open on a slanted board. Bottle caps long gone from his pouch. Ink and names now. He made a small mark whenever a citizen spoke, and another when a stranger did. Ren watched his hand as much as he watched the traders. Counting and reading were sibling work.
 
-The Grass family stood to the left of the table. Mother, father, a boy of twelve with millet dust in his hair. Their complaint was simple on paper: a Leaf grain trader had taken spring seed on credit against autumn return, then claimed the weight short at the border scale and kept a third of what he owed.
+The Grass family stood to the left of the table. Mother, father, a boy of twelve with millet dust in his hair. Their complaint was simple on paper: a Leaf grain trader had taken seed the previous spring on credit against an autumn return, then claimed the weight short at the border scale and kept a third of what he owed.
 
 The Leaf trader stood to the right. Clean coat. Soft hands for a man who claimed to haul sacks. He smiled at Sora and at Mori and never quite at Ren.
 
@@ -30,7 +30,7 @@ The Grass father held out a slate. "Forty measures owed. Scale at the stone show
 
 The trader spread his fingers. "Damp seed. Spoilage. The border Red can speak to the wet in the sacks."
 
-Ukai clicked his tongue. "Reds speak to spears. Scales speak to chalk. Where is your chalk."
+Ukai clicked his tongue. "Reds speak to spears. Scales speak to chalk. Where is your chalk?"
 
 The trader produced a strip. Numbers in a Leaf clerk hand. Ren watched the man's thumb as he held it. The thumb pressed the edge too hard. The nail bed went white, then pink, then white again. A man sure of his numbers kept a loose thumb.
 
@@ -64,11 +64,11 @@ Ren nodded once. "Hands first. Papers after."
 
 "I know."
 
-He tapped the watched guests column with one ink-stained finger. "I started this column after Toki's tenth rider. Akane told me to. Guests who smile too much get a line."
+Natsu tapped the watched guests column with one ink-stained finger. "I started this column after Toki's tenth rider. Akane told me to. Guests who smile too much get a line."
 
 "Keep the line," Ren said.
 
-Natsu went back to Okabe. Ren went back to his place. The Grass boy watched him with wide, unblinking eyes, leaning forward on his heels. Ren gave the boy a small tip of the chin. The boy straightened until his shoulders found a soldier's line.
+Natsu went back to Okabe. Ren went back to his place. The Grass boy watched him with wide, unblinking eyes, leaning forward on his toes. Ren gave the boy a small tip of the chin. The boy straightened until his shoulders found a soldier's line.
 
 During the tea break Ren stepped to the stone path and watched a Red take a scale chalk from a White and wipe it clean for the next cart. Ordinary border work. The trader had tried to borrow that ordinary for a lie. Ren walked back under the canvas.
 
@@ -94,15 +94,15 @@ Okabe's brush moved. Natsu's hand moved with it, copying the living names of the
 
 The trader argued the rate for three sentences and then stopped when Akane appeared at the awning post with the fork still at her belt and April dust on her cuffs.
 
-He signed.
+"Where do I sign?"
 
-Okabe turned the page. The trader took the brush. His right hand opened flat on the wood to steady the sheet, palm up for half a breath while he reached with the left.
+Okabe turned the page. The trader took the brush. His right hand turned palm up for half a breath as he reached with the left.
 
 Ren saw it then.
 
 A pale ring scar marked the open palm, raised where skin had healed over a cut that had gone full circle. Someone had taken a brand off with a knife and left the ghost of the circle behind.
 
-The trader closed his fist as soon as the brush touched paper. Too late. Ren had already stacked that palm against every branded hand he had read since he was small enough to sit on Akane's cot and recite numbers.
+The trader rested that palm on the oak beside the page, then curled his right hand into a fist as soon as the brush touched paper. Too late. Ren had already stacked that palm against every branded hand he had read since he was small enough to sit on Akane's cot and recite numbers.
 
 Natsu's eyes flicked to Ren. Ren skipped the nod. He already knew. He had seen the fist close.
 
@@ -116,13 +116,13 @@ Natsu blew on his own copy of the watched guest line. "I will match him against 
 
 "Start with Cloud south," Ren said. "His stamp is already loud."
 
-Ren stayed in his chair until the awning emptied to Natsu's ink and Okabe's sand shaker. Mori spoke to Sora about the next docket. Ukai cracked his knuckles. The Sand chair drank the last of his tea. Ordinary bench noise. Ordinary April.
+Ren stayed in his chair until the last of the onlookers left. Mori spoke to Sora about the next docket. Ukai cracked his knuckles. The Sand chair drank the last of his tea. Ordinary bench noise. Ordinary April.
 
 Akane had already gone back toward the yard. Ren would find her after. She would want the scar in plain words, and she would want the Cloud south post named in the same breath. He kept both ready.
 
 He sat still while the ink dried, hands flat on his knees, stacking the details in order: white thumbnail on chalk, a dry swallow at the Red note, soap on his cuffs, a smile aimed only at the chairs, a fist shut over a pale ring. Grain went back to a Grass slate. A cut brand went into Natsu's count.
 
-Okabe set the ruling on the stack for the day's copies, and put his cold tea on top of it to hold it down. Sora asked for a second copy for Mist's coastal book. Mori allowed it with one finger. Ren waited through the paper work because rushing a scar into speech made people miss the next one.
+Okabe set the ruling on the stack for the day's copies, and put his cold tea on top of it to hold it down. Sora asked for a second copy for Mist's coastal book. Mori allowed it with one finger. Ren waited through the paperwork because rushing a scar into speech made people miss the next one.
 
 Then Ren stood, walked to the place where the trader had signed, and set two fingers on the wood where the palm had lain.
 

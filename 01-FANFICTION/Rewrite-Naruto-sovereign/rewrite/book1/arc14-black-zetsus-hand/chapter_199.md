@@ -1,6 +1,6 @@
 # Chapter 199: Open Thread
 
-*Late February, year twelve. Night, sleet, the clinic annex, Kōgetsu.*
+*Mid February, year twelve. Night, sleet, the clinic annex, Kōgetsu.*
 
 ---
 
@@ -22,7 +22,7 @@ Haruka sat on the low stool with her shawl folded across her knees and the colla
 
 She had come down the hill by herself, in the sleet, with her cane. He had heard her counting under her breath the whole length of the yard.
 
-The brand sat below the point of the shoulder. Twenty years had faded it. The outer lines had gone pale, and the center had sunk into a thin patch of shiny scar. Anyone looking would have taken it for an old burn.
+The brand sat below the point of the shoulder. Some twenty years had faded it. The outer lines had gone pale, and the center had sunk into a thin patch of shiny scar. Anyone looking would have taken it for an old burn.
 
 Sasuke saw the thread.
 
@@ -94,7 +94,7 @@ He stepped away from the table, and the lamp flame bent as his sleeve passed it.
 
 "Yes."
 
-"I can cut it tonight. The work's old and the thread's thin. It costs me a few days of sight, maybe less. After that, nothing can reach you along it."
+"I can cut it tonight. The work's old and the thread's thin. I may need Hinata to read the next few threads for me. After that, nothing can reach you along it."
 
 She kept her face toward his voice. "And the Well?"
 
@@ -132,13 +132,13 @@ He knew the shape of what she was doing. Zetsu had the ledger and the water and 
 
 "Then this conversation is over. I'm cutting it."
 
-He came back to the stool. The line lay under the scar, and he could see where it left her, where it turned north, where it went down. The place to sever it sat a finger's width below the center of the brand. One cut. He knew the angle and he knew the cost, and he could finish before the lamp burned down another notch.
+He came back to the stool. The line lay under the scar, and he could see where it left her, where it turned north, where it went down. The place to sever it sat in the stretch of thread between her feet and the earth. One cut. He knew the angle and he knew the cost, and he could finish before the lamp burned down another notch.
 
 Dark chakra gathered at the tips of his right fingers.
 
 "Your hand is there," Haruka said quietly.
 
-His fingers stopped a hair from her skin.
+His fingers stopped a hair from her skin. He had only to follow the line down.
 
 "You can feel it?"
 
@@ -162,11 +162,11 @@ His fingers stopped a hair from her skin.
 
 Sasuke turned away and went to the window. Sleet came against the glass in hard handfuls, and the frame ticked in the wind. His reflection was a pale smear over the dark.
 
-Six weeks ago he had cut the Yorikawa boy loose on the cot behind him, and for two days afterward the left half of the world had been gray fog. He had barked a knee on the cot and needed Naruto's arm to stay up.
+A month ago he had cut the Yorikawa boy loose in the clinic, and for two days afterward he could read every letter on a page but not a single thread. He had barked a knee on the cot and needed Naruto's arm to stay up.
 
 Every full moon the same eye bled one red line down his cheek, and he wiped it off and said nothing, and Naruto watched him wipe it and said nothing either.
 
-He would spend that eye again tonight without thinking about it. He would spend it ten times. That was the easy part, and they both knew it, and she was still saying no. Nobody on the land said no to him like that. Kenzō argued. Akane glared. Naruto shouted. This woman sat on a stool with her shoulder bare in the cold and simply declined.
+He would pay that price again tonight without thinking about it. He would pay it ten times. That was the easy part, and they both knew it, and she was still saying no. Nobody on the land said no to him like that. Kenzō argued. Akane glared. Naruto shouted. This woman sat on a stool with her shoulder bare in the cold and simply declined.
 
 "Akane can guard you," he said to the glass. "We can move you off the land, away from every well. Hotaru can watch the thread day and night."
 
@@ -218,7 +218,7 @@ Haruka hadn't.
 
 "Then you heard," Sasuke said.
 
-"Every word."
+"Enough."
 
 Naruto shut the door behind him and came to the table. He didn't start talking. He put both hands flat on the table's edge and stood there, and for Naruto that was a whole speech.
 
@@ -286,6 +286,6 @@ He had seen threads pull. He had seen them twist and burn and break under his ha
 
 He had never heard one sing.
 
-It was four notes short of a song. It was one note, held, very low, and he felt it in his teeth.
+It was one note, held, very low, and he felt it in his teeth.
 
-The thread was humming.
+He was halfway to the door before the lamp flame steadied. He had promised to wake her.

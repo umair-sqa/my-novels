@@ -20,7 +20,7 @@ A sound came from beyond the bend.
 
 Metal scraped on stone.
 
-A woman came over the top of the slope, hauling a heavy sledge. Its wooden runners cut two dark lines through the snow. A stack of long metal bars lay across the bed, lashed with rope.
+A woman came over the top of the slope, hauling a heavy sledge. Its wooden runners cut two dark lines through the snow. A stack of long metal bars lay across the bed, lashed beside a battered anvil.
 
 She wore a thick northern coat with the sleeves rolled to the elbows. Her forearms were broad and marked with old burns from the wrists up past where the cloth began.
 
@@ -136,7 +136,7 @@ Akane folded her arms and looked past the bars.
 
 "Keep everyone off those bars," Kirie said. "I want to test them first."
 
-Akane called over her shoulder. "Nanami. Nobody goes into that room. Nobody touches the steel."
+Akane called over her shoulder. "Nanami. Only those two in that room. Nobody else touches the steel."
 
 Kirie followed Masu inside.
 
@@ -144,7 +144,7 @@ Kirie followed Masu inside.
 
 By late morning the wind pressed at the narrow window of the workroom beside the cold store. The air smelled of old timber and lamp oil.
 
-A narrow window faced the yard, and the bench under it was scored from years of repairs. Masu had already laid three bars across the wood and was coiling the last of the rope.
+The bench under it was scored from years of repairs. Masu had already laid three bars across the wood and was coiling the last of the rope.
 
 Kirie set her book down.
 
@@ -192,11 +192,11 @@ Masu watched her pour.
 
 "It matters if it holds."
 
-Kirie dipped a fine brush. She steadied the first bar with her good hand and drew a short line across its upper face: a narrow circle with three hooked strokes.
+Masu wedged the first bar against a stop. Kirie dipped a fine brush with her good hand and drew a short line across its upper face: a narrow circle with three hooked strokes.
 
 She let the ink settle.
 
-Then she laid two fingers beside the mark and sent a thin thread of chakra into it.
+Then she set down the brush, laid two fingers beside the mark and sent a thin thread of chakra into it.
 
 The lines darkened. A faint glow ran along the first stroke, then the second, then the third. The circle closed.
 
@@ -216,7 +216,7 @@ Kirie touched its face. Cold, and dry.
 
 "Again."
 
-She drew the same pattern, this time with a longer joining stroke and a second circle beneath it, and fed it chakra.
+She took up the brush and drew the same pattern on the second bar, this time with a longer joining stroke and a second circle beneath it, and fed it chakra.
 
 The marks brightened. Then the lines slipped apart, ran down the side of the bar and fell into the dish in dark beads.
 
@@ -278,7 +278,7 @@ She set the bar back on the bench, square to its edge, and rubbed her thumb alon
 
 By midday the whole load had been counted.
 
-Masu stacked the bars along the workroom wall with room left to pass. Kirie entered each one in a separate book, with its length and the mark she had tested on it.
+Masu stacked the bars along the workroom wall with room left to pass. Kirie entered each one in a separate book, with its length and a tick beside the three she had tested.
 
 Akane came in after the count.
 
@@ -342,15 +342,15 @@ The short afternoon light was already thinning over Kōgetsu.
 
 Wind pushed loose snow across the yard, and the workers were hauling the last of the timber under the shelters. Kirie left Masu in the workroom and walked to the sealed wells.
 
-The barriers stood along the eastern side of the yard, each with a rope across its entrance and a White posted outside. The black water sat level with the granite collars.
+The barriers stood along the eastern side of the yard, each with a rope across its entrance and a White posted outside. Five lids still wept black beads. At the first well the water sat level with the granite collar.
 
-Kirie stopped at the nearest well.
+Kirie stopped at the first well.
 
 Rime furred the stones at its foot. The water stayed open and dark.
 
-The sealing pins were still in place. The collar showed no cracks. The guards had washed the old chalk ring away, but a faint white trace remained in the grooves between the stones.
+The granite lid still lay in the ruts. The collar showed no cracks. A faint trace of the guard's chalk line remained in the grooves between the stones.
 
-Kirie crouched.
+Kirie showed the White her inspection pass. He lifted the rope for her and dropped it behind her. She crouched.
 
 Something near the lower edge of the collar caught her eye. She brushed away a thin skin of snow.
 
@@ -368,7 +368,7 @@ He leaned forward without crossing the rope.
 
 "No."
 
-"Did anyone enter the barrier?"
+"Did anyone enter the barrier before me?"
 
 "Nobody."
 
@@ -378,7 +378,7 @@ He leaned forward without crossing the rope.
 
 "Send for them."
 
-The guard went.
+The guard called to a passing White to fetch them.
 
 Kirie opened her book beside the collar and studied the first cut, then the second.
 
@@ -404,7 +404,7 @@ She turned her book to the calendar page she had copied at the bench-house and h
 
 ---
 
-Wind lifted loose snow off the sealed well barriers as Yori and Goro came back with the guard before the evening bell.
+Wind lifted loose snow off the sealed well barriers as Yori and Goro came up with the second White before the evening bell.
 
 Kirie kept them outside the rope.
 

@@ -74,7 +74,7 @@ The rule sat in the dust once, clean.
 
 Naruto's fingers curled and opened against his thighs. "Then take me and come back for him."
 
-"No second trip that fast," Fukasaku said. "Distance is distance. You go now, you stand early. He runs. That is the shape."
+"His name is not on the scroll," Fukasaku said. "Distance is distance. You go now, you stand early. He runs. That is the shape."
 
 Sasuke's teeth showed. "Go."
 
@@ -86,7 +86,7 @@ Naruto spun on him. "Excuse me?"
 
 "Homura is counting a body," Sasuke said. "Any body that keeps the rock from looking empty helps the paper. Mine has to be there. Yours can already be there."
 
-Naruto stepped in until their boots nearly touched. "I stay with you. That is the deal. That has always been the deal."
+Naruto stepped in until his boot nearly touched Sasuke's sandal. "I stay with you. That is the deal. That has always been the deal."
 
 "There is no deal," Sasuke said. "There is a date."
 
@@ -140,7 +140,7 @@ He hugged Haruka carefully, cloth to cloth, the grip of someone who had learned 
 
 They ran.
 
-Dust took their sandals. The pump fell behind. The melon children shouted once and went quiet.
+Dust swallowed their feet. The pump fell behind. The melon children shouted once and went quiet.
 
 The first mile tasted of bean flower and mule. Naruto glanced back once and caught the shed roof and the thin lift of farm smoke. Haruka would be on the step. Kirie would be checking the latch again. Toma would be counting knots. The Matron would be listening for paper.
 
@@ -150,7 +150,7 @@ Naruto faced south and put that picture behind his teeth.
 
 Fire Country roads opened in long pale strips between hedges.
 
-Naruto matched Sasuke's pace and then pushed it a half step, because pushing made Sasuke show teeth and go faster. Dust rose behind their sandals. Afternoon slid toward copper. Farm dogs barked and fell behind. A cart driver swore without heat as they cut past his mule.
+Naruto matched Sasuke's pace and then pushed it a half step, because pushing made Sasuke show teeth and go faster. Dust rose at their heels. Afternoon slid toward copper. Farm dogs barked and fell behind. A cart driver swore without heat as they cut past his mule.
 
 Naruto kept a running chatter under the run so the empty road would not swallow them.
 
@@ -208,7 +208,7 @@ By late day Naruto's shirt stuck to his back and the gold under his skin itched 
 
 ---
 
-Dusk found them on a rise above another fold of fields.
+Dusk on the twenty-eighth found them on a rise above another fold of fields.
 
 The south road ran pale into haze. Cook fires dotted far villages. The air cooled against Naruto's damp collar. Cicadas thinned. Somewhere a night bird tried a single note and quit.
 
@@ -234,8 +234,8 @@ Sasuke hissed through his teeth and dropped to one knee. His palm hit the packed
 
 Naruto dropped with him. Hands on Sasuke's shoulders. He tore a clean strip from his sleeve and pressed it under the eye.
 
-"Left," Sasuke said. Voice thin. "Dark."
+"Left," Sasuke said. Voice thin. "The thread went dark."
 
 Blood soaked the cloth. The lid twitched and gave back no tomoe, no light, no thread. Naruto held pressure until night insects took the cicadas' place.
 
-The eye stayed dark.
+Sasuke could still count Naruto's fingers through the blood. The thread stayed dark.

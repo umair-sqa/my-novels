@@ -2,7 +2,7 @@
 
 *April. The toll-board shed, Kōgetsu.*
 
-"A day's labor each," Ukai said. "On the common fields, under the field captain, before the barley's in."
+"A day's labor each and a fine of one copper apiece," Ukai said. "On the common fields, under the field captain, before the barley's in."
 
 The twenty-two Grass men shuffled on the benches of the toll-board shed. Some of them still had frost-mud on their knees from the run down the old road that morning. Sagi's cousin, the one who had lowered his spear at the Cloud line, had the last seat on the row, chin raised at the rafters.
 
@@ -54,7 +54,7 @@ It was a good report. That was the strange part. It was plain and exact, and it 
 
 A boy had crossed the stone after a goat. A Cloud captain had held him for carrying a technique. The founder had come at a run, stopped at the line, and shut his eyes. He had kept them shut while Hatoji counted three, then crossed unarmed and offered himself as hostage.
 
-The captain had let the boy go. Twenty-two Grass men had come with practice spears and been sent home. The founder had filed a complaint against them in his own court before noon was out.
+The captain had let the boy go. Twenty-two Grass men had come with practice spears and been sent home. The founder had filed a complaint against them in his own court that afternoon.
 
 At the bottom, in smaller writing: *The goat is Kenzō's. It was not harmed.*
 
@@ -86,7 +86,7 @@ The door shut. Sasuke sat a long time with the lamp, and he didn't trim the wick
 
 ---
 
-Naruto read Hōjō's report a week later, in the narrow guest room the tower kept for envoys, with his boots still on and his supper going cold.
+Naruto read Hōjō's report two nights later, in the narrow guest room the tower kept for envoys, with his boots still on and his supper going cold.
 
 It came in Cloud's courier bag and went through the joint envoy's channel, which meant through him. Someone in Cloud had wanted him to have it. The captain wrote like a man walking: short steps, one after another.
 
@@ -162,7 +162,7 @@ Naruto's hand came off the sill. He picked up Hōjō's report and folded it alon
 
 "Tell Sai I want the real road found, Dad."
 
-"I will."
+"I will." Minato pulled a message slip toward him. "A hawk should catch him on the Rivers road."
 
 "And don't send another report through the same hands."
 
@@ -172,7 +172,7 @@ Minato nodded. Naruto tucked the two sheets inside his coat and left the room.
 
 The box was Akane's idea, thought up on a wet April night in the clinic loft.
 
-She'd been sleeping on top of the real one for four months, the clinic chest with its fevers and burn salves and one page about Shun's nightmares. She knew exactly what kind of person wanted to open it. They wanted eyes. The note in the founder's coat had asked for eyes.
+She'd been sleeping on top of the real one since winter, the clinic chest with its fevers and burn salves and one page about Shun's nightmares. She knew exactly what kind of person wanted to open it. They wanted eyes. The note in the founder's coat had asked for eyes.
 
 So she gave them some.
 
@@ -432,7 +432,7 @@ The voice came from the top of the far bank. Sai stood there with his brush in o
 
 Everyone turned to him.
 
-"He goes back to whoever sent him," Sai said. "If we take him here, they close the road and open another one we don't know. If he runs, I follow him home." He tilted his head at Akane. "Lord Fourth gave me leave for this. Let him go."
+"Leaf business," Sai said. He tilted his head at Akane. "Lord Fourth's orders. Let him go."
 
 Akane held the fork where it was. Her arm pressed against the man's shoulder. She could feel him trying to find room to move beneath her.
 

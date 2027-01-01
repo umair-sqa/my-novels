@@ -14,7 +14,7 @@ Nature energy: gone. Animal thread: gone. Plant hum: gone. The shaft held cold r
 
 The water had climbed the shaft without a splash. Now it held still halfway up the cut stone, and the black shape stood on that surface like a man on a floor. One pale eye opened in a face that was mostly mouth and shadow. The body looked poured, tar given a spine and a habit of standing.
 
-Madara remained seated on the rim. His open eyes stayed on the shape. His hands stayed on his knees. The red armor caught a scrap of white sky and threw it back dull.
+Madara remained seated on the rim. His open eyes stayed on the shape. His hands stayed on his knees. The red armor caught a scrap of moonlight and threw it back dull.
 
 On the terraces the elders went to their knees as one body. Ink thumbs pressed to stone. Heads bowed. The Matron's pleasant mouth flattened, then she knelt too, coat pooling, cold hands open on her thighs.
 
@@ -32,7 +32,7 @@ Sasuke's blade came up. Both his eyes burned. "Zetsu."
 
 The pale eye slid to him. "The boy who lived. The boy who stole a room behind his sight. You climbed my stairs with muddy feet."
 
-"Your stairs," Naruto said, loud on purpose. "Cute. You rent the rock or you just drip on it."
+"Your stairs," Naruto said, loud on purpose. "Cute. You rent the rock or you just drip on it?"
 
 The pale eye moved to him last. Slow. Interested. "Fox child. Loud mouth. The land already priced you. Mother will collect."
 
@@ -52,7 +52,7 @@ The black shape tipped its head. Tar shoulders rolled. "I waited. You walked. Wa
 
 Sasuke took one step toward the rim. Naruto caught his sleeve without looking away from the shaft. Sasuke's arm shook under the cloth. He stayed put by a finger's width of stubborn and Naruto's grip.
 
-"What work," Sasuke said.
+"What work?" Sasuke said.
 
 Zetsu's mouth stretched. "The debt. The land owes. The brands are receipts. The Count sings the interest. Mother sleeps under the singing and dreams the collection."
 
@@ -76,7 +76,7 @@ The Matron's forehead stayed on the stone. "As the Voice wills."
 
 Naruto's mouth pulled sideways. "You kneel for that. Great. Really selling me on the neighborhood."
 
-Sasuke's voice came hot and short. "Where is the great ledger."
+Sasuke's voice came hot and short. "Where is the great ledger?"
 
 Zetsu laughed without lungs. The sound ran the brands and made a child on the third terrace drop her pole; she snatched it up again with both hands and locked her elbows, eyes wide, feet planted.
 
@@ -120,7 +120,7 @@ Sasuke's eyes cut sideways. "Fox talking?"
 
 "Fox complaining. Same difference."
 
-Below them Toma had gotten Kirie behind a low wall. Kirie's branded hand was open against her ribs, fingers twitching toward the shaft. Toma held her wrist with both of his and spoke into her hair, too low to hear. Kirie's shoulders stayed level, mouth soft, eyes empty of the fight her feet were still making. Her sandals kept turning toward the black shape anyway.
+Below them Toma had gotten Kirie behind a low wall. Kirie's branded hand was open against her ribs, fingers twitching toward the shaft. Toma held her wrist with both of his and spoke into her hair, too low to hear. Kirie's shoulders stayed level, mouth soft, eyes empty of the fight her feet were still making. Her boots kept turning toward the black shape anyway.
 
 Naruto's chest went tight. "Kirie. Eyes on Toma. Stay put."
 
@@ -146,7 +146,7 @@ Naruto clapped his hands once, sharp, to steal the air back. "Okay. New rule. No
 
 One corner of Madara's mouth lifted and dropped again. "It will not stay dead for you. It never did."
 
-"You know that how," Sasuke snapped.
+"You know that how?" Sasuke snapped.
 
 "I lived longer than your temper," Madara said.
 
@@ -170,7 +170,7 @@ For a breath the pale eye dimmed. Then it brightened again, pleased. "So you hav
 
 Elders began a low chant from their knees. The walked guards rose from forehead-to-stone and formed a loose ring on the shelf below the rim. Branded folk pressed deeper into doorways. The lamp children locked their poles to the rock with both hands and small shoulders.
 
-The Matron lifted her head enough to speak. "Voice of the Well. The guests refuse supper and steal from the cells. Shall we hold them for counting."
+The Matron lifted her head enough to speak. "Voice of the Well. The guests refuse supper and steal from the cells. Shall we hold them for counting?"
 
 "Hold what you can," Zetsu said. "The fox and the thief will teach you the price of holding. I want the old friend listening. I want the stair child near. I want the ledger where Mother can taste the names."
 
@@ -180,9 +180,9 @@ Naruto rolled his shoulders and let a thread of gold show at his knuckles. "You 
 
 Sasuke's Chidori woke with a crack that made frost leap off the rim. "Stop talking."
 
-He threw the lightning down the shaft.
+He shaped the lightning into a spear and drove it down at the rising water.
 
-It hit Zetsu square in the chest. Black blew apart into ribbons. The pale eye vanished. For half a second Naruto thought the boy had done it, clean and fast and finished.
+It hit Zetsu square in the chest. Black blew apart into ribbons. The pale eye vanished. For half a second Naruto thought Sasuke had done it, clean and fast and finished.
 
 Then the ribbons ran back together on the water. The eye opened in a new place. Zetsu stood whole, tar steaming faintly, mouth stretched wider.
 
@@ -200,7 +200,7 @@ Naruto felt the brands along the terraces hum in answer to that voice, a chorus 
 
 The water under Zetsu trembled once. Black dripped upward against gravity and joined the shape. The pale eye fixed on Madara and held.
 
-Naruto stepped closer to the rim until the toes of his sandals hung over empty air. Gold licked higher along his arms. "Hey. Tar. Eyes on me. If you want a fight, pick the loud one. He is all teeth right now. I am available."
+Naruto stepped closer to the rim until the toes of his boots hung over empty air. Gold licked higher along his arms. "Hey. Tar. Eyes on me. If you want a fight, pick the loud one. He is all teeth right now. I am available."
 
 Zetsu's mouth curved. "Both of you are available. The land already wrote the bill."
 

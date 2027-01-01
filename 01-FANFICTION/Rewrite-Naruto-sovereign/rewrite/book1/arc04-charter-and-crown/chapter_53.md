@@ -46,11 +46,11 @@ The fourth line was Toki's. *They are harvesting.*
 
 Mori Tetsu presided over Kurogane's trial on the first morning after the harvest was in, in the stable, because the stable was where the land kept its court. The loft above the bench was stacked to the beams with new straw, and it smelled of dust and sun.
 
-Before it began, a girl of about ten came in from the yard and walked straight up to the bench with her fist closed.
+Before it began, a girl of about eight came in from the yard and walked straight up to the bench with her fist closed.
 
 "I've brought it back," said Mio. "It's autumn."
 
-She opened her hand. A gray river pebble sat in it, smooth and a little damp.
+She opened her hand. A white river pebble sat in it, smooth and a little damp.
 
 Mori remembered. In the spring she'd been a season short of the vote, and somebody had told her to keep her pebble and bring it back. He'd heard that somebody. He'd thought it was the kind of thing grown men say to children and then forget.
 
@@ -60,7 +60,7 @@ Mori remembered. In the spring she'd been a season short of the vote, and somebo
 
 She put the pebble in her pocket and went and stood at the back by the door, beside a dark-coated figure with his arms folded, who hadn't moved since he came in.
 
-Sasuke stood with his shoulder near the frame. He had come in before the benches filled and had not taken a seat. His eyes followed Mio to the back of the room. When she glanced up at him, he gave one small nod.
+Sasuke stood with his shoulder near the frame. He had come in before the benches filled and had not taken a seat. He glanced down at Mio. When she glanced up at him, he gave one small nod.
 
 The court asked the king whether he wished to speak. Mori asked it himself, formally, from the bench.
 
@@ -152,15 +152,15 @@ Okabe wanted the ruling on paper before anyone said a word about it aloud. Ukai 
 
 At noon he left them arguing and walked out to the wells, because the circle was voting on the rota and a judge had no business missing it.
 
-Forty people stood in the cold. Two pots sat on the well rim, one for the east well first, one for the west.
+Forty-one people stood in the cold. Two pots sat on the well rim, one for the east well first, one for the west.
 
-Mio came last. She held the gray pebble up so everyone could see it, dropped it into the east pot, and said, "East," loud enough to carry to the toll board.
+Mio came last. She held the white pebble up so everyone could see it, dropped it into the east pot, and said, "East," loud enough to carry to the toll board.
 
 Nobody laughed. The clerk wrote her name in the tally. Mio's ears went pink, and she walked off fast with her hands in her pockets and her shoulders very straight.
 
 East won by one.
 
-Mori watched her go. She had come to the court with a pebble and walked out having cast a vote that changed where forty people would draw water. He returned to the bench house.
+Mori watched her go. She had come to the court with a pebble and walked out having cast a vote that changed where forty-one people would draw water. He returned to the bench house.
 
 Okabe had his ruling drafted. Ukai had made him add a line about the hundred men, and Mori read it through before they agreed.
 

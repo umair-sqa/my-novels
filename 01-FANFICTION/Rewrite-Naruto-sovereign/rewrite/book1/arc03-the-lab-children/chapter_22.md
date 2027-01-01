@@ -146,7 +146,7 @@ Sasuke shoved a dead juniper branch deeper into the embers.
 
 Loose dirt burst down the ravine slope. A body slammed into the gravel at the edge of camp, rolled across its shoulders, and kicked the kettle clanging across the stones.
 
-"All right," Naruto said to the sky, spitting grit off his lip. "Before anybody starts yelling. Yes. Dad ordered me to stay in the village."
+"All right," Naruto said to the sky, spitting grit off his lip. "Before anybody starts yelling. Yes. Dad said I could come when I got the chance."
 
 Sakura was out of her blanket and smacking him above the ear before both his shins cleared the dirt.
 
@@ -154,9 +154,9 @@ Yamato sat bolt upright, pressed the heels of both hands into his brow, and groa
 
 Sai unzipped two inches of tent flap. "Hello, Naruto." He vanished again.
 
-Naruto rubbed the knot swelling behind his ear, blinking smoke out of his eyes. "Dad said stay put. Fine, he's right. There's a clone under my quilt with a note on its shirt. First light, I run back. Mom's gonna yell till the river thaws."
+Naruto rubbed the knot swelling behind his ear, blinking smoke out of his eyes. "Okay, I didn't ask him before I left. There's a clone under my quilt and a note on the pillow. First light, I run back. Mom's gonna yell till the river thaws."
 
-A wide crooked grin tore through the soot on his face. "Somebody had to watch you read that margin, dattebayo."
+A wide crooked grin tore through the soot on his face. "I wanted to know what you made of that margin, dattebayo."
 
 He had burned down the southern highway in a day and a half. Pine needles stuck out of his yellow hair, gray clay crusted past both calves, and a scrape on one cheek was already knitting shut under a faint orange glow.
 
@@ -192,7 +192,7 @@ Sasuke chewed once and swallowed. "The struck line."
 
 Sasuke lowered the rest of the rice ball to his knee.
 
-"They lost," Naruto said, knuckles going pale around the twig. "The council voted it down and Dad drew that line through it himself. They still think they win down the road. They figure any judge on your bench reads Konoha's old rolls and hands the kids right back."
+"They lost," Naruto said, knuckles going pale around the twig. "All five villages voted it down and Dad drew that line through it himself. They still think they win down the road. They figure any judge on your bench reads Konoha's old rolls and hands the kids right back."
 
 Sasuke reached into his coat. He leaned across the coals and laid Shinjirō's stamped record and the gray Root sheet behind it flat on Naruto's knee.
 
@@ -242,9 +242,9 @@ If he walked back through Konoha's gates, those elders would stamp their ink ove
 
 Sasuke turned his chin away from Naruto's face and let his gaze settle on the black notch down the canyon.
 
-"We haven't pulled a single kid out of Rice yet," he said.
+"We haven't pulled a single kid out of those houses yet," he said.
 
-Naruto froze with both palms over the heat. "That's it? Thirty-six hours on the mud road and you hand me Rice Country?"
+Naruto froze with both palms over the heat. "That's it? Thirty-six hours on the mud road and you want to talk about the houses?"
 
 "At sunrise we go down to Orochimaru." Sasuke picked the squashed rice ball off his knee and bit through the last of it. "Get the address. Get those kids clear. Everything else waits till their boots touch Kōgetsu."
 
@@ -278,7 +278,7 @@ At the ravine lip he dug his heels in and spun back toward Sasuke's ledge.
 
 Sasuke leaned a forearm on the cold stone shelf. "Go home."
 
-"Going." The grin dropped off Naruto, he blinked once, and it snapped back crooked over his teeth. "That's the hard part."
+"Going." Naruto's grin vanished. He blinked once and it snapped back crooked over his teeth. "That's the hard part."
 
 He shot down the dry creekbed kicking gravel high and was gone past the bend before the dawn reached the Hyūga boulder.
 

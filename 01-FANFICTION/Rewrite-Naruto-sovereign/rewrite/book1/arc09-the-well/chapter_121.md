@@ -24,7 +24,7 @@ The Matron's voice carried from a doorway. "Hold the rim. Hold the guests. The V
 
 Sasuke tracked living heat and empty thread. Living heat got a shove. Empty thread got the cut. A branded woman stumbled into his path with both hands up; he vaulted her and took the guard behind her in the hip. She gasped and flattened herself to the floorboards. Good.
 
-Above them Madara still sat the rim. Zetsu stood on the risen water in the shaft. Pale eye bright. Black body dripping. They faced each other across ten paces of cold air while the terraces went to war underneath.
+Above them Madara still sat the rim. Zetsu stood on the risen water in the shaft. Pale eye bright. Black body dripping. They faced each other across the cold air above the terraces while the terraces went to war underneath.
 
 Sasuke's right eye pulled at Kamui. He almost used it. He kept the room behind his sight shut for now. Close fight. Stone shelves. Children with lamps. Wrong place for a swallow.
 
@@ -68,13 +68,13 @@ Sasuke vaulted a rail, landed in a cluster of walked coats, and cleared a path w
 
 "He blinked," Sasuke said.
 
-"Before or after the throw."
+"Before or after the throw?"
 
 "Pick one."
 
 A lamp child on the rail above them flinched when a spear cracked stone near her feet. She held the pole. Her feet stayed planted. Sasuke's jaw ached from how hard he was clenching it. He put his next cut into the spearman and made sure the girl kept her rail.
 
-Night slid into the ring while they fought. White sky went gray, then black. Torches bloomed along the terraces. The Count's house kept its own hours. Eighteenth of July arrived on blood and frost without a bell.
+Cloud swallowed the moon while they fought. More torches bloomed along the terraces. The Count's house kept its own hours. Eighteenth of July arrived on blood and frost without a bell.
 
 Between clashes Sasuke caught scraps of the lower shelves: a fishwife from some northern boat hauling a branded boy out of a spear's path; an elder trying to chalk a new circle on a door and getting his chalk snapped by one of Naruto's clones; Toma's voice raw and steady on Kirie's name.
 
@@ -114,9 +114,9 @@ The Matron appeared at the mouth of a stair with two walked guards and a smile t
 
 "Your house was already a mess," Sasuke said. "We are only rearranging it."
 
-She flicked her ink thumb. The guards lunged. Sasuke took one. Naruto took the other. The Matron turned to run for the upper sledges with a box under her arm, and Toma's shout rose from below as he saw her move.
+She flicked her ink thumb. The guards lunged. Sasuke took one. Naruto took the other. The Matron turned to run for the upper sledges with two boxes stacked against her chest, and Toma's shout rose from below as he saw her move.
 
-"Later," Sasuke told himself. Toma could have that chase. This shelf still had elders standing.
+"Later," Sasuke told himself. A fallen rail blocked her way. She ducked into the counting rooms instead. This shelf still had elders standing.
 
 Kirie's voice cut thin across the noise. "It is pulling. Toma. It is pulling hard."
 
@@ -130,7 +130,7 @@ Above, Madara and Zetsu turned the shaft into a vertical war. Black rods. Black 
 
 "You only went for a walk," Zetsu said again, softer, delighted.
 
-Madara answered with another rod through the chest. Zetsu reconstituted on the far wall and peeled free a great bound book from a hidden niche in the stone, ledger-thick, covers black with age and oil.
+Madara answered with another rod through the chest. Zetsu ran up the river side of the shaft to the level of the buried door. Steel wheels grated inside the wall. It peeled free a great bound book from a hidden niche in the stone, ledger-thick, covers black with age and oil.
 
 Sasuke's breath stopped.
 
@@ -138,7 +138,7 @@ Sasuke's breath stopped.
 
 Zetsu cradled the ledger against its tar ribs. "Mother's receipts. Every palm. Every price. Every night you failed to count yourselves free."
 
-Sasuke gathered lightning in both hands and threw it up the shaft. The bolt hit the ledger and skated off in white sparks. Zetsu laughed.
+Sasuke aimed a bolt of lightning at the black wrist. Zetsu turned the ledger into its path. White sparks skated off the cover. Zetsu rose on a column of black water, laughing.
 
 "Mine," it said.
 
@@ -148,29 +148,29 @@ Naruto's gold flared full. "Sasuke."
 
 They climbed together: Naruto on wood that grew from rail to rail, Sasuke on the rock face with chakra in his feet and blood in his mouth. Walked guards tried to pull them down. They cut and shoved and climbed anyway. Lamp children held poles and watched them pass without running, eyes wide, shoulders locked.
 
-An elder on the rim shelf flung a net of script. It caught Naruto's ankle. Sasuke burned the net and hauled him up by the collar. Naruto grinned with blood on his teeth. "Joint envoy still covers climbing ugly."
+An elder on the shelf above flung a net of script. It caught Naruto's ankle. Sasuke burned the net and hauled him up by the collar. Naruto grinned with blood on his teeth. "Joint envoy still covers climbing ugly."
 
 "Shut up and climb."
 
 On a mid shelf an elder tried to rally three walked guards with a chant. Sasuke dropped into the middle of them, blade first, and broke the chant with a boot to the elder's chest. Naruto's wood pinned the guards to the rail long enough for branded folk to drag them into a storeroom and bar the door with a sled runner.
 
-"You learning doors," Sasuke said.
+"You learning doors?" Sasuke said.
 
 "I am learning houses that want us dead," Naruto said. "Doors are a side effect."
 
 A branded man with chalk on his sleeves tried to thank them and got waved off mid-word. Sasuke had no room for thanks in his hands. He had room for the next shelf and the book in tar arms above them.
 
-They climbed again. Frost bit through Sasuke's sandals. His ribs from the six-breath coat still ground on every pull. He kept climbing. Haruka's voice tracked them from above, calling left and right by sound alone, sharp as any lookout with eyes.
+They climbed again. Frost bit through Sasuke's boots. His ribs from the six-breath coat still ground on every pull. He kept climbing. Haruka's voice tracked them from above, calling left and right by sound alone, sharp as any lookout with eyes.
 
 Naruto wiped sweat that froze as it left his brow. "When we get that book, I am going to sleep for a week."
 
 "When we get that book," Sasuke said, "you can sleep after we read it."
 
-"Two on the next lip," she said. "One breathing hard. One holding still."
+"Two on the next lip," Haruka called. "One breathing hard. One holding still."
 
 Sasuke took the hard breather. Naruto took the still one. Both elders went down alive enough to drag.
 
-They reached the rim as dawn grayed the eastern ice. Eighteenth of July, thin light, breath smoking. Madara hung opposite Zetsu with both eyes open and the husk making the air hum. Zetsu held the ledger tight.
+They reached the rim as dawn grayed the eastern ice. Eighteenth of July, thin light, breath smoking. Madara hung opposite Zetsu with both eyes open and the husk making the air hum. Zetsu stepped off the water onto the rim and held the ledger tight.
 
 Sasuke went for the book.
 

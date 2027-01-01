@@ -2,9 +2,9 @@
 
 *June. The fifth day after the war.*
 
-Obito was awake when Kakashi carried the tea through the flap, which was new.
+Obito was awake when Kakashi carried the tea through the flap.
 
-For three days he had slept like a dropped coat, knees hooked crooked and one wrist hanging past the cot rail. Now he lay flat on his back with the wool blanket pulled straight across his ribs. His eyes stayed fixed on the sunlit canvas overhead even after the flap fell shut behind Kakashi's boot.
+For three days he had slept like a dropped coat, knees hooked crooked and one wrist hanging past the cot rail. Now he lay flat on his back with the wool blanket pulled straight across his ribs. His remaining eye stayed fixed on the sunlit canvas overhead even after the flap fell shut behind Kakashi's boot.
 
 "You said you'd find out," Obito said.
 
@@ -78,13 +78,13 @@ One season. A long mission, a bad winter fever, a chase across two countries. An
 
 Across the canvas hall, Sasuke leaned against a back support post with Naruto crowding his elbow, both squinting at the second draft over a Cloud clerk's shoulder. Sasuke's eyes hit the foot of the sheet, jumped back to the top line, and stayed there. His thumb ground a crease into the clerk's margin.
 
-While the table broke into overlapping chatter over mutual defense, Kakashi reread clause eight. Without a hidden village, that strip could train no shinobi of its own. It would have to hire outside hands, and every Kage in this tent would gladly send men there on posted contracts with pleasant smiles.
+While the table broke into overlapping chatter over mutual defense, Kakashi reread clause eight. The strip had no academy and no time to train a guard before winter. It would have to hire outside hands, and every Kage in this tent would gladly send men there on posted contracts with pleasant smiles.
 
 Eight was a door. Nine was a chain.
 
 Kakashi bent close to Tsunade's headrest. "It's neatly built," he said. "Someone is going to read that sheet just as closely as I did."
 
-Tsunade kept her stare fixed straight ahead on her own copy. "Is that bad?"
+Tsunade kept her stare fixed straight ahead on the sheet in Kakashi's hand. "Is that bad?"
 
 "It's a promise," Kakashi said.
 
@@ -106,7 +106,7 @@ Naruto paced back and forth past a stack of flour crates, gripping the second dr
 
 Sasuke shoved hard off the pole. Before Naruto blinked, Sasuke snatched the rolled paper clean out of his fist and slammed his palm down onto the top flour crate. Dry cedar split with a sharp crack down the corner strip.
 
-Rings flashed pale across both of Sasuke's dark eyes, held one sharp heartbeat, then blinked back black. His free hand hovered off his hip, fingers stiff and curled, wanting something solid to push.
+Pale rings flashed in Sasuke's left eye. One sharp heartbeat, and the eye went black again. His free hand hovered off his hip, fingers stiff and curled, wanting something solid to push.
 
 "With what?" Sasuke said, inches from Naruto's chin. "You've got a fox half asleep. I can't hold Susanoo for ten breaths. Gai can't walk. Last time he beat us both, and you were standing right beside me."
 
@@ -114,7 +114,7 @@ Naruto's mouth fell open, then clamped hard. For once he had nothing ready behin
 
 His eyes dropped past Sasuke's clenched knuckles to the torn paper curling over the splintered crate. Fire's red wax sat blank at the bottom, waiting for five stamps fifty paces away.
 
-Something cold settled under Naruto's ribs. Three days back, Konoha's elders had packed Sasuke into a black box while he slept, tacked four guards onto his future porch, and written a Hyūga ledger straight over his eyes. Today Tsunade sat ready to stamp a calendar chain onto his ankle and call it peace.
+Something cold settled under Naruto's ribs. Two days back, Konoha's elders had packed Sasuke into a black box while he slept, tacked four guards onto his future porch, and written a Hyūga ledger straight over his eyes. Today Tsunade sat ready to stamp a calendar chain onto his ankle and call it peace.
 
 "If I put that hat on someday," Naruto said, his voice dropping rough from the smoke, "I figured it meant I could stop people from getting jammed into boxes. Now Granny's about to sign a leash with nine lines on it."
 
@@ -172,9 +172,9 @@ They signed at sundown, when orange light slanted low under the raised canvas sk
 
 The two envoys stepped up first. Each flipped open a lacquered seal box he had carried all week and pressed his lord's mark deep into warm red wax at the bottom margin. They had walked into camp ready to sign from hour one, Kakashi thought, and had simply enjoyed keeping every Kage waiting.
 
-The four Kage went next. Gaara dipped once and signed clean. Mei inked a sweeping stroke with a flick of her wrist. Ōnoki leaned hard over his name for a long stretch, then glared down at the wet ink as though waiting for it to slip off the page.
+The village delegations went next. Gaara dipped once and signed clean. Mei inked a sweeping stroke with a flick of her wrist. Ōnoki leaned hard over his name for a long stretch, then glared down at the wet ink as though waiting for it to slip off the page.
 
-Darui signed last of the four, slow and square. Reading upside down, Kakashi watched him add two neat words beside his mark: *Pending return.* Then Darui laid the brush cleanly beside the empty Cloud chair, the way you'd set a cup down for a friend running late.
+Darui signed fourth for Cloud, slow and square. Reading upside down, Kakashi watched him add two neat words beside his mark: *Pending return.* Then Darui laid the brush cleanly beside the empty Cloud chair, the way you'd set a cup down for a friend running late.
 
 Tsunade took the brush for the Leaf. Her wrist halted once midway through her characters, shaking a fraction, before dragging straight down to finish. Mifune sealed it beneath her as witness.
 
@@ -220,7 +220,7 @@ A Sand runner burst straight down the rear lane at full sprint, barely Lee's hei
 
 "Lord Kazekage," the boy said between ragged pulls of air. "The Grass people. Forty of them, the ones who heard *anyone*. They walked out at dawn, south along the old road."
 
-Gaara shot straight up off his stool. "And?"
+Gaara shot straight up off his chair. "And?"
 
 "Somebody's trailing them. Six, eight men, maybe more. Shinobi." The runner swallowed dry dust. "Every headband's scratched clean through."
 

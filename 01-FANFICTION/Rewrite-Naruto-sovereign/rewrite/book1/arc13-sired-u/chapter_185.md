@@ -6,7 +6,7 @@
 
 Rain tapped against the wooden shutters of the clinic room. Water ran down the narrow glass panes, gathered at the lower corners, and spilled onto the sill.
 
-Shinjirō lay on a narrow bed with his shirt folded over a chair. A fresh bandage crossed his left side and disappeared under the linen wrapped around his ribs. The medic had stitched the wound before sunrise and ordered him to stay flat until evening.
+Shinjirō lay on a narrow bed with his shirt folded over a chair. A fresh bandage crossed his left side and disappeared under the linen wrapped around his ribs. The medic had stitched the wound that morning and ordered him to stay flat until evening.
 
 He had lasted an hour.
 
@@ -44,7 +44,7 @@ She checked the bandage without disturbing the knots. The cloth under his ribs h
 
 Akane took the chair and sat with her back to the wall, her thumb resting on the fork's wooden handle.
 
-"Chōjūrō sent word. The man from the harbor road is alive. He's in the next room under guard."
+"Chōjūrō sent word. The one whose nose you broke is alive. The other three are at the station. He's in the next room under guard."
 
 Shinjirō's eyes moved to the adjoining wall. "How many?"
 
@@ -84,7 +84,7 @@ Suzu came a little before midday.
 
 Hisame came with her, carrying a covered bowl and a folded wool blanket. Her scarred hands held both firmly, though the stiffness in her fingers made the bowl shift under its lid.
 
-The clinic attendant opened the door and stepped aside. "Ten minutes. He needs rest."
+The clinic attendant opened the door and stepped aside. "Ten minutes alone. Then he eats. He needs rest."
 
 "Ten minutes," Hisame said.
 
@@ -138,11 +138,11 @@ Shinjirō reached toward it, then stopped. "Your hand."
 
 She held it out. He looked it over without touching the wound. The skin around her knuckles was pale. Two of her nails had broken at the corners, and a thin line of dried blood sat under one of them.
 
-"Did you use the eye?"
+"Did you use the eye on the road?"
 
 "Once."
 
-"After?"
+"After the gate?"
 
 "No."
 
@@ -228,7 +228,7 @@ Suzu crossed to the shuttered window and opened one leaf. The rain had softened,
 
 "Akane said the prisoner is next door," Suzu said.
 
-Hisame's spoon stopped above the bowl. "Yes."
+Hisame looked up from the bowl. "Yes."
 
 "Can he hear us?"
 
@@ -264,7 +264,7 @@ He showed her the first row. One tap, a pause, one tap. Then one tap, a pause, t
 
 "Second row, first place."
 
-She tried it on the chair. One tap. A pause. Two taps.
+She tried it on the chair. Two taps. A pause. One tap.
 
 He nodded. "Good."
 
@@ -288,7 +288,7 @@ Shinjirō looked at Suzu's fingers. She had stopped tapping. The tips had gone p
 
 "One."
 
-He taught her the second row. She repeated it twice, then sat back.
+He had her try the second row again. She got it clean, then sat back.
 
 "How did you use it?"
 
@@ -318,7 +318,7 @@ His lower lip pressed against his teeth. His hand settled flat on the blanket, a
 
 She turned her chair toward the wall. "Show me."
 
-He raised his knuckles. Two short taps. A longer rest. Three short taps. Then he did it again.
+He raised his knuckles. Two short taps. A rest. Three long taps. Then he did it again.
 
 "That one?" she asked.
 
@@ -328,7 +328,7 @@ He raised his knuckles. Two short taps. A longer rest. Three short taps. Then he
 
 "It means I'm here."
 
-She laid her hand against the wall beside the bed and tried it. Two short. A rest. Three short. The sound passed into the plaster.
+She laid her hand against the wall beside the bed and tried it. Two short. A rest. Three long. The sound passed into the plaster.
 
 Shinjirō watched her fingers. "Again," he said.
 
@@ -342,7 +342,7 @@ The attendant pressed around the bandage, had him breathe, and changed the outer
 
 Shinjirō nodded.
 
-When she had gone, Suzu took her coat from the chair. "Will you teach me the rest?"
+When she had gone, Suzu shook out her coat. "Will you teach me the rest?"
 
 "Tomorrow."
 
@@ -384,6 +384,6 @@ Out in the corridor the attendant's voice rose. "Back in bed!"
 
 Shinjirō did not answer. He laid his palm flat on the plaster.
 
-The knocks came again. Three words.
+The knocks came again. Four words.
 
 *Far spit. Shaft. Ice.*

@@ -80,7 +80,7 @@ Over by the Sand delegation, Gaara closed his eyes for a moment. Darui let out a
 
 "Third. The land is the river country south of the old battlefield, from the falls to the old road. Fire and Rivers will give it up."
 
-Naruto's stomach dropped.
+Gaara had told them last night. Hearing the clerk read it out to a tent full of strangers still made Naruto's stomach drop.
 
 He knew that river. He had been there once, at twelve, in the rain.
 
@@ -180,7 +180,7 @@ Sasuke looked toward the Leaf seats.
 
 Sasuke's eyes cut back to him.
 
-Naruto kept going before he could shut the conversation down. "You think I don't know what they did? You think I'm going to stand beside those two old men and pretend that offer was fine? I'll fight them. I'll fight the council. I'll build it with you."
+Naruto kept going before he could shut the conversation down. "You think I don't know what they did? You think I'm going to stand beside those two elders and pretend that offer was fine? I'll fight them. I'll fight the council. I'll build it with you."
 
 "You want me beside you because you don't want to do it alone."
 
@@ -290,7 +290,7 @@ Over by the Leaf seats, the dry elder leaned in to whisper to the other one. Bot
 
 They'd heard it too. Naruto could see it on them. An Uchiha who could never sit in the Hokage's chair. The dry one's shoulders came down an inch, and he sat back in his seat for the first time all morning.
 
-Naruto's fingers dug into his knees. He stayed on the bucket, because if he stood up now he would say something to those two old men that Granny Tsunade would spend a month apologizing for.
+Naruto's fingers dug into his knees. He stayed on the bucket, because if he stood up now he would say something to those two elders that Granny Tsunade would spend a month apologizing for.
 
 He turned to Sasuke instead.
 

@@ -42,7 +42,7 @@ A second Grass man swung at her ribs. Sasuke put one hand back without turning a
 
 The yard held still.
 
-"I'm nobody's heir," Akane told the boy at the end of her fork. "My name went up on that cloth and nobody came to ask. Sixteen years ago some people wrote my name in a book without asking, too. Then they kept me underground."
+"I'm nobody's heir," Akane told the boy at the end of her fork. "My name went up on that cloth and nobody came to ask. Sixteen years ago some people wrote me down as dead without asking, too. Then they kept me underground."
 
 She took the fork away. The boy stumbled back into his own line and sat down hard in the frost.
 
@@ -332,7 +332,7 @@ After the midday meal Okabe spread a clean sheet on the inn's wobbly table and l
 
 "Iron."
 
-Mifune had given the land a year to begin a written law. It had been three months.
+Mifune had given the land a year to begin a written law. Already the first winter was eating into it.
 
 Okabe wet the brush. He wrote one word, blotted it, folded the sheet in three, and pressed his seal on. Then he addressed the back: *Mifune of Iron*.
 

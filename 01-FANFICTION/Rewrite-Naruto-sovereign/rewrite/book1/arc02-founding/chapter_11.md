@@ -4,7 +4,7 @@
 
 The old road went south out of the camp in a long pale ribbon, and Sasuke ran it until his ribs started to talk.
 
-Sakura had knit them on the third day. They held. They just had opinions about being used, and by the second hour of running they were sharing all of them, one sharp word with every breath.
+Sakura had knit them at dawn after the fight. They held. They just had opinions about being used, and by the second hour of running they were sharing all of them, one sharp word with every breath.
 
 He kept going.
 
@@ -108,7 +108,7 @@ The last one dropped his knife in the grass and put up his hands.
 
 Sasuke stood there breathing. Blood ran down his arm and off his fingers, warm, steady. The girl had landed on her backside in the dirt, and she was staring up at him with her mouth open.
 
-He knew her. He had seen that bandaged hand on the second day, in a Grass tent, holding out a question.
+He knew her. On the third day after the war, in the medical line, that small bandaged fist had landed square in his palm.
 
 "Hibiki," he said.
 
@@ -162,7 +162,7 @@ Hibiki was still looking at him.
 
 She thought about that. "Is it nice?"
 
-"I don't know," Sasuke said. "I haven't seen it."
+"I don't know," Sasuke said. "I've only seen the falls."
 
 Naruto laughed out loud. He laughed so hard he had to sit down on a cart shaft, holding his side, and the cart creaked under him. Two of the Grass children laughed too, because he had, and then a few of the adults, thin and cracked, people who had walked all day with their shoulders up round their ears and had just been told the place ahead might be terrible.
 
@@ -212,6 +212,6 @@ Behind him he heard Naruto get up off the wheel and come to stand at his shoulde
 
 Sasuke gave no answer. He sat in the wet grass with the disc in his palm, and the morning came up gray over the ford, and forty people started loading their carts to walk to a land none of them had seen.
 
-Then he reached into his jacket, into the inside pocket, where the ledger page from the eye cellar had been riding for two days, folded small.
+Then he reached into his jacket, into the inside pocket, where the ledger page from the eye cellar had been riding since the third day, folded small.
 
 He put the disc in with it.

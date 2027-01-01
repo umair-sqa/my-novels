@@ -6,7 +6,7 @@
 
 The first cool morning of October laid a thin mist over the roofs of Kōgetsu, and Okabe was at the bench-house door before the school bell.
 
-He carried two document cases and a pine box tied in the court's red cord. The box had come from the custody room under his own hand and his own count. He set it in the middle of the long table and stood back from it.
+He carried two document cases and a pine box tied in the court's red cord. The box had come from the custody room under his own hand and his own count. He set the cases at the far end of the long table and the box in the middle and stood back from it.
 
 The room smelled of old paper, lamp oil and the damp wool coats on the pegs by the door. Wind moved the curtain in the east window and let it fall.
 
@@ -36,7 +36,7 @@ Only then did he sit.
 
 Natsu slid the smaller case across the table.
 
-It held a single sheet of Root's thin gray paper in a paper sleeve. Sasuke had pulled it from behind a desk under the hill in the first winter, clipped to a Leaf death certificate. The certificate had gone back to the Leaf. The chart had stayed with the bench under a restricted order, and Okabe had copied every line of it into a working index years ago.
+It held a single sheet of Root's thin gray paper in a paper sleeve. Sasuke had pulled it from behind a desk under the hill in November of the first year, clipped to a Leaf death certificate. The certificate had gone back to the Leaf. The chart had stayed with the bench under a restricted order, and Okabe had copied every line of it into a working index years ago.
 
 It had one letter at its head. *S.*
 
@@ -52,7 +52,7 @@ The packet inside was arranged by custody number. The first pages were copies fr
 
 "Read the label," Okabe said.
 
-"Water coast. Shiohama House. Salt accounts and family entries." Natsu's pencil hovered. "Received into custody, the spring after the barge sale. Bench seal, second issue."
+"Water coast. Shiohama House. Salt accounts and family entries." Natsu's pencil hovered. "Received into custody, the spring of the failed sale. Bench seal, second issue."
 
 Okabe compared the wax impression with the drawing in the custody book. It matched.
 
@@ -72,7 +72,7 @@ At a folded sheet near the bottom he stopped.
 
 Natsu opened it along its old creases. A narrow hand ran down the left side: dates, a few words, a number at the end of each line. The lower margin was crowded with later additions in a smaller, tighter script.
 
-Okabe knew the page. He had sanded the court's copy of it himself in the first year, and Hisame had stood at this same table while Karin read it aloud.
+Okabe knew the page. He had sanded the court's copy of it himself that spring. Karin had read the line aloud before Hisame ever came to the land.
 
 *Water stock. Yuki line. Girl, newborn.* Then the mother's name, Yuki Tsurara, and the word *held*, and the cellar under Shiohama House. Then two words Okabe could have said from memory. *Sired U.* Then viewing rights, sold by the season, and at one year the carry inland to Rice and a house marked only O.
 
@@ -100,7 +100,7 @@ Okabe slid a clean white sheet beneath it so the faint marks would show. He open
 
 "Read from the top," he said. "Slowly."
 
-Natsu read. Okabe followed each line with the blunt end of his pencil, the index on one side and the original on the other. Lamp oil. A number. A hill. A number. Months that held only a tick. He had read all of it before, in the first winter, and copied it, and put it away.
+Natsu read. Okabe followed each line with the blunt end of his pencil, the index on one side and the original on the other. Lamp oil. A number. A hill. A number. Months that held only a tick. He had read all of it before, that November, and copied it, and put it away.
 
 Halfway down the sheet, Natsu stopped.
 
@@ -156,7 +156,7 @@ For the third check he turned the gray sheet toward the window and counted month
 
 The months ran in order. One place to each. The Shiohama line held its month and no other. The page knew one cellar and one coast. The line after it named the far spit and a number, and Okabe kept his finger on that line longer than he needed to.
 
-He checked his own working copy, made eleven years ago, against the original. Every word matched.
+He checked his own working copy, made that November, against the original. Every word matched.
 
 Then he checked the dates once more, against the court's calendar table, with the salt house's way of counting seasons set aside. The answer stayed where it was.
 
@@ -198,7 +198,7 @@ They put the papers away in the order they had come out.
 
 Natsu counted the loose pieces back into the envelope, four, and said the number aloud. Okabe slid the gray chart back into its own sleeve and the sleeve into its own case. The packet went into the pine box. Natsu tied fresh cord, and Okabe pressed the bench seal into new wax and wrote the handling date in the custody book.
 
-Natsu opened his slate to the living count.
+Natsu drew the living count from beneath his slate.
 
 It was Natsu's book more than Okabe's now. Eight years of it: names, dates, the line that said who belonged to whom, the line that said where they had come from.
 
@@ -242,7 +242,7 @@ Natsu's mouth opened, then closed. He looked at the sealed box, and then at the 
 
 "A summons puts it on the record before he's said a word. He's had enough written about him without being asked."
 
-Natsu nodded once and closed his slate.
+Natsu nodded once and turned his slate face down.
 
 Okabe closed the living-count book and set it square at the center of the bench, where anyone coming in would see it had been left shut. He picked up the evidence sheet and folded it once along the line of his signature.
 

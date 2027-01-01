@@ -32,7 +32,7 @@ From the clinic lane, Karin yelled that if he burned the miso she would sense it
 
 Haruka came out with one hand on the doorframe and the empty cup hooked on her fingers. She tipped her face toward the tray steam and toward the empty rail.
 
-"She is under the alder," Haruka said. "Breath short. Seeds in the pocket."
+"She is under the alder," Haruka said. "Breath short. I heard her crack a seed."
 
 "Under the alder is cold," Naruto said.
 
@@ -70,7 +70,7 @@ Sasuke came along the yard wall with Hinata two steps off his elbow and the line
 
 Sasuke's gaze dragged across the yard, snagged, adjusted. "I see a stain on your sleeve and a tray you will drop."
 
-"Faces," Hinata said, soft. "He named three this morning without the wrap. Keep the light at an angle."
+"Five minutes," Hinata said, soft. "He managed five this morning without the wrap. Keep the light at an angle."
 
 Sasuke's eyes were still wrong around the edges, red trying to wake under ordinary dark, but they found Naruto's face and held a second longer than yesterday. Progress. Ugly progress. Naruto took it and kept any crowing locked behind his teeth.
 
@@ -80,7 +80,7 @@ Sasuke's eyes were still wrong around the edges, red trying to wake under ordina
 
 Kenzō remained on the rock beyond them, spear true, right fist closed. The strip had learned that shape by heart.
 
-Naruto broke a second rice ball in half and left both pieces in the open space between Hotaru's knees and the board. He held his tongue. Steam did the inviting.
+Naruto broke the rice ball Hinata had packed for him in half and left both pieces in the open space between Hotaru's knees and the board. He held his tongue. Steam did the inviting.
 
 ---
 
@@ -90,11 +90,11 @@ Naruto coaxed without touching. He lined seeds into a ridiculous arrow pointing 
 
 Haruka said almost nothing. She sat with the cup in her lap and her face toward Hotaru's breath. When she did speak, the words were small and hard.
 
-"Seed count is even today."
+"Two at a time today. I can hear the shells."
 
 Hotaru's fingers paused, then continued.
 
-"Your sleeves are clean," Haruka added. "You washed before you hid."
+"I smell soap," Haruka added. "You washed before you hid."
 
 Another pause. A seed went into Hotaru's mouth at last. Naruto pumped a fist at the dirt in silent victory and got a warning glance from Akane, who had appeared at the porch rail with her arms crossed over her chest and her correctness set to maximum.
 
@@ -104,11 +104,11 @@ Another pause. A seed went into Hotaru's mouth at last. Naruto pumped a fist at 
 
 Ren arrived with a slate and reported that Natsu had put bottle caps in the miso pot as decoration and been removed from kitchen duty for a month. Naruto saluted the tragedy. Hotaru cracked a seed into Ren's count without looking at him, and Ren nodded through that whole conversation in one gesture.
 
-Sasuke watched faces. Naruto felt him doing it: Akane's mouth, Haruka's hands, Hotaru's shut lids, Kenzō's closed fist in the distance. Sight returning in scraps. Enough to aim a glare again. Enough that Naruto's shoulders loosened a fraction he would deny if asked.
+Sasuke watched faces. Naruto felt him doing it: Akane's mouth, Haruka's hands, Hotaru's shut lids, Kenzō's closed fist in the distance. A whole morning out of the shade, in scraps. Enough to aim a glare again. Enough that Naruto's shoulders loosened a fraction he would deny if asked.
 
-"Still blurry," Sasuke said, answering a question nobody voiced.
+"Still stings," Sasuke said, answering a question nobody voiced.
 
-"Blurry beats blind," Naruto said. "I will take blurry. I will throw a parade for blurry."
+"A little sting beats having to eat in the dark," Naruto said. "I will throw a parade for breakfast in the sun."
 
 "No parade," Akane said.
 
@@ -128,7 +128,7 @@ A White crossed the chalk with a water yoke and nodded at Naruto without slowing
 
 Afternoon pulled them into ordinary strip work.
 
-Naruto helped Karin haul rinse water and got yelled at for splashing. He carried a message from Okabe to Mori and forgot half of it and got the important half right: judges' copies filed, buyer names still traveling village to village. He checked on Sasuke again and found him walking the chalk line alone, counting fence posts by eye, daring the world to stay sharp.
+Naruto helped Karin haul rinse water and got yelled at for splashing. He carried a message from Okabe to Mori and forgot half of it and got the important half right: judges' copies filed, buyer names still traveling village to village. He checked on Sasuke again and found him walking the chalk line alone, counting fence posts by eye, daring himself to keep his lids open in the sun.
 
 He swung past the stone and offered Kenzō a rice ball from a pocket that had already greased his vest. Kenzō took it with his left hand and kept the right closed. Naruto left the mark alone. Asking belonged to later and to people with better knives than jokes.
 
@@ -150,9 +150,9 @@ Naruto took it. It was still warm. He opened his mouth to say something loud, an
 
 Karin told them both to drink water or she would pour it on their heads. Naruto laughed loud enough to bounce off the rinse buckets and earned a wet rag thrown at his shoulder for the trouble.
 
-He wrung the rag out on the step, apologized to nobody in particular, and checked the chalk line once more for Sasuke's stubborn footprints. The footprints were there. Sight was coming back in scraps, and scraps were enough to argue with.
+He wrung the rag out on the step, apologized to nobody in particular, and checked the chalk line once more for Sasuke's stubborn footprints. The footprints were there. Five minutes at a time, Sasuke was wearing the daylight down.
 
-Near dusk he brought a second smaller tray back to the alder without the theatrical clatter. Hotaru was there again. Haruka had moved from the bench to sit at the other end of the same low board Naruto dragged over, close enough that their sleeves could have touched and stayed apart.
+Near dusk he brought a second smaller tray back to the alder without the theatrical clatter. Hotaru was there again. Haruka had moved from the bench to sit at the other end of the same low plank bench Naruto had dragged over at midday, close enough that their sleeves could have touched and stayed apart.
 
 Mother and daughter on one bench-board, saying almost nothing.
 
@@ -172,7 +172,7 @@ When the first evening star showed, Naruto went fully quiet. He could do that wh
 
 Sasuke came back to the wall with the wrap in his fist and his eyes open to the dying light. He looked at Naruto. At Haruka. At Hotaru. At the rock.
 
-"Faces," he said, quiet, testing the word on his tongue. "I have them."
+"Ten minutes," he said, quiet. "I got ten."
 
 Naruto's grin came crooked and real. "Told you. Ugly progress. Best kind."
 
@@ -182,7 +182,7 @@ Moonrise took the eastern edge of the strip and laid a pale edge on the border r
 
 Kenzō's closed right hand twitched.
 
-Naruto felt the change before he understood it: a thin bright pull in the air, the same wrong upward note that had lived in the heir's palm since the cutting night, suddenly louder.
+Naruto felt the change before he understood it: a thin bright pull in the air, the same wrong upward note that had lived in the heir's palm since the first count, suddenly louder.
 
 Kenzō opened his fist.
 

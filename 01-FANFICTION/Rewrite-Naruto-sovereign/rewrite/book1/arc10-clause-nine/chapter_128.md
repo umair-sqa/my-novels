@@ -26,7 +26,7 @@ The captain's mouth tightened. "The warrant says custody. It says nothing about 
 
 "Then debate is free," Haruka said. "Read."
 
-Saeko stood with her boots planted on her own planks, oilskin open at the throat, eyes flat. Toma held the Matron on a short lead and kept the boat hook ready without lifting it. Kirie's good hand stayed on the rail. Fishwives and stevedores gathered at a distance that still counted as listening.
+Saeko stood with her boots planted on the main pier, oilskin open at the throat, eyes flat. Toma held the Matron on a short lead and kept the boat hook ready without lifting it. Kirie's good hand stayed on the rail. Fishwives and stevedores gathered at a distance that still counted as listening.
 
 The captain broke the pale seal. Wax cracked. He read in a clerk's cadence, names and charges and a demand for transit denial south until the Frost court answered. Leaf envoy. Uchiha. Burning eye. Harbor safety. Debt unsettled. A closing line that claimed the empty circle as harbor law older than any crest.
 
@@ -60,7 +60,7 @@ He held the page into the light so the nearest faces could see the curl of the n
 
 Naruto's grin flashed, sharp. "He's good at paper. Annoyingly good."
 
-Sasuke ignored him. He turned the page so the fishwives could crowd the husband's line. "Saeko's debt. Boat. Lease. Interest. Written in the same hand family as your warrant's opening lines. Compare the curl on the numbers. Compare the empty circle's lean. The warrant's first column even steals the counting house spacing between name and sum."
+Sasuke ignored him. He turned the page so the fishwives could crowd the husband's line. "Saeko's debt. Boat. Lease. Interest. Written in the same clerk's hand as your warrant's opening lines. Compare the curl on the numbers. Compare the empty circle's lean. The warrant's first column even steals the counting house spacing between name and sum."
 
 A widow from the salt houses shoved forward and squinted. Her finger hovered over the interest line without touching. "That's their scribble. I'd know it in the dark. They wrote my sister with the same lean."
 
@@ -70,15 +70,15 @@ A boy who had once chalked doors for coin climbed a crate to see and went pale. 
 
 The captain's glove tightened on the packet until the wax crumbs fell.
 
-Sasuke's eye stayed open enough to read the threads on the page itself: old ink, new pressure, a forged authority riding a real hunger. Someone wanted the Leaf boy and the burning eye stopped before twelve August. Someone still counting from a house that no longer stood.
+Sasuke's eye stayed open enough to read the threads on the page itself: old ink, new pressure, a forged authority riding a real hunger. Someone wanted the Leaf boy and the burning eye stopped before twelve August. Someone still counting from a house whose clerks had fled.
 
 He wanted to put fire through the packet and through the captain's courtesy. Naruto's arm was still across his chest. Sasuke's lip curled off his teeth. He left the arm where it was.
 
-"Open your own packet beside this page," Sasuke said. "If you can read, you can see. If you cannot see, ask the widows. They paid interest on that circle until their mouths went dry."
+"Lay your warrant beside this page," Sasuke said. "If you can read, you can see. If you cannot see, ask the widows. They paid interest on that circle until their mouths went dry."
 
 A second widow spat into the gap between planks. "Ask us. We'll tell you free. That seal bought winters. It never bought a lord's crest."
 
-The captain's eyes flicked from page to packet and back. Color left his face in patches. One of his men shifted a boot and got a short glare for the noise.
+The captain held the warrant out. His eyes flicked from page to packet and back. Color left his face in patches. One of his men shifted a boot and got a short glare for the noise.
 
 Haruka's voice stayed level. "A living lord's order would name the crest. This names a bell that no longer rings. You were handed a leftover tool and told it was a sword."
 
@@ -138,9 +138,9 @@ He opened his rings on the quay one last time. Threads of ordinary work. Threads
 
 Saeko took the tiller. "Lines off."
 
-The hull slid clear. Oars bit. Spray found Sasuke's wrists. He welcomed the cold. It put his hands to work without flame. Behind them the counting house bell hung still under its eaves, brass dull, rope untouched. Ahead the channel opened toward black water and ice plates that still floated dirty near the breakwater.
+Sasuke stepped aboard and shoved off. The hull slid clear. Oars bit. Spray found Sasuke's wrists. He welcomed the cold. It put his hands to work without flame. Behind them the counting house bell hung still under its eaves, brass dull, rope untouched. Ahead the channel opened toward black water and ice plates that still floated dirty near the breakwater.
 
-Naruto pulled opposite him and muttered, "Ports shut, she says. We'll invent a new kind of map."
+Naruto pulled opposite him and muttered, "Bet the next port has a captain just like him. We'll have to invent a new kind of map."
 
 "Pull," Sasuke said.
 
@@ -148,7 +148,7 @@ Naruto pulled opposite him and muttered, "Ports shut, she says. We'll invent a n
 
 They cleared the inner piles. A gull lifted from the crane and followed for three wingbeats, then peeled away toward the salt houses. Sasuke counted the soldiers on the pier without turning his head: six still, spears upright, the captain's packet limp at his side now that the quay had chosen ash over steel.
 
-The captain stood at the pier edge as they cleared the crane shadow. His soldiers held formation for appearance. The town watched without chalk. A widow lifted the empty bait bucket so the ash water caught the light, then dumped it into the harbor to finish the job.
+The captain stood at the pier edge as they cleared the crane shadow. His soldiers held formation for appearance. The town watched without chalk. A widow lifted the bait bucket so the ash water caught the light, then dumped it into the harbor to finish the job.
 
 Haruka tipped her face into the channel wind. "South."
 
