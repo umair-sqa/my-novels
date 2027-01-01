@@ -14,7 +14,7 @@ There were a hundred and thirty people on the main walk. There were thirty soldi
 
 Rusk got as far as the third step. They hit him so hard, all together, that he came back up without touching the other two. He tried it again. He had Ketta’s legs, and he used them. He was fast. He was much too fast for any one of them. There were thirty. They shut in front of him like a door.
 
-He could see over their heads. That was the worst of it. He could see the wagons, and the people standing by them in their good coats, looking up the steps with mild interest to find out what all the noise was.
+He could see over their heads. That was the worst of it. There were the wagons, and the people standing by them in their good coats, looking up the steps with mild interest to find out what all the noise was.
 
 Old Peter Lowe was there. He was holding on to a wheel. Tom Askew was next to him, with the iron on his neck, and he’d put up a hand to shade his eyes from the snow.
 

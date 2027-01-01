@@ -92,7 +92,7 @@ Her hands were shaking a bit as well. It was only the cold, perhaps. She turned 
 
 “I don’t know,” said Sorrel. “I’d like to find out. I have had a really terrible couple of days.”
 
-It was the same look she’d had in the tent, when she asked him if it bothered him. She wanted him to say yes. She wanted there to be one thing, in the whole of this rotten business, that had been done decently. He could have drawn a picture of it.
+It was the same look she’d had in the tent, when she asked him if it bothered him. He’d have bet his four silver bits that she wanted him to say yes. She looked like somebody who badly needed one thing, in the whole of this rotten business, to be done decently.
 
 He met her eyes. He kept his own wide and steady. He thought very hard about ice.
 

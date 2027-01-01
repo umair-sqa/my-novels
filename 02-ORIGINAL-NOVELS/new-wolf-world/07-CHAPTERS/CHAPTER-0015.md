@@ -134,7 +134,7 @@ She’d had nowhere to run in this town for eight years, and it was all still in
 
 It went up through his legs like fire going up a curtain. It went through the cracked ribs, and they hurt, and then they didn’t matter. His heart gave one huge kick.
 
-All at once he wasn’t cold, he wasn’t tired. He could hear the snow landing. He could hear the sergeant’s pulse, going along in that vast foot on top of him, slow and thick and a long way behind.
+All at once he wasn’t cold, he wasn’t tired. He could hear the snow landing, and the sergeant’s pulse, going along in that vast foot on top of him, slow and thick and a long way behind.
 
 And from under it all, from under the mud and the mine and the mountain, from so far down that it couldn’t be anything, he heard a heart beat.
 

@@ -72,7 +72,7 @@ Hessa looked along the street. She looked at the nine by the gate. She looked at
 
 She knelt down in the snow.
 
-He could hear it from where he was. It was such a little sound, two knees in the snow. He waited for her to look around. She’d have a plan. She’d turn her head, and find him, and there would be something in her face to tell him what to do.
+He heard it from where he was. It was such a little sound, two knees in the snow. He waited for her to look around. She’d have a plan. She’d turn her head, and find him, and there would be something in her face to tell him what to do.
 
 She never looked at him. She kept her eyes on the ground. Nobody else in Oldroot fought after that.
 

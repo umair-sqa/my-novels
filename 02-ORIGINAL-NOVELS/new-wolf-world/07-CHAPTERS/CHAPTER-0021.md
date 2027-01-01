@@ -68,7 +68,7 @@ He slowed down. He hadn’t meant to. And she was good, she really was very good
 
 The boots stopped behind him.
 
-Nothing moved. He could hear the river.
+Nothing moved. The river ran on under them.
 
 “How thick is this?” said Captain Sorrel.
 
@@ -162,6 +162,6 @@ She heard it then. Her ears went up. She looked down, and he looked past her, an
 
 They were lying in the middle of it.
 
-For as long as it takes to breathe in, they stared at each other. Neither of them was angry. There wasn’t time.
+For as long as it takes to breathe in, they stared at each other. There was nothing in her face but surprise.
 
 Then the river opened.

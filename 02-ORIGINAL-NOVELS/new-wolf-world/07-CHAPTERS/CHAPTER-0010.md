@@ -140,4 +140,4 @@ He hadn’t thought of that. He had been so tired, and so pleased with himself. 
 
 “We might not have two nights,” said Rusk.
 
-Marl only looked at him. Then she went inside, and he could hear her kicking the others to their feet.
+Marl only looked at him. Then she went inside and started kicking the others to their feet.
