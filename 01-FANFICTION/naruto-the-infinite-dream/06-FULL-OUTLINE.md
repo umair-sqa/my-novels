@@ -52,4 +52,4 @@ Read the 12 `CHAPTER-NNNN-draft-v4.md` files in `11-REVISION/`. See [revision no
 
 ## Later arcs
 
-Not outlined yet. See `05-STORY-STRUCTURE.md`.
+Arc II is outlined as a proposal in [06A-ARC-2-OUTLINE.md](06A-ARC-2-OUTLINE.md), waiting for Umair's yes. Arcs III to VII are not outlined yet. See `05-STORY-STRUCTURE.md`.
