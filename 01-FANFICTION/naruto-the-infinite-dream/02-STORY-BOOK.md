@@ -207,3 +207,16 @@ This preserves the distinction between what Madara knows at the beginning and wh
 22. Major battles must have spatial clarity, tactical progression and lasting consequences.
 23. The emotional consequences of Madara's decisions must remain visible throughout the story.
 24. The ending must preserve the tragedy of Madara achieving his objective only to discover its true purpose.
+
+## Arc I decisions
+
+Approved for this AU on 2026-12-30. These decisions govern the twelve chapters of The Revelation and their consequences. They supersede proposal labels in the earlier draft reports.
+
+- **Kurogane.** Two days north of the Naka. Of the 140 Uchiha left at the mine, 23 die and 117 come home. Tachibana's soldiers destroy a village on his own land. Madara kills six of them. The clan returns the advance and recovers the contract.
+- **Winter.** The north pass closes while the southern salt route stays open. Madara replaces the children on the guard detail. Trade begins with a small order. The clan stops accepting war contracts and winds down outstanding obligations over Arc II.
+- **Eyes and stone.** EMS ends progressive sight loss. Sustaining Susanoo still drains chakra. The Sharingan reveals history, the Mangekyō layer names Infinite Tsukuyomi and promises peace through the Sage's eyes. The Rinnegan alone reveals the final mechanics. Madara deliberately avoids asking everyone for consent. He tells nobody about the tablet in Arc I.
+- **Interference.** Black Zetsu arranges the leak through an unidentified salt seller. He supplies information. The decision to attack belongs to Tachibana. Neither the seller's nature nor the manipulation of the stone is revealed to the characters.
+- **Heron Ford.** Tobirama has red eyes and a Flying Thunder God mark inside Hashirama's armour. He returns after defending the camp. Tetsuo dies, Yae is permanently lamed and Genzo suffers a broken back. Hikaku sees Madara cut off Hashirama's right arm while Hashirama shields survivors of both clans. The loss is permanent. The later wooden prosthesis remains limited.
+- **Preservation.** The clan owns two Uzumaki stasis scrolls. The one that held Izuna's eyes preserves the arm. Sealing arrests change. On release residual vitality permits brief movement. The hand's closing recalls Izuna. It does not establish consciousness, regeneration of the missing limb or an unlimited supply of tissue. Madara wants enough material to survive repeated failed trials.
+- **Secrecy.** Only Madara knows the objective. Hashirama recognises the deliberate theft. Tobirama infers a search for healing and clan strength. He can interpret the later medical and sealing theft as treatment and defence without deducing the Rinnegan, dream or weapons. Madara declines this chance at revenge. The later unplanned encounter remains decisive.
+- **People.** Kagen is the veteran captain, Mitsu the healer, Kenta the third son of Sogen and father of Ren. Shun is the younger replacement on the list. Keep Sogen's wish for supper available for the final dream.

@@ -3,7 +3,7 @@
   "projectId": "naruto-the-infinite-dream",
   "title": "Naruto: The Infinite Dream",
   "type": "fanfiction",
-  "status": "PLANNING",
+  "status": "ARC 1 DRAFTING",
   "genre": "Naruto AU / dark fantasy / political intrigue",
   "storage": {
     "path": "01-FANFICTION/naruto-the-infinite-dream",
@@ -31,7 +31,7 @@
   },
   "contentState": {
     "chaptersCreated": 0,
-    "chapterDraftingAuthorized": false,
-    "scope": "planning-only"
+    "chapterDraftingAuthorized": true,
+    "scope": "arc01 drafted v4 in 11-REVISION (12 chapters, v4 pending independent review); later arcs planning-only"
   }
 }

@@ -261,7 +261,7 @@ He narrowly fails.
 
 **AUTHOR update:** Madara kills Tobirama in the great battle, for Izuna. He did not seek it out; he took the chance when it came.
 
-Tobirama becomes the sharpest investigator in the AU.
+Tobirama becomes the sharpest investigator in the AU. At Heron Ford his brother describes the care Madara took with the arm. Tobirama suspects an attempt to transfer healing to the wounded. This is his working theory through the archive theft. See the [Arc I decisions](02-STORY-BOOK.md#arc-i-decisions).
 
 Without Konoha's bureaucracy and responsibilities, he concentrates on investigating the Uchiha's expanding commercial network.
 
@@ -341,3 +341,68 @@ While Madara concentrates on the Uchiha elder's family meal, Black Zetsu approac
 The attack exploits Madara's inward sensory focus.
 
 It also completes the back-vulnerability motif.
+
+## 31. Recurring supporting-cast personalities and development
+
+**AUTHOR — Arc I baseline.** These are behavioural foundations, not fixed labels. Keep the established events and relationships intact. Let each person change through consequences over time; do not make every character witty, solemn, eloquent or agreeable. Their voices should remain recognisable without repetitive catchphrases.
+
+### Uchiha supporting cast
+
+**Hikaku — serious, practical, quietly loyal.**
+- Speaks plainly and usually only after thinking. He notices risks, tracks supplies and remembers what people need.
+- His humour, when it appears, is dry and occasional; he does not perform to lighten a room.
+- He shows care through useful actions: bringing food, staying behind, treating injuries and making sure people get home.
+- His loyalty does not mean unquestioning agreement. He can challenge Madara, and his growing doubts should develop through what he witnesses.
+
+**Tetsuo — outspoken, impulsive and emotionally transparent.**
+- Complains, argues and says what others are holding back. He can be loud without being foolish.
+- Grief makes him reckless, especially where Kenta and Tobirama are concerned. His actions have consequences; do not excuse them as harmless enthusiasm.
+- He remembers people through concrete details and habits. Those memories should reveal affection without turning him into a constant joke-maker.
+- His development should teach him restraint and responsibility without removing his bluntness or anger.
+
+**Yae — observant, direct and practical.**
+- Notices danger and reads people quickly. She tends to say the useful thing rather than decorate it.
+- She is capable of compassion, but expresses it through choices and action, as when she gives her coat to the frightened villagers.
+- She can challenge Tetsuo and act independently. Do not reduce her to the sensible woman who only corrects the men.
+- Her injury and the events at Heron Ford should affect her later behaviour, confidence and relationships.
+
+**Kagen — cautious, accountable and concerned with the clan's survival.**
+- Thinks in obligations, stores, wages, food and consequences. His objections come from responsibility, not cowardice.
+- He speaks respectfully but does not hide practical disagreements behind ceremonial language.
+- His apology to Madara does not erase his caution. He should continue to question plans when the clan's people are at risk.
+
+**Mitsu — capable, blunt and commercially minded.**
+- Focuses on materials, production, quality and what can actually be delivered.
+- She speaks directly, especially when Madara's plans ignore labour or time.
+- Her authority comes from competence. Do not make her merely a healer or a source of sarcastic remarks.
+
+**Ren — young, direct and shaped by loss.**
+- Asks the question adults avoid and takes promises literally.
+- His grief over his father should remain present in ordinary moments, not only in dramatic scenes.
+- Let him grow gradually; do not give a child adult-level political insight or polished speeches.
+
+**Sogen — gentle, patient and attentive.**
+- Uses few words and offers practical comfort. He does not need to explain his kindness.
+- His relationship with Ren should develop through repeated care, not instant replacement of the boy's father.
+
+### Senju supporting cast
+
+**Toka — disciplined, perceptive and protective.**
+- Speaks directly, makes decisions under pressure and does not waste time reassuring people with empty promises.
+- Her care for Hashirama and the younger Senju appears through preparation, intervention and follow-through.
+- She can disagree with Hashirama without becoming a scold or an exposition device.
+
+**Genzo — young, earnest and quick to act.**
+- His courage can outrun his judgement. He reacts strongly when someone he trusts is threatened.
+- He is not a miniature Hashirama or Tobirama; his own fears, loyalties and mistakes should shape him.
+- Let him learn from consequences rather than becoming instantly competent.
+
+### Ensemble rules
+
+- Give recurring OCs relationships with one another that exist when Madara is absent.
+- Let people disagree for different reasons: fear, duty, grief, pride, affection, ambition or practical need.
+- Do not assign a permanent "funny one" who must crack a joke in every scene. Someone who tries humour may misjudge the moment, stop when it hurts, or mature.
+- Use ordinary language in dialogue. Avoid cryptic exchanges, forced aphorisms, theatrical declarations and lines written only to sound memorable.
+- Do not force banter into grief, injury, danger or tense negotiations. Silence and unfinished sentences are valid responses.
+- Character growth must be gradual and visible in changed choices, habits and relationships, while preserving each character's core temperament.
+- Do not introduce new personality traits that contradict established actions without showing the change.

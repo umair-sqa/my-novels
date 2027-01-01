@@ -3,11 +3,11 @@
 [Shared Naruto v1.6.0 and this novel's AU exceptions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md)
 
 - **Folder:** `naruto-the-infinite-dream/`
-- **Status:** PLANNING. Chapter writing is not authorised
+- **Status:** ARC I DRAFT v4 (12 chapters, independent review and prose approval pending)
 - **Primary genre:** Dark fantasy / political intrigue / war / psychological drama
 - **Central character:** Madara Uchiha. **Antagonist:** Black Zetsu
 - **POV / tense:** close third person, past tense, mostly Madara
-- **Target length:** about 2,000 words a chapter; Arc I is about 11 chapters
+- **Target length:** about 2,000 words a chapter; Arc I is 12 chapters
 
 ## Premise
 
@@ -22,6 +22,7 @@ Konoha is never founded. The story begins with Izuna's death. Madara sets out, o
 - [Story structure: seven arcs, chronology and major events](05-STORY-STRUCTURE.md)
 - [Full outline](06-FULL-OUTLINE.md)
 - [Chapters](07-CHAPTERS/)
+- [Arc I reading order and revision notes](11-REVISION/ARC-01-report-v4.md)
 - [Open threads](08-CONTINUITY/OPEN-THREADS.md)
 - [Changelog](08-CONTINUITY/CHANGELOG.md)
 - [Canon and chronology audit](09-RESEARCH/AUDIT-2026-12-29.md)

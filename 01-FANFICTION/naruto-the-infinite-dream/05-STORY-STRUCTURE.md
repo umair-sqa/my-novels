@@ -6,11 +6,11 @@ The arcs and their events are AUTHOR. The year ranges are PROPOSED and follow th
 
 ### Arc I: The Revelation (Years 0 to 1)
 
-The story begins with Izuna's death. Madara receives Izuna's eyes, finds the truth in the Uchiha stone tablet, turns away from Hashirama's dream and chooses the Infinite Tsukuyomi. The first major turning point is his confrontation with Hashirama, where he takes Hashirama's flesh.
+The story begins with Izuna's death. Madara receives Izuna's eyes, accepts a manipulated account on the Uchiha stone tablet, turns away from Hashirama's dream and chooses the Infinite Tsukuyomi. The first major turning point is his confrontation with Hashirama, where he takes Hashirama's flesh.
 
 ### Arc II: The Silent Uchiha (Years 1 to 3)
 
-Madara returns to the clan. The Uchiha gradually withdraw from the feudal lords' contracts. In public they are reducing conflict and protecting their people. In secret they study the tailed beasts, gather intelligence and prepare resources. Only Madara knows the real goal.
+After Madara's return and announcement, the Uchiha finish their outstanding obligations and build merchant fronts. In public they are reducing conflict and protecting their people. In secret they study the tailed beasts, gather intelligence and prepare resources. Only Madara knows the real goal.
 
 ### Arc III: The Uzumaki Secrets (Year 3)
 
@@ -79,15 +79,13 @@ It provides Madara with the biological material needed for his experiments and e
 
 The confrontation emerges from a genuine territorial or contract dispute.
 
-A disputed iron and lumber basin or a Daimyō border skirmish provides a credible reason for both clan leaders to appear.
-
-Madara uses the legitimate conflict as cover to isolate Hashirama and obtain his biological material.
+Madara returns the Kurogane advance. Hashirama seeks peace after hearing of the withdrawal. The attack on the Senju camp draws Tobirama away. Madara prepared for a future opportunity and seizes this unexpected one.
 
 The battle is not a random attack.
 
 ### 7.2 Location
 
-**Recommended location: A narrow river gorge or terraced cedar valley.**
+**Heron Ford, a terraced cedar gorge.**
 
 The geography provides:
 
@@ -138,7 +136,7 @@ The battle becomes a tactical contest involving positioning, timing and environm
 
 **Phase IV — The arm**
 
-Madara identifies a narrow opportunity and severs one of Hashirama's arms.
+As Hashirama holds the cliff above both teams, Madara severs his right arm.
 
 He immediately preserves the severed limb using a fūinjutsu stasis scroll.
 
