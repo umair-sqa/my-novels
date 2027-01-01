@@ -82,7 +82,7 @@ Naruto knew what he meant. He swallowed hard and stood next to him.
 
 Yamato came. Sakura came, and Karin, and Sasuke, who stood a little apart with his arms folded and both his eyes shut. Neji came, and stood straight. Shikamaru brought his father.
 
-Kushina came last, holding Minato's hand. She stopped at the edge of the grave and looked down for a long time. Her jaw was set hard.
+Kushina came last, holding Minato's hand. She stopped at the edge of the grave and looked down. Her jaw was set hard.
 
 Then she bent, and picked up a handful of dirt, and let it fall.
 

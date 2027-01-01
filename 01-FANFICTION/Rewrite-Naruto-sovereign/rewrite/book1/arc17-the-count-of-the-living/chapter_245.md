@@ -224,7 +224,7 @@ Kaguya went still.
 
 ---
 
-For a long moment she said nothing.
+She said nothing.
 
 The ash on her sleeves had stopped moving. Out in the barley, the pull on the sleepers had gone slack, and Naruto could hear a woman calling a name, and someone answering her.
 

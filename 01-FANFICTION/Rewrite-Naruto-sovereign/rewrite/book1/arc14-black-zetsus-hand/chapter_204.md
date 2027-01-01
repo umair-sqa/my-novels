@@ -6,7 +6,7 @@
 
 Haruka swallowed the ring on the fourth step of the long-house porch.
 
-It went down hard, a cold smooth weight with no edge anywhere on it, and sat under her breastbone for a while, deciding. Then it went on down. She set her cane on the fifth step and breathed through her nose until her throat stopped trying to bring it back.
+It went down hard, a cold smooth weight with no edge anywhere on it, and sat under her breastbone, deciding. Then it went on down. She set her cane on the fifth step and breathed through her nose until her throat stopped trying to bring it back.
 
 Behind her, on the porch, two sets of feet had stopped where she told them to stop. Nanami breathed fast through her mouth. Daisuke's spear shaft creaked in his grip. Neither of them came down.
 

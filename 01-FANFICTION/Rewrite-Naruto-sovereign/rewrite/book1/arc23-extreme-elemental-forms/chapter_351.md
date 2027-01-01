@@ -96,7 +96,7 @@ She took out the gray book and wrote: *10 November. Line one hand's width above 
 
 "What else does Kurama say?"
 
-Naruto's eyes went vague for a moment. He was listening to the inside of himself.
+Naruto's eyes went vague. He was listening to the inside of himself.
 
 "He's asleep," he said. "Mostly. He woke up to tell me that. Then he said I owe him about a hundred rice balls and went back to sleep." He grinned. "He's tired, Sakura-chan. I've never felt him tired. It's weird. He's a big hot dog in front of a stove."
 
@@ -126,7 +126,7 @@ He didn't answer. She took his wrists and moved his hands down, and put her own 
 
 "Is it doing anything?"
 
-He was quiet for a while.
+He was quiet.
 
 "It's quiet," he said at last. "It's lying there."
 
@@ -200,7 +200,7 @@ Naruto was sitting up in bed eating his fourth bowl of rice. The third had gone 
 
 Sakura got up and stood between them. There was no deciding in it. She was simply there, between the door and the bed, with her arms folded.
 
-Madara's eyes moved to her and stayed for a moment. His face did nothing.
+Madara's eyes moved to her and stayed. His face did nothing.
 
 "Medic," he said. "I've read about this once. I want to know if it's the same."
 

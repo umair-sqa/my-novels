@@ -44,7 +44,7 @@ Its voice was soft. An old woman's voice, Naruto thought. Hinata had said it loo
 
 "He's sulking," said Naruto. "Somebody died."
 
-Sasuke shot him a look. The Lantern was silent for a moment.
+Sasuke shot him a look. The Lantern was silent.
 
 "Yes," it said. "I felt him go. The old man with the stars. I was sitting here." Its long white hands moved in its lap. "It was very bright. Even with my eyes shut. I am sorry."
 
@@ -62,7 +62,7 @@ Ishiki leaned his weight on his stick.
 
 "Sister," he said.
 
-The Tide turned its smooth face toward him. For a long time it said nothing at all.
+The Tide turned its smooth face toward him. It said nothing at all.
 
 "You got old," it said at last. Its voice was surf. "In the little monk."
 
@@ -158,7 +158,7 @@ The Tide turned its smooth face toward him.
 
 "The ones you drowned. The ships. You took the sail off the *Kirisame* for your flag. Mei Terumī saw it. You'll go back to that coast when this is done. Before the dead world. You'll bring up every ship you put down, all forty, and lay them on the beach below the arch, so the families can find their dead and burn them."
 
-The Tide was silent for a long time.
+The Tide was silent.
 
 "It will take me a month," it said.
 

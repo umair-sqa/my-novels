@@ -192,7 +192,7 @@ Then a vine, delicate, no thicker than a finger, that crept out across the floor
 
 And on the vine, between the two pairs, one small white flower opened.
 
-The gallery stayed silent a long while.
+The gallery stayed silent.
 
 At last the elder sister came out of the back room, and stood looking down at the husk and the vine and the flower and the sandals. She looked a long while.
 

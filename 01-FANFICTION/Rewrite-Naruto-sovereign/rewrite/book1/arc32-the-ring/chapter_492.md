@@ -156,7 +156,7 @@ The Four-Five line steadied. It held, a hair's width and no less, bright gold, h
 
 ---
 
-The Weight watched them for a long moment.
+The Weight watched them.
 
 Then it looked away from them, down, past the ring, toward the world. Madara followed its gaze. Far below, the gray chip that was Station Three had shrunk to a speck over the northern sea. It was a long way to fall. It would be hours before it reached the top of the air, and then it would burn.
 

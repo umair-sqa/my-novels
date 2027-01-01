@@ -106,7 +106,7 @@ She had been asleep when he left the land at dawn. In their house above the rive
 
 Every strand. She said she didn't mind. She said it made her look distinguished, and then she laughed at her own word, because nobody had ever called Uzumaki Kushina distinguished.
 
-He hadn't woken her. He had stood in the doorway for a moment, looking, and then gone.
+He hadn't woken her. He had stood in the doorway, looking, and then gone.
 
 *If it takes the arm,* he thought, *she'll be angry.* The arm wouldn't be what angered her. Going without telling her would.
 

@@ -124,7 +124,7 @@ He heard about the disk before he had let go of the wall. Temari told it. Yamato
 
 Minato took the hand and turned it over and studied the burn. Then his eyes went up the shaft to the seam round the top, clear as glass, rooted into the rock.
 
-He was quiet for a moment. Down in the anchor room, somebody laughed at something in a letter, and the candle flame leaned and straightened again in Temari's slow wind.
+He was quiet. Down in the anchor room, somebody laughed at something in a letter, and the candle flame leaned and straightened again in Temari's slow wind.
 
 "Shikamaru will want to know how you did it," he said. "So will Masu. So will every barrier crew we send up for the next ten years."
 

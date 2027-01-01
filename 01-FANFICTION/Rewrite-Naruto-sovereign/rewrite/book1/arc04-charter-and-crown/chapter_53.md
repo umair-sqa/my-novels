@@ -102,7 +102,7 @@ The stable was very quiet. At the back, Sasuke had one hand clamped on the doorf
 
 Mio's eyes went from the dark mark on the frame to Sasuke's hand. He opened his fingers and let the wood go.
 
-Kurogane saw it. His eyes stayed on Sasuke for a moment, then returned to the judges.
+Kurogane saw it. His eyes stayed on Sasuke, then returned to the judges.
 
 "Do you want to say anything to him?" Mori asked.
 

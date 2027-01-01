@@ -22,7 +22,7 @@ Sasuke sat against the chimney beside him, where he had sat for eight years of n
 
 Sasuke said nothing.
 
-Naruto watched the moon go down. It sat on the far ridge for a moment, a sliver of white on black, and then it was gone, and the sky to the west was only stars.
+Naruto watched the moon go down. It sat on the far ridge, a sliver of white on black, and then it was gone, and the sky to the west was only stars.
 
 ---
 
@@ -126,7 +126,7 @@ When Naruto finished, the room was almost dark.
 
 Minato set the brush down.
 
-He did it carefully, laying it across the inkstone so it would not roll. Then he spread his palms on the desk and studied them for a while.
+He did it carefully, laying it across the inkstone so it would not roll. Then he spread his palms on the desk and studied them.
 
 "Eight years," he said.
 

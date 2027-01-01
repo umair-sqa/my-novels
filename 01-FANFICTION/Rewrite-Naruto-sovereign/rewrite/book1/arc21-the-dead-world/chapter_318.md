@@ -104,7 +104,7 @@ At the end of it Rinko sat down hard on the rim of the ring and pressed both pal
 
 "Oh," said the baker. "Oh, it's warm."
 
-Tane wrote it down. Then she sat there in the snow for a while, holding the book, until Naruto came and pulled her up by the elbow.
+Tane wrote it down. Then she sat there in the snow, holding the book, until Naruto came and pulled her up by the elbow.
 
 ---
 

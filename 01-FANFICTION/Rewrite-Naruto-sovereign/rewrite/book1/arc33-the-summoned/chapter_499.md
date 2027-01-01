@@ -48,7 +48,7 @@ Kirie's eyes went along the long white shapes under the linen.
 
 Homura came down at ten.
 
-They heard him on the stair before they saw him, the slow scrape of an old man's sandals, the knock of his stick on every tread. He stopped at the bottom and stood breathing for a while with one hand on the wall. Then he looked along the rows of shelves and his face set hard.
+They heard him on the stair before they saw him, the slow scrape of an old man's sandals, the knock of his stick on every tread. He stopped at the bottom and stood breathing with one hand on the wall. Then he looked along the rows of shelves and his face set hard.
 
 "I voted no," he said to nobody in particular.
 

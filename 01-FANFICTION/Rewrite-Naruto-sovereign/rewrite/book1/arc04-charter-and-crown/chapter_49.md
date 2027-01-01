@@ -88,7 +88,7 @@ He held Koharu's gaze.
 
 "Everything else is yours to argue over. They stay home."
 
-Koharu met his eyes for a long moment. Her fingers tightened around the top of her stick.
+Koharu met his eyes. Her fingers tightened around the top of her stick.
 
 Then she inclined her head, very slightly.
 
@@ -262,7 +262,7 @@ Darui weighed the slip in his hand.
 
 "I know." Sasuke's knuckles had gone white along the table edge. "Hōjō holds his ground. He doesn't chase them, and he doesn't cross the stone. Tell him that from me, in your hand, so he believes it."
 
-Darui held his eyes for one breath. Then he unfolded the slip, added a line, and walked to the window. He opened it on the snow and tied the slip to the leg of the hawk on a Cloud jōnin's arm by the wall. The bird went out into the white without a sound.
+Darui held his eyes. Then he unfolded the slip, added a line, and walked to the window. He opened it on the snow and tied the slip to the leg of the hawk on a Cloud jōnin's arm by the wall. The bird went out into the white without a sound.
 
 Mifune picked up his brush.
 

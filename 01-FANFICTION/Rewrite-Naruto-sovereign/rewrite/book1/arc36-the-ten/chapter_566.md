@@ -146,7 +146,7 @@ Shikamaru turned his head.
 
 "Naruto and Sasuke," said Gaara.
 
-"Naruto and Sasuke." Ishiki closed his eyes for a moment. "And me. It wants me there too. It says I know what a truce with the hundred is worth, because I am the only one of us who ever made one."
+"Naruto and Sasuke." Ishiki closed his eyes. "And me. It wants me there too. It says I know what a truce with the hundred is worth, because I am the only one of us who ever made one."
 
 He opened his eyes again.
 

@@ -166,7 +166,7 @@ Karin rolled the sleeve down.
 
 She picked up the washing and went somewhere else.
 
-Toward evening Sasuke tracked her down. She was sitting on the bare patch of dirt by the stable's east side, where Jūgo's seeds were still only a promise. He leaned on the corner post, arms folded, and said nothing for a while, which was how she knew he'd heard.
+Toward evening Sasuke tracked her down. She was sitting on the bare patch of dirt by the stable's east side, where Jūgo's seeds were still only a promise. He leaned on the corner post, arms folded, and said nothing, which was how she knew he'd heard.
 
 When he spoke, he kept his eyes on Jūgo's new roof. "The stable could be a clinic. It has a roof now. Sakura's list is on the trestle. Take it, if you want."
 
@@ -244,7 +244,7 @@ His mouth pulled tight. "What do you want me to say?"
 
 "That you heard me."
 
-Sasuke looked at the stable door for a long breath. Then he picked up a scrap of plank from the dirt and turned it over twice.
+Sasuke looked at the stable door. Then he picked up a scrap of plank from the dirt and turned it over twice.
 
 "Ask first," he said.
 

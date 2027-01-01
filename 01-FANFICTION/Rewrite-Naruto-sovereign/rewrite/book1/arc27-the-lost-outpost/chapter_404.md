@@ -148,7 +148,7 @@ Madara listened without moving. When Sasuke said the word white, the old man's h
 
 "I need a second road," said Sasuke. "Onto that world, away from the roots. A door that moves while I hold the other one. You're the only other man alive who can cut one."
 
-Madara said nothing for a while.
+Madara said nothing.
 
 "I walked through a world where one of those had finished," he said at last. "You know that. Kirie saw it with me. Streets of dust, and a dead stump on the high ground." He turned the cup a quarter round on the rock. "I counted the houses. I didn't count the people. There weren't any to count. They'd all been field."
 
@@ -166,7 +166,7 @@ Madara said nothing for a while.
 
 Now, at last, Madara turned his head and raised his eyes to him.
 
-They stayed on him a long while. On the sword on Sasuke's back, the dust on his cloak from the Gate Hall, the eye. Down the slope a woman laughed at something in the barley. The smoke went straight up from the bench-house chimney.
+They stayed on him. On the sword on Sasuke's back, the dust on his cloak from the Gate Hall, the eye. Down the slope a woman laughed at something in the barley. The smoke went straight up from the bench-house chimney.
 
 "You stormed a summit of five Kage at sixteen," said Madara, "with a sword and a grudge and no plan at all. I remember thinking that boy will either die very soon or be very dangerous."
 

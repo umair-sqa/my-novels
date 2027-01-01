@@ -24,7 +24,7 @@ There was no color in it, and the edges had gone soft. When he reached for the r
 
 He took his hand away. The yard came back, sharp and green, in the right eye alone.
 
-He stood there a long time.
+He stood there.
 
 ---
 
@@ -174,7 +174,7 @@ She had not turned round from her lines.
 
 "His mother was Sayo," she said. "Same as the word my mother said at you. I said it out loud in the clinic this winter, and Sakura has known it for years, and nobody has put the two together because nobody wanted to."
 
-Kakashi was quiet for a breath.
+Kakashi was quiet.
 
 "Two doors," he said. "I can count to two."
 
@@ -184,7 +184,7 @@ Sasuke crouched, bringing his good eye down to Kaito's height.
 
 "Your job's harder," he said. "We go down a hole and hit things. You sit here and wait and do nothing, and that's the thing that keeps her shut. Can you do that?"
 
-Kaito held his eye for a long moment.
+Kaito held his eye.
 
 "Yes," he said.
 

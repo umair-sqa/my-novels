@@ -278,7 +278,7 @@ Night settled over Kōgetsu. The tower lamps were lit, and the wind had turned s
 
 "Yes. Look at the middle one."
 
-He bent to the tube. For a long time he said nothing. He lifted his eye away and put it back.
+He bent to the tube. He said nothing. He lifted his eye away and put it back.
 
 "There's something around it," he said. "A ring. There. Gone. There."
 

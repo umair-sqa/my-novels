@@ -206,7 +206,7 @@ The gold over Seventeen dimmed. Bent inward. Masu felt the ring under her hands 
 
 They pushed. Sixteen pushed. Nineteen pushed. Far off, along the line, she felt other crews pushing too, stations she had not asked. Twenty. Fourteen. Nine. Small tides of warmth coming in from both directions.
 
-The bend held. It held at the edge of breaking for a long time.
+The bend held. It held at the edge of breaking.
 
 Then, slowly, it came back.
 

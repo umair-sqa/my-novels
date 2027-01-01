@@ -62,7 +62,7 @@ His right arm was in a sling under the cloak, strapped across his chest. He had 
 
 ---
 
-They sat there in the rain, the three of them. Nobody said anything for a while.
+They sat there in the rain, the three of them. Nobody said anything.
 
 Konan watched the boy. He was a man now. Past thirty, broad in the chest. She had not seen him grow.
 

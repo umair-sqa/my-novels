@@ -24,7 +24,7 @@ Madara sat in the front row, on the end, with his stick across his knees.
 
 She sat down.
 
-Nobody spoke for a while. Outside, somebody was hammering in the yard. The board of flares hung on its wall with nine strips of paper left and two black stubs under the pins.
+Nobody spoke. Outside, somebody was hammering in the yard. The board of flares hung on its wall with nine strips of paper left and two black stubs under the pins.
 
 ---
 
@@ -52,7 +52,7 @@ Ishiki held his own brown hands up, open. "Anything you make out of chakra and s
 
 "And the big one?"
 
-"Kinshiki." Ishiki lowered his hands. "He serves Momoshiki. He has served his family since before Momoshiki was born. He is very strong, stronger than any of you alone, and he makes his weapons out of his own chakra, out of the air, and he will die before he lets anything touch his master." The monk was quiet for a breath. "And if Momoshiki is hard pressed, he will eat him."
+"Kinshiki." Ishiki lowered his hands. "He serves Momoshiki. He has served his family since before Momoshiki was born. He is very strong, stronger than any of you alone, and he makes his weapons out of his own chakra, out of the air, and he will die before he lets anything touch his master." The monk was quiet. "And if Momoshiki is hard pressed, he will eat him."
 
 Naruto uncrossed his arms. "He'll what?"
 
@@ -164,7 +164,7 @@ Somebody at the back began to ask what came after. "After that, nobody stands in
 
 The room held still.
 
-Sasuke stared at him from the wall for a long breath. Then at Naruto. Naruto lifted one shoulder, a very small shrug, and kept his mouth shut.
+Sasuke stared at him from the wall. Then at Naruto. Naruto lifted one shoulder, a very small shrug, and kept his mouth shut.
 
 "People will die," Sasuke said, "while I stand on the steps."
 
@@ -194,6 +194,6 @@ The monk turned round. In the dusk his face was only a monk's face, tired and mi
 
 "There's nothing in this body for him to recognize," Kakashi said. "Is there? It's Jigen's."
 
-Ishiki considered that for a long moment, his head on one side, as if it were a fair question and deserved a fair answer.
+Ishiki considered that, his head on one side, as if it were a fair question and deserved a fair answer.
 
 "He'll know me," said Ishiki.

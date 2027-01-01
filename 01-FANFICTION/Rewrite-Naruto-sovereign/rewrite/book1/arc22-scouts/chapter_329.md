@@ -4,7 +4,7 @@
 
 The tent had forty cots in it at seven. By a quarter past eight there were wounded lying in the gaps between them too, and Ishiki was holding a lamp.
 
-He had asked to come down. Sakura had studied the old body in its gray robe for a breath, then handed him the lamp and told him where to stand.
+He had asked to come down. Sakura had studied the old body in its gray robe, then handed him the lamp and told him where to stand.
 
 So he stood at the head of the third row and held it up while Tane worked. He turned it when she said turn it. He watched the flame and held his hands still.
 
@@ -74,7 +74,7 @@ He took his hands out of his sleeves.
 
 The palms were turned in toward his body, carefully, so that the eyes in them saw only his robe. It was a courtesy. Ishiki recognized it as one.
 
-"I'm going home tonight," said Momoshiki. "I came to look, and I've looked, and I'll go back and report. A ripe field with teeth in it, and a man who can cut a thread." His eyes went up the hill to the Gate Hall steps for a moment, and came back. "And you. I'll tell them about you. Come with me."
+"I'm going home tonight," said Momoshiki. "I came to look, and I've looked, and I'll go back and report. A ripe field with teeth in it, and a man who can cut a thread." His eyes went up the hill to the Gate Hall steps, and came back. "And you. I'll tell them about you. Come with me."
 
 Ishiki said nothing.
 

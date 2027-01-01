@@ -34,7 +34,7 @@ At the gallery mouth there was a chair.
 
 Sasuke had stopped beside it without meaning to. A plain wooden chair with arms, turned to face the crater. A stick leaned against one arm of it. Old wood, smooth from a hand. On the other arm sat a cup, empty, with a brown ring dried in the bottom.
 
-He stood there by the chair a long time. Behind him, Naruto waited and said nothing.
+He stood there by the chair. Behind him, Naruto waited and said nothing.
 
 ---
 
@@ -58,7 +58,7 @@ Sasuke stood in the middle of the empty storeroom. His eyes went to the white sh
 
 "Did he say anything?" he said.
 
-Hashirama was quiet for a moment.
+Hashirama was quiet.
 
 "He asked about his sandals," he said. "He saw them at the door. He said, *Then I'm back.*" He looked down at his own cracked gray hands. "That was all. That was the last thing."
 
@@ -180,7 +180,7 @@ Naruto started to speak and stopped. His eyes dropped to his own wrist, the one 
 
 "He says he likes it."
 
-They sat with the tree in front of them, silent, for a long time. Down in the crater the sun moved across the gray floor and touched the dark gate.
+They sat with the tree in front of them, silent. Down in the crater the sun moved across the gray floor and touched the dark gate.
 
 ---
 

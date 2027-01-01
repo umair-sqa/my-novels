@@ -102,7 +102,7 @@ Madara's mouth moved very slightly at one corner.
 
 He didn't leave.
 
-Kenzō had half expected him to say whatever he'd come to say and walk off again into the trees, or vanish, as people said he did. He didn't. He stayed by the stubble for a while, leaning on his stick, watching them not work.
+Kenzō had half expected him to say whatever he'd come to say and walk off again into the trees, or vanish, as people said he did. He didn't. He stayed by the stubble, leaning on his stick, watching them not work.
 
 Then he leaned the stick against a stook and took off his coat and folded it over the top of the stook, and rolled up his sleeves, and held out his hand.
 

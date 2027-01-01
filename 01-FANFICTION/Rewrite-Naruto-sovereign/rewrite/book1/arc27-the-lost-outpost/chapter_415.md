@@ -182,7 +182,7 @@ The light came on.
 
 On the twenty-fifth Seiji could see a faint ring of brightness round it. On the twenty-sixth he said there was something behind the light, something with an edge. On the twenty-seventh he didn't need Kanta's finger at all. He went straight to it on the line, as you find a friend's face in a crowd once you know where to look.
 
-Minato came up the shaft that afternoon, hooked into the rope, and looked for a long time without speaking.
+Minato came up the shaft that afternoon, hooked into the rope, and looked without speaking.
 
 "I can see it," he said finally.
 
@@ -206,7 +206,7 @@ In all those months she had never once started a conversation with him. He had n
 
 "Yes."
 
-She was quiet a long moment. The leaves moved between them.
+She was quiet. The leaves moved between them.
 
 "My brother was on Station Four's first crew," she said. "He used to write that the sky was empty. Every letter. *Nothing out here, Yoshie. Nothing at all.*" Another pause. "I used to hate you for that light."
 

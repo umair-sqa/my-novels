@@ -148,7 +148,7 @@ The hair stood up on Naruto's arms.
 
 That night Naruto lay on the step with his hands behind his head and counted stars, wide awake. Somewhere east, Granny's desk sat waiting with his name on it and a stack of paper on top. A Hokage would be at that desk right now, signing things.
 
-He chewed on that for a long time. Then he rolled onto his side, facing the hut door, and listened to Obito breathe until the sky went gray.
+He chewed on that. Then he rolled onto his side, facing the hut door, and listened to Obito breathe until the sky went gray.
 
 ---
 
@@ -168,7 +168,7 @@ Naruto started to get up too. Kakashi put a hand on his head and pushed him gent
 
 He went in and stood just inside the door. Naruto could see them both through the gap: Kakashi tall and quiet with the low sun on his back, Obito sitting on the cot with the cuffs on his knees and the strange eye lifted.
 
-For a long time neither of them said anything.
+Neither of them said anything.
 
 Then Obito spoke. His voice was dry.
 

@@ -8,7 +8,7 @@ Kirie's brush had dried while Sasuke talked.
 
 She noticed it only when she dipped it again and the ink beaded on the hairs and would not take. She wet the tip on her tongue, the old habit the Matron of the Stairs used to slap her for, and dipped it a second time, and wrote at the foot of the page: *The monk asks for the floor.*
 
-Minato studied the monk for a long moment. Then he nodded.
+Minato studied the monk. Then he nodded.
 
 "Bring his chair to the table," he said.
 
@@ -158,7 +158,7 @@ Ishiki closed his eyes.
 
 ---
 
-Nobody said anything for a while.
+Nobody said anything.
 
 Kirie listened to her own breathing. Outside, the cicadas had gone almost silent in the worst of the heat, and somewhere far below in the street a vendor was calling out cold barley tea in a hoarse, droning voice, over and over.
 

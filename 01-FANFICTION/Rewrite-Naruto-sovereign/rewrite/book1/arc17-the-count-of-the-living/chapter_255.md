@@ -212,7 +212,7 @@ Each of them came round to the south end of the table and pressed a seal into wa
 
 Kenzō signed for the land. His hand was steady. He had practiced.
 
-Ishiki came last. He had no seal. He stood over the page for a while with his beads still in his fingers, and then he wet his thumb in the ink and pressed it on the paper beside the name Kirie had written for him, and left a small dark print there with whorls in it like any man's.
+Ishiki came last. He had no seal. He stood over the page with his beads still in his fingers, and then he wet his thumb in the ink and pressed it on the paper beside the name Kirie had written for him, and left a small dark print there with whorls in it like any man's.
 
 He straightened. He lifted his eyes to the dead tree and held them there. Then he turned his back on the Kage and on Kenzō, and faced the two young men standing on either side of the stone.
 

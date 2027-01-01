@@ -142,7 +142,7 @@ Suzu had crawled back to her. Suzu got one arm round her waist from behind and h
 
 The sun had gone well over to the west when the Tide stopped.
 
-It stopped all at once. The green tongue that had been hanging by the right wall sank slowly back into the sea. The long wall in the middle of the bay, with the *Sagi* inside it, stood quite still for a long moment.
+It stopped all at once. The green tongue that had been hanging by the right wall sank slowly back into the sea. The long wall in the middle of the bay, with the *Sagi* inside it, stood quite still.
 
 Hisame could see the people in the boat clearly now. Fifteen of them. They were in a pocket of air in the green, a silver bubble round the boat, and some of them were sitting up.
 

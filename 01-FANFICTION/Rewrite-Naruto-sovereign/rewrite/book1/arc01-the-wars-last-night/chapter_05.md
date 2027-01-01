@@ -142,7 +142,7 @@ The thought came quietly. He turned it over in his mind as he would a blade some
 
 And then what? The wars would come back. The hunger would come back. Somewhere in the world tonight, a boy would stand over his brother's body in the rain, and grow up hard, and make a dream of his own.
 
-Madara stood by the water a long time.
+Madara stood by the water.
 
 ---
 

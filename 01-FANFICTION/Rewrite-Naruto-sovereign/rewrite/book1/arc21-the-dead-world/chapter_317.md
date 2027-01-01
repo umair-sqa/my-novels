@@ -20,7 +20,7 @@ Sakura opened her mouth and shut it again. She turned to Sasuke, by the window, 
 
 She went out. The door didn't quite slam.
 
-Madara considered the door for a while, and then Sasuke.
+Madara considered the door, and then Sasuke.
 
 "Your wife," he said, "would have made a good clan head."
 
@@ -30,7 +30,7 @@ Madara considered the door for a while, and then Sasuke.
 
 They left at dawn on the twenty-second, through the eighth bay, past the library and the empty town and the long bright stripe of Naruto's barley in the square. It stood a hand high now, green and thick, with two Purples sitting guard beside it on upturned crates. Tane had been through four times with soil. One of the Purples raised a hand to them as they passed.
 
-Madara stopped by the bed and leaned on his stick and looked at the barley for a long moment.
+Madara stopped by the bed and leaned on his stick and looked at the barley.
 
 "Hashirama," he said, "would have done that."
 
@@ -152,7 +152,7 @@ And beside the tree in its empty circle, smaller, there was a sign that hadn't b
 
 *Ripe.*
 
-Sasuke stayed crouched in front of the post for a long time with two fingers on the new cut.
+Sasuke stayed crouched in front of the post with two fingers on the new cut.
 
 Behind him he could hear Madara breathing, slow and harsh.
 

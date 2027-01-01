@@ -154,7 +154,7 @@ Toma had been carving at the end of the cot. He set the knife down and brushed t
 
 He turned in the doorway.
 
-Whatever she had meant to say had gone. She looked at him for a moment, big and patient in his old boatman's coat, with the lamp in his hand and tar in the creases of his knuckles.
+Whatever she had meant to say had gone. She looked at him, big and patient in his old boatman's coat, with the lamp in his hand and tar in the creases of his knuckles.
 
 "Check your lines," she said.
 

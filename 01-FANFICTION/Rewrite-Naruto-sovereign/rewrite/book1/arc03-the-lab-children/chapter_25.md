@@ -220,7 +220,7 @@ His jaw shifted. "Nobody's found them yet. I can't say how long it takes. I won'
 
 "Yes."
 
-It came fast. She looked at him a long time.
+It came fast. She looked at him.
 
 "And if somebody comes for us? With papers? From the Leaf?"
 

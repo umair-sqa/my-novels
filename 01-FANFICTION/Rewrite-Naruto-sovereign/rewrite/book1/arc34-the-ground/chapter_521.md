@@ -66,7 +66,7 @@ The medic did not take his hand away. His jaw was tight.
 
 Kurogane's hand closed on Mifune's thin shoulder. He did not trust himself to speak, so he nodded.
 
-Mifune turned his head again, toward the south, toward the little smoke going up from the shrine roof. He watched it for a while. The sun climbed higher above the gorge and lit the side of his face and the white hair stuck to his forehead with mist.
+Mifune turned his head again, toward the south, toward the little smoke going up from the shrine roof. He watched it. The sun climbed higher above the gorge and lit the side of his face and the white hair stuck to his forehead with mist.
 
 After some time, the medic took his hand away from the wound. He knelt back and covered his own face with both hands.
 
@@ -170,6 +170,6 @@ Kurogane wet the brush. His hand shook. He wrote slowly, in the square heavy cha
 
 *General Mifune held the Hatsuse bridge alone from dusk on the first to dawn on the second. He died on it at sunrise. Kenzō is here with two thousand Whites.*
 
-He stopped and sat over the paper for a while. Then he wet the brush again.
+He stopped and sat over the paper. Then he wet the brush again.
 
 *The bridge is held.*

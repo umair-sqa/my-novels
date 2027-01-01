@@ -162,7 +162,7 @@ At the round end of the bundle, under the last layer, there was a skull. Old and
 
 *Oil.*
 
-Orochimaru stayed on his knees, perfectly still, for a long time. At last he drew from his sleeve a small folded square of white silk, and with great care he took from the skull's jaw one tooth, and laid it on the silk, and folded the silk over it.
+Orochimaru stayed on his knees, perfectly still. At last he drew from his sleeve a small folded square of white silk, and with great care he took from the skull's jaw one tooth, and laid it on the silk, and folded the silk over it.
 
 He held the little packet in his palm and looked down at it.
 

@@ -146,7 +146,7 @@ They voted at dusk.
 
 That the land kindles any adult who asks, from any nation, openly. That every village may send a watcher and a medic to every ring. That the bench writes the rules and the Council reads them. That nobody kindles in secret, anywhere, under anybody's flag.
 
-Seven hands. The Raikage kept his on the paper. Kurotsuchi kept hers folded. The monk opened his eyes when Mifune asked for his, and let his gaze rest on the hundred along the rope for a long time.
+Seven hands. The Raikage kept his on the paper. Kurotsuchi kept hers folded. The monk opened his eyes when Mifune asked for his, and let his gaze rest on the hundred along the rope.
 
 "I've seen networks opened before," he said. "Far from here. It was never asked." He closed his eyes again. "I won't vote on a thing I've only seen done the other way."
 

@@ -44,7 +44,7 @@ He made a sound. "And now they bring me back, for a war, to help, and the first 
 
 ---
 
-For a long while he said nothing.
+He said nothing.
 
 The wind blew through the bowl, warm, carrying the smell of dust and broken glass. The lamps on the towers that were still lit hung steady. Far below, the dome had gone entirely, and the long hall's doors stood open, and Konan could see people on the steps, many of them, looking up.
 

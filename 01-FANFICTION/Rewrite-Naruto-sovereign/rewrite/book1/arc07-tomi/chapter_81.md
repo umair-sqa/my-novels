@@ -138,7 +138,7 @@ They made another mile before dark and slept under a rock shelf that smelled of 
 
 "Neither will I. Lie down."
 
-Sasuke lay down. His eyes stayed open a long while. Naruto listened to his breathing settle and told himself that counted as a win.
+Sasuke lay down. His eyes stayed open. Naruto listened to his breathing settle and told himself that counted as a win.
 
 ---
 

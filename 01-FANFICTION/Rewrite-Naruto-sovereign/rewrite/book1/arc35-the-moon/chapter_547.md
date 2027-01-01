@@ -130,7 +130,7 @@ Hotaru opened her ruined eyes.
 
 "You see what it sees. Can it see you seeing it?"
 
-Hotaru was quiet for one breath. Then something in her face went very still and very hard, and she lifted her head, and turned her scarred eyes toward the gate, toward the thousand pale eyes on the thin white body, and *looked* at it.
+Hotaru was quiet. Then something in her face went very still and very hard, and she lifted her head, and turned her scarred eyes toward the gate, toward the thousand pale eyes on the thin white body, and *looked* at it.
 
 Hinata felt it happen. All over her skin, the pressure shifted. Turned. A thousand eyes, all at once, swinging away from her.
 

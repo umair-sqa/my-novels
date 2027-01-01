@@ -120,7 +120,7 @@ Madara put one shaking hand up to his face and found that this was true.
 
 ---
 
-They sat there for a long time.
+They sat there.
 
 Outside the window the sun stood flat and white over the plain. Somewhere in the post, in the kitchen, a kettle began to whistle and was taken off. Madara could hear Suzu's voice and Sasuke's, low, and once the Yuki boy laughing at something.
 
@@ -168,7 +168,7 @@ Shinjirō carried the boy away. Hashi twisted round under his father's arm and g
 
 ---
 
-When he stopped laughing, Hashirama was quiet for a while.
+When he stopped laughing, Hashirama was quiet.
 
 "The boy said there's one of them that pulls," he said. "One of the hundred. The one they call the Weight."
 

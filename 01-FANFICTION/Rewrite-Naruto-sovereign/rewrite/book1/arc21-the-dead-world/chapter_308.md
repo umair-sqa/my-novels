@@ -138,7 +138,7 @@ The stones were a record of seasons. Each block was one: a sign for a season, th
 
 And then, after the cut, two more signs she didn't know, that came again and again, each with a long number after it.
 
-Sasuke stood in front of the stone a long time.
+Sasuke stood in front of the stone.
 
 "Grown," he said finally. He touched the first. "That one is 'grown.' And that one." He touched the second. "Sent."
 

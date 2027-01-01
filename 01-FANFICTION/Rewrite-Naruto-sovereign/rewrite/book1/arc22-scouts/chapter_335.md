@@ -92,7 +92,7 @@ It stood up between them and its father.
 
 It was trembling all over. It put its head down and showed them its short horns, and blew through its nose, and pawed the grass with one front hoof. Every rib showed. A month ago it had been as big as the old ox, and now Bō would have made two of it.
 
-Bō stopped. He swung his great head round and studied the calf for a long time with his wet patient eyes.
+Bō stopped. He swung his great head round and studied the calf with his wet patient eyes.
 
 Then he lowed, once, very low.
 
@@ -160,7 +160,7 @@ They stood together and watched it. The calf stood very still. Behind it the for
 
 "Late Gold. Aoi's mother named it."
 
-Kenzō rubbed his jaw against his shoulder, slowly, and kept his eyes on the calf for a while before he spoke. "It's him that asked. Isn't it. The one in the cellar."
+Kenzō rubbed his jaw against his shoulder, slowly, and kept his eyes on the calf before he spoke. "It's him that asked. Isn't it. The one in the cellar."
 
 Hibiki said nothing. Kenzō lifted one bandaged hand a little way, as if he meant to rub his face with it, and remembered, and lowered it again. The grain of an axe haft was pressed into that palm under the linen, Tane had told her. It would be there for life.
 

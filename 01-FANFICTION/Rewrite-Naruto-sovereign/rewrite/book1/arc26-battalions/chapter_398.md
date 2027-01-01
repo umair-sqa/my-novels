@@ -170,7 +170,7 @@ At the bottom, he stopped.
 
 "Every seat's sent one. I've got forty." Shikamaru tapped the stack of slips. "I could put any of them up."
 
-Kenzō was quiet for a while. His eyes went to the forty slips, and back to the sheet.
+Kenzō was quiet. His eyes went to the forty slips, and back to the sheet.
 
 "Leave it," he said. "Let them pick it. When they've been somewhere."
 

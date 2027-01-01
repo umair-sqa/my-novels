@@ -34,7 +34,7 @@ She didn't pick them up. She stood there and stared at the pale light in the rin
 
 "I've laid flowers on this floor every week for nine months," said Kazue. "I'm coming."
 
-Sasuke studied her over his shoulder a long moment. Then he turned back to the arch.
+Sasuke studied her over his shoulder. Then he turned back to the arch.
 
 "Dawn," he said.
 
@@ -152,7 +152,7 @@ Naruto went up the hill. Behind him, the air filled with fire.
 
 He looked back once, near the top. The whole slope below was burning. It burned with the Third's fire, the old Leaf fire, a wall of it that rolled down the hillside over the white roots and the white figures like a wave coming in. At its heart, tiny at that distance, an old man stood braced, pipe in his teeth, and the monkey king's staff whirling in his hands.
 
-He had been dead for more than twenty years. Orochimaru had called him back with an old pipe. He had stood at the border stone on the land in February, hands clasped behind him, and looked at Kōgetsu for a long time, and said, *They did well, didn't they.* Then he had asked where the fighting was.
+He had been dead for more than twenty years. Orochimaru had called him back with an old pipe. He had stood at the border stone on the land in February, hands clasped behind him, and looked at Kōgetsu, and said, *They did well, didn't they.* Then he had asked where the fighting was.
 
 ---
 

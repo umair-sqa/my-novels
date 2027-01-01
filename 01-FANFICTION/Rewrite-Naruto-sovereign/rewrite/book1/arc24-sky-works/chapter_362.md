@@ -6,7 +6,7 @@ Naruto came to the Gate Hall at a quarter to four to see them off, in his coat o
 
 He wasn't going. Sakura had said so in the Council two days before, in front of everyone, and Naruto had argued for an hour and lost. Kurama was still sleeping most of the day. The gray had reached his elbow.
 
-He stood with Hinata at the side of the hall and talked to her quietly, his head bent. Neji didn't listen. He saw Naruto put the good hand on the back of her neck, under her hair, and keep it there, and he saw Hinata close her eyes for a moment and lean into it.
+He stood with Hinata at the side of the hall and talked to her quietly, his head bent. Neji didn't listen. He saw Naruto put the good hand on the back of her neck, under her hair, and keep it there, and he saw Hinata close her eyes and lean into it.
 
 Then Naruto crossed the floor to Neji and stopped there, his face very serious.
 
@@ -148,7 +148,7 @@ Hinata put out her hand and laid it flat on the white stone.
 
 Nothing happened. Then, slowly, the stone under her palm grew warm. Neji saw the heat bloom out round her fingers in the cold, a faint pale haze. It spread a hand's width. It stopped.
 
-She held her palm there a long moment. Then she took it away, and the warmth faded.
+She held her palm there. Then she took it away, and the warmth faded.
 
 "It knows us," she said. "It knows the blood. But that's all." She turned to him. "You try."
 

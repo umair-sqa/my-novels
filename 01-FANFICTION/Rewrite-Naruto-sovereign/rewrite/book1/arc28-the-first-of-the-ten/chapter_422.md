@@ -86,7 +86,7 @@ The smile faded a little. "Yes?"
 
 "Then tell me why this time is different."
 
-Gai looked up at the ring for a long moment.
+Gai looked up at the ring.
 
 "Last time," he said, "Naruto was there."
 

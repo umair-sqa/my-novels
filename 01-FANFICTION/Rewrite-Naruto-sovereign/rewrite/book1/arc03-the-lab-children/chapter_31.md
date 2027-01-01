@@ -312,7 +312,7 @@ Naruto looked from the jars to Sasuke, then up at nothing. His thumb found the e
 
 He had grown up wanting the seat. He had wanted to stand where his father stood and give a word that made a village move. These people had made their choice without waiting for anyone's word at all.
 
-He kept his thumb on the metal a long time.
+He kept his thumb on the metal.
 
 ---
 
@@ -322,7 +322,7 @@ That night Okabe copied the Ordinance clean at the inn table, the lamp turned hi
 
 At first light the fisherman nailed it to the toll board beside the bench's nine notes.
 
-Mori stood in front of the board for a while. The nine notes were rulings. Somebody had asked, and the bench had answered. This one had come from the land itself.
+Mori stood in front of the board. The nine notes were rulings. Somebody had asked, and the bench had answered. This one had come from the land itself.
 
 The Leaf teacher stopped on the path, read it twice, and turned back without fetching his water. The Mist sealer copied it into a small black book. The Grass men walked past without slowing. Natsu planted himself before the board, his pouch in both hands, and moved his lips over the words one at a time.
 

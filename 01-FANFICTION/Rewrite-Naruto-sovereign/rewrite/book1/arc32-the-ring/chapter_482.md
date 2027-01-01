@@ -42,7 +42,7 @@ Darui stopped a body's length behind him and hung there.
 
 ---
 
-For a long moment, nothing.
+Nothing.
 
 Then Toki's shoulders twitched.
 
@@ -116,7 +116,7 @@ The pulses left his hand and went into the steel, and out from the steel into th
 
 He did it again, to be sure. Three and three.
 
-Then he hung there in the dark shaft for a breath, with his forehead against the cold rung, and listened.
+Then he hung there in the dark shaft, with his forehead against the cold rung, and listened.
 
 Faint, very faint, coming back down the line through the plate under his palm, he felt an answer. Three and three. From somewhere to the east. Then another, further off. Then another.
 

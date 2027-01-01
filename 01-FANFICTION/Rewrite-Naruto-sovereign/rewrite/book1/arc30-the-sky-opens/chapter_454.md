@@ -118,7 +118,7 @@ At the first light, Kenzō came down the slope through the new trees.
 
 He walked slowly, ducking under branches that had not been there six hours ago. His gray coat was black with mud and rain. Akane walked beside him with her hands wrapped in bandages, and behind them came the Reds and the Whites and the bone guards, picking their way between the trunks, looking up at the leaves.
 
-Kaito came last of all. He stopped beside one of the new trees on the slope and laid his bare palm on the bark, where a gray plate showed between two roots. He stood like that a long moment, head tilted, listening to something. Then he lifted his palm from the bark and walked on without a word, flexing the fingers once at his side.
+Kaito came last of all. He stopped beside one of the new trees on the slope and laid his bare palm on the bark, where a gray plate showed between two roots. He stood like that, head tilted, listening to something. Then he lifted his palm from the bark and walked on without a word, flexing the fingers once at his side.
 
 Kenzō stopped in front of Hibiki. For a moment he said nothing, his eyes on her face. Then he turned toward the Old Bull, standing at the forest edge with the dawn behind it.
 

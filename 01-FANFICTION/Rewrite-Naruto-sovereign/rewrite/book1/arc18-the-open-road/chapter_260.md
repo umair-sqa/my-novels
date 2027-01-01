@@ -14,7 +14,7 @@ Its horns swept out wide on either side of its head, pale and ridged and long en
 
 Its eyes were small for its size. They were brown, and wet, and very old.
 
-It held still. It waited where the forest ended, in the red light, and breathed out once through its nose, a long warm gust that flattened the grass in front of it and smelled of crushed leaves, and it looked at the five of them for a long time.
+It held still. It waited where the forest ended, in the red light, and breathed out once through its nose, a long warm gust that flattened the grass in front of it and smelled of crushed leaves, and it looked at the five of them.
 
 *Don't move,* Kurama said. *Don't do anything. Just let it look.*
 

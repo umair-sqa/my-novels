@@ -118,7 +118,7 @@ She touched the old scar along her jaw, lightly, with two fingers. "We got very 
 
 "It's always the war, for somebody." She turned to look at him. "You're good, Naruto. Everybody knows you're good. But the next one after you might not be. Or the one after that. Rain is going to have one place that nobody stands on top of. That's all I want."
 
-Naruto turned that over for a long while, his elbows on his knees.
+Naruto turned that over, his elbows on his knees.
 
 "Okay," he said.
 
@@ -126,7 +126,7 @@ Naruto turned that over for a long while, his elbows on his knees.
 
 They went home at dusk, Naruto and Sasuke, as the treaty said.
 
-At the ring, Naruto hugged Kaede, who let him, and shook Hōsuke's hand, and bowed to the rest. Sasuke stood by the steel and waited. When Amane came to see them off, he looked at her for a moment with the left eye, that still gray ringed eye, and she met it.
+At the ring, Naruto hugged Kaede, who let him, and shook Hōsuke's hand, and bowed to the rest. Sasuke stood by the steel and waited. When Amane came to see them off, he looked at her with the left eye, that still gray ringed eye, and she met it.
 
 "Knock," she said.
 

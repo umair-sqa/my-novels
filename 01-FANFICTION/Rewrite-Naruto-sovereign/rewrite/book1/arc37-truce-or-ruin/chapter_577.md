@@ -28,7 +28,7 @@ She stood against the wall by his door in her plain dark coat, hands clasped, as
 
 "I know," said Hinata. "That's why I came instead."
 
-Ishiki studied her a long moment. Hamura's child. Hamura's line, his own long-dead cousin's blood, come down through a thousand years to this quiet woman in a dark coat who left bowls of rice on tables without a word.
+Ishiki studied her. Hamura's child. Hamura's line, his own long-dead cousin's blood, come down through a thousand years to this quiet woman in a dark coat who left bowls of rice on tables without a word.
 
 "Will you walk with me?" he said. "It's a long way down."
 
@@ -174,7 +174,7 @@ Then the eyes opened.
 
 They were brown. Soft brown. The same color they had always been. But something in them was different, and Hinata, kneeling there with the lamp, could not have said what it was. Something younger. Something lost.
 
-They moved round the warm dim space, the roots, the pale mist. They came to rest on Hinata's face. They stayed on her a long time.
+They moved round the warm dim space, the roots, the pale mist. They came to rest on Hinata's face. They stayed on her.
 
 "Where am I?" said the monk, in a small cracked voice, as if he had not used it for a very long time. "Is this the coast? I was on my way to the shrine. The roof leaks."
 

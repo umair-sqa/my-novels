@@ -36,7 +36,7 @@ He had his outdoor coat on, dusted at the shoulders with something white. Hinata
 
 "The kitchen," Neji said, catching her eye. "I helped carry sacks. Don't ask."
 
-He took off the coat and hung it by the door and knelt at the table across from Naruto, carefully, so as not to jog it. His gaze rested on Naruto for a moment, the sleeping face and the bowl of cold noodles. Something in his own face eased, very slightly.
+He took off the coat and hung it by the door and knelt at the table across from Naruto, carefully, so as not to jog it. His gaze rested on Naruto, the sleeping face and the bowl of cold noodles. Something in his own face eased, very slightly.
 
 "How long?"
 
@@ -122,7 +122,7 @@ Hanabi's eyebrows went up. Neji's hand had come to rest on the table, flat, near
 
 "Hamura's city," Hinata said. "The outer door knew us the first day. But there's the black one, at the bottom, and Shikamaru thinks the real city is behind it. We tried it in September, Neji and I, three times. Nothing. It wanted something else." She turned the disc over in her fingers. "I think it wanted us to know how to read it."
 
-Neji was silent a long moment.
+Neji was silent.
 
 "Your father kept the key to the moon," he said slowly, "in a box. With the dust."
 
@@ -196,7 +196,7 @@ Then his eyes found the white silk and the pale disc, and he went still. Blinkin
 
 "Hamura's key," Hinata said. "Father sent it. I'll explain in the morning."
 
-He looked at the stone for a long moment, then at her face, then back at the stone. His fingers opened against the table. He reached out with his good hand and traced the carved circles, one by one.
+He looked at the stone, then at her face, then back at the stone. His fingers opened against the table. He reached out with his good hand and traced the carved circles, one by one.
 
 "Warm," he murmured.
 

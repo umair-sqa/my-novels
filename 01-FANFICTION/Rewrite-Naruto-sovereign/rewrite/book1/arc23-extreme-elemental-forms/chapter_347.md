@@ -38,7 +38,7 @@ Then she had come to the tail taking Yuuto off the edge, and she had stopped.
 
 "How did he get to the far peak?"
 
-Her eyes had gone to the window for a while. "I didn't see," she had said. "I was down."
+Her eyes had gone to the window. "I didn't see," she had said. "I was down."
 
 Okabe had written that. He had written it exactly. He had read Toki's report afterward, copied to the bench as Toki's reports always were, and it said the same, more or less, in a hand that had gone crooked.
 
@@ -134,7 +134,7 @@ Jūgo had both his hands on the boy's shoulders. His own face had changed. It ha
 
 The gray on the boy stopped climbing.
 
-It hung at his waist for a long time. Okabe stood with the lamp and didn't move. Nao stood beside him with one fist knotted in the hem of his coat.
+It hung at his waist. Okabe stood with the lamp and didn't move. Nao stood beside him with one fist knotted in the hem of his coat.
 
 Then, slowly, it began to go back down.
 
@@ -150,11 +150,11 @@ Okabe set the lamp on a root and took off his coat and laid it over the boy's sh
 
 "Who found him?" said Okabe.
 
-Jūgo turned his head. His eyes went to Nao, still holding Okabe's coat. They stayed on her for a while.
+Jūgo turned his head. His eyes went to Nao, still holding Okabe's coat. They stayed on her.
 
 "She did," said Okabe. "She came to the bench-house. She said she heard him."
 
-Jūgo was quiet a long time.
+Jūgo was quiet.
 
 "Come here," he said to Nao.
 

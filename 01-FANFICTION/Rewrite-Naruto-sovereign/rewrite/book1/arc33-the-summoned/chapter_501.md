@@ -78,7 +78,7 @@ Orochimaru bowed. It was, Karin thought, the most respectful thing she had ever 
 
 He straightened. "I read your notes four times, Lord Second. I followed every one of them."
 
-Tobirama's red eyes went past him to Kushina and Karin, kneeling in the grass with gold chains pouring out of their backs. His gaze stayed on the chains for a long time.
+Tobirama's red eyes went past him to Kushina and Karin, kneeling in the grass with gold chains pouring out of their backs. His gaze stayed on the chains.
 
 "Uzumaki," he said.
 

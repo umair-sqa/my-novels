@@ -262,7 +262,7 @@ The nearest White laughed.
 
 Naruto raised one hand and was gone through the gate in a burst of loose snow.
 
-Sasuke watched the empty road for a moment. Then he went back into the well yard.
+Sasuke watched the empty road. Then he went back into the well yard.
 
 ---
 
@@ -510,7 +510,7 @@ Natsu watched him reach for the main register.
 
 Okabe opened the larger book to the matching section. He ran his finger down the names, then went back to the smaller ledger.
 
-He set his pen across the inkstone and sat still for a breath.
+He set his pen across the inkstone and sat still.
 
 "These three households," he said. "Has anything come from them?"
 

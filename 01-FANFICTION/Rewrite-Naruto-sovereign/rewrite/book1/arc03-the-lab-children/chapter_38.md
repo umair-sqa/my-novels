@@ -158,7 +158,7 @@ Natsu walked past Koharu's masks, past Mizuchi, past Kurogane, straight up to th
 
 He stepped back and studied them, lips pushed out. "Is that how it goes?"
 
-Okabe bent low over the crooked red letters for a long time. "That's how it goes," he said.
+Okabe bent low over the crooked red letters. "That's how it goes," he said.
 
 Against the back wall, Sasuke's shoulders dropped an inch. His left hand rose briefly and pressed flat against the coat pocket where Natsu's two bottle caps sat.
 
@@ -224,7 +224,7 @@ Homura and Koharu stood across the wood, sleeves folded, waiting.
 
 "I hope it doesn't."
 
-Minato held the brush still for a breath, staring down at the wet characters. His thumb drifted across the dry seal at the bottom corner.
+Minato held the brush still, staring down at the wet characters. His thumb drifted across the dry seal at the bottom corner.
 
 *The Leaf accepts what the treaty land's bench has ruled on the nine children, as the Recovery Mandate's fourth clause binds it to.*
 

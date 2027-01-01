@@ -110,7 +110,7 @@ Amane came up the ladder behind her with her list. She listened to him with her 
 
 He told Yūdachi. She closed her eyes and nodded and put her hand on her furled umbrella.
 
-Natsu wrote four lines. *Held. Held. Held. Held.* Then he sat for a moment with the brush lifted, and added a small note beside Rain's: *flowers still on the doors*. Yūdachi came to the table that evening and read it, and went away again without a word.
+Natsu wrote four lines. *Held. Held. Held. Held.* Then he sat with the brush lifted, and added a small note beside Rain's: *flowers still on the doors*. Yūdachi came to the table that evening and read it, and went away again without a word.
 
 That made nine worlds home, and six held, and five with *No answer* after them. Twenty.
 

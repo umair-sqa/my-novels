@@ -168,7 +168,7 @@ Nothing. The hum was gone, and the hunger, and the small warm weight at the base
 
 "Shino?" Kozue said. Her face was wet. "Shino. Are you all right?"
 
-He thought about the question for a while. He was a careful man. He did not like to answer quickly.
+He thought about the question. He was a careful man. He did not like to answer quickly.
 
 "The Swarmers?" he said.
 

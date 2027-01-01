@@ -34,7 +34,7 @@ He was standing beside Sasuke in the empty Hall, in his old flak vest, with his 
 
 "An hour. Maybe."
 
-Kakashi was quiet for a moment.
+Kakashi was quiet.
 
 "Two hundred and twelve people," he said. "One at a time. Walking. In an hour." He tilted his head. "That's about sixteen seconds each."
 
@@ -178,7 +178,7 @@ On the twenty-eighth, Naruto sat there.
 
 On the twenty-eighth, he reached for five.
 
-Sakura said three. He said five. She held his gaze a long time, and then turned to Kakashi, and Kakashi shrugged, and she said four. He said five. She went and stood next to him with her hand ready, and said nothing more.
+Sakura said three. He said five. She held his gaze, and then turned to Kakashi, and Kakashi shrugged, and she said four. He said five. She went and stood next to him with her hand ready, and said nothing more.
 
 He reached for the second grain world, which Konoha had planted four years ago with rice from the land. Nothing.
 
@@ -198,10 +198,10 @@ Sakura caught him, and Naruto's shoulder was already under his other arm. Sakura
 
 He stopped.
 
-He stayed there against her for a long moment, breathing. Then he lifted his head and turned it toward Natsu, who stood by the wall with his brush ready and his book open, waiting.
+He stayed there against her, breathing. Then he lifted his head and turned it toward Natsu, who stood by the wall with his brush ready and his book open, waiting.
 
 "Five," Sasuke said. His voice was rough. "Five worlds. Nothing at the end of any of them. Nobody warm." He swallowed. "I couldn't find anyone."
 
-Natsu held still for a long moment, the brush lifted.
+Natsu held still, the brush lifted.
 
 Then he bent his head over the book and began to write.

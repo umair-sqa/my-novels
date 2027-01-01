@@ -140,7 +140,7 @@ He looked only at Kanoe.
 
 "A word," he said. "Alone."
 
-She studied him for a breath. Then she inclined her head, turned, and went out through the narrow door behind the chest. Sasuke followed her.
+She studied him. Then she inclined her head, turned, and went out through the narrow door behind the chest. Sasuke followed her.
 
 At his back he caught the shift of the man in wool's chair. When he glanced round from the doorway, the smile was gone.
 

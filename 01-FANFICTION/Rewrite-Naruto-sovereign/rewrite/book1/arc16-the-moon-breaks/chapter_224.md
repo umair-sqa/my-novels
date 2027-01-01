@@ -54,7 +54,7 @@ The first fall was eight hours in.
 
 The road ran straight up to it and stopped. A slope of broken rock filled it from floor to ceiling, dark and wet, and a thin trickle of water ran out from under it across the floor and into the nearest drain.
 
-Kurotsuchi went up the slope on her hands and knees and put her ear to the stones at the top. She stayed there a long time. Her people waited at the bottom with their picks, not talking, which was the first time Naruto had heard them not talking all day.
+Kurotsuchi went up the slope on her hands and knees and put her ear to the stones at the top. She stayed there. Her people waited at the bottom with their picks, not talking, which was the first time Naruto had heard them not talking all day.
 
 "Twenty paces," she said at last. "Maybe twenty-five. It's sitting on itself. If we pull from the bottom, the top comes down on us."
 
@@ -150,7 +150,7 @@ Naruto turned his head on the bench to watch her. She had Haruka's long jaw and 
 
 "She was counting on the fifth. And I've seen her count."
 
-Akane held his gaze a long while.
+Akane held his gaze.
 
 "So have I," she said. Then she got up and went back to the wall.
 

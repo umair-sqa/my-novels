@@ -90,7 +90,7 @@ They came up the path from the long-house together, slowly, because she was smal
 
 Minato had his hand under her elbow. His face was gray with tiredness, as it had been since the ninth, and he did not let go of her until she was standing at the graves.
 
-She looked down at the nearer one for a long time.
+She looked down at the nearer one.
 
 Then she turned to Natsu.
 

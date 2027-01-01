@@ -154,7 +154,7 @@ Minato laughed. His eyes were wet too.
 
 ---
 
-Fukasaku came hopping back round the pool. He hopped up beside the stretcher and peered at Jiraiya, and Shima came and stood beside him, and the two old toads stood there side by side on the moss and said nothing at all for a while.
+Fukasaku came hopping back round the pool. He hopped up beside the stretcher and peered at Jiraiya, and Shima came and stood beside him, and the two old toads stood there side by side on the moss and said nothing at all.
 
 "Now, Pa?" said Jiraiya.
 

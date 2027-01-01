@@ -22,7 +22,7 @@ Hinata made the sign.
 
 The square opened up around her into pathways and channels and nothing.
 
-That was the first thing. It was nothing. There was no chakra in the paving, none in the houses, none in the old lamps, which burned on something that was not chakra and never had been. Hamura's people had built a city that her eyes could pass through like glass. In November she had stood in it a long time, looking. Now she kept her back near a wall.
+That was the first thing. It was nothing. There was no chakra in the paving, none in the houses, none in the old lamps, which burned on something that was not chakra and never had been. Hamura's people had built a city that her eyes could pass through like glass. In November she had stood in it, looking. Now she kept her back near a wall.
 
 Round the kunai the stone was clean.
 

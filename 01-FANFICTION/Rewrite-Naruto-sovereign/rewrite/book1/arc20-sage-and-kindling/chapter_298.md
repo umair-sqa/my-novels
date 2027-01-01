@@ -182,7 +182,7 @@ She held out her palm. The leaf she'd been carrying for a month was on it, worn 
 
 "It's like that," she said.
 
-The Cloud woman looked at the leaf for a long time.
+The Cloud woman looked at the leaf.
 
 "My captain's going to ask how many," she said.
 

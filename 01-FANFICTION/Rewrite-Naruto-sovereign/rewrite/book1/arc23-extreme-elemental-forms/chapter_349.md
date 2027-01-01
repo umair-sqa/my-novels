@@ -166,7 +166,7 @@ The brat reached for him.
 
 He wanted more than the chakra. He wanted Kurama. The brat put out his hand in the red room behind his breastbone, the gray hand, the one that couldn't feel, and held it open, and waited.
 
-Kurama stared at it a long time.
+Kurama stared at it.
 
 The brat's whole life. Before that, a hundred years of snapping at everything that walked. Before that, the old man's hands, and the long grass, and something bigger going by.
 

@@ -130,7 +130,7 @@ The pewter was there, and the rings, but scorched dull at the rim, a pot left to
 
 His right eye was red. Three tomoe, turning slowly. Only three. Itachi's pattern was gone from it, and the black fire, and the room.
 
-Sakura's gaze stayed on the red eye a long while.
+Sakura's gaze stayed on the red eye.
 
 "You gave it," she said.
 
@@ -150,7 +150,7 @@ Sakura put her hand on his knee.
 
 Sasuke said nothing. But he put his free hand down over hers on his knee, and held it there.
 
-They sat like that for a while. Sakura's hand under his, and his other arm round Naruto, and Naruto asleep. Kakashi had folded down beside the chair, spine to its leg, eyes shut.
+They sat like that. Sakura's hand under his, and his other arm round Naruto, and Naruto asleep. Kakashi had folded down beside the chair, spine to its leg, eyes shut.
 
 Hashirama breathed slowly against the rock, if a summoned body breathed. Out beyond the green skin the gray flakes of the tree came down through the sunlight onto the crater, very slowly.
 
@@ -184,11 +184,11 @@ At the dead trunk. At the dark gate. At the gray flakes of the tree drifting dow
 
 Naruto woke at what would have been dawn.
 
-Sakura felt him move under her hand and was awake at once. He opened his eyes. Blue. Clear. He looked up at the ceiling of the gallery for a while, blinking. Then he turned his head on Sasuke's knee and found Sasuke above him.
+Sakura felt him move under her hand and was awake at once. He opened his eyes. Blue. Clear. He looked up at the ceiling of the gallery, blinking. Then he turned his head on Sasuke's knee and found Sasuke above him.
 
 At the scorched rings in his left eye.
 
-His gaze rested there a long while.
+His gaze rested there.
 
 "Huh," he said.
 
@@ -202,7 +202,7 @@ His gaze rested there a long while.
 
 "I was never moody."
 
-"You were the moodiest kid in the whole..." Naruto stopped. He was quiet for a moment, gathering breath. Then his face changed. His eyes went wide.
+"You were the moodiest kid in the whole..." Naruto stopped. He was quiet, gathering breath. Then his face changed. His eyes went wide.
 
 "Sasuke," he said. "Sasuke. I need to ask you something really important."
 

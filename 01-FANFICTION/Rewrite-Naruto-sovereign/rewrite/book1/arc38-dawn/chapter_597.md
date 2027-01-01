@@ -20,7 +20,7 @@ He stopped at the school and sat at the back of a classroom of eight-year-olds f
 
 He stopped at the well. The deep one, in the middle of the clan's houses, that Sasuke had dug himself with Naruto in the first year, before there was a land, when there was only a hill and a border stone and forty people in tents.
 
-Itachi had stood at the well a long while, one hand resting on the stone rim, looking down into the dark water.
+Itachi had stood at the well, one hand resting on the stone rim, looking down into the dark water.
 
 "You dug this," he said.
 

@@ -50,7 +50,7 @@ Footsteps behind them on the broken flagstones.
 
 Itachi came first.
 
-He walked past Naruto without a word, in his old dark cloak, arms loose. He was thinner than Naruto remembered from the war. The summoned body was cracked across one cheek. He stopped beside Sasuke and stood there for a moment, not looking at him, looking at the two white figures at the trunk.
+He walked past Naruto without a word, in his old dark cloak, arms loose. He was thinner than Naruto remembered from the war. The summoned body was cracked across one cheek. He stopped beside Sasuke and stood there, not looking at him, looking at the two white figures at the trunk.
 
 "The one with the crossed arms," said Itachi. "I'll take it."
 

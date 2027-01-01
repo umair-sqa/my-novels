@@ -48,7 +48,7 @@ The woman by the fire said nothing. Her eyes stayed on the fire. She reached ove
 
 It took Sasuke some time to get his fingers open. When he did, he smoothed the letter flat against his thigh, very carefully, and folded it, and put it away with the others.
 
-Then he went and stood in the yard too, in the rain, for a long while. The man stood ten paces off and kept quiet, which was the kindest thing anyone had done that week.
+Then he went and stood in the yard too, in the rain. The man stood ten paces off and kept quiet, which was the kindest thing anyone had done that week.
 
 ---
 

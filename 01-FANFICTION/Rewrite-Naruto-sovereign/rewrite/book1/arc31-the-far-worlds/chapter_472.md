@@ -112,7 +112,7 @@ Nobody said anything. She saw faces change. Miners who had worked the long galle
 
 The yard was silent.
 
-Then Gonpachi stepped out of the crowd, slowly, with his crushed hand hanging at his side. He looked up at her on the cart for a long moment. He took his cold pipe out of his teeth.
+Then Gonpachi stepped out of the crowd, slowly, with his crushed hand hanging at his side. He looked up at her on the cart. He took his cold pipe out of his teeth.
 
 "My father dug for your grandfather," he said. "In the Stone pits, forty years. When the old man made a bargain, the pits kept it. Even the bad ones." He turned his head and spat red dust. "Especially the bad ones. That's what Stone is."
 

@@ -64,7 +64,7 @@ Kenzō broke the seal.
 
 *Don't make anything of that.*
 
-Kenzō sat with the letter in his hand for a long moment. The rain hammered on the shingles. The jōnin in the doorway stared at the wall.
+Kenzō sat with the letter in his hand. The rain hammered on the shingles. The jōnin in the doorway stared at the wall.
 
 "Okabe," he said. "Write it all. The request about the eyes too."
 
@@ -84,7 +84,7 @@ A fishing town on the southern coast that had once been Jigen's parish sent a sh
 
 Kenzō read every one of them aloud. Okabe wrote every one of them down.
 
-Naruto came in sometime after dark, soaked to the skin, and stood dripping by the stove and listened for a while with his arms folded. He didn't interrupt. When Kenzō read out the letter from the hill village, the one about the smith and the ladders, Naruto turned toward the window and stood there with his back to the room for a long time.
+Naruto came in sometime after dark, soaked to the skin, and stood dripping by the stove and listened with his arms folded. He didn't interrupt. When Kenzō read out the letter from the hill village, the one about the smith and the ladders, Naruto turned toward the window and stood there with his back to the room.
 
 "They're all coming," he said finally, with his back still to the room.
 
@@ -156,7 +156,7 @@ Kenzō leaned his shoulder on the doorpost. Rain dripped from the eaves between 
 
 "Your name is on the land's register," Kenzō said. "In Okabe's hand. Same page as mine. That's the only list I keep." He turned his cuffed hand over, palm up, and let the boy see the edge of the old mark under the leather. "Something under this land marked us both once, and wrote us both into its books. It doesn't get to choose for us again. Neither does she."
 
-Kaito studied the cuff for a while. Then he nodded, once, and went back across the wet yard to the woodshed, and Kenzō heard him through the planks a moment later, counting rungs under his breath.
+Kaito studied the cuff. Then he nodded, once, and went back across the wet yard to the woodshed, and Kenzō heard him through the planks a moment later, counting rungs under his breath.
 
 ---
 

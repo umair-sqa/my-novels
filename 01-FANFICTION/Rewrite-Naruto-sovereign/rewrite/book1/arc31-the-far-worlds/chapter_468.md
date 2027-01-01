@@ -158,7 +158,7 @@ The girl turned her head and peered up at her. In the lamplight from the next ho
 
 "Will it come on?" she asked. "The plate?"
 
-Suzu studied the cold steel for a long moment.
+Suzu studied the cold steel.
 
 "Somebody's working on it," she said.
 

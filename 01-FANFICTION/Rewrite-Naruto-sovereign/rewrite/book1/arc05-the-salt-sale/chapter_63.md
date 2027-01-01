@@ -60,7 +60,7 @@ The crunch of her sandals carried down the beach well before she reached him; sh
 
 Her hands went back into her lap. "The apothecary behind the fish market has sold one preserving salt and one grade of silk to the same house since before I was born. Twenty-two years of slips, one buyer. The house physician." She tilted her head toward him. "He sails with the barge. He never misses a sale."
 
-Sasuke turned that over for a while.
+Sasuke turned that over.
 
 "You came here for him."
 

@@ -30,7 +30,7 @@ Kurotsuchi sat across from Minato. She had not sat back once since she came in.
 
 Beside her was Mifune of Iron, old and straight-backed, with his hands resting on the pommel of his sword. Iron had no Kage, but it had the summit's house, and nobody had suggested Mifune stay home.
 
-Then Kenzō. Then Naruto, who had come in with Kenzō and sat down beside him with a hand on his shoulder for one moment before he let go.
+Then Kenzō. Then Naruto, who had come in with Kenzō and sat down beside him with a hand on his shoulder before he let go.
 
 Then two chairs with nobody in them yet.
 
@@ -138,7 +138,7 @@ Gaara opened his eyes. He sat very still. When he spoke, his voice was quiet and
 
 "Yes," said Sasuke.
 
-Gaara watched him for a long time. Kenzō could not read them. They were pale and clear and set in dark rings, and they gave nothing back.
+Gaara watched him. Kenzō could not read them. They were pale and clear and set in dark rings, and they gave nothing back.
 
 Darui had unhooked his elbow from the back of his chair. He sat forward now with both forearms on the table and his chin on his fists. "You went to the moon," he said slowly, "and found the woman who started all of it, still alive, and you came home and planted turnips."
 

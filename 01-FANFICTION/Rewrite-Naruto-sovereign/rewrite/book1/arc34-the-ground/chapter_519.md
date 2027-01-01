@@ -122,7 +122,7 @@ The corner of Mifune's mouth moved. "Leave her a guard."
 
 "I left her two. She's feeding them."
 
-Mifune nodded. He was quiet for a while, watching the mist come up out of the gorge and drift across the far bank.
+Mifune nodded. He was quiet, watching the mist come up out of the gorge and drift across the far bank.
 
 "Your spears at the north end," he said at last. "Ten deep. My samurai in the square and the streets. Sappers on the south arches."
 

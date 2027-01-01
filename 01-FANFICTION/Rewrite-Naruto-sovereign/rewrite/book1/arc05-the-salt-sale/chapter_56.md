@@ -134,7 +134,7 @@ The soldiers who'd held this tower had left their names on the plaster by the he
 
 Every name on the wall came from somewhere else. Rain had only owned the hill.
 
-He sat with that for a while. He thought about a man in a ruined field at the end of a war, holding a world in his hand and deciding to put it down. He thought about the cookfires on the plain to the north, and everyone there getting on with the day without him. He found he didn't want to scratch his own name on anything.
+He sat with that. He thought about a man in a ruined field at the end of a war, holding a world in his hand and deciding to put it down. He thought about the cookfires on the plain to the north, and everyone there getting on with the day without him. He found he didn't want to scratch his own name on anything.
 
 Twice he got up and went to the window. Twice he made himself sit down again. Naruto would have laughed at him. Naruto would have gone down the hill at noon, shouting, and probably made friends with them by supper.
 

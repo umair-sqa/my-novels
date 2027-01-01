@@ -80,7 +80,7 @@ Masu walked round him twice. She tugged at a strap and made a mark on a plate wi
 
 "From you. A little. They spread a blow out over the whole plate, so a hand that hits you hits all of you at once, and your back takes some of it and your legs take some of it. If something tries to hold you by the arms, the bracers get hot. Very hot. You won't feel it. Whatever's holding you will."
 
-Kaito looked down at the bracers for a long moment.
+Kaito looked down at the bracers.
 
 "They tried to carry me," he said. "In the gallery. They tried to pick me up and carry me into the wall."
 
@@ -136,7 +136,7 @@ Masu looked up.
 
 The Smith was standing in the doorway.
 
-It had to stoop to look in. It stayed there for a moment with one long stained hand on the doorframe, and its gentle brown eyes went round the hall slowly: the six hearths, the hoods, the tools on their racks, the dark anvil, the armor on the long table.
+It had to stoop to look in. It stayed there with one long stained hand on the doorframe, and its gentle brown eyes went round the hall slowly: the six hearths, the hoods, the tools on their racks, the dark anvil, the armor on the long table.
 
 A man looks that way at a house he used to live in. It touched nothing.
 

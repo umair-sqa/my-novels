@@ -116,7 +116,7 @@ Behind them, the guardroom door opened and Mei came out onto the wall, pulling h
 
 "The Council decides," said Ren. "I find them. I don't judge them."
 
-"Good." Mei's lips pressed thin. "If it were up to me, I'd put them in a boat and push it out past the chain and let the fog have them. Eleven of my people. On my harbor." She was quiet for a moment. "Which is why it's not up to me."
+"Good." Mei's lips pressed thin. "If it were up to me, I'd put them in a boat and push it out past the chain and let the fog have them. Eleven of my people. On my harbor." She was quiet. "Which is why it's not up to me."
 
 Chōjūrō glanced at her, and then away, and his big hands tightened on the strap of his sword.
 

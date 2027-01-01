@@ -160,7 +160,7 @@ At the twenty-second post there was something on the road.
 
 Sasuke saw it first. He put his arm out, flat, and she stopped behind it, and they stood still.
 
-It lay across the middle of the road twenty paces ahead. Something long and pale, with a dull shine to it, curled on its side in the gray light. For a long moment nobody moved.
+It lay across the middle of the road twenty paces ahead. Something long and pale, with a dull shine to it, curled on its side in the gray light. Nobody moved.
 
 Then Sasuke walked forward to it, slowly, and crouched.
 

@@ -150,7 +150,7 @@ Hisame took it. She didn't look away and she didn't make an excuse.
 
 Suzu had shifted under the blankets. She'd let go of one of the stones. Her hand came out from under the wool, slowly, over the edge of the cot, and hung there in the air above the woman's head.
 
-Hisame stared up at it. For a long moment she seemed unable to believe it was meant for her.
+Hisame stared up at it. She seemed unable to believe it was meant for her.
 
 Then she reached up and took it.
 

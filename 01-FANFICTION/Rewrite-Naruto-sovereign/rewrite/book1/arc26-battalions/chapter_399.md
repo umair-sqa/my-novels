@@ -144,7 +144,7 @@ Madara sat on the crest among the tall stems, leaning on a rock and his arms on 
 
 Sasuke stopped a few paces off.
 
-Neither of them said anything for a while. A hawk hung over the plain on the evening wind, turning in slow circles above the empty rings, and dropped, and rose again with nothing. Below them, the last of the First went in through the doors. The singing had stopped, but somewhere a few of them were still humming it.
+Neither of them said anything. A hawk hung over the plain on the evening wind, turning in slow circles above the empty rings, and dropped, and rose again with nothing. Below them, the last of the First went in through the doors. The singing had stopped, but somewhere a few of them were still humming it.
 
 "I watched Hashirama's army go out once," said Madara. "From a hill like this one." He didn't look round. "They were all of them his. Every one. He'd have died for any of them, and they knew it, and they'd have died for him." He breathed out through his nose. "A family that owned swords. We called it an army."
 

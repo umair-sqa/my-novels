@@ -131,7 +131,7 @@ For a while neither of them said anything. Down in the yard, Kaito was sitting o
 
 "Akane. She's teaching them the numbers. She took the first sheet from Okabe this morning and walked it out on the drill yard. Every run, every stop. She makes them do it with their eyes shut."
 
-Sasuke turned his head and watched the drill yard for a while. The Reds were shapes in the dusk, moving in a slow line, stopping all together, turning all together.
+Sasuke turned his head and watched the drill yard. The Reds were shapes in the dusk, moving in a slow line, stopping all together, turning all together.
 
 "Why?"
 
@@ -173,7 +173,7 @@ She turned on her heel without opening her eyes and walked the next. The Reds ca
 
 Twice someone stumbled. Nobody laughed.
 
-At the far fence Akane stopped, opened her eyes and stood a long moment with her hand flat on the rail. Then she walked back to the start and began again.
+At the far fence Akane stopped, opened her eyes and stood with her hand flat on the rail. Then she walked back to the start and began again.
 
 ---
 

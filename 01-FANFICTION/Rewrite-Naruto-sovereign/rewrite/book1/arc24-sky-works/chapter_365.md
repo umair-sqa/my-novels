@@ -14,7 +14,7 @@
 
 "Twenty-five clones, no forms, no sage chakra, nothing out of the fox. You eat every three hours whether you want to or not. You come home every night to sleep in a bed. And if I see the gray past your elbow on the ninth, I'll put you in my ward and lock it from the outside."
 
-Naruto looked at her for a moment. Then he grinned.
+Naruto looked at her. Then he grinned.
 
 "Thirty," he said.
 

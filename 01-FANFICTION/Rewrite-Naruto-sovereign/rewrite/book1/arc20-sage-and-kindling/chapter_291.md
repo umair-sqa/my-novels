@@ -132,7 +132,7 @@ He nodded out of the window, north, toward the gray.
 
 "There's one more in our own world. On the land. I felt it, the morning I came back through. The grove." He hesitated. "I think. I need to sit there. I need longer."
 
-Nobody said anything for a moment.
+Nobody said anything.
 
 "Then the land's the fourth," said Naruto slowly, "and this is the fifth. If he's right." And his gray fingertips tapped once on his knee, and stopped.
 

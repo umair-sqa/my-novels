@@ -62,7 +62,7 @@ Hashi stared at her.
 
 "And then we'll come back for him. When this is over. And take him somewhere with grass." She held out her hand. "I promised him I'd look after you. Both of you. I can't do it if you stay here."
 
-Hashi studied her hand for a long time. Then he got up off the floor, and scrubbed his face with a sleeve, and climbed into her arms, and put his face into her neck.
+Hashi studied her hand. Then he got up off the floor, and scrubbed his face with a sleeve, and climbed into her arms, and put his face into her neck.
 
 Hanae got up then. Her knees cracked. She stood by the shelf with her palm flat on the gray blanket, and then bent and kissed the cloth over her husband's forehead, once, quickly.
 
@@ -152,7 +152,7 @@ He was covering them. He had been covering them all night.
 
 "Yes."
 
-The girl was quiet for a moment, looking through the clear stone.
+The girl was quiet, looking through the clear stone.
 
 "He gave Hashi the pot," she said. "Our father's pot. Hashi's carrying it. He won't let anybody else."
 

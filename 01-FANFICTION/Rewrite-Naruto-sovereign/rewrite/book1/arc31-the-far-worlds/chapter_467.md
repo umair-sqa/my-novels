@@ -106,7 +106,7 @@ Hisame turned her head. Suzu's face was set hard. Her jaw was clenched so tight 
 
 "Four hundred people," Hisame said quietly. "Nagisa and her girl. Ibuki. The old salt cutter who taught me to read the crust. Saeko's crews." She held up one ruined blue hand. "I'm the last of the Yuki, Suzu. My whole clan died so that this would be in somebody's hands when it was needed. It's needed."
 
-Suzu said nothing for a long moment. Her eyes were wet. She blinked hard and the Sharingan turned and steadied.
+Suzu said nothing. Her eyes were wet. She blinked hard and the Sharingan turned and steadied.
 
 "A rope," Suzu said finally. Her voice cracked on it. "You take a rope. I hold the other end. And when I pull, you come up. You come up, Hisame."
 
@@ -126,7 +126,7 @@ Mei turned and saw them. Her eyes went to Hisame's hands, and her face changed.
 
 "The roots," Hisame said. "Under the north edge. If I can freeze a keel under it, the Glass Tide can push against it. It'll come up level."
 
-Mei held her gaze for one breath. Then she nodded.
+Mei held her gaze. Then she nodded.
 
 "Saeko," Mei said. "Your best rope."
 

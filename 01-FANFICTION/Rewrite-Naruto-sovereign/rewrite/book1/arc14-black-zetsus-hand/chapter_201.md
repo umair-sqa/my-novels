@@ -160,7 +160,7 @@ Naruto crouched in front of the bench so his eyes were level with the slate. Bot
 
 She touched the frame. "None of my pupils know this form. I never taught it."
 
-Sasuke's eyes had changed. The rings stood in both, steady. He looked at the slate for a long time without moving.
+Sasuke's eyes had changed. The rings stood in both, steady. He looked at the slate without moving.
 
 "There's chakra in it," he said. "Very little. A thread's worth. It ends in the stone."
 

@@ -108,7 +108,7 @@ Kurotsuchi was quiet for a moment.
 
 "If they come up through the galleries, there's no anybody when the ring comes back."
 
-Gonpachi studied her face for a long breath. Then he knocked his pipe out against the bucket and stood.
+Gonpachi studied her face. Then he knocked his pipe out against the bucket and stood.
 
 "I'll get the deep gang," he said.
 

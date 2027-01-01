@@ -112,7 +112,7 @@ Naruto was grinning. It was a small grin, and it reached his eyes, and it had no
 
 He looked up at Sasuke.
 
-Sasuke held his gaze a long moment. His jaw worked. Then he sat back down, hard, and folded his arms again.
+Sasuke held his gaze. His jaw worked. Then he sat back down, hard, and folded his arms again.
 
 "Vote," Sasuke said. "We'll listen. Same as you listened to them."
 
@@ -172,7 +172,7 @@ Homura did not argue. He sat with Koharu's hand on his sleeve and stared at the 
 
 Mifune turned his head toward Sasuke and waited.
 
-Sasuke was silent for a breath. Then he nodded too.
+Sasuke was silent. Then he nodded too.
 
 "Starting tonight," he said.
 

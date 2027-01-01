@@ -198,7 +198,7 @@ Kurotsuchi turned. "That isn't yours to say alone."
 
 "Closing them tells whoever is up that road that one look through a window is enough to send us all down into the cellar. And it leaves three hundred and forty people at Greenreach on the far side of a door with no way home." He turned his head. "They don't need our gates, Kurotsuchi. Nobody came down that road through a gate."
 
-Kurotsuchi held his eyes for a long breath. Then she sat down.
+Kurotsuchi held his eyes. Then she sat down.
 
 Naruto, beside him, had his arms folded and his mouth pressed shut. He caught Shikamaru looking and gave the smallest shrug.
 

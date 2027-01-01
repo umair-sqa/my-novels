@@ -146,7 +146,7 @@ Minato smiled. "Tomorrow," he agreed.
 
 Sakura came up the quarry road at a run twenty minutes later, with her bag over her shoulder and her hair coming down.
 
-She went straight past Masu without a word and down the slope, and stood in front of Sasuke, and cupped his jaw and tipped his face up to the light. He stood still for it. She cleared the blood from his cheek with a thumb and looked into the right eye for a long breath.
+She went straight past Masu without a word and down the slope, and stood in front of Sasuke, and cupped his jaw and tipped his face up to the light. He stood still for it. She cleared the blood from his cheek with a thumb and looked into the right eye.
 
 Then she drew the white cloth from his pocket, where she had evidently known it would be, and tied it back over the eye, tight, with a hard double knot at the back of his head.
 

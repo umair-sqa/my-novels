@@ -42,7 +42,7 @@ Toma's heart jumped once, then settled. Seventy-two. Seventy-four. Seventy.
 
 Toma let out a long breath that shook. He was sweating already, all down his back.
 
-On the third morning, before anyone else in the yard was up, he came out of the root ground with his blanket round his shoulders and knelt at the cold brazier by the gate. Sakura watched him from the step. He held a twist of straw between his fingers for a long time, frowning at it.
+On the third morning, before anyone else in the yard was up, he came out of the root ground with his blanket round his shoulders and knelt at the cold brazier by the gate. Sakura watched him from the step. He held a twist of straw between his fingers, frowning at it.
 
 Then it smoked. Then it caught.
 
@@ -128,7 +128,7 @@ She sat on her mat all night with her arms round her knees, and in the morning s
 
 On the third morning Rinka lit a lamp wick between her finger and thumb, and burst into tears, and laughed.
 
-Sakura wrote: *Link six. Took. Hands cool, short of cold.* She sat over the word *cool* for a long time.
+Sakura wrote: *Link six. Took. Hands cool, short of cold.* She sat over the word *cool*.
 
 On the fourteenth night Rinka sat behind a land boy and lit him, and it took two hundred heartbeats, and he took. Link seven. His hands were cool all three days. On the third day he lit nothing. On the fourth he lit a match by snapping his fingers, once, and then couldn't do it again till evening.
 

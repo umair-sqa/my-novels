@@ -74,7 +74,7 @@ Naruto thought about it.
 
 "I help," he said. "Wherever. I built a country with Sasuke. I go to other worlds and talk to things that want to eat us. I teach the kids in the land how to do sage stuff. I fight." He shrugged. "I'm good at helping."
 
-Jiraiya studied him for a long moment. The grin went softer.
+Jiraiya studied him. The grin went softer.
 
 "Show me," he said.
 
@@ -88,7 +88,7 @@ Jiraiya sat on the rock below him and looked up, with his mouth a little open.
 
 Naruto let it go. The gold faded. He sat back down, a little sheepish.
 
-Jiraiya was quiet for a while. Then he reached over and put his big cracked hand on top of Naruto's head and ruffled his hair, roughly, just as he used to when Naruto was twelve, and left his hand there.
+Jiraiya was quiet. Then he reached over and put his big cracked hand on top of Naruto's head and ruffled his hair, roughly, just as he used to when Naruto was twelve, and left his hand there.
 
 "Good," he said. His voice did something. "Good. That's... good, kid."
 
@@ -110,7 +110,7 @@ Nagato did not come any closer. He stopped where he was. His thin fingers curled
 
 "Sensei," he said. Just that.
 
-Jiraiya stood very still. Then he walked across the twenty paces, not fast, his big bare feet in the moss, and stopped in front of the bowed figure. He stood there for a breath.
+Jiraiya stood very still. Then he walked across the twenty paces, not fast, his big bare feet in the moss, and stopped in front of the bowed figure. He stood there.
 
 Then he reached out and flicked Nagato hard in the middle of the forehead with one finger.
 
@@ -122,7 +122,7 @@ Nagato opened his mouth.
 
 "And this," said Jiraiya, and put his arms around him, and held on.
 
-Nagato stood rigid in his arms for a long moment, his hands out to the sides. Then his hands came up, slowly, and took hold of the back of Jiraiya's coat in two fists, and he bent his head down onto his teacher's shoulder, and his thin shoulders began to shake.
+Nagato stood rigid in his arms, his hands out to the sides. Then his hands came up, slowly, and took hold of the back of Jiraiya's coat in two fists, and he bent his head down onto his teacher's shoulder, and his thin shoulders began to shake.
 
 Over Jiraiya's arm, Naruto caught Konan's eye. Her calm face was wet. She lifted her one hand, the paper fingers spread, and pressed it flat against her own chest.
 

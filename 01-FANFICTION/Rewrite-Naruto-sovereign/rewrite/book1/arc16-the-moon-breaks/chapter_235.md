@@ -32,7 +32,7 @@ Where the gold went back in, the walkers swayed and steadied. They stayed asleep
 
 "How long can he do that?"
 
-Kurama was quiet for a moment, somewhere under Naruto's ribs. The great slow breath of him moved through Naruto's chest.
+Kurama was quiet, somewhere under Naruto's ribs. The great slow breath of him moved through Naruto's chest.
 
 *Look at him,* said the fox.
 
@@ -136,7 +136,7 @@ Okabe wrote that.
 
 "Also," said Naruto, "Kurama wants it on the paper that it was him. The chakra. Him. He was very clear."
 
-Okabe's brush stopped. He looked at Naruto over his spectacles, and then, for a long moment, at the place on Naruto's belly where the fox was.
+Okabe's brush stopped. He looked at Naruto over his spectacles, and then, at the place on Naruto's belly where the fox was.
 
 Then he wrote, in his neat square hand, a line Naruto could read upside down: *The Nine-Tails, by his own request, gave his chakra to Madara Uchiha at the tree, 30 June.*
 
@@ -160,7 +160,7 @@ He had Sakura's dressings on both eyes now and his sword unslung and planted poi
 
 Madara breathed out through his nose, the corner of his mouth lifting once.
 
-Akane came at sunset. She stood at the edge of the circle, the iron fork at her hip and Haruka's cane in her fist, and watched Madara for a long while in silence. Her face was scraped and swollen. Her jaw stayed locked, and her eyes stayed on Madara.
+Akane came at sunset. She stood at the edge of the circle, the iron fork at her hip and Haruka's cane in her fist, and watched Madara in silence. Her face was scraped and swollen. Her jaw stayed locked, and her eyes stayed on Madara.
 
 "Why are you doing this?" she said at last.
 
@@ -186,7 +186,7 @@ Around two Madara said, without opening his eyes, "You were shorter."
 
 "I'm still loud," said Naruto.
 
-"Yes." Madara was quiet for a while. "I thought about that, on the mountain. A great deal. Why you kept getting up." His hands shifted on the bark. "I never found the answer. I think now perhaps there was no answer. You simply did."
+"Yes." Madara was quiet. "I thought about that, on the mountain. A great deal. Why you kept getting up." His hands shifted on the bark. "I never found the answer. I think now perhaps there was no answer. You simply did."
 
 Naruto had no idea what to say to that. So he said nothing, and kept his hand on Madara's back, and felt Kurama, under his ribs, very quietly, listening.
 

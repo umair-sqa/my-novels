@@ -8,7 +8,7 @@ The rain stopped a little before dawn. It ran out more than it ended, the hard d
 
 Akane sat on the curb of the long-house well with her mother's cane across her knees.
 
-She had picked it up out of the mud at some point in the night. She had no memory of doing it. The ash wood was slick and cold, and somebody had wiped the worst of the mud off the handle, which meant somebody had come and stood beside her for a while. Probably Ren.
+She had picked it up out of the mud at some point in the night. She had no memory of doing it. The ash wood was slick and cold, and somebody had wiped the worst of the mud off the handle, which meant somebody had come and stood beside her. Probably Ren.
 
 Twenty paces from the porch steps to the well. She had walked them eleven times since midnight. Twenty every time.
 
@@ -52,7 +52,7 @@ Nanami's eyes were red at the rims. Her hair had dried in rats' tails. She had a
 
 "We stopped," she said. "She said stop. We stopped."
 
-Akane studied them, one and then the other, for a long breath.
+Akane studied them, one and then the other.
 
 She thought about the drill yard, all winter, frost on the posts and her mother on the bench with her cane, calling the steps.
 

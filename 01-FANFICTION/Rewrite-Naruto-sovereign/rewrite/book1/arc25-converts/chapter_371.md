@@ -32,7 +32,7 @@ He smiled at that. It was a pleasant smile. It stopped well short of his eyes.
 
 He came and squatted down by the hearth, across the coals from her, and held out his closed hand. When he opened it there was a seed in the palm. Black. Smooth. About the size of a plum stone. In the dark kitchen it gave off a faint warmth she could feel on her face from where she sat.
 
-Hatsu sat over it without a word for a long while.
+Hatsu sat over it without a word.
 
 "From the tree," she said.
 
@@ -90,7 +90,7 @@ He talked about the Leaf man by the tree with his lantern. About the register, a
 
 "He didn't see me," said the fisherman mildly. "Two winters."
 
-Gonzō stopped. The two men faced each other across the table for a long moment, and something in Gonzō's big face went still.
+Gonzō stopped. The two men faced each other across the table, and something in Gonzō's big face went still.
 
 Mitsu said nothing at all. She stood by the stairs in her shawl, hands clasped at her waist, watching her sons.
 
@@ -104,7 +104,7 @@ Kanta said, "What does it do?"
 
 "Eyes?" said Ryōji. He was still holding his wrist. "Like his? Like the Uchiha's?"
 
-The fisherman's pale eyes rested on the thin boy for a moment, kindly. "Better," he said.
+The fisherman's pale eyes rested on the thin boy, kindly. "Better," he said.
 
 ---
 
@@ -136,7 +136,7 @@ She had seen her husband buried in the Count's ground, and her daughter, and two
 
 And then a boy with a bleeding eye had come and burned it all down and called it freedom.
 
-She hadn't wanted freedom. She had wanted her place. She had stood in her own doorway with her stick across it and said so, and the boy had stood there a long time with that terrible ringed eye on her, and then lowered his head and gone away. He'd left her the brand. He'd left her the door. And the lane had left her alone ever since.
+She hadn't wanted freedom. She had wanted her place. She had stood in her own doorway with her stick across it and said so, and the boy had stood there with that terrible ringed eye on her, and then lowered his head and gone away. He'd left her the brand. He'd left her the door. And the lane had left her alone ever since.
 
 "Gonzō," she said. "Get the small pot."
 

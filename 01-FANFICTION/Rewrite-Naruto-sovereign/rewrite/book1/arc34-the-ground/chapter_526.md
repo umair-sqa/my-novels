@@ -80,7 +80,7 @@ Sasuke did not move. Out in the dark, the crowd walked.
 
 Slowly, Sasuke came away from the window. He pulled a stool out from under the table and sat on it, hard, and put his hands flat on the wood.
 
-Out in the dark, the crowd stopped. It hung there for a long breath, at the edge of the fields. Then it turned back north, toward the Gate Hall, and walked.
+Out in the dark, the crowd stopped. It hung there, at the edge of the fields. Then it turned back north, toward the Gate Hall, and walked.
 
 Sasuke let out a breath through his teeth. His hands on the table had made fists.
 
@@ -102,7 +102,7 @@ She told him as she had told Okabe, years ago, in this house, with the Count's l
 
 "This time we do it from the other end. Natsu reads the name. I find the thread from the name, through my own brand, because mine's on the same leash. You see it with the left eye and cut it there, at the person's end, where it's thin. It should cost less."
 
-For a long moment Sasuke held her gaze. Then he dragged the bandage off his left eye.
+Sasuke held her gaze. Then he dragged the bandage off his left eye.
 
 The eye under it was the color of old pewter, ringed, ringed again, the rings turning slowly. The skin around it was bruised black and the lid was swollen. A thread of blood ran from the inner corner and he wiped it with his thumb.
 

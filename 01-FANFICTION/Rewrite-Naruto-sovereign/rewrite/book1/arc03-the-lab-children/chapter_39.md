@@ -306,7 +306,7 @@ Naruto's eyebrows rose. "That's a terrible way to put it."
 
 Naruto's grin came back. "I'll find one."
 
-He stepped forward and caught Sasuke's shoulder in a hard grip. Sasuke's hand closed over his wrist. They held there for a moment, then let go.
+He stepped forward and caught Sasuke's shoulder in a hard grip. Sasuke's hand closed over his wrist. They held there, then let go.
 
 Naruto turned toward the eastern road.
 

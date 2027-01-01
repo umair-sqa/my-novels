@@ -82,7 +82,7 @@ Nobody said anything.
 
 Then Ishiki got up from the table, slowly, on his stick, and came round it, and took her two gray hands in his old ones.
 
-He held them for a long moment. His soft brown eyes closed. Kurotsuchi felt him listening through her fingers.
+He held them. His soft brown eyes closed. Kurotsuchi felt him listening through her fingers.
 
 "Yes," he said quietly.
 
@@ -128,7 +128,7 @@ Somebody had taken her hand in there. Near the end, when her form had nearly gon
 
 Sasuke came at dusk. Shikamaru sent for him. He came through his eye into the long hall with his right hand still bandaged, and listened to all of it standing at the window, arms crossed, watching the trunk and the five white figures at its foot.
 
-When Kurotsuchi had finished he said nothing for a while.
+When Kurotsuchi had finished he said nothing.
 
 "If I open it," he said, "it opens both ways. Whatever's on the other side can come through."
 
@@ -162,7 +162,7 @@ Its arch was cracked across the top where Sasuke had put his hand on it nine mon
 
 Sasuke went up to it and stood in front of it.
 
-He studied it a long while with his left eye. Kurotsuchi saw the rings in it turning, slowly, reading the seal he had laid there, reading the road behind it, the long dark road to Cedarfall.
+He studied it with his left eye. Kurotsuchi saw the rings in it turning, slowly, reading the seal he had laid there, reading the road behind it, the long dark road to Cedarfall.
 
 "It's still there," he said quietly. "The road. Thin. Overgrown. Something's grown into it from the other side."
 

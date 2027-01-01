@@ -72,7 +72,7 @@ The Tsuchikage's mouth fell open. Then it shut hard, and his scowl came back twi
 
 Madara turned around.
 
-He looked at them for a long moment. Then he lifted his right hand, palm out, and closed his eyes.
+He looked at them. Then he lifted his right hand, palm out, and closed his eyes.
 
 Light came out of him.
 

@@ -75,7 +75,7 @@ How the tunnelers had been working day and night to cut new passages east, towar
 
 Her voice was steady now. She had made this speech in her head all the way from Rain. "The elders sent me to ask the Council for help. Anything. A battalion. A form team. Anything."
 
-Konan was silent for a long time.
+Konan was silent.
 
 "And the Council said," she said at last.
 
@@ -143,7 +143,7 @@ Konan was very still.
 
 ---
 
-Konan came across the guardhouse to her. She stopped in front of Tsuyu and looked down at her for a long moment, at the gray hair and the patched coat and the wet face.
+Konan came across the guardhouse to her. She stopped in front of Tsuyu and looked down at her, at the gray hair and the patched coat and the wet face.
 
 Then she reached up and took the paper flower from above her ear.
 

@@ -140,7 +140,7 @@ Nobody answered her. There was nothing to say.
 
 Neji crouched beside her and put one hand on her back, between her shoulder blades, and left it there. Haruo, lying on his side in the dust with the Enjin light flickering round him, opened his eyes and looked at the three of them and closed them again, smiling.
 
-Overhead, the stars stopped falling. Up on the rim, an old man in a chair had seen the gray army go still, and lowered his hands, and Hotaru, reaching out with her own sight now and nobody else's, saw him sit back and close his eyes, and stay like that for a long time, with the cold tea at his elbow.
+Overhead, the stars stopped falling. Up on the rim, an old man in a chair had seen the gray army go still, and lowered his hands, and Hotaru, reaching out with her own sight now and nobody else's, saw him sit back and close his eyes, and stay like that, with the cold tea at his elbow.
 
 ---
 

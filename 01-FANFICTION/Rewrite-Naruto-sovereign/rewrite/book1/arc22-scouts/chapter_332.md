@@ -82,7 +82,7 @@ He was holding himself up with one hand on the ground. The other was pressed fla
 
 "Red," said Sasuke. "It's all red."
 
-Naruto crouched down by him, quickly, and laid his gray hand flat between Sasuke's shoulder blades, and kept it there while the shaking went on. Madara watched the two of them for a moment, the two heads close together, and then turned to the young one on the ground.
+Naruto crouched down by him, quickly, and laid his gray hand flat between Sasuke's shoulder blades, and kept it there while the shaking went on. Madara watched the two of them, the two heads close together, and then turned to the young one on the ground.
 
 ---
 

@@ -110,7 +110,7 @@ Naruto found his voice.
 
 "The Count," said Kirie, very low.
 
-"The Count would have been converts, if she had ever given them anything. She only promised." Ishiki watched her bent head for a while, gently. "She was always good at promising."
+"The Count would have been converts, if she had ever given them anything. She only promised." Ishiki watched her bent head, gently. "She was always good at promising."
 
 Kirie's brush had stopped. Then it moved again.
 
@@ -146,7 +146,7 @@ Kakashi said nothing. Naruto saw him file it away behind his face, with everythi
 
 ---
 
-Nobody spoke for a long time.
+Nobody spoke.
 
 Naruto stared into the fire. He could feel Kurama awake at the bottom of him, a great red weight, listening. The fox hadn't said one word since they came through the ring.
 

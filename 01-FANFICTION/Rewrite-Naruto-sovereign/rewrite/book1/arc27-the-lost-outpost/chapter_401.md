@@ -78,7 +78,7 @@ He came in at the north door with Hinata at his elbow and his coat pulled on ove
 
 Shikamaru knew what he was doing. Since the war, Naruto could stand in the land's hall and feel the whole land breathing, every person on it, every fox in the hills. Through a ring he could feel the world on the other side. He had stood at the Saltglass ring in the spring and named every one of the Mist's people on the shore by the warmth of them.
 
-His eyes stayed shut a long time.
+His eyes stayed shut.
 
 When he opened them, he didn't speak at once. Hinata had her hand on his sleeve. She was watching his face, and her own had gone pale.
 

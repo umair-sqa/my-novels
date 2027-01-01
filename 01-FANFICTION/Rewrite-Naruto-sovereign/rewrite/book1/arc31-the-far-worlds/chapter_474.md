@@ -134,7 +134,7 @@ He remembered June. The shelf. Sasuke saying *nobody move*. The great head stopp
 
 The Eel had been looking for that light ever since. He had always thought so.
 
-Now its eyes rested on him for a long time. He could feel the weight of its attention on his skin, on his hands. The faint warm prickle in his palm.
+Now its eyes rested on him. He could feel the weight of its attention on his skin, on his hands. The faint warm prickle in his palm.
 
 Then the white eyes closed, one and then the other, and the Eel sank slowly down into the storm, coil after coil, until there was nothing in the valley but cloud and the faint grumble of thunder.
 
@@ -166,7 +166,7 @@ He drew the right hand from inside his coat. He held it out between them, palm u
 
 The mark was gray. The same small closed eye, raised a little. Cold to the eye.
 
-Hikaru studied it a long moment. Then she nodded slowly and picked up her cup again.
+Hikaru studied it. Then she nodded slowly and picked up her cup again.
 
 Toki closed his hand.
 

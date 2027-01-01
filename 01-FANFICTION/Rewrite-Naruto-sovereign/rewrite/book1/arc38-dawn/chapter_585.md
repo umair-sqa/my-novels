@@ -148,7 +148,7 @@ Sasuke's head came up at that.
 
 Itachi was last.
 
-He had been listening the whole time, hands loose in his lap, and his face composed and very tired. The crack across his chest showed under the collar of his cloak, gray and deep. When Tobirama turned to him he was quiet for a while.
+He had been listening the whole time, hands loose in his lap, and his face composed and very tired. The crack across his chest showed under the collar of his cloak, gray and deep. When Tobirama turned to him he was quiet.
 
 "After," he said.
 
@@ -178,7 +178,7 @@ Down in the bowl, the summoned were scattering by twos and threes into the lampl
 
 Somebody climbed onto the rail beside him. It was Sasuke.
 
-They sat there for a while.
+They sat there.
 
 "A month," said Naruto.
 

@@ -60,7 +60,7 @@ The air was dead still, and silent. When Naruto breathed out, his breath hung in
 
 "He wasn't kidding."
 
-Hisame's crew came through with the first sledge, and the sound of the runners on the ice was very loud. Hisame walked out twenty paces from the frame and knelt and pulled off one mitten and put her bare hand flat on the ice. She stayed there a long time.
+Hisame's crew came through with the first sledge, and the sound of the runners on the ice was very loud. Hisame walked out twenty paces from the frame and knelt and pulled off one mitten and put her bare hand flat on the ice. She stayed there.
 
 "Thick," she said when she came back. Her face had changed. "Very thick. Thicker than anything on the cold world. There's no bottom I can find."
 
@@ -100,7 +100,7 @@ Minato set his posts.
 
 He went round the work at a jog with his breath trailing white behind him, and drove a kunai into the ice at each corner, and wrapped the handles in red cloth so they'd be easy to see.
 
-Sasuke stood at the frame with his hand on the seal steel. Naruto had asked him once why he always stood like that, at a new world, and Sasuke had said it was so he'd feel it if the road began to go wrong. He had his eyes shut now. Naruto watched him for a while. Nothing moved in his face.
+Sasuke stood at the frame with his hand on the seal steel. Naruto had asked him once why he always stood like that, at a new world, and Sasuke had said it was so he'd feel it if the road began to go wrong. He had his eyes shut now. Naruto watched him. Nothing moved in his face.
 
 Naruto sat down on a crate to eat.
 

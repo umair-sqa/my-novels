@@ -174,7 +174,7 @@ He looked up.
 
 His father was standing over him on the wall. The cracks across Rasa's dead face had opened wider, and a fine gray dust was sifting out of them into the wind. He was breathing hard. Gaara hadn't known the summoned could breathe hard.
 
-Rasa stood over him, silent, for what felt like a long time.
+Rasa stood over him, silent, for what felt like.
 
 Gaara waited. He did not know what for.
 
@@ -182,7 +182,7 @@ Along the walls, the Sand defenders had started to cheer. It came to him faintly
 
 Somebody was banging a pot. Somebody else was shouting his name, and then his father's, and then both together, over and over, until the whole wall had taken it up.
 
-His father turned his head and listened to it for a moment. Something moved in his cracked face.
+His father turned his head and listened to it. Something moved in his cracked face.
 
 "They're saying my name," Rasa said, wonderingly. "They used to curse it. When the gold ran out and the money ran out and the Leaf took our missions, they cursed it in the streets."
 

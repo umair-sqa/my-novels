@@ -220,7 +220,7 @@ Suzu went still across from her.
 
 Suzu pulled out the chair opposite and sat. "Read it to me."
 
-Hisame kept her palm on the back of the paper a long moment. Then she turned it over and read it aloud, flat and quick.
+Hisame kept her palm on the back of the paper. Then she turned it over and read it aloud, flat and quick.
 
 Chōjūrō wrote that the records had been examined, that the restrictions had been struck, that the village would hear the claim and open what old papers its offices still held. At the end, below the office seal, he had added one line in a smaller hand.
 
@@ -354,7 +354,7 @@ Okabe wrote it.
 
 "One more thing. Kiri's office keeps several coast houses under one district. I need the house name exactly as the packet has it."
 
-Hisame said nothing for a moment. The ice along the back wall ticked.
+Hisame said nothing. The ice along the back wall ticked.
 
 Outside the open door, footsteps crossed the lane. A gray head under a cloth cap, a sack of millet balanced on one shoulder: Shinjirō, carrying the evening's grain from the storehouse to the row houses, the way he did every day the cart ran late.
 

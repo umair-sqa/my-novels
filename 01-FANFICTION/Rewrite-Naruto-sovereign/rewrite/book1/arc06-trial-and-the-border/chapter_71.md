@@ -152,7 +152,7 @@ Karin pictured it. The cut, diagonal, shoulder to ribs. A man reaching for a coa
 
 "It was hers," she said. "Wasn't it. The girl's page."
 
-The woman turned and studied her for a while. Then she nodded once.
+The woman turned and studied her. Then she nodded once.
 
 ---
 
@@ -210,7 +210,7 @@ The woman's head came round sharply.
 
 "To Fuyu's," Karin said. "To the old man in Rain. The bench sent him to fetch a witness. One of the Cold House six. A woman off the Water coast who makes ice with her hands." She watched the woman's face. "Kanoe said ask her about the sister."
 
-For a long moment the woman said nothing at all. Behind her, the sleeping man sighed and shifted against the stone.
+The woman said nothing at all. Behind her, the sleeping man sighed and shifted against the stone.
 
 "The swordsman read her page by the fire," the woman said quietly. "He kept it. Then he went north, straight to the hut where the ice-maker sleeps." She paused. "You see why."
 

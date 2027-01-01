@@ -22,7 +22,7 @@ One White, a big round-faced farm boy from the south fields called Gonta who gri
 
 They sat cross-legged in a half circle among the roots, a few paces from Jūgo, close enough to be inside what Karin called the thick part. Tane sat at the table under the awning with the green book. Sakura walked behind the half circle with her sleeves rolled.
 
-"Breathe," Jūgo said, without opening his eyes. "That's all. Breathe. You'll feel it. It's sweet. When it comes in, let it come. When it's in, let it go. Down. Through your seat, through your feet. Into the root you're sitting on." He was quiet for a moment. "Don't keep it. Whatever you do, don't keep it. You'll want to. It feels good to keep. Let it go."
+"Breathe," Jūgo said, without opening his eyes. "That's all. Breathe. You'll feel it. It's sweet. When it comes in, let it come. When it's in, let it go. Down. Through your seat, through your feet. Into the root you're sitting on." He was quiet. "Don't keep it. Whatever you do, don't keep it. You'll want to. It feels good to keep. Let it go."
 
 They breathed.
 
@@ -46,7 +46,7 @@ He looked down. The tips of his fingers were gray to the first crease, like Naru
 
 "Let it go," Jūgo said, very calm, eyes still shut. "Down. Into the root. You're holding it in your hands. Put your hands flat on the wood."
 
-Gonta put his palms flat on the white root. Tane watched the gray. For a long breath it stayed. Then, slowly, from the nails back, it drained out of his fingertips, the way color drains out of a pressed thumbnail when you let go of it, and his own brown skin came back.
+Gonta put his palms flat on the white root. Tane watched the gray. It stayed. Then, slowly, from the nails back, it drained out of his fingertips, the way color drains out of a pressed thumbnail when you let go of it, and his own brown skin came back.
 
 "Huh," said Gonta.
 

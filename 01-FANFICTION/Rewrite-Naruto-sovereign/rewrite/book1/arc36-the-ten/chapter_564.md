@@ -104,7 +104,7 @@ Hashirama looked down at the face against his shoulder. Burned on one side. Peac
 
 "I have him," he said. "I'm taking him home."
 
-The relay stayed quiet a long while.
+The relay stayed quiet.
 
 *Sasuke's asking,* said Shikamaru at last, very quietly. *He's been asking since the light went out. What do I tell him?*
 
@@ -182,7 +182,7 @@ The sandals. Paired on the stone, toes out, where he had left them.
 
 "Yes," said Hashirama.
 
-Madara's eyes rested on them a long moment. Something happened at the corner of his mouth. It might have been a smile. Hashirama had seen him smile perhaps four times in his life, and he was never sure afterward that he had.
+Madara's eyes rested on them. Something happened at the corner of his mouth. It might have been a smile. Hashirama had seen him smile perhaps four times in his life, and he was never sure afterward that he had.
 
 "Good," said Madara. "Then I'm back."
 

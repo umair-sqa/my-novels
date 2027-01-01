@@ -204,7 +204,7 @@ Shun was counting the Reds. Seven standing, five down. Three of the five moving.
 
 "I meant the other kind," said Tsugumi.
 
-Shun was quiet for a moment.
+Shun was quiet.
 
 Tsugumi opened her good eye and looked sideways at Akane's hands, which were shaking, and red, and still faintly warm.
 

@@ -94,7 +94,7 @@ Naruto argued for clause five as if his life hung on it. Twice Kurotsuchi tried 
 
 "You ask," he said the second time. He was not shouting. "And if it says no, you go. That's it. I'm not signing anything that says different."
 
-Kurotsuchi studied his face for a long moment. Then she struck out her change with one line of her pen.
+Kurotsuchi studied his face. Then she struck out her change with one line of her pen.
 
 At noon they ate rice and pickles and hot soup at the table, without leaving it.
 
@@ -156,7 +156,7 @@ Mifune bowed to her, as he would have bowed to a Kage.
 
 "I'm asking."
 
-She studied him for a moment.
+She studied him.
 
 "Amane," she said.
 

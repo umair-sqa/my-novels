@@ -178,7 +178,7 @@ Then the wind took it, and it drifted out across the bay toward the horizon, and
 
 ---
 
-Mei stood at the end of the breakwater a long time.
+Mei stood at the end of the breakwater.
 
 Chōjūrō stood beside her. Karin had sat down on the wall with her back to the sea and her eyes shut. Five, Chōjūrō thought. Five of twelve. Seven left.
 

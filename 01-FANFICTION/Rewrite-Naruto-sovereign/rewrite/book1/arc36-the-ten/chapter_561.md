@@ -208,6 +208,6 @@ Madara looked at her. Then past her, at the four thousand, at the boy with the k
 
 Hashi, at Suzu's side, began to cry.
 
-The gallery stayed silent for a long time. Then Kozue unfolded her arms, and turned round to the people behind her, and said in her gate-slamming voice: "You heard him. Pack."
+The gallery stayed silent. Then Kozue unfolded her arms, and turned round to the people behind her, and said in her gate-slamming voice: "You heard him. Pack."
 
 Madara had sent the clan away.

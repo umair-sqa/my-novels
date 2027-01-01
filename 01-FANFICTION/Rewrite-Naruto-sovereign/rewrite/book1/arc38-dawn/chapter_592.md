@@ -116,7 +116,7 @@ It came through the ring. It was the only thing of the Tide's that ever came thr
 
 The paper darkened in a small round blot. And when the blot dried, which it did in a breath, much faster than water should, a mark was left behind in the fibers of the paper. A ring of fine lines, like the rings of a tree, or of a ripple.
 
-Homura bent over it with his lens for a long time. Then he straightened, and hit the floor once with his cane, and said, "Accepted."
+Homura bent over it with his lens. Then he straightened, and hit the floor once with his cane, and said, "Accepted."
 
 ---
 

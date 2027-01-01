@@ -126,7 +126,7 @@ Naruto was up on his knees. He was grinning, white-faced, blood at the corner of
 
 "Thirty-two."
 
-Naruto laughed, and coughed, and smeared the blood off his chin with a knuckle. His eyes went inward for a moment, listening.
+Naruto laughed, and coughed, and smeared the blood off his chin with a knuckle. His eyes went inward, listening.
 
 "Kurama says thanks."
 

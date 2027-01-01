@@ -108,7 +108,7 @@ She drew three signs in the clan's hooked numerals. She drew them from memory. S
 
 The monk bent over the paper.
 
-He stayed bent over it a long time. Then he raised his eyes to her face, and then lowered them to her right hand, the burned one, curled in her lap in its half fist.
+He stayed bent over it. Then he raised his eyes to her face, and then lowered them to her right hand, the burned one, curled in her lap in its half fist.
 
 "Where did you get it?" he asked.
 
@@ -148,7 +148,7 @@ Then he said, "Well?"
 
 She told him. All of it. The edges. Asel and Dun and the blind man and the baby. The three signs. She took the folded paper out of her coat and opened it on her knee and showed him.
 
-Toma studied the signs for a while. He had big boatman's hands with tar in the creases that never quite came out, and he turned one of them over and laid it palm up on his knee beside hers.
+Toma studied the signs. He had big boatman's hands with tar in the creases that never quite came out, and he turned one of them over and laid it palm up on his knee beside hers.
 
 "So you were a seed," he said. "In their book."
 
@@ -160,7 +160,7 @@ Kirie raised her head.
 
 "You're here," Toma said. "Nowhere near a row or a field. Here, above the chandler's, with fish bones in your bowl." He took the paper off her knee, folded it, and fed it into the stove, and they both watched the edges curl black. "That's the only address there is."
 
-She sat quiet for a while. Then she rose, crossed to the shelf by the window where she kept her own things, and took down a book she had bought in the autumn from the stationer in the Leaf and never used, because it had seemed too good to use. Thick paper. Blue boards. Sewn by hand.
+She sat quiet. Then she rose, crossed to the shelf by the window where she kept her own things, and took down a book she had bought in the autumn from the stationer in the Leaf and never used, because it had seemed too good to use. Thick paper. Blue boards. Sewn by hand.
 
 She sat down at the table with it, and opened it to the first page, and smoothed the page flat with her burned hand.
 

@@ -148,7 +148,7 @@ Kanta's palm was still against the ice. Ishiki spoke to it, in the same soft lon
 
 Out in the dark, the white figure answered.
 
-Ishiki was quiet for a moment.
+Ishiki was quiet.
 
 "It says this," Ishiki said. "That the Gate-Eater is already on the road. That every gate on this world will be eaten together, whether we close them or not. If we close them ourselves, the people on the far side may come home first. If we don't, they will be left wherever they are when the gates go dark."
 
@@ -168,7 +168,7 @@ Kaito had not moved since the second term. He was looking out at the white figur
 
 Ishiki held his gaze. Then he spoke, briefly, to Kanta's hand.
 
-The white figure's head turned a fraction. Its blank white eyes rested on Kaito through the ice for a long moment.
+The white figure's head turned a fraction. Its blank white eyes rested on Kaito through the ice.
 
 Then it spoke one more time, and the words came out of Kanta's mouth in the deep even voice, and Ishiki translated them as they came, so that both voices seemed to say it together.
 

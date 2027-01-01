@@ -150,7 +150,7 @@ Above him, Hikaru whooped, a high wild sound that carried over the thunder.
 
 ---
 
-He lay on the ledge on his back for a moment, breathing.
+He lay on the ledge on his back, breathing.
 
 The rain fell up past his face. The storm muttered. His knees burned. His right hand was clenched into a fist in his lap, and something about it was wrong, and it took him a long moment to understand what.
 

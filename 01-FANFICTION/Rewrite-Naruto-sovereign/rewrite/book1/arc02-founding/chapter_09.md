@@ -72,7 +72,7 @@ The clerk unfolded it. He cleared his throat.
 
 "First. The tailed beasts are free. No village will seal them again."
 
-Over by the Sand delegation, Gaara closed his eyes for a moment. Darui let out a slow breath through his nose. Nobody objected. Naruto suspected nobody dared.
+Over by the Sand delegation, Gaara closed his eyes. Darui let out a slow breath through his nose. Nobody objected. Naruto suspected nobody dared.
 
 "Second. I will live in the land named below. No one will seek me there."
 

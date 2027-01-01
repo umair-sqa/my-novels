@@ -64,7 +64,7 @@ And at the very bottom, on the last sheet of stone, there was one knot alone, ma
 
 She showed it to Neji.
 
-He looked at it a long time. Then he said, very quietly, "That's not a word. It's a hand. Two hands."
+He looked at it. Then he said, very quietly, "That's not a word. It's a hand. Two hands."
 
 Hinata looked again. He was right. It was the outline of two hands, side by side, pressed flat. A left and a right.
 
@@ -174,7 +174,7 @@ Sasuke came up the step behind them with his sword still out and gray dust to th
 
 He stood beside the two of them on the lip of the great bowl and breathed the warm air in, once, deep, and Hinata saw his shoulders come down at last.
 
-He looked out over the lamps for a while without speaking.
+He looked out over the lamps without speaking.
 
 "Good," he said at last.
 

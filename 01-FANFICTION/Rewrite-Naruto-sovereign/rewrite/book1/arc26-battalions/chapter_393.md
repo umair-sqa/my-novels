@@ -62,7 +62,7 @@ Naruto came on the twenty-sixth. He waited by the footboard with his gray arm in
 
 "Especially then," said Naruto.
 
-Okabe shut his eyes. Naruto stood there a long time with his hand on the bedpost, and then he came round the side of the bed and laid his good palm on Okabe's ribs, very lightly, over the quilt, and left it there for a few breaths. Something gold moved under his palm and went out. Okabe's breath eased.
+Okabe shut his eyes. Naruto stood there with his hand on the bedpost, and then he came round the side of the bed and laid his good palm on Okabe's ribs, very lightly, over the quilt, and left it there for a few breaths. Something gold moved under his palm and went out. Okabe's breath eased.
 
 Naruto took his hand away and went out without a word. Natsu saw him on the stair, sitting halfway down against the plaster, his face in his good hand.
 
@@ -122,7 +122,7 @@ When the earth was in, the Iron men knelt and touched their foreheads to it, one
 
 Natsu stayed. He stayed until the crowd had gone and the gravediggers had gone, and there was nobody on the slope but him and the new mound and a crow walking along the wall. The river shone below. The town's roofs were steaming in the sun.
 
-Kenzō found him there at dusk. He came up the slope, hands tucked in his sleeves, and stood beside Natsu at the foot of the mound for a while, the two of them in the cold, saying nothing.
+Kenzō found him there at dusk. He came up the slope, hands tucked in his sleeves, and stood beside Natsu at the foot of the mound, the two of them in the cold, saying nothing.
 
 "He trained me too," Kenzō said at last. "Before you. To sign my name. I was hopeless." He raised the left hand and turned it in the last of the light. "He made me write it a thousand times. Left-handed. He sat there and counted."
 

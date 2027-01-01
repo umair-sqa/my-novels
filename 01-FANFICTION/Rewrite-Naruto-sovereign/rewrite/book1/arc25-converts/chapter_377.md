@@ -96,7 +96,7 @@ Akatsuchi stood in the doorway with his hands at his sides. He filled it. He sai
 
 Mitsu turned her head and saw him.
 
-For a long breath neither of them did anything. Then Mitsu's eyes went down to his hands. Big, scarred, open, with the dust of the bay shingle still in the cracks of the knuckles.
+Neither of them did anything. Then Mitsu's eyes went down to his hands. Big, scarred, open, with the dust of the bay shingle still in the cracks of the knuckles.
 
 "Go away," she said. Very quietly.
 
@@ -124,7 +124,7 @@ He stood a moment longer. Then: "Can you cut it?"
 
 "No." She heard how flat it sounded. "There's nothing to cut. It isn't a thread on them, Sasuke. It's them."
 
-He nodded once, short, and turned and went out of the yard into the rain. Toki looked at her for a moment and then went after him, limping.
+He nodded once, short, and turned and went out of the yard into the rain. Toki looked at her and then went after him, limping.
 
 ---
 

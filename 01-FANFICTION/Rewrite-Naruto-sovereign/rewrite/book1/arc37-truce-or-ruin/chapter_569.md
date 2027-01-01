@@ -40,7 +40,7 @@ She didn't tell Akane. Akane would only have tried to use it.
 
 "Forty."
 
-Shun was quiet for a moment. He had counted things all his life. At six he had counted the bodies in the lab so that the number would exist somewhere, and he had never stopped.
+Shun was quiet. He had counted things all his life. At six he had counted the bodies in the lab so that the number would exist somewhere, and he had never stopped.
 
 "Forty," he said. "That's what the Tide said."
 

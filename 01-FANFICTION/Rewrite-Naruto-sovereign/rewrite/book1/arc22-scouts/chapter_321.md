@@ -30,7 +30,7 @@ Kirie was at the desk with her blue book open and the brush held ready in her go
 
 The jar sat where Sasuke had left it on the fifth.
 
-He took it down. Even through the glass he could feel it. The black chip lay at the bottom, the size of a thumbnail, and the heat coming off it into his palm was the heat of a cup of tea left to stand for a while. Two weeks ago it had been the warmth of a pocket. Now it was more.
+He took it down. Even through the glass he could feel it. The black chip lay at the bottom, the size of a thumbnail, and the heat coming off it into his palm was the heat of a cup of tea left to stand. Two weeks ago it had been the warmth of a pocket. Now it was more.
 
 "When?" he said.
 

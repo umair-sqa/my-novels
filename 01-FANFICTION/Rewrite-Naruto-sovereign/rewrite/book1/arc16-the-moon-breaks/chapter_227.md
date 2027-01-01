@@ -78,7 +78,7 @@ She remembered it better than she would have liked. Sayo's voice coming low thro
 
 The tide at Shiohama, how far out it went in spring, so far you could walk to the black rocks and pick mussels off them with your fingers. A boy who would not let go of his sister's hand in the surf. A girl who laughed at gulls.
 
-Three weeks of it, every night, until one morning the guards came and the cell beside hers was empty, and Haruka had sat with her ear against the wall for a long time and heard nothing but the drip of water.
+Three weeks of it, every night, until one morning the guards came and the cell beside hers was empty, and Haruka had sat with her ear against the wall and heard nothing but the drip of water.
 
 She had never told anyone on the land. There had been no one it belonged to, until March.
 
@@ -92,7 +92,7 @@ A sound came out of Daichi that was not a word.
 
 "Yes."
 
-The will was quiet for a moment. She felt it turn its attention on her, the cold of it sharpening.
+The will was quiet. She felt it turn its attention on her, the cold of it sharpening.
 
 "Why?"
 

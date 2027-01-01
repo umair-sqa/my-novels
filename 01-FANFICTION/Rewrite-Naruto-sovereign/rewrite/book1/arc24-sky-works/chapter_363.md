@@ -100,7 +100,7 @@ Four places. Four bowls, four cups, four pairs of slim white sticks laid neatly 
 
 Round the table, four cushions. Each had a dent in it. Somebody had sat on each one.
 
-Hinata stayed on the threshold, her hand on the white frame, for a long time.
+Hinata stayed on the threshold, her hand on the white frame.
 
 "They were about to eat," she said.
 

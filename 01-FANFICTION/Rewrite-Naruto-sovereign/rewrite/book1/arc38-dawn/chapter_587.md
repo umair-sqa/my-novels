@@ -92,7 +92,7 @@ Kakashi's mouth was dry.
 
 Kakashi found that he could not answer.
 
-He stood on the seam of the bridge in the sun with his two eyes stinging and the gray boy looking up at him, patient, and after a while he put out his right hand. Haku looked at it. Then the slight gray fingers closed round it, and held it for a moment, and let go.
+He stood on the seam of the bridge in the sun with his two eyes stinging and the gray boy looking up at him, patient, and after a while he put out his right hand. Haku looked at it. Then the slight gray fingers closed round it, and held it, and let go.
 
 ---
 
@@ -188,7 +188,7 @@ Then the two bodies that had been Zabuza and Haku stood there on the bridge, emp
 
 Suzu made a small noise behind her fingers.
 
-Kakashi stood there a long time.
+Kakashi stood there.
 
 The gull came down and landed on the hilt of the cleaver and folded its wings. It cocked one bright eye at them. The sun moved. The traffic on the bridge had stopped at both ends, and people stood back by the rails at a distance and watched, and nobody came closer.
 

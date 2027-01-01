@@ -172,7 +172,7 @@ So he didn't use words. He sent down along every spark at once the only thing he
 
 ---
 
-For a long moment, nothing came back.
+Nothing came back.
 
 Naruto kept his eyes shut and waited. The plate in his fist kept ringing. Somewhere on the ring a station chief was reading out numbers in a dead flat voice, the temperature of his anchor steel falling degree by degree. Hinata's hand stayed on his back. Neji had stopped watching the ridge and was watching him instead, his veined eyes narrowed.
 

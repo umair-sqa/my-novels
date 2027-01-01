@@ -8,7 +8,7 @@ Then he sat down on the stool outside the bars and opened his notebook on his kn
 
 It was the twelfth night of the watch and his third turn at it. Shikamaru had set the schedule himself, in pencil, on the back of a supply sheet pinned to the yard door. Two to a shift, four hours each, round the clock.
 
-Toki's name was on it three times, between Minato's and Gai's. He had asked for it. Shikamaru had studied him for a moment over the sheet with his tired eyes, and then written him in.
+Toki's name was on it three times, between Minato's and Gai's. He had asked for it. Shikamaru had studied him over the sheet with his tired eyes, and then written him in.
 
 His partner tonight was a Purple named Bunta, from Akane's watch, who sat at the top of the stairs by the yard door and was asleep by eleven.
 

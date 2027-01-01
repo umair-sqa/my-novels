@@ -66,11 +66,11 @@ Daigo came through the ring at noon, with Hayato beside him and his hat in his h
 
 He was a big man, broader than his son, with the same jaw. He walked across the paddock and into the clearing without stopping, and the forty-nine moved out of his way without being asked, and he knelt down beside the boy on the bare earth by the bull and put one big hand flat on his son's chest, exactly where Tane had put hers.
 
-He stayed like that a long time.
+He stayed like that.
 
 Tane knelt on the other side and waited. She had done this more times than she could count. There was nothing to say and you didn't say it. You stayed. You were there if they looked up.
 
-Daigo kept his head down a long time. When he did look up, it was at the hat on the grass.
+Daigo kept his head down. When he did look up, it was at the hat on the grass.
 
 "He said he'd done it," he said. "The week. He told me at supper, the second week. Said Tane's people had passed him."
 
@@ -80,7 +80,7 @@ Daigo nodded slowly, as though he'd half known.
 
 "He fainted in the barley," he said, "when he was eleven. In the heat. Twice. His heart went fast and then it stopped going fast and he went down." His fingers spread a little on the still chest. "I told him to tell your people that. At the week. He said it was years ago. He said it didn't matter anymore."
 
-Tane closed her eyes for a moment.
+Tane closed her eyes.
 
 The week of stance was an hour a day for seven days, with someone from the medics counting your pulse. That was all it was. Nothing happened in it, and every volunteer said so. People asked why they had to do it at all, when they'd already passed their drill. Tane had always said: because I want to feel your heart while you're working.
 
@@ -112,7 +112,7 @@ She sat down near him and kept quiet.
 
 "He skipped the week."
 
-Naruto was quiet a long time. Behind him the bull breathed out, a long slow sigh through its nose, warm on the back of his neck.
+Naruto was quiet. Behind him the bull breathed out, a long slow sigh through its nose, warm on the back of his neck.
 
 "No more," said Naruto. "I'm stopping. Karin's stopping. Nobody gets lit until I can tell. Every time. In one touch. Before it goes in."
 

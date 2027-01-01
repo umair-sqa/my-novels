@@ -116,7 +116,7 @@ He made himself count them. He couldn't. The column went back and back along the
 
 "Down to Cloud. To the village." Darui's voice cracked. "This is the only way down on this side. If they get over the pass, there's nothing between them and the village but the old switchback road and the outer guard post. The army's on the mountain front, sixty miles south. A's there. Everybody's there."
 
-The Third Raikage stood watching the column for a long time.
+The Third Raikage stood watching the column.
 
 "How many in the village," he said.
 

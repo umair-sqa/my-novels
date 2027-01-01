@@ -62,7 +62,7 @@ Company. The clerks wrote them down, and the line moved on, and Natsu, at the he
 
 "And everyone who doesn't go home?"
 
-Natsu's inky hand lay flat on the open register for a moment.
+Natsu's inky hand lay flat on the open register.
 
 "Gets read," he said. "Afterward. Every one."
 
@@ -166,7 +166,7 @@ Shikamaru brought her tea at two in the morning. He sat down in the seat beside 
 
 "When?"
 
-Hotaru was silent for a long time.
+Hotaru was silent.
 
 "There are hundreds of the hundred in the crater," she said. "No. Less. I can feel them, like coals. And around them, so many Zetsu I can't see the rock for them. And one more." Her hands tightened in her lap. "Something under all of it. Very large. Very old. Very patient. It doesn't move. It's waiting for something."
 

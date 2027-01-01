@@ -56,7 +56,7 @@ Hashi considered this. "My father made it with salt," he said.
 
 "I know," said Hashirama. "I'm trying to make it the same. I keep getting it wrong. Your father had the trick of it, and he never told me what the trick was."
 
-The boy looked up at him for a long moment with Shinjirō's dark eyes. Then he took hold of Hashirama's sleeve, as he did every afternoon, and walked with him to the shelf where the cups were kept, holding on.
+The boy looked up at him with Shinjirō's dark eyes. Then he took hold of Hashirama's sleeve, as he did every afternoon, and walked with him to the shelf where the cups were kept, holding on.
 
 ---
 

@@ -42,7 +42,7 @@ It went the way Shikamaru had known it would go.
 
 Kurotsuchi said that Stone's sky was Stone's sky and she'd like to see somebody try to put a rock in it without asking. Chōjūrō said, more mildly, that Mist would want its own people on any stone that passed over Mist.
 
-The Raikage said nothing for a long time and then said, very loudly, that Cloud wanted its own stones, with its own crews, under its own flag, and he didn't care who owned the sky so long as Cloud owned some of it.
+The Raikage said nothing and then said, very loudly, that Cloud wanted its own stones, with its own crews, under its own flag, and he didn't care who owned the sky so long as Cloud owned some of it.
 
 Gaara, who had come straight in from Sand with the road still on his boots, said nothing at all. He sat very upright with his hands folded and listened to every word.
 
@@ -108,7 +108,7 @@ The Raikage was the first to move. His head came round to Hayashi, with an expre
 
 "I've been wanting somebody to say that to a Daimyō for forty years," he said. "Fine. Cloud's in. Put our people on your rocks, boy. I'll argue about the flag later."
 
-Kurotsuchi had her arms folded. Her eyes went to Sasuke for a long moment, and then to Naruto, still drawing, and then to the window, where the rain was running down the glass.
+Kurotsuchi had her arms folded. Her eyes went to Sasuke, and then to Naruto, still drawing, and then to the window, where the rain was running down the glass.
 
 "Stone's in," she said. "If you take my cutters."
 
@@ -152,7 +152,7 @@ Shikamaru pressed his knuckles into his closed eyes until colors came.
 
 "I know," he said. "I just wanted it to be me who said no."
 
-Sasuke turned his head and studied him for a moment. Then, unexpectedly, the corner of his mouth went up.
+Sasuke turned his head and studied him. Then, unexpectedly, the corner of his mouth went up.
 
 "Next time," he said, and went back inside.
 

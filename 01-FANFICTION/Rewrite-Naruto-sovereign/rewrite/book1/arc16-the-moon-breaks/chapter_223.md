@@ -118,7 +118,7 @@ The note had no name and no issue number. Under it, the first hand had written, 
 
 *Assistant removed from the program.*
 
-Kakashi sat with the book open on his knee for a long time.
+Kakashi sat with the book open on his knee.
 
 ---
 
@@ -174,7 +174,7 @@ Daichi's lips parted on an answer that did not come. His right hand moved toward
 
 "I know it." Daichi's voice had dropped. "I sleep one wall away from Yuzu. If it comes up out of the floor for me, it comes up beside her."
 
-Kakashi let the silence sit for a while. Down the lane, a shutter creaked in the small wind. The long-house doors were dark and shut.
+Kakashi let the silence sit. Down the lane, a shutter creaked in the small wind. The long-house doors were dark and shut.
 
 "No," he said.
 

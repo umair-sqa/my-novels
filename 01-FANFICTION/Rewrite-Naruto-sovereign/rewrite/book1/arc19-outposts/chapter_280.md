@@ -126,7 +126,7 @@ Naruto had taken his chin off his hands.
 
 "Why?" he said.
 
-Amane was quiet for a moment.
+Amane was quiet.
 
 "Because everything that has ever happened to my country," she said, "happened because somebody bigger came and stood on top of it." She unfolded her hands and laid them flat. "I don't want to be the one standing on top."
 
@@ -186,7 +186,7 @@ Naruto frowned. "We'd only be there a few weeks. Till you're set up."
 
 Nobody spoke. Mifune glanced at Sasuke. Okabe's pencil hung over the page.
 
-Sasuke watched Amane for a long moment, with that same unblinking, steady eye. Then he unfolded his arms and gave one short nod.
+Sasuke watched Amane, with that same unblinking, steady eye. Then he unfolded his arms and gave one short nod.
 
 "Write it down," he said.
 

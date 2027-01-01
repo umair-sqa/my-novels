@@ -152,7 +152,7 @@ She had made tea, a big pot of it, strong, and she set a cup in front of each of
 
 Nobody had brought the monk tea before. Sasuke saw Ishiki notice it. He saw the old man's fingers come apart and close round the cup.
 
-Sakura stood behind Sasuke's chair for a moment, looking down at the paper, at the black stone on its ring. She held still over it for the space of a breath. Then she put her hand on Sasuke's shoulder, once, and went out again, and shut the door behind her without a sound.
+Sakura stood behind Sasuke's chair, looking down at the paper, at the black stone on its ring. She held still over it for the space of a breath. Then she put her hand on Sasuke's shoulder, once, and went out again, and shut the door behind her without a sound.
 
 The Raikage picked up his cup and drained it at a swallow, though it was scalding.
 

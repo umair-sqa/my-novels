@@ -126,7 +126,7 @@ He turned his head toward Sasuke.
 
 His ringed eyes went round the table, over the bandaged faces. "It's how the moon was put there. I'd think the people who did it had the same idea."
 
-Nobody said anything for a while.
+Nobody said anything.
 
 "Even if we built them," said Gaara slowly. "Twelve houses in the dark. Twelve rocks, with sensors on them. They'd still come. We'd only see them sooner."
 
@@ -156,7 +156,7 @@ He hadn't said anything since he counted the room. He sat in the second row, at 
 
 Shikamaru turned to Ishiki.
 
-The monk thought about it for a moment. Then he lifted one bandaged hand and pointed, very gently, not at the ceiling but past it, up and to the east, toward where the moon came up at night behind those hills.
+The monk thought about it. Then he lifted one bandaged hand and pointed, very gently, not at the ceiling but past it, up and to the east, toward where the moon came up at night behind those hills.
 
 "From there," said Ishiki. "He came from there. He said the sea is very calm on that side."
 

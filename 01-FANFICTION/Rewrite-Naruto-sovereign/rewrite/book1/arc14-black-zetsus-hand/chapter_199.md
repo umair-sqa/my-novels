@@ -272,7 +272,7 @@ Sasuke stayed in the annex after they had gone.
 
 He brought the lamp to the table where she had sat and opened his eyes again. The thread showed at once, running out under the door, down through the yard, north into the ground.
 
-He watched it for a long time, until the sleet eased to rain and the rain to a slow drip off the eaves.
+He watched it, until the sleet eased to rain and the rain to a slow drip off the eaves.
 
 The current came in slow pulses, out toward the black water and back, out and back, like breathing.
 

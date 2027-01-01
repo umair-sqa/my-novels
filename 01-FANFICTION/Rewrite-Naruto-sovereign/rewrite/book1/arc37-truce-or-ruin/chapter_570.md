@@ -142,7 +142,7 @@ Hinata and Neji. Konohamaru's sage team. Mei, come up from the coast, and her la
 
 Natsu wrote them all.
 
-Ishiki gave nine more names. He gave them more slowly each time. On the seventh he gave the last of them, and then he sat on the stool for a long while without saying anything, eyes shut, both hands resting on the head of his stick.
+Ishiki gave nine more names. He gave them more slowly each time. On the seventh he gave the last of them, and then he sat on the stool without saying anything, eyes shut, both hands resting on the head of his stick.
 
 "I'm tired, Natsu," he said at last.
 

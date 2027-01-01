@@ -130,7 +130,7 @@ The Five Kage had not settled what Obito Uchiha was owed. They had settled, amon
 
 The fisherman let out a low whistle. "That's a bigger bucket than ours."
 
-The midwife had been reading along beside him. She was quiet for a moment, her eyes on the seals.
+The midwife had been reading along beside him. She was quiet, her eyes on the seals.
 
 "He's your blood," she said. "That one."
 
@@ -246,7 +246,7 @@ Karin had come out of the clinic and stopped at his side. Sasuke felt her go sti
 
 The cart stopped by the well. Naruto climbed up into the back and crouched in front of Obito. He said something too low to carry.
 
-For a long moment Obito sat without moving.
+Obito sat without moving.
 
 Naruto kept one hand on the rail. His other hand rested on his knee. He leaned closer and spoke again.
 

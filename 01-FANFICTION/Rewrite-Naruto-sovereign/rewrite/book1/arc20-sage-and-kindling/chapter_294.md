@@ -12,7 +12,7 @@ He walked slowly. Every few hundred paces he stopped, and stood still, and let a
 
 On the land it came very thin. Nothing like Greenreach. Nothing like the night of the tide, when it had poured into him from every side, filling his body faster than he could measure.
 
-Here it was a faint sweetness in the air, a slight warmth rising into his bare soles, and he had to stand and breathe for a while before he felt it at all. Then he'd hold it for a moment, a mouthful, and let it go, and feel where it went.
+Here it was a faint sweetness in the air, a slight warmth rising into his bare soles, and he had to stand and breathe before he felt it at all. Then he'd hold it for a moment, a mouthful, and let it go, and feel where it went.
 
 Mostly it went nowhere much. Into the soil a hand's depth, and spread out, and lay there.
 

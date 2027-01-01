@@ -40,7 +40,7 @@ Kaito was Sayo's line. Haruka had said so in front of everyone.
 
 So was he.
 
-Haruka had never said that part. She had gone down the well with it. Masu, fitting the test cuff on him in February, had held his wrist in her rough fingers for a long time without speaking, and then said nothing either.
+Haruka had never said that part. She had gone down the well with it. Masu, fitting the test cuff on him in February, had held his wrist in her rough fingers without speaking, and then said nothing either.
 
 After March, everyone watched Kaito, and put guards on Kaito's door. Daichi stood his watch at the north gate every night, spear on his shoulder, and waited for someone to turn round and say *and you*.
 
@@ -58,7 +58,7 @@ That was what he had told himself, packing in the dark.
 
 He had left Yuzu a note on the table under the salt jar, where she would find it when she made the morning rice. He had written it four times. The first three said too much. The last one said: *Gone north to help. Back with the others. Feed the hens.*
 
-He had stood over her bed afterward in the dark for a while, listening to her breathe, with his pack already on. She slept on her back with one arm flung over her face, as she had at five.
+He had stood over her bed afterward in the dark, listening to her breathe, with his pack already on. She slept on her back with one arm flung over her face, as she had at five.
 
 Then he had gone, quietly, and pulled the door to behind him so the latch wouldn't click.
 

@@ -28,7 +28,7 @@ High at the top, the bud had opened almost wide. Its great pale petals stood cur
 
 Kirie said the bark was writing *home*.
 
-Hotaru turned the word over, brows knit together. She thought about it for a while, sitting on the stool. Her mother used to say the word in a particular voice, very plain, when they came in from the yard at night, *home*, as someone else might say *there*, to mark that a count was finished. Hotaru had not thought about that in years.
+Hotaru turned the word over, brows knit together. She thought about it, sitting on the stool. Her mother used to say the word in a particular voice, very plain, when they came in from the yard at night, *home*, as someone else might say *there*, to mark that a count was finished. Hotaru had not thought about that in years.
 
 She put her chin on her knees.
 
@@ -56,7 +56,7 @@ He went very still behind her. "From where?"
 
 "Up." She lifted one hand and pointed. Her hand was shaking. She steadied it. "From up there. To the tree."
 
-Ren looked where she pointed, for a long time. He couldn't see it. He had never once been able to see any of it, and he had sat with her through every night of the spring anyway, with the slate, writing down what she said. He knelt down beside her now, and picked the slate up off the stone, and the chalk.
+Ren looked where she pointed. He couldn't see it. He had never once been able to see any of it, and he had sat with her through every night of the spring anyway, with the slate, writing down what she said. He knelt down beside her now, and picked the slate up off the stone, and the chalk.
 
 "All right," he said. "Count it."
 
@@ -136,7 +136,7 @@ Nobody had ever asked her that. Okabe and the bench and even Ren had only ever a
 
 "A string of lamps," she said. "Coming down a rope. Slow. One after another."
 
-Ishiki was quiet for a while. His beads clicked once in his fingers and stopped.
+Ishiki was quiet. His beads clicked once in his fingers and stopped.
 
 "She cannot come down herself," he said at last.
 

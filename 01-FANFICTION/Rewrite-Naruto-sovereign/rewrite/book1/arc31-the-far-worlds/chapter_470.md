@@ -134,7 +134,7 @@ Masu's ore. Everyone on Ironfall called it that. The seal-steel for the shield r
 
 It was still here. Nine tons of the most valuable stone in two worlds, in neat stacked sacks in a dim shed, going nowhere.
 
-Kurogane stood in the doorway a long while with his arms folded.
+Kurogane stood in the doorway with his arms folded.
 
 "They want this," said a voice beside him.
 

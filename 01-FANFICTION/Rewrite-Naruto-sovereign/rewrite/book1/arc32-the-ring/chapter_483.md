@@ -106,7 +106,7 @@ Hunger. Calm, patient, bottomless hunger.
 
 *Can we get it out?*
 
-Kurama was quiet for a moment. Naruto felt the fox looking, with its whole attention.
+Kurama was quiet. Naruto felt the fox looking, with its whole attention.
 
 *It's tangled in the boy,* Kurama said. *Roots in his arm. In the back of his eyes. If we pull, we pull the boy too.*
 
@@ -222,7 +222,7 @@ He put his good arm around Toki and held him.
 
 Across the room, Darui was hanging in Minato's grip with both hands at his own throat, breathing in long scraping gulps. There were marks on his neck, white, the shape of fingers. His legs still trailed dead behind him.
 
-His eyes stayed on Toki a long moment.
+His eyes stayed on Toki.
 
 "Plums," he croaked. "Off my tree. Every summer. For two years."
 

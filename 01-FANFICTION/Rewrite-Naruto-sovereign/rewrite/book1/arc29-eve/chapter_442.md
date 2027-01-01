@@ -66,7 +66,7 @@ Kaito stopped too.
 
 "Yours. Daichi's. Yuzu's. All six in that yard." Ishiki shifted his grip to the top of the ash stick. "But yours most. Your line runs nearest to her. The black hand that wrote your name in the Count's ledger was writing it for him."
 
-Sunlight spilled over the eastern ridge and lit the stubble gold. Kaito watched it for a while.
+Sunlight spilled over the eastern ridge and lit the stubble gold. Kaito watched it.
 
 "So he'll come for me."
 

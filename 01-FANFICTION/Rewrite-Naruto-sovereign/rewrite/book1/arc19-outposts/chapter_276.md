@@ -64,7 +64,7 @@ The widow with the ox was called Aoi. She came from the Land of Wind, from a far
 
 "It's a member of the household," said Aoi.
 
-Okabe chewed on that for a long breath. Then he nodded at Hibiki, and Hibiki wrote *Bō, ox,* under the sons.
+Okabe chewed on that. Then he nodded at Hibiki, and Hibiki wrote *Bō, ox,* under the sons.
 
 The two old women under the blanket were sisters, Fumiko and Setsu, from Mist, from a fishing village on an island that no longer had a fishing village. They wanted to live by a river. They wanted, Setsu said, to die by one, in about twenty years, and not before.
 
@@ -218,6 +218,6 @@ The boy from the mill. She said them all, every one, in the order they had come,
 
 When she was done, she opened her eyes.
 
-Okabe had kept count on his fingers, and then on a scrap of paper, in tally marks. He studied the marks for a while. He had written that number once before, in July, at the foot of the other column.
+Okabe had kept count on his fingers, and then on a scrap of paper, in tally marks. He studied the marks. He had written that number once before, in July, at the foot of the other column.
 
 "Three hundred and twelve," he said.

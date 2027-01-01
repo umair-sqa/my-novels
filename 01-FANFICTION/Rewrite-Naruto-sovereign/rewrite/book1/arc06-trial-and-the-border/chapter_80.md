@@ -26,7 +26,7 @@ The judge tipped his head back. He had a long tired face and very clear eyes.
 
 He read for two days.
 
-He read the custody book and the trial record in Okabe's square hand. He read every page from the Water country, slowly, one at a time, and when he got to the ones about Shiohama he put his good hand flat on the table and sat like that for a long time. On the second evening he asked for Kanoe.
+He read the custody book and the trial record in Okabe's square hand. He read every page from the Water country, slowly, one at a time, and when he got to the ones about Shiohama he put his good hand flat on the table and sat like that. On the second evening he asked for Kanoe.
 
 They brought her down from the loft. She stood in front of him in her black coat with Tane at her elbow, and the judge looked up at her, and she looked back, and Naruto in the doorway thought it was like watching two old cats on a wall.
 
@@ -104,7 +104,7 @@ Kanoe let that sit. The map said the rest.
 
 Kirie and Toma went before the bench at eight the next morning and asked to be counted.
 
-Okabe wrote them in the book in front of everybody. Kirie, no other name, no village, age about twenty-three. Toma, from a fishing place he swore had been called Little Crab and nobody else had ever heard of. When it was done Kirie leaned over the table and studied the two lines of wet ink for a long time.
+Okabe wrote them in the book in front of everybody. Kirie, no other name, no village, age about twenty-three. Toma, from a fishing place he swore had been called Little Crab and nobody else had ever heard of. When it was done Kirie leaned over the table and studied the two lines of wet ink.
 
 "Now we're written," she said.
 

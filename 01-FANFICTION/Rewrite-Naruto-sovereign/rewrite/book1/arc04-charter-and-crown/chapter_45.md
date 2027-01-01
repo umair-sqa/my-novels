@@ -128,7 +128,7 @@ Naruto's fingers closed over the false report. He lifted it by one corner, then 
 
 He carried both upstairs.
 
-Minato read them in his chair by the window, one after the other, while Naruto paced. Then he set them on his knee, squared their edges, and was silent for a while.
+Minato read them in his chair by the window, one after the other, while Naruto paced. Then he set them on his knee, squared their edges, and was silent.
 
 "Your teacher's report never reached this building," he said at last. "Someone took it off the road and wrote a better story in its place."
 

@@ -56,7 +56,7 @@ She told it flatly, in order, in her careful Mist sailor's voice that she had pi
 
 "It landed," she said. "It cut him. And when he took hold of my wrist, it stayed with me. There was no end for him to pull."
 
-Sakura was quiet for a moment.
+Sakura was quiet.
 
 "Have you told anyone else?"
 
@@ -126,7 +126,7 @@ Her hands hurt. That was the thing she noticed. Right up into the wrists, an ach
 
 The door opened.
 
-She knew how he stood in a doorway without having to look. He came in and closed the door behind him and stood in the dark for a moment, then crossed the room and sat down on the floor beside her, with his back to the same wall. He didn't touch her.
+She knew how he stood in a doorway without having to look. He came in and closed the door behind him and stood in the dark, then crossed the room and sat down on the floor beside her, with his back to the same wall. He didn't touch her.
 
 They sat there.
 
@@ -172,7 +172,7 @@ He was staring at the opposite wall. In the dark she could just see the shape of
 
 She reached over in the dark and took his right hand, the one he had cut the thread with, and gripped it with both of hers, hard, even though it hurt her wrists. "That's whose they are. His. Nobody gets to lift them off him. You least of all."
 
-He stayed still for a long while. Then his fingers closed round hers.
+He stayed still. Then his fingers closed round hers.
 
 "He'll come here," she said. "Won't he? To the land. Because of you. Because this is where the gates are."
 

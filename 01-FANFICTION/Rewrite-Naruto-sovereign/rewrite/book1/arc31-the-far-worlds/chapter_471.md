@@ -36,7 +36,7 @@ Shino had said it, in the end. To Kurotsuchi, privately, in the storehouse at du
 
 "Let me go to the mountain," he had said.
 
-Kurotsuchi had been sitting on a rice sack with her raw arm in a sling. She had stared at him for a long moment without answering.
+Kurotsuchi had been sitting on a rice sack with her raw arm in a sling. She had stared at him without answering.
 
 "Alone," she said at last.
 
@@ -46,7 +46,7 @@ Kurotsuchi had been sitting on a rice sack with her raw arm in a sling. She had 
 
 "Asleep. Waiting for the galleries. My insects have walked over them every night for a week."
 
-Kurotsuchi turned her head and gazed at Akemi's slate on the wall. Eighteen. She said nothing for a while.
+Kurotsuchi turned her head and gazed at Akemi's slate on the wall. Eighteen. She said nothing.
 
 "What will you say to it?"
 
@@ -108,7 +108,7 @@ He let his insects give the pattern now.
 
 The hum stopped.
 
-For a long moment there was nothing. The stars, the plain, the dark shape of the mountain. His own breathing.
+There was nothing. The stars, the plain, the dark shape of the mountain. His own breathing.
 
 Then, from every hole on the face of the mountain at once, the stone insects poured out.
 

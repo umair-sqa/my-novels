@@ -200,7 +200,7 @@ Sasuke's lip curled. "Convenient."
 
 "It's true."
 
-Naruto looked down at his own right hand for a while. Then he asked the question that had been waiting in every room Ishiki had sat in for weeks.
+Naruto looked down at his own right hand. Then he asked the question that had been waiting in every room Ishiki had sat in for weeks.
 
 "When they come. Will you stand with us?"
 

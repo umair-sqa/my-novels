@@ -228,7 +228,7 @@ Mei crossed her arms. "Against. I won't put a weapon nobody understands on my co
 
 "Against," said Kenzō. His eyes went to the drawings and slid off them. "For now."
 
-Kakashi's turn came. He sat very still for a moment, his hands folded on the table, his eyes on the old red seal.
+Kakashi's turn came. He sat very still, his hands folded on the table, his eyes on the old red seal.
 
 "I abstain," he said.
 

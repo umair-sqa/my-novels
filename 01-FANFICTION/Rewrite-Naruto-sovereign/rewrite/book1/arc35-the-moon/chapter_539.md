@@ -146,7 +146,7 @@ His grandfather came and sat down beside him.
 
 The old man did it slowly, with a grunt, one hand on the wall. He set Enma down across his lap, and the staff shivered and became, for a moment, a small tired-looking monkey with a gray muzzle, who looked at Konohamaru and then curled up in the old man's lap and shut his eyes.
 
-For a long time Hiruzen said nothing. He sat beside his grandson in the dust with his cracked hands resting on the monkey king's back and looked across the chamber at the farmers carrying out their wounded, and at the broken far door, and at the long scorched furrow in the floor where the tall one had gone through it.
+Hiruzen said nothing. He sat beside his grandson in the dust with his cracked hands resting on the monkey king's back and looked across the chamber at the farmers carrying out their wounded, and at the broken far door, and at the long scorched furrow in the floor where the tall one had gone through it.
 
 "Naruto taught you that," he said at last. His voice was rough. He coughed and started over, and it came out no steadier. "Naruto taught you that."
 

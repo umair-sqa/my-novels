@@ -88,7 +88,7 @@ He did not sit at first. He stood at the lip and looked down into the dark hole 
 
 ---
 
-He sat in silence for a while.
+He sat in silence.
 
 Naruto waited. Beside him Sasuke waited too, perfectly still, his eyes on the monk's hands.
 
@@ -174,7 +174,7 @@ He didn't finish.
 
 ---
 
-Nobody spoke after that for a long while.
+Nobody spoke after that.
 
 Up the road the long-house had gone quieter too. Most of the lamps were out. The feast was over and the Kage had gone to their beds, and only one window still showed yellow, the bench-house window, where Okabe would be sitting up with the register.
 
@@ -202,6 +202,6 @@ The monk waited.
 
 "She's on the moon. She's sealed. She can't come back." Naruto heard his own voice and didn't like how it sounded. "Right? So it's over. With her. She's not one of you anymore."
 
-Ishiki looked up at the dark sky a long time.
+Ishiki looked up at the dark sky.
 
 "She was one of us," he said. "The rest of us will want what she stole."

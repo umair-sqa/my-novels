@@ -152,7 +152,7 @@ He sat back.
 
 "It was that or let it go."
 
-"Hm." Madara's eyes went to the valley for a while. "I had one of these taken out of my head once. A long time ago. The man who took it wanted it more than I did, and I let him have it, because I had a use for him."
+"Hm." Madara's eyes went to the valley. "I had one of these taken out of my head once. A long time ago. The man who took it wanted it more than I did, and I let him have it, because I had a use for him."
 
 He tapped the stick against the cedar post, once. "The other eye learned to do the work of two. It took a year. I was blind on that side for most of it and walked into a good many doors."
 
@@ -172,7 +172,7 @@ Sasuke's fingers had shut on his knee. He opened them, deliberately, and laid hi
 
 "Somebody is." Madara nodded at the sky, where the second station was coming up behind the first, fainter, its barrier still dark. "I've been pulling iron for a month. I can pull hills."
 
-Sasuke turned his head then and studied him, properly, for a long breath.
+Sasuke turned his head then and studied him, properly.
 
 "Why?"
 

@@ -34,7 +34,7 @@ Shun's face worked. His hands were shaking.
 
 "Close it first. Then you can have it back."
 
-The boy squeezed his eyes shut. For a long breath his whole body was rigid. When he opened them again, both were brown.
+The boy squeezed his eyes shut. His whole body was rigid. When he opened them again, both were brown.
 
 He bent over on the stool with his face buried in both hands, and his back went up and down.
 
@@ -114,7 +114,7 @@ Minato rubbed his forehead. He looked older than he had at the last Founding Day
 
 "It's a vest." Kakashi smiled under the mask. "I've got three."
 
-Kushina got down off the window ledge. She crossed the office and planted herself before him and studied his face for a while. Then she put her arms round him, hard, briefly, and let go and went back to the window, and didn't say anything at all.
+Kushina got down off the window ledge. She crossed the office and planted herself before him and studied his face. Then she put her arms round him, hard, briefly, and let go and went back to the window, and didn't say anything at all.
 
 Going out he passed his own name on the duty board in the corridor. Somebody had already drawn a neat line through it.
 

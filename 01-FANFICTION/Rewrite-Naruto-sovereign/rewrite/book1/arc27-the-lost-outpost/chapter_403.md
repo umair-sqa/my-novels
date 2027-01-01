@@ -102,7 +102,7 @@ Sakura had sent for him at midnight, after the blade. It had taken till now beca
 
 He went to the foot of the table and studied Ritsu's legs.
 
-He stood there a long time. Then he put out his hand, the one without the stick, and laid it flat on the bark above the knee.
+He stood there. Then he put out his hand, the one without the stick, and laid it flat on the bark above the knee.
 
 "Don't," said Sakura. "It takes chakra."
 
@@ -138,7 +138,7 @@ Toward the ring hall. Toward the ninth bay.
 
 "Who planted it?" said Sakura.
 
-Ishiki was quiet for a moment.
+Ishiki was quiet.
 
 "That I cannot read off a boy's leg." He shifted the stick. "Kanta drew faint lines for your Uchiha, his first month at that window. They are roads. Somebody came down one. Somebody who had been walking that line for a long while.
 

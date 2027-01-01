@@ -46,7 +46,7 @@ Shun felt it before the seam was fully open: an enormous slow green shape on the
 
 Jūgo went through first. He didn't take the rope. He walked through the tear into the green morning and Shun felt his lamp go out of the yard and appear, at once, small and close beside the huge shape of the bull. He felt them touch.
 
-For a long breath nothing happened. Then the huge shape shifted. It rose, slowly, the light of it swinging upward. And it moved aside.
+Nothing happened. Then the huge shape shifted. It rose, slowly, the light of it swinging upward. And it moved aside.
 
 "Go," said Jūgo's voice, from the far side, muffled by rain.
 

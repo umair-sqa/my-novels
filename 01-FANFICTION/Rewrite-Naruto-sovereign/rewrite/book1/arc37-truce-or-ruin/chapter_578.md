@@ -102,7 +102,7 @@ Natsu had set it above everything else on the page. Above all three columns, acr
 
 "He asked me which column," said Natsu. "I didn't know. I thought about it all night." He put his pen in the old clay pot. "I don't think he was in any of them. I think he was the page."
 
-Shikamaru stood there for a while and said nothing.
+Shikamaru stood there and said nothing.
 
 Then he went back up the stairs to the long hall, where the chalk map covered the floor, and stood at its center among the chalk, and lit a cigarette, which he had not done in eleven years.
 
@@ -118,7 +118,7 @@ Darui for the Cloud. Gaara for the Sand, who had never been kindled, because he 
 
 Naruto pressed his palm to each one's chest.
 
-Some of them said something. Most didn't. The Leaf's First commander, a heavy man named Hōjō with a scar through one eyebrow, said *Thank you* very quietly and then looked embarrassed. Kurotsuchi said nothing at all, but she put her gray hand over Naruto's on her own chest for a moment and pressed it there, hard, before she let go.
+Some of them said something. Most didn't. The Leaf's First commander, a heavy man named Hōjō with a scar through one eyebrow, said *Thank you* very quietly and then looked embarrassed. Kurotsuchi said nothing at all, but she put her gray hand over Naruto's on her own chest and pressed it there, hard, before she let go.
 
 Gaara stood very still while Naruto's hand was on him. When it was done he looked down at his own chest, at the place where the hand had been. Then up at Naruto.
 
@@ -130,7 +130,7 @@ Gaara thought about it.
 
 "Warm," he said, and went back through the arch to the Sand.
 
-Shikamaru saw it every time. Nothing much. A small warm light under Naruto's palm, orange, and then gone, into them. And a thread. He couldn't see it, but he saw Naruto feel it, every time. Naruto's eyes closing for a breath. His jaw moving.
+Shikamaru saw it every time. Nothing much. A small warm light under Naruto's palm, orange, and then gone, into them. And a thread. He couldn't see it, but he saw Naruto feel it, every time. Naruto's eyes closing. His jaw moving.
 
 Each of them went back through the arch, or back down the spirals, to their battalions. To put their hands on the shoulders of the ones under them. To pass it on.
 
@@ -166,13 +166,13 @@ Naruto stood alone in the Gate Hall beside the arch. He was gray in the face. He
 
 Sasuke came in through the door from the spiral.
 
-He had been at the rim all night, on the far side, at the gallery mouth of the empty post, by the sandals. Shikamaru knew it without asking. He came across the Gate Hall to Naruto and stopped in front of him, close, and the two of them stood there for a moment and looked at each other.
+He had been at the rim all night, on the far side, at the gallery mouth of the empty post, by the sandals. Shikamaru knew it without asking. He came across the Gate Hall to Naruto and stopped in front of him, close, and the two of them stood there and looked at each other.
 
 Neither of them said anything.
 
 Naruto laid his shaking palm over Sasuke's heart.
 
-Shikamaru, at the wall, saw Sasuke's face change. Just slightly. His eyes closing for a breath, as Naruto's had closed three hundred times that night. Then opening. The red one and the pewter one. Steady.
+Shikamaru, at the wall, saw Sasuke's face change. Just slightly. His eyes closing, as Naruto's had closed three hundred times that night. Then opening. The red one and the pewter one. Steady.
 
 Naruto took his hand away.
 

@@ -32,7 +32,7 @@ The walk down the hill cost him now; Sakura said so, and so did the long pauses 
 
 "Anything else I should know?"
 
-Madara thought about it for a long breath.
+Madara thought about it.
 
 "Don't look away first," he said.
 

@@ -148,7 +148,7 @@ Kanoe turned her hands over in her lap, palms up, empty.
 
 The man with the cracked ribs started to laugh and stopped, wincing, a hand on his side.
 
-The woman studied Kanoe for a long time. Then her pale eyes moved to Sasuke.
+The woman studied Kanoe. Then her pale eyes moved to Sasuke.
 
 "Your bench," she said. "When it sits."
 
@@ -180,7 +180,7 @@ On the second morning of the walk, Naruto dropped back beside Sasuke while she w
 
 "It's cleared enough." Sasuke left the bandage in his pocket.
 
-Naruto pulled a face at him and let it go. He watched Kanoe's back for a while, her small even steps.
+Naruto pulled a face at him and let it go. He watched Kanoe's back, her small even steps.
 
 "That house," he said. "On the shingle. The one you went quiet at."
 

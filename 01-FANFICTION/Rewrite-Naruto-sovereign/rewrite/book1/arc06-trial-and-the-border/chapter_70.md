@@ -212,7 +212,7 @@ Karin put the bandage down. She thought about lying and found she didn't want to
 
 "Icicle," she said. "The kind that hangs off a roof in winter. Long and clear."
 
-Suzu lay with that for a while. Then, very softly, under the blanket, she began to hum: the same four notes she'd hummed since the cellar in Rice, the ones nobody had ever taught her. The window over her cot went white at the corners.
+Suzu lay with that. Then, very softly, under the blanket, she began to hum: the same four notes she'd hummed since the cellar in Rice, the ones nobody had ever taught her. The window over her cot went white at the corners.
 
 Karin let her. She went back to the bandages and kept one ear on the breathing until it slowed.
 

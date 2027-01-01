@@ -118,7 +118,7 @@ Or a part of her had. The part that fit.
 
 ---
 
-Minato came back. He saw Kakashi's face and turned to look, and was still for a moment.
+Minato came back. He saw Kakashi's face and turned to look, and was still.
 
 "Is she watching us?" Minato said.
 
@@ -152,7 +152,7 @@ When he got close she stopped and wheeled round with her fists up and her red ha
 
 "He did. They're home."
 
-"Good," she said again, and her voice broke on it, very slightly, and she put the back of her wrist against her mouth and held it there for one breath. Then she took it away. "I tried to chain her. From here. I tried to reach her."
+"Good," she said again, and her voice broke on it, very slightly, and she put the back of her wrist against her mouth and held it there. Then she took it away. "I tried to chain her. From here. I tried to reach her."
 
 "And?"
 

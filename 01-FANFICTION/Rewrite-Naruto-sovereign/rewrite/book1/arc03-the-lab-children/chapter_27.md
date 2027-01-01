@@ -266,7 +266,7 @@ Kaito's mouth twitched. "Hey!" Naruto said.
 
 He picked up the headband and held it out to Akane with the metal turned inward. "You can keep this for now, if you want. So you can look at it whenever you like. You don't have to trust me because I walked through a gate."
 
-His arm stayed out. His fingers began to redden in the cold. Sasuke watched Akane study him for a long moment.
+His arm stayed out. His fingers began to redden in the cold. Sasuke watched Akane study him.
 
 At last she shook her head. "Keep it."
 

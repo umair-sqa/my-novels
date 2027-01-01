@@ -136,7 +136,7 @@ He met her at the landing on the seventh with a lantern, as he always did, and t
 
 "Forty-two people now."
 
-He held the lantern up to her face for a while, and then lowered it. He asked nothing else. He helped her out, and they walked up the bank together to the house with the plane shavings still drifting against the porch from his last job.
+He held the lantern up to her face, and then lowered it. He asked nothing else. He helped her out, and they walked up the bank together to the house with the plane shavings still drifting against the porch from his last job.
 
 At supper she ate half her rice and pushed the bowl away. Her palm had prickled all day. Now it was worse. A slow, steady itch deep under the scar, as if something under there had turned over in its sleep and was trying to get comfortable.
 

@@ -10,7 +10,7 @@ He took his hand away. The blue settled.
 
 "One," said his daughter behind him.
 
-She held the lamp. She had asked to come, at the door of the house at four in the morning with her boots already on, and he had studied her for one breath and then handed her the lantern. Her three tomoe were dark now. She kept them closed when she didn't need them. Her mother had asked her to.
+She held the lamp. She had asked to come, at the door of the house at four in the morning with her boots already on, and he had studied her and then handed her the lantern. Her three tomoe were dark now. She kept them closed when she didn't need them. Her mother had asked her to.
 
 "Two," he said, and moved to the next arch.
 
@@ -62,7 +62,7 @@ Murmurs. A few heads nodded down the table. Sasuke counted them. The envoy from 
 
 "Ishiki," Homura said. "You know them. Is it possible they would offer terms?"
 
-Ishiki had his usual seat under the window. He considered the question for a long time.
+Ishiki had his usual seat under the window. He considered the question.
 
 "It has happened," he said. "Twice in the long count, the Ten have stopped at the edge of a field and offered a bargain. Both times, the field gave them what they asked for. Both times, they took it and then took the rest."
 
@@ -118,7 +118,7 @@ Naruto turned his head.
 
 "Then they bend." Sasuke's voice stayed flat. "We don't."
 
-Naruto was quiet for a long breath.
+Naruto was quiet.
 
 "You know what Shikamaru said to me once?" he said. "After the treaty. He said the whole Council works because you and me decided to let it. Because we could knock the table over any time we wanted, and we don't."
 
@@ -186,7 +186,7 @@ He walked to the ninth.
 
 The black chain still hung across the mouth of the arch. His three seals still crossed the dark plate, each one written in his own hand that August day when he had told the Council to keep its vote in the dish.
 
-He stood in front of the plate for a long time.
+He stood in front of the plate.
 
 He knelt and pressed his palm to the cold stone.
 

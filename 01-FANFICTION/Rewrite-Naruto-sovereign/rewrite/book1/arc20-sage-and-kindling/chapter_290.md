@@ -148,7 +148,7 @@ The barn stood on the south side of the clearing, and the tide had gone round it
 
 Jūgo lowered himself onto the bench-house step. He held his gray hands out in front of him in the sun and watched the light come over them. They were already a shade less gray than they'd been at the stones. He could feel it going out of him, slowly, down, into the step, into the ground under the step.
 
-Sasuke crouched down in front of him, as Naruto had at the stones, forearms across his knees, and his eyes stayed on Jūgo's face a long time.
+Sasuke crouched down in front of him, as Naruto had at the stones, forearms across his knees, and his eyes stayed on Jūgo's face.
 
 "What did you do?"
 

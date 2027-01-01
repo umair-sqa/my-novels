@@ -122,7 +122,7 @@ From the last chair, Kenzō spoke for the first time that day.
 
 "And mine," he said. "I was there. I heard it and I walked on."
 
-Okabe held his eyes down the length of the table for a long time. Kenzō sat very straight, one hand resting on his scabbard, and met it.
+Okabe held his eyes down the length of the table. Kenzō sat very straight, one hand resting on his scabbard, and met it.
 
 Okabe picked up his brush and wrote both names.
 

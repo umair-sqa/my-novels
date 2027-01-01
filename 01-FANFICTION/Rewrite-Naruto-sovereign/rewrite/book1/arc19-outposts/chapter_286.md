@@ -176,7 +176,7 @@ There was a letter on the bed.
 
 It lay square in the middle of the blanket: a single folded sheet of rough brown paper, with a smudge of red dust along one edge. Across the outside, in a thin, hard, old-fashioned hand, was one word. *Naruto.*
 
-Masu stayed on the threshold a long moment.
+Masu stayed on the threshold.
 
 Then she went back down the stairs, without the box, and found Sasuke in the kitchen.
 

@@ -188,7 +188,7 @@ Behind her, without a sound, Ren had come up to her shoulder. He stood there wit
 
 "This one's yours too," Akane said. She did not look round. "Ren. He doesn't talk to anybody until he's decided about them."
 
-Shinjirō studied the boy for a long moment.
+Shinjirō studied the boy.
 
 "Then I'll wait," he said.
 

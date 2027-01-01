@@ -140,7 +140,7 @@ Across the deck, Kurotsuchi climbed up out of the hold coated in white dust to t
 
 The sun came up gray, low on the water, with no warmth in it.
 
-A salt boat brought Shikamaru and Sai out from the cliff at first light. Sai went straight to the stern and stood over the patched hull for a long time without a word, his hand flat on the rail.
+A salt boat brought Shikamaru and Sai out from the cliff at first light. Sai went straight to the stern and stood over the patched hull without a word, his hand flat on the rail.
 
 Kanoe's sea chest sat on the deckhouse table with its lid open. Six oilcloth packets lay in a row on the boards beside it, each sealed with white wax, each the same thickness.
 
@@ -154,7 +154,7 @@ Then he carried them one by one, in the order the treaty named the villages.
 
 The first went into Sakura's hands, and she tucked it inside her vest unopened. Temari got the next for the Sand. Kurotsuchi weighed hers in her palm and nodded once. Darui took Cloud's and passed it straight to Toki.
 
-Funayama took Mist's packet in both hands. He looked down at it for a long moment. Then he turned and held it out to Chōjūrō.
+Funayama took Mist's packet in both hands. He looked down at it. Then he turned and held it out to Chōjūrō.
 
 "For the Mizukage," he said. "From your hand to hers. Nobody else's."
 

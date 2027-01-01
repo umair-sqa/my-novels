@@ -188,7 +188,7 @@ Lee's spine snapped straight.
 
 "Good," said Gai, very gently.
 
-Mifune had not spoken. He looked down at the reports for a long moment. Then he looked at Shikamaru.
+Mifune had not spoken. He looked down at the reports. Then he looked at Shikamaru.
 
 "Is there another way?"
 

@@ -168,7 +168,7 @@ The land lay dark round the hall in every direction. The house on the hill. The 
 
 "Are you?"
 
-Sasuke was quiet for a while.
+Sasuke was quiet.
 
 "When we came here," he said, "we were forty people in a field with one cooking pot. Now every Kage on the continent comes to our table."
 

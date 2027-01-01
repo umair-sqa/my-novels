@@ -58,7 +58,7 @@ At one o'clock the line thinned for the midday meal, and the commanders came.
 
 They came stiffly and all together, as important people arrive at a thing they voted for.
 
-Darui wrote in a lazy slanting hand, *mountains*, and under it a woman's name Natsu didn't know. Mei wrote *the coast* and, after a pause, *Chōjūrō*. Gaara wrote *the desert* and *Kankurō and Temari, either*. Kurotsuchi wrote *quarries* in heavy strokes and then sat looking at the third column for a long time.
+Darui wrote in a lazy slanting hand, *mountains*, and under it a woman's name Natsu didn't know. Mei wrote *the coast* and, after a pause, *Chōjūrō*. Gaara wrote *the desert* and *Kankurō and Temari, either*. Kurotsuchi wrote *quarries* in heavy strokes and then sat looking at the third column.
 
 "My grandfather kept a book like this," she said to nobody in particular.
 
@@ -176,7 +176,7 @@ Shun took the brush and wrote the same name under it, in a quicker, messier hand
 
 Natsu opened his mouth and found nothing to put in it. He closed it again.
 
-Shun reached across the table and straightened the brush on the inkstone so it lay square, exactly as Natsu always left it. Then the two of them went out, and Natsu sat for a while, palms pressed to the wood beside the open book, before he could call the next one in.
+Shun reached across the table and straightened the brush on the inkstone so it lay square, exactly as Natsu always left it. Then the two of them went out, and Natsu sat, palms pressed to the wood beside the open book, before he could call the next one in.
 
 Naruto came at nine, snow on his shoulders, alone. He wrote *Uzumaki Naruto* and *the moon* in a big careless scrawl. Then, under who should be told, he paused and laughed a little, under his breath.
 
@@ -204,7 +204,7 @@ He hadn't written his own.
 
 He took up the brush. *Natsu*, he wrote. *The register room.* That was his front. He had argued for it and Shikamaru had agreed: someone had to be here, at this table, writing down who came back.
 
-He sat over the third column a long time.
+He sat over the third column.
 
 Nine cots in a white room, eighteen years ago. Akane, Kaito, Shun, Ren and the others. They had grown up together because there was nobody else to grow up with. He didn't have a mother to tell or a father or a sister. He had eight people who had slept in the same room as him when they were small and afraid.
 

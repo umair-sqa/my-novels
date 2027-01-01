@@ -144,7 +144,7 @@ Akane heard them coming and turned her head on the stones and watched them go pa
 
 The Reds stopped. Tsugumi opened her good eye.
 
-She turned her head on the stretcher and found Akane lying in the street in the ring of the nine, with blood dried under her eyes and her hands still held on either side. Tsugumi's eye rested on her for a long moment.
+She turned her head on the stretcher and found Akane lying in the street in the ring of the nine, with blood dried under her eyes and her hands still held on either side. Tsugumi's eye rested on her.
 
 "I said stay at the back," she said.
 
@@ -182,7 +182,7 @@ Akane felt it through her back, through the stones of the street. A long slow tr
 
 "What is it doing?"
 
-Hotaru said nothing for a long while. Under them, the moon shivered again, longer.
+Hotaru said nothing. Under them, the moon shivered again, longer.
 
 "It's kneeling," she said. "In the middle of the crater floor. Beside the gate. It's put something in the ground. Something small. With its hand. And it's..." She stopped. Her face had gone white. "Akane, there are roots. There are roots going down. Into the floor. Into the rock. Down. Very fast. Toward the middle of the moon."
 

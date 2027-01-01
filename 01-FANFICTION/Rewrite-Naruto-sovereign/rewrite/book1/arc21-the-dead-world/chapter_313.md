@@ -104,7 +104,7 @@ Okabe stopped at the ditch and leaned on his knees to get his breath. "How much 
 
 Ishiki lifted one thin arm and pointed past the ditch, and then past that, and then turned slowly round, pointing, until he faced the great gray wall of the stump behind them. "Right round," he said. "It's a ring. They always plant in a ring."
 
-Sasuke said nothing. He walked to the nearest of the great roots where it rose from the plain like a hill, and went up the bark in five long steps, and stood on top with his cloak hanging still in the dead air. He stayed up there for a while. His face was set hard when he climbed back down.
+Sasuke said nothing. He walked to the nearest of the great roots where it rose from the plain like a hill, and went up the bark in five long steps, and stood on top with his cloak hanging still in the dead air. He stayed up there. His face was set hard when he climbed back down.
 
 "He's right," Sasuke said. "It goes round."
 
@@ -134,7 +134,7 @@ It took him an hour and a half. He did it once in his head, once on the slate, a
 
 Okabe did it himself beside the younger man, slowly, on his own page. He came out higher by two thousand cradles, found his mistake in the eighth line, and came out at Natsu's number.
 
-He looked at it for a long time.
+He looked at it.
 
 "Say it," he said.
 
@@ -142,7 +142,7 @@ Natsu set his brush down on the step.
 
 "About forty-three and a half million cradles in the ring," Natsu said. "About two million and four hundred thousand full. About forty-one million empty."
 
-Neither of them spoke for a while. Somewhere back in the stacks a tablet slid on its shelf and settled, and the sound went a long way in the stone.
+Neither of them spoke. Somewhere back in the stacks a tablet slid on its shelf and settled, and the sound went a long way in the stone.
 
 "Forty-one million," said Okabe.
 

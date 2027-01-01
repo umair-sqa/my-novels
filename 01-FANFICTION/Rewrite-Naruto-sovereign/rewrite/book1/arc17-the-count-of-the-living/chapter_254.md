@@ -14,7 +14,7 @@ Then he opened the register to a clean page at the back, and ruled two columns, 
 
 *Lost.*
 
-He looked at the second heading for a long time before he dipped the pen again.
+He looked at the second heading before he dipped the pen again.
 
 ---
 
@@ -188,7 +188,7 @@ He added the first column twice, and the second column three times, and then he 
 
 Then, under that, on the guard's own page, two more lines. *Sugi, of the eight. Moro, of the Reds. Held the line, the night of 5 July.*
 
-He blotted it all. He sat looking at the page a long time.
+He blotted it all. He sat looking at the page.
 
 Kirie sat down on the bench beside him without asking.
 

@@ -176,7 +176,7 @@ The dark between the stations was empty. The cable still ran across it from Sixt
 
 Then, very far out, a small figure came tumbling slowly out of the black. It turned end over end. It had one arm wrapped around something white and limp.
 
-Lee hit the cable at the halfway point and grabbed it with his free hand, and hung there for a long moment. Then he let go of the white thing. It drifted away. He began to come along the line, hand over hand, slow.
+Lee hit the cable at the halfway point and grabbed it with his free hand, and hung there. Then he let go of the white thing. It drifted away. He began to come along the line, hand over hand, slow.
 
 Tenten held the hatch wheel with both hands until he reached it.
 

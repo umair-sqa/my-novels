@@ -26,7 +26,7 @@ At the hall's tall doorway he halted.
 
 Kirie was halfway up the ladder Toma had built for her, a light frame of planks lashed with rope, with her copying board strapped to her chest. She turned her head and saw him there, small and bald and brown in his monk's robe, looking past her at the wall.
 
-His face did nothing. But he stood in the doorway a long time, and when he finally came down the aisle he did not take Toma's arm again.
+His face did nothing. But he stood in the doorway, and when he finally came down the aisle he did not take Toma's arm again.
 
 "Can you read the top?" said Kirie.
 

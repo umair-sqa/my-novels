@@ -118,7 +118,7 @@ Akane's back went stiff. She heard Karin say something low, and the scrape of Su
 
 She kept her eyes on the bench.
 
-"The guardian's word is the rule," Mori said after a moment. He wrote it down. Then he looked past her at the second row for a long time, and when he spoke again his voice had gone gentler. "The court has heard you, Suzu. It's written that you asked."
+"The guardian's word is the rule," Mori said after a moment. He wrote it down. Then he looked past her at the second row, and when he spoke again his voice had gone gentler. "The court has heard you, Suzu. It's written that you asked."
 
 The cold reached Akane's neck from two rows back, a thin, sharp draught on a day with no wind. She let it come and kept her face to the table.
 

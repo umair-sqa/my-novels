@@ -146,7 +146,7 @@ Then he sat down again.
 
 "A hand." Toki sat down across from him. He put his marked hand on the table, palm up, and let Kakashi see the lid of the closed eye trembling. "Ten times. Maybe eleven. He takes back five breaths and I lose them. Every time. I couldn't count how many more he had in him."
 
-Kakashi was quiet. He studied the hand for a long while. Then Toki's face.
+Kakashi was quiet. He studied the hand. Then Toki's face.
 
 "And the gray?"
 

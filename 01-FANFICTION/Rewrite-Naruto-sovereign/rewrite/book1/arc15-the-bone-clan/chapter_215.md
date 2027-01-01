@@ -36,7 +36,7 @@ Ren sat two steps down from her with his chin on his fists. Okabe came up from t
 
 Kirie filled six sheets with threes.
 
-Sometimes there was a change. Once, mid-morning, Hotaru said *four* and then nothing for a long time, and Akane's hand closed on the fork until the iron bit her palm. Then *three* again, and her hand opened.
+Sometimes there was a change. Once, mid-morning, Hotaru said *four* and then nothing, and Akane's hand closed on the fork until the iron bit her palm. Then *three* again, and her hand opened.
 
 Once in the afternoon Hotaru said, very low, "Water."
 
@@ -134,7 +134,7 @@ Shun nodded without lifting his head.
 
 In the afternoon Sasuke came down to the yard.
 
-He stood back by the cold store wall with his arms folded and watched three of the Reds go down and come up. He said nothing. When Daisuke came out at the top and tugged off his blindfold, Sasuke pushed off the wall and came to the collar and looked down into the shaft for a long while.
+He stood back by the cold store wall with his arms folded and watched three of the Reds go down and come up. He said nothing. When Daisuke came out at the top and tugged off his blindfold, Sasuke pushed off the wall and came to the collar and looked down into the shaft.
 
 "How many times?" he said.
 
@@ -176,7 +176,7 @@ Naruto came the next morning, and Kaito the morning after.
 
 Naruto went down singing under his breath, a stupid marching song from the Academy, and came up laughing, and on his third time Akane told him to shut up and count, and he shut up and counted. On his fourth time he came up quiet.
 
-Kaito came by himself just after dawn, when the yard was still gray and wet and nobody else was out. He waited by the yard gate in his long sleeves for a while. The bone guards on his forearms made his sleeves hang stiff.
+Kaito came by himself just after dawn, when the yard was still gray and wet and nobody else was out. He waited by the yard gate in his long sleeves. The bone guards on his forearms made his sleeves hang stiff.
 
 Akane was at the collar alone, coiling the rope.
 

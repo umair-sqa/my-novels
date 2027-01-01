@@ -74,7 +74,7 @@ Sakura held the slate up under the hook lamp. In his thick cramped hand, Isshin 
 
 The Mist woman two beds down had stopped coughing. Shizune went to her and bent close and listened and then straightened and nodded once to Sakura across the aisle: asleep, breathing. Sakura let her own breath go.
 
-At the far end, the youngest of Four's Enjin had begun to cry quietly into his blanket, the way people cry when they've only just understood they're alive. Nobody went to him. Isshin watched him for a while. Then he walked down the row and sat on the floor by the cot, back to the frame, cup in both hands, saying nothing, and stayed there.
+At the far end, the youngest of Four's Enjin had begun to cry quietly into his blanket, the way people cry when they've only just understood they're alive. Nobody went to him. Isshin watched him. Then he walked down the row and sat on the floor by the cot, back to the frame, cup in both hands, saying nothing, and stayed there.
 
 Sakura took a sheet of blank chart paper off the wall rack and carried it and the slate down the row.
 

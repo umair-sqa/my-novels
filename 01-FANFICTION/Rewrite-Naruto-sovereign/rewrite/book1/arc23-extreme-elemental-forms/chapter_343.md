@@ -22,7 +22,7 @@ It was slow and crooked and leaned the wrong way. The letters stood apart from e
 
 "I can see that." The Raikage read it through. It was seven lines.
 
-*Thunderhead, 14 June. Crown Eel rose under the shelf, twelve spikes then fourteen. Thrown ninjutsu swallowed, Hikaru's bolt first. Kakashi struck five times in his minute with Live Wire; the strikes held. Susanoo's arm held the breath for one breath. The tail took Yuuto off the shelf. Yuuto brought back to the shelf by Sasuke's eye. Both of us shaken. Purples home by afternoon, Kakashi's heart missing beats.*
+*Thunderhead, 14 June. Crown Eel rose under the shelf, twelve spikes then fourteen. Thrown ninjutsu swallowed, Hikaru's bolt first. Kakashi struck five times in his minute with Live Wire; the strikes held. Susanoo's arm held the breath. The tail took Yuuto off the shelf. Yuuto brought back to the shelf by Sasuke's eye. Both of us shaken. Purples home by afternoon, Kakashi's heart missing beats.*
 
 Below it, apart, in the same crooked hand: *15 June. Sasuke stood on the peak and took the whole storm. He called the Eel's own lightning down round it and held it there. It went down. The storms keep off the ring now. Sasuke has not stood since.*
 
@@ -40,7 +40,7 @@ Darui waited.
 
 "Then Toki would write that. Toki writes everything." He sat back, and the chair creaked under him. "He's written me how many times a Purple sneezed at a Council meeting. He's written me the color of Shikamaru's socks. Here's a boy going off a mountain, and Toki gives me half a line."
 
-Darui said nothing for a while.
+Darui said nothing.
 
 "And the hand," Darui said.
 

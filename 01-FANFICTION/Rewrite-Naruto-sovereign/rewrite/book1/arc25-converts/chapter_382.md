@@ -104,7 +104,7 @@ She told them about Hinata closing the points. "It holds about a day," she said.
 
 Kenzō turned his head. "And if they're left alone."
 
-Sakura was quiet a long time before she answered. Her eyes had gone to the front rows and stopped on the small girl asleep on Mitsu's arm.
+Sakura was quiet before she answered. Her eyes had gone to the front rows and stopped on the small girl asleep on Mitsu's arm.
 
 "They'll be hungry," she said. "All the time. More every year."
 

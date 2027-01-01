@@ -152,7 +152,7 @@ At the foot of the stump, the ground rose a little, in a long low swell of crack
 
 Ishiki stopped at the edge of the fold.
 
-He stood there for a long moment with his hands folded. Then he unfolded them, and stepped forward into the fold, and put his right palm flat against the dead gray wood.
+He stood there with his hands folded. Then he unfolded them, and stepped forward into the fold, and put his right palm flat against the dead gray wood.
 
 Kakashi stopped ten paces back. The others stopped with him.
 

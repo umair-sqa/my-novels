@@ -68,7 +68,7 @@ The old man bounced the packet on his palm, testing its weight. "He'll get his h
 
 "It wasn't your war." Sasuke wiped rain out of his eyes. "It was on your floor. Now you know what was under it."
 
-Fuyu kept his eyes on him a long moment, water running off his scalp and down into his collar. Then he stepped aside on the bridge. The six keepers filed past him into the hut. The bearded one nodded to Sasuke on the way in, as if they'd shared a meal.
+Fuyu kept his eyes on him, water running off his scalp and down into his collar. Then he stepped aside on the bridge. The six keepers filed past him into the hut. The bearded one nodded to Sasuke on the way in, as if they'd shared a meal.
 
 The door shut.
 
@@ -94,7 +94,7 @@ Sasuke looked at the pair of them. No village, no names, one bad knee and a cage
 
 "I won't start now."
 
-She studied him for a breath. "Soon. Give me a little longer."
+She studied him. "Soon. Give me a little longer."
 
 She hooked his good arm across her own neck, and the two of them limped off southward and downhill, into the gray. Neither of them turned round.
 
@@ -166,7 +166,7 @@ Minato's eyebrows went up.
 
 "Has to stand on that deck next to the other four and say why it needed a private bid."
 
-His father went quiet for a while, studying him across the desk with a faint, odd expression, the one he'd worn the day Naruto came back from the archive with his arms full of gray books.
+His father went quiet, studying him across the desk with a faint, odd expression, the one he'd worn the day Naruto came back from the archive with his arms full of gray books.
 
 "Write to them," Minato said.
 

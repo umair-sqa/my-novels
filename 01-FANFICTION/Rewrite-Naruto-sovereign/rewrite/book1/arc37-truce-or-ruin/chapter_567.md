@@ -58,7 +58,7 @@ He halted where the stones began and looked out at the black water with his dead
 
 "I know what it drowned."
 
-Haku put a hand on Zabuza's arm. A small hand, light, on the bandaged forearm. He said nothing. Zabuza looked down at the hand for a long moment, and then he grunted and turned his back on the sea.
+Haku put a hand on Zabuza's arm. A small hand, light, on the bandaged forearm. He said nothing. Zabuza looked down at the hand, and then he grunted and turned his back on the sea.
 
 ---
 
@@ -158,7 +158,7 @@ It turned its smooth face toward the sail on its pole. "I took this from your sh
 
 ---
 
-Mei stood on the wet sand for a long time.
+Mei stood on the wet sand.
 
 She looked past the Tide, down the road between the walls of water, at the wrecks. At the *Kirisame* on her side on the seabed, stripped of her sail. She thought about the hour in the cold. About Isamu's hand in her hair.
 

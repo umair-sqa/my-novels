@@ -98,7 +98,7 @@ He came to the second, and touched its root.
 
 He stopped.
 
-He stood still in the lane for a moment with his hand out to the side. He couldn't have said why he had stopped. Then he went back a step, and put his fingertips on the root again, on the same place.
+He stood still in the lane with his hand out to the side. He couldn't have said why he had stopped. Then he went back a step, and put his fingertips on the root again, on the same place.
 
 It wasn't cold.
 

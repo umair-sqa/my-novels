@@ -98,7 +98,7 @@ Jigen stopped at the wall and stood there.
 
 Lee waited. His son waited beside him, quiet for once, with the notebook closed in his hand.
 
-The monk stood at the gap in the wall with both hands on his staff and studied the shrine a long while. The wind came off the sea and moved the pine, and moved his robe, and the bell's rope swung a little and was still.
+The monk stood at the gap in the wall with both hands on his staff and studied the shrine. The wind came off the sea and moved the pine, and moved his robe, and the bell's rope swung a little and was still.
 
 "It's smaller," he said.
 
@@ -140,7 +140,7 @@ Lee and Jigen both turned to look at him. The boy was standing in the doorway wi
 
 "A roof is a roof." The boy lifted his chin. "You wrote me that. In your answer."
 
-Lee held his son's gaze a long moment.
+Lee held his son's gaze.
 
 Then he took off his vest and his weights, and rolled up his sleeves.
 
@@ -170,7 +170,7 @@ Jigen got up off the wall.
 
 He went to the bell by the door.
 
-He stood beside it with his hand on the rope and looked up at the moon over the water, white and quiet, with a city on it now, and air, and a dead tree that the wind was taking away a flake at a time. He stayed there a long time.
+He stood beside it with his hand on the rope and looked up at the moon over the water, white and quiet, with a city on it now, and air, and a dead tree that the wind was taking away a flake at a time. He stayed there.
 
 "Up there," he said. "That's where I woke."
 

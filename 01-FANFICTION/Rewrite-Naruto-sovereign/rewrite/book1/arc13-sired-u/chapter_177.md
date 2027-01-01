@@ -208,7 +208,7 @@ Okabe kept both hands on the closed case.
 
 "She sang."
 
-He said it quietly, and then he said nothing for a long breath, and the fire settled lower under the stand.
+He said it quietly, and then he said nothing, and the fire settled lower under the stand.
 
 "The same four notes," Shinjirō said. "Over and over. Low, then up, then back down twice. Somewhere past the lamp."
 

@@ -62,7 +62,7 @@ Gaara's face did not change. "For fifteen years. The Akatsuki took it out of me,
 
 "I caught it," Hashirama said quietly. "The One-Tail. With my own wood, when I was young. And then I gave it to Sand. At the first Kage meeting. As a gift, to keep the balance." He was silent a moment. "I thought it was a good idea. I thought I was making peace."
 
-Gaara studied him for a long moment.
+Gaara studied him.
 
 "It made me," he said. "For a long time it made me into something terrible. And then other people made me into something else." He turned back toward the tree. "You don't have to apologize to me, Lord First. You weren't there."
 

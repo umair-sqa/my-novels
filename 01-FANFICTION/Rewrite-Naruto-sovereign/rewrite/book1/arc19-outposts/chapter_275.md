@@ -152,7 +152,7 @@ It stayed open.
 
 People came. Word went round the land faster than Sasuke would have believed. By half past nine, the yard fence was lined three deep. Sakura came down from the hospital with her sleeves still rolled.
 
-Okabe came with the blue book under his arm and stood near the ring for a long time, saying nothing, and then wrote something down. Naruto came running from the north fields with mud to his knees and stopped dead ten paces off and stared through the ring at the rain coming down on Greenreach.
+Okabe came with the blue book under his arm and stood near the ring, saying nothing, and then wrote something down. Naruto came running from the north fields with mud to his knees and stopped dead ten paces off and stared through the ring at the rain coming down on Greenreach.
 
 At twenty to ten, a sparrow flew through it.
 

@@ -46,7 +46,7 @@ Nagato had been silent a while. Then he had turned to Konan.
 
 "When this is over," Nagato said. "When the gap holds. Tell them where."
 
-Konan had looked at him for a long time, and then nodded once.
+Konan had looked at him, and then nodded once.
 
 Minato had been watching them both. His face had done something strange. Nagato had not understood it until later, sitting alone on the hull of Two: that the man with the pinned sleeve had also been Jiraiya's student, long before Nagato was. That they were, in a way that neither of them had ever said out loud, brothers.
 

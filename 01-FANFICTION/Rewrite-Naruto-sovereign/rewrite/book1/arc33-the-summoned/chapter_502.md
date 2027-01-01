@@ -52,7 +52,7 @@ His voice was the same. Low. Quiet. The voice that had said *forgive me, Sasuke*
 
 "It does that." The words scraped in Sasuke's throat. "I've been using it a lot. It'll heal."
 
-Itachi was quiet for a moment.
+Itachi was quiet.
 
 "What did you use it for," he said.
 
@@ -128,7 +128,7 @@ Itachi kept his eyes on Sasuke.
 
 "The Choir," Sasuke said. "She sings through brands. Through old marks. Through anyone who's been written on. She got into the link six days ago and spoke in Mei's voice and Kurotsuchi's. She's coming to the land. Probably soon."
 
-Itachi was quiet for a moment.
+Itachi was quiet.
 
 "A voice that turns people," he said. "Through what's written on them."
 
@@ -186,7 +186,7 @@ Hashirama's broad cracked face went very still.
 
 "Very old. He walks with a stick. His hands shake." Sasuke wrung out the cloth. "He made a joke about you in the war register. Natsu has it. He wrote your name in the place where it asks who should be told if he dies."
 
-Hashirama stood there in the cold yard. For a long moment he stood without moving. Then he lifted one gray hand and pressed it flat against his own chest, over the red breastplate, and held it there.
+Hashirama stood there in the cold yard. He stood without moving. Then he lifted one gray hand and pressed it flat against his own chest, over the red breastplate, and held it there.
 
 "Can you take me to him," he said.
 

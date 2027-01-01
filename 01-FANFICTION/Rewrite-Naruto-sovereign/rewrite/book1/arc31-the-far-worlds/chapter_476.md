@@ -130,7 +130,7 @@ Shikamaru dragged a stool to the table and straddled it, chin on his forearms. H
 
 "Fifteen," Natsu said. "Fifteen we can do. Five we can't."
 
-Shikamaru was quiet for a moment.
+Shikamaru was quiet.
 
 "You'll read the five out," he said. "When it's time. Here, in the Hall. Okabe used to do that. Every name, out loud, where people could hear."
 
@@ -160,7 +160,7 @@ On the morning of the fourth, Natsu went to the twenty-sixth arch before he open
 
 Kiyo was there already. She stood in front of it in her shepherd's coat, hands clasped.
 
-He stood beside her for a while in silence. The dark stone in front of them was cold and still.
+He stood beside her in silence. The dark stone in front of them was cold and still.
 
 "Sasuke will try once more," Natsu said finally. "When the thread is stronger. Kakashi says there may be a way to go further."
 

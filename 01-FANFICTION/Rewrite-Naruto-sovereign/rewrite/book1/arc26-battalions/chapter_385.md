@@ -158,7 +158,7 @@ They voted.
 
 It went round the table in the old order, the land first, then the five. Shikamaru said yes for the land, because Kenzō had told him to that morning, at the bench door, in three words. Minato said yes. Temari said yes. Darui said yes after a while, with his eyes on his own fingers. Chōjūrō said, "Mist will send twenty volunteers," which was yes.
 
-Kurotsuchi sat with her eyes on the slate a long time.
+Kurotsuchi sat with her eyes on the slate.
 
 "Stone abstains," she said. "And Stone wants to be told the minute somebody dies."
 
@@ -174,7 +174,7 @@ Naruto had been quiet through all of it, which wasn't like him. Shikamaru had ke
 
 "Kurama?"
 
-Naruto's eyes went unfocused for a breath, the way they did when the fox was talking. Then they came back.
+Naruto's eyes went unfocused, the way they did when the fox was talking. Then they came back.
 
 "He says he's tired and he's not stupid and he wants it on the record he said no." Naruto grinned, a little crookedly. "And then he said yes."
 

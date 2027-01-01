@@ -28,7 +28,7 @@ Darui looked at him then. He had a long, tired, patient face, and it got longer 
 
 "Everybody who's been says it's the darkest place there is. Darker than the bottom of the Thunderhead gorge. You can't see the Earth from there. You get stars, more than you've ever seen in your life." Toki spread his hands. Then, quickly, he put the right one back in his pocket. "I want to see that."
 
-Darui's gaze dropped to the pocket and rested there for a moment. Then it lifted again, slow and level, and Toki held it and kept grinning.
+Darui's gaze dropped to the pocket and rested there. Then it lifted again, slow and level, and Toki held it and kept grinning.
 
 "Two weeks," he said. "You sleep when the others sleep. You eat what Fuyuko cooks, even if it's that fish thing. And you come home on the twenty-seventh and you come straight here and tell me everything you saw. Everything."
 

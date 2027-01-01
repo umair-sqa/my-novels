@@ -78,7 +78,7 @@ Gaara walked into the square. He stopped in front of a small gray figure standin
 
 He kept his arms still. He was afraid that if he touched her, she would crumble.
 
-Rasa came and stood beside him. His eyes rested on the girl for a long moment.
+Rasa came and stood beside him. His eyes rested on the girl.
 
 "I came here once," the dead man said quietly. "The month before you were born. Your mother wanted figs. She was sick, carrying you, and she couldn't eat anything else. I rode down here on a camel in the noon heat and bought a whole basket from the market and rode back without stopping, and she ate three and fell asleep."
 

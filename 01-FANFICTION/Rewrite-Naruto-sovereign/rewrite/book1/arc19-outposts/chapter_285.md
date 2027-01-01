@@ -176,7 +176,7 @@ Akatsuchi stood beside her with the camp ledger in his hands.
 
 "The old man will want a report," he said. "For the Council. What do I put?"
 
-Kurotsuchi was quiet for a long time.
+Kurotsuchi was quiet.
 
 "Put that we have a quarry," she said. "Put that Stone holds the west ridge of Ironfall, by agreement, as far as the stream. Put the terms." She took the ledger from him, opened it to the page, and handed it back with the pen. "And put the price. The whole price. Every name."
 

@@ -52,7 +52,7 @@ Sasuke studied the line between the circles.
 
 "Is a stone." Ishiki drew a small square inside the bottom circle. "A plain dark stone about the size of a man, standing upright in a room that Hamura's people cut by hand. It has her sign on it, the bone with a drop under it. Your clerk would know it."
 
-Sasuke kept his eyes on the square for a long moment.
+Sasuke kept his eyes on the square.
 
 "If I put my hand through it," he said. "If I take it apart."
 
@@ -112,7 +112,7 @@ Ishiki looked up at him.
 
 "Then come and show me."
 
-Ishiki considered him for a breath. Then he picked up his cup, finished what was in it, and got slowly to his feet, the blanket sliding off his shoulders.
+Ishiki considered him. Then he picked up his cup, finished what was in it, and got slowly to his feet, the blanket sliding off his shoulders.
 
 "Goro," said Sasuke. "With us."
 

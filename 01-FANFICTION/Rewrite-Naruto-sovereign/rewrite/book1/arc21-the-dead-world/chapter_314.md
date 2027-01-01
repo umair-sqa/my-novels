@@ -16,7 +16,7 @@ Minato waited off to one side, Kakashi at his shoulder. He wore no hat. His hair
 
 Sasuke came down the hall at six with Naruto beside him and the monk padding barefoot behind.
 
-"One hour on the ground," Sasuke said. "Then we go in to the stone and sit. Anybody who goes gray says so and goes back through. Nobody touches the husks. Nobody picks anything up." He studied the Raikage for a moment. "Nobody."
+"One hour on the ground," Sasuke said. "Then we go in to the stone and sit. Anybody who goes gray says so and goes back through. Nobody touches the husks. Nobody picks anything up." He studied the Raikage. "Nobody."
 
 The Raikage grunted. "I heard you the first time."
 
@@ -34,7 +34,7 @@ Kurotsuchi stopped by that table. She kept her hands off it. She stood with her 
 
 At the edge of the town, the rows began.
 
-Nobody spoke for a while.
+Nobody spoke.
 
 The Raikage went first along the nearest row, as he went first into everything, with Darui behind him. Chōjūrō followed with Mifune.
 
@@ -184,7 +184,7 @@ One of the stakes had been pulled up.
 
 It lay in the dust beside its hole, laid down neatly, straight, with the red cloth folded under it. On a world with no wind, nothing had moved it.
 
-There were prints in the gray dust round the hole. A narrow boot, smaller than his own, with a sole that bore no cleat Chōjūrō had ever seen in any village. The prints came from the direction of the road, and stopped at the stake, and stood there for a while, and went back the way they had come.
+There were prints in the gray dust round the hole. A narrow boot, smaller than his own, with a sole that bore no cleat Chōjūrō had ever seen in any village. The prints came from the direction of the road, and stopped at the stake, and stood there, and went back the way they had come.
 
 They stood on top of the Whites' prints. They had been made since the thirtieth.
 

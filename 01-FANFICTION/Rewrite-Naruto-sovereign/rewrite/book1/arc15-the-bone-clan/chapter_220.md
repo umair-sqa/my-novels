@@ -140,7 +140,7 @@ He had left it blank for seventy-one days. He had known it was blank every morni
 
 He had not let himself write *missing*, because she wasn't, and he had not let himself write *taken*, because that was the Count's word for the people in this book, and he would not use it on her.
 
-He sat with the brush in his hand for a long time.
+He sat with the brush in his hand.
 
 The window was open. Outside the bench-house, in the yard, Akane was taking the Reds through the shaft count in the long-house well, and he could hear her voice coming across the evening, calling the rungs. *Three. Rest. Three. Rest.* Somewhere farther off, Naruto was laughing at something. A cart rolled in on the north road with Stone voices on it, rough and loud.
 
@@ -158,4 +158,4 @@ He set down the brush.
 
 The ink lay wet and shining on the page in the last of the light, every stroke whole. Okabe reached for the little pot at his elbow, shook the fine dry sand out over the lines, waited the count of ten as he always did, and tipped the page so the sand ran off into the tray.
 
-Then he sat for a while, with the register open and the window open and the evening coming in, and listened to Akane calling the count.
+Then he sat, with the register open and the window open and the evening coming in, and listened to Akane calling the count.

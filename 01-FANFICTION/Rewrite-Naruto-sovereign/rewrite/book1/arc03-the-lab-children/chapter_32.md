@@ -190,7 +190,7 @@ Gaara's jaw tightened once. He sat back an inch in his chair, eyes dropping to t
 
 Under that, one more line had been written and struck through, again and again, until the brush ripped clean through the paper. Gaara could still read it. *Maybe he isn't coming back.*
 
-He sat without moving for a long time.
+He sat without moving.
 
 His left hand rose slowly to the corner of his mouth, fingers curling loose against his jaw. His right thumb hovered over the torn paper, then pressed flat beside it to smooth the curling edges down together.
 
@@ -226,6 +226,6 @@ Naruto got the first letter. Four pages earned more than a scrap, and Gaara made
 
 The second, a short one, he addressed to the magistrates on the treaty land, care of the keeper. He asked for the Ordinance in the hand of whoever had first set it down. He asked who had held the jars, and who had counted, and what they would do to a man caught dropping two stones.
 
-He sat over the foot of the page a long while before he wrote the last of it.
+He sat over the foot of the page before he wrote the last of it.
 
 *Four hundred people are wintering in my outer market. When the passes open, many of them intend to walk south to you, and some of them will ask you to count them. I am telling you now so that you hear it from me first.*

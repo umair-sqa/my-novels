@@ -52,7 +52,7 @@ Isshin was already in the anchor room with a cup of hot water in one fist, readi
 
 "It won't close at all now," said Tokuma.
 
-Isshin set the cup in its clip without a word and held out his hand. Kanta gave him the palm. The crew chief looked at it a long time without touching it. His thick eyebrows came down.
+Isshin set the cup in its clip without a word and held out his hand. Kanta gave him the palm. The crew chief looked at it without touching it. His thick eyebrows came down.
 
 "Again," he said to Tokuma.
 

@@ -164,7 +164,7 @@ Then she put her hand on Kōichi's chest.
 
 Tamaki turned her head on the stone, slowly, toward him. He was lying on his back beside her with his eyes half open, looking up at the roof of the gallery. His big hand was still wrapped around hers. It was cool.
 
-The medic held her green palm on his chest for a long time. Then she took it away.
+The medic held her green palm on his chest. Then she took it away.
 
 She did not say anything. She reached over and, gently, one finger at a time, began to open Kōichi's hand from around Tamaki's.
 

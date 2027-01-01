@@ -154,7 +154,7 @@ The boy of twelve watched them go with his mouth open, then caught Darui's eye a
 
 By midday the frost had gone and the yard was soft and steaming. The clinic was warm and smelled of burnt herbs. Karin met Darui at the door with her arms crossed and her glasses pushed up into her hair. She let him in the way a cook lets a stray dog into a kitchen.
 
-He sat by the four cots for a while, because Sasuke had promised that, and he wanted to see if it was true. Three of them were empty now. Kurogane's was stripped. On the fourth an old Rain woman slept with a poultice on her knee, snoring softly.
+He sat by the four cots, because Sasuke had promised that, and he wanted to see if it was true. Three of them were empty now. Kurogane's was stripped. On the fourth an old Rain woman slept with a poultice on her knee, snoring softly.
 
 A thin girl with a fork tucked through her sash sat on an upturned bucket by the back wall, sharpening nothing in particular. She watched Darui the whole time he was in the room.
 

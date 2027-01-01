@@ -48,7 +48,7 @@ Kakashi. He had a kunai in his hand. Just a kunai. His bandage had soaked throug
 
 "Stay there!" Naruto bellowed, loud enough to crack his own throat. "Kakashi-sensei, stay with them! We've got this!"
 
-The gray figure stopped. For a long moment it stood there in the red light with the kunai lowered. Then Sakura reached up and caught his sleeve, and he sank back down.
+The gray figure stopped. It stood there in the red light with the kunai lowered. Then Sakura reached up and caught his sleeve, and he sank back down.
 
 Naruto turned around.
 

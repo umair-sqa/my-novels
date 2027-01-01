@@ -116,7 +116,7 @@ Ishiki smiled, very faintly. "The red eye. Your Uchiha friends' eye."
 
 "The first one went blind. A young man called Kōji. For a season, Sakura thinks." Kakashi heard his own voice and made it level again. "He's sitting in a chalk circle on the drill yard this week, learning to walk by counting. He wants to try again."
 
-The monk was quiet a long moment.
+The monk was quiet.
 
 "How far do you want them to go?" he said.
 
@@ -174,6 +174,6 @@ There was one more question. It had been at the back of his mind since the first
 
 "And if something wanted to wear one?" Kakashi kept his eyes on the plain. "Something that already had a soul, and needed a body to put it in."
 
-Ishiki turned his head and looked up at him for a while. A thing shifted behind the soft brown eyes. His chin tipped up a fraction. Recognition, Kakashi thought, maybe.
+Ishiki turned his head and looked up at him. A thing shifted behind the soft brown eyes. His chin tipped up a fraction. Recognition, Kakashi thought, maybe.
 
 "An empty house," Ishiki said. "Anybody could live in it."

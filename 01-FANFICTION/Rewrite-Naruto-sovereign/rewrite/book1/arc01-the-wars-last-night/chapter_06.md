@@ -176,7 +176,7 @@ The black orbs at his back drifted in. One by one they slid together into the ri
 
 Madara tipped his head back.
 
-He looked up at the moon for a long time. The red moon, with the rings on it, hanging over the whole sleeping world. Up on his forehead, the third eye that Naruto had been trying not to look at all night opened wide, red and ringed and wet.
+He looked up at the moon. The red moon, with the rings on it, hanging over the whole sleeping world. Up on his forehead, the third eye that Naruto had been trying not to look at all night opened wide, red and ringed and wet.
 
 It caught the moonlight.
 

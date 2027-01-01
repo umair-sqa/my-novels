@@ -134,7 +134,7 @@ Madara tipped his head toward the sound. "What are they doing over there?"
 
 "Waking people," said Sasuke. "Farmers. Naruto lights their networks, one at a time, and the ground keeps them from burning."
 
-Madara listened to the voices for a while.
+Madara listened to the voices.
 
 "Hashirama would have done it in the village square," he said. "Tobirama would have put a stop to it by noon." He settled himself on the root. "Which of them is your Council?"
 

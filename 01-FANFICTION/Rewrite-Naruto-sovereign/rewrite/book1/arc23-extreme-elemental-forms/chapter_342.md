@@ -20,7 +20,7 @@ Sakura took her fingers away and wrote on her slate. She wrote hard enough that 
 
 "He offered." She stood up. Her mouth was a flat line, and the hand by her side had closed. "Sasuke's going back today."
 
-Kakashi had known that since he woke. Sasuke had come in at midnight and waited at the foot of the bed for a while without saying anything, and then gone out again. He always did that before something.
+Kakashi had known that since he woke. Sasuke had come in at midnight and waited at the foot of the bed without saying anything, and then gone out again. He always did that before something.
 
 "Alone?"
 
@@ -28,7 +28,7 @@ Kakashi had known that since he woke. Sasuke had come in at midnight and waited 
 
 "Then I'll watch."
 
-Her eyes stayed on his for a breath. Then she bent, quick, and put her lips to his forehead, as she did with the Kindling children before a hard lesson, and went out.
+Her eyes stayed on his. Then she bent, quick, and put her lips to his forehead, as she did with the Kindling children before a hard lesson, and went out.
 
 Kakashi lay there and counted his own heart until the window went from gray to white. Then he found his boots.
 
@@ -78,7 +78,7 @@ Kakashi sat down against the corner post with his back to the stone. Hikaru stoo
 
 Sasuke walked to the end of the shelf.
 
-Past the shelf, a narrow spine of rock ran out over the valley to a peak no bigger than a table. Sasuke went along it without hurrying. The wind leaned on him from the left and then the right. When he reached the peak he stood at its center, hands loose, face turned up, and stayed so for a long time.
+Past the shelf, a narrow spine of rock ran out over the valley to a peak no bigger than a table. Sasuke went along it without hurrying. The wind leaned on him from the left and then the right. When he reached the peak he stood at its center, hands loose, face turned up, and stayed so.
 
 "What's he doing?" said Hikaru.
 

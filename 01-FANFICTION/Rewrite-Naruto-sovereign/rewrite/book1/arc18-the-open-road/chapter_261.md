@@ -66,7 +66,7 @@ Kimimaro had never said *calm down*. Kimimaro had just talked, about nothing, ab
 
 At first nothing happened. Then, slowly, something did.
 
-The green on the backs of Naruto's hands stopped climbing. It stopped somewhere just above the wrist bones, a soft ragged line, and stayed there. For a long while it stayed there. Then the earth under Naruto's palm began to change.
+The green on the backs of Naruto's hands stopped climbing. It stopped somewhere just above the wrist bones, a soft ragged line, and stayed there. It stayed there. Then the earth under Naruto's palm began to change.
 
 Grass came up through his fingers. It came up fast and pale and soft, and then went green, a little patch of it no bigger than a plate. A small white flower opened in the middle of it, petal by petal, while they watched.
 

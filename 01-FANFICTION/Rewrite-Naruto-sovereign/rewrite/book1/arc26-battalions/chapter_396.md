@@ -106,7 +106,7 @@ Five went wrong, though only a little.
 
 The fifth stone came down a little west of where Sasuke meant it to. The west face of the dome was the thinnest, with the newest kindled on it, and when the stone hit, three plates cracked and one fell in.
 
-A miner from the Cloud's iron hills got a broken collarbone. The medics had him on a stretcher before the dust settled. Sasuke looked down from the rise for a long moment, then raised his hand for six.
+A miner from the Cloud's iron hills got a broken collarbone. The medics had him on a stretcher before the dust settled. Sasuke looked down from the rise, then raised his hand for six.
 
 Six was clean. Seven was clean.
 

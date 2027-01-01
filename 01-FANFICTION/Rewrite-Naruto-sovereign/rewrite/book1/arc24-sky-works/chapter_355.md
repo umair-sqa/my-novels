@@ -180,6 +180,6 @@ The tree was breathing the room by itself.
 
 Or the ice was. Or the two of them together, and the five sleeping people, and the long patient warmth of the earth round them. A cycle. Cold down, warm up, through the leaves, round again.
 
-She stood there for a long time with her hand out.
+She stood there with her hand out.
 
 The leaves moved in a wind that came from nowhere.

@@ -60,7 +60,7 @@ Sasuke's red right eye narrowed.
 
 "The scribes' house is on the flat. They'll be all around it in a minute." Natsu shook his head slowly. "This room has one door and one stair. And this window looks right down on the whole valley. If I read from here, they'll hear me at the Gate Hall."
 
-Sasuke said nothing for a long moment.
+Sasuke said nothing.
 
 "Okabe," he said. "That's what Okabe would have said."
 

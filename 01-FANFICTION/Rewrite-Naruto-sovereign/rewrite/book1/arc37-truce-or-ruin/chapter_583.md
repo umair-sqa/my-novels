@@ -86,7 +86,7 @@ Sasuke could feel the threads, still. Faintly. The last one, the cold blue-black
 
 "One of them."
 
-Naruto was quiet for a moment.
+Naruto was quiet.
 
 "Which one?"
 

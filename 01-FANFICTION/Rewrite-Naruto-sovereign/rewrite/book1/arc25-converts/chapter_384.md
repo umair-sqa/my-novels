@@ -78,7 +78,7 @@ He went down the column line by line, every yard and every month, and his hand s
 
 Then he wrote the totals in the copy book in large clear figures and drew a double line under them.
 
-Then he sat over the double line a long time without moving.
+Then he sat over the double line without moving.
 
 Last month at the Council, Shikamaru had stood at the long table with a stick of chalk and drawn a square on the slate, and said *battalion*. Under it he'd written a number with six zeros. Then he'd drawn a hundred little squares beside it, ten rows of ten, very quickly, and turned round.
 
@@ -148,7 +148,7 @@ And he was gone.
 
 The room was very quiet after that.
 
-The lamps burned. The town outside was dark now, all of it, even the north lane. For a long moment Shikamaru didn't move from the stairhead. Then he turned round and went down it fast, and Natsu heard him reach the bottom and start to run.
+The lamps burned. The town outside was dark now, all of it, even the north lane. Shikamaru didn't move from the stairhead. Then he turned round and went down it fast, and Natsu heard him reach the bottom and start to run.
 
 Natsu wrote the time.
 

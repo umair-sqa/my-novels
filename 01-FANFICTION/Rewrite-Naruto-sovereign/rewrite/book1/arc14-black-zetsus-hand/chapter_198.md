@@ -152,7 +152,7 @@ The plank shifted. Akane got up, called the next round, and did not come back to
 
 In the early afternoon the long-house was empty except for the stove and one other person, who came in without knocking and sat down on the floor by the hearth with her back against the wall.
 
-Light feet. A knee that clicked when it bent. A girl who held her breath for a moment before she spoke, listening to the room first.
+Light feet. A knee that clicked when it bent. A girl who held her breath before she spoke, listening to the room first.
 
 "Hotaru," Haruka said.
 
@@ -180,7 +180,7 @@ Hotaru's breath went in and stayed in. Then it went out. "Akane says that."
 
 "Then two of us have said it."
 
-The girl got up, her knee clicking again, and stood for a moment over the chair. Haruka felt warmth near her hand where a hand almost was. Then the feet went to the door, and the door opened on the cold, and closed.
+The girl got up, her knee clicking again, and stood over the chair. Haruka felt warmth near her hand where a hand almost was. Then the feet went to the door, and the door opened on the cold, and closed.
 
 ---
 

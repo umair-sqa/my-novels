@@ -172,7 +172,7 @@ He stopped himself. Sasuke watched him remember the fort, and the fingers on his
 
 "Court first," Sasuke agreed. "Then you. I'll bring you to it myself."
 
-The woman studied Sasuke for a moment with something new in her face. It was the look a farmer gives a fence post after a storm, to see whether it's still standing.
+The woman studied Sasuke with something new in her face. It was the look a farmer gives a fence post after a storm, to see whether it's still standing.
 
 "You meant it," she said.
 

@@ -222,7 +222,7 @@ With his left he saw nothing at all.
 
 He put his hand over it.
 
-Karin was beside him a moment later, kneeling in the mud, her glasses fogged from running. She pried his fingers off the eye and held the lamp close and stared into it for a long time without speaking. Her mouth went thin.
+Karin was beside him a moment later, kneeling in the mud, her glasses fogged from running. She pried his fingers off the eye and held the lamp close and stared into it without speaking. Her mouth went thin.
 
 "The chakra's there," she said at last. "I can feel it. It's just not going anywhere. It's backed up in the eye behind a dam." She lowered the lamp. "I can't tell you if it comes back."
 

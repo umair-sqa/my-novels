@@ -194,7 +194,7 @@ Hinata let the Byakugan go. Without it, the crater was red stone and dead grass 
 
 Somewhere north of here, Kirie was asleep in a house on the east bank, with Toma's boat pulled up under the window. Someone would have to walk up the hill road and knock. Hinata pressed her lips together and put the thought down for later.
 
-For a long while nobody stood. The light crept down the crater walls. The bark stirred and settled.
+Nobody stood. The light crept down the crater walls. The bark stirred and settled.
 
 The white tree stayed dead.
 

@@ -4,11 +4,11 @@
 
 In the hard white light of morning, the picks were the first thing Kurogane saw, and he knew from the picks that the crew was dead.
 
-There were thirty of them, lying in the red dust at the foot of the mountain where the Stone miners had dropped them. Good picks. Iwa steel, long-handled, the heads as long as his forearm. Every one of them had been scraped clean, down to bright bare metal, the edges worn thin and wavy. Something had chewed on them, patiently, for a long time.
+There were thirty of them, lying in the red dust at the foot of the mountain where the Stone miners had dropped them. Good picks. Iwa steel, long-handled, the heads as long as his forearm. Every one of them had been scraped clean, down to bright bare metal, the edges worn thin and wavy. Something had chewed on them, patiently.
 
 There were boots, too. Sixty boots, in pairs, standing upright in the dust. The men who had worn them had stepped up out of them and gone.
 
-Kurogane stood among the boots with his spear grounded and did not move for a while.
+Kurogane stood among the boots with his spear grounded and did not move.
 
 Behind him the wind came across the red plain, steady and cold, and moaned faintly through the holes in the mountain.
 
@@ -40,7 +40,7 @@ He opened it on the map. The stone beetle lay on the paper, on the drawing of th
 
 "They ate the iron out of the picks," he said. "And then the men."
 
-Akatsuchi swallowed hard and turned away. Kurotsuchi's jaw tightened. She looked at the beetle for a long moment, and then she picked it up, weighed it, and put it down.
+Akatsuchi swallowed hard and turned away. Kurotsuchi's jaw tightened. She looked at the beetle, and then she picked it up, weighed it, and put it down.
 
 "We had a warning," she said.
 

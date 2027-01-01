@@ -28,7 +28,7 @@ Kenzō stood by the window the whole time and watched the snow come down on the 
 
 "Okabe's hand shook." Natsu blotted the page. "Mine doesn't."
 
-Kenzō turned from the window. He studied Natsu's face for a moment. Then he nodded and went out.
+Kenzō turned from the window. He studied Natsu's face. Then he nodded and went out.
 
 ---
 
@@ -180,7 +180,7 @@ And directly beneath it, in a smaller, rounder hand:
 
 *Kuroda Hana. Greenreach. Kuroda Isamu, my husband. Kuroda Haru, my son.*
 
-Natsu sat very still for a while with the book open in front of him.
+Natsu sat very still with the book open in front of him.
 
 Then he went to the back, to page four, which was blank, and wrote the date across its head. *11 December. Greenreach, the cellars.*
 

@@ -124,7 +124,7 @@ And the Mirror's silver skin went red. Hot. A coat of fire close against its bod
 
 She went backward ten yards down the tunnel and hit the floor.
 
-She lay there for a moment, with the Ember Coat flickering round her and her ribs on fire in a way that was not her own fire, and looked up at the thing standing in the tunnel in her coat, wearing her heat, with its blank bright face.
+She lay there, with the Ember Coat flickering round her and her ribs on fire in a way that was not her own fire, and looked up at the thing standing in the tunnel in her coat, wearing her heat, with its blank bright face.
 
 It was waiting for her to show it something else. It stood perfectly still. It had all the time in the world. Behind it, down the tunnel, through the broken Enjin walls, she could see more of the enemy coming, Shells and Grafted, slowly, in no hurry, because the Mirror was in front of them and the Mirror was enough.
 

@@ -154,7 +154,7 @@ Orochimaru studied the wood without touching it, and the white flower on it, and
 
 "I won't," he said.
 
-Masu nodded once and walked out. Kushina went after her, and found her in the yard with her back against the well, and stood beside her without speaking for a long time, until the stars came out and Masu finally put her face in her hands.
+Masu nodded once and walked out. Kushina went after her, and found her in the yard with her back against the well, and stood beside her without speaking, until the stars came out and Masu finally put her face in her hands.
 
 ---
 

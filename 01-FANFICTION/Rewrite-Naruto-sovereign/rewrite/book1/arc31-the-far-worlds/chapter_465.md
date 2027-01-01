@@ -160,7 +160,7 @@ The girl leaned over the rail. Her face was a pale blur in the dusk. "Who'll wat
 
 "I will. From the shed." Suzu tapped the corner of her eye. "I see further than you anyway."
 
-The girl considered this for a long moment, frowning. Then she nodded and pulled her head back in.
+The girl considered this, frowning. Then she nodded and pulled her head back in.
 
 The salt under them was still warm from the day. Hisame sat hugging her shins, her blue hands tucked under her arms. Suzu lay on her back beside her with her coat over her, as she had lain most nights since the first summer, and watched the stars come out.
 
@@ -172,7 +172,7 @@ The salt under them was still warm from the day. Hisame sat hugging her shins, h
 
 "Madara has Shinjirō." Suzu kept her eyes on the stars. "And he has his stick. He'll manage."
 
-Hisame was quiet for a while.
+Hisame was quiet.
 
 "I'm glad you didn't," she said.
 

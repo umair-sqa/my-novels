@@ -172,7 +172,7 @@ Her face changed while she looked. It went very still. Her brow knit, and the co
 
 "Thank you," said Madara.
 
-Hinata stayed where she was for a breath, quite still. Then she bowed, a small formal bow, the bow the Hyūga gave to elders, and went back to her lamp.
+Hinata stayed where she was, quite still. Then she bowed, a small formal bow, the bow the Hyūga gave to elders, and went back to her lamp.
 
 ---
 
