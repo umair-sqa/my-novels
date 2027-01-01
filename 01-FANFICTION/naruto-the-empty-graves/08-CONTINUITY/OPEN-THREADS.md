@@ -19,5 +19,8 @@ Nothing here is approved by implication.
 15. **The island after the clan leaves.** PROPOSED: Sasuke leaves it to Karin, Suigetsu and Jugo. Konoha's remaining payments are undecided.
 16. **Mikoto's silent word** (Chapter 8). Decide what she was saying before Arc 4 is written.
 17. **Which Chapter 3?** Claude's is active. ChatGPT's is in `11-REVISION/`.
-18. **Arc 2's four choices** (`06A-ARC-2-OUTLINE.md`): Tokuji's death, Kin's father as the dead man, Kabuto learning the jutsu through Sasuke's refusal, and Ritsu leaving alive.
+18. **Arc 2's four choices.** Settled 2027-01-01. See 39 to 42 in the story book.
 19. **Arc 1's voice.** Chapters 6 to 15 would need a full rewrite to match Chapter 16, and Chapters 1 to 5 a lighter pass. Not started. Needs Umair's word.
+20. **Promises from Arc 2.** Tell Ritsu that Heita said she did fine and that it was a good ribbon (Ch 28). Sasuke owes Kabuto a favor (Ch 28). Somebody is waiting behind the red gate, and nobody has told her (Ch 28). Each needs a scene or a reason.
+21. **Who did Kabuto lose?** (Ch 27, 29). Left open on purpose.
+22. **The body in the tank** (Ch 29). Whose cells it was grown from is not said. Decide before Arc 3.

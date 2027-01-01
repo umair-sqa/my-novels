@@ -46,6 +46,7 @@ These replace earlier entries where they differ.
 ## 2027-01-01
 
 - AUTHOR: "see if you can start writing on one of them" (the fanfics). Claude picked this novel. Umair can switch.
-- PROPOSED: Arc 2 in 14 chapters, `06A-ARC-2-OUTLINE.md`. Four choices in it are his and are listed there.
+- Arc 2 outlined in 14 chapters, `06A-ARC-2-OUTLINE.md`, with four choices put to him.
 - Chapter 16 drafted in a plainer voice: short sentences, modern American English, wants and dangers said early. Umair said that day that he couldn't read ten lines of the old style of another novel, and he liked a page written this way. Arc 1 is unchanged.
-- No chapter after 16 is written until he has seen its opening page.
+- AUTHOR: "Write Arc 2". He approved the outline and its four choices (now 39 to 42 in the story book).
+- Chapters 17 to 29 drafted and self-reviewed. Arc 2 is complete in draft. No independent review.

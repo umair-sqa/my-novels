@@ -3,11 +3,11 @@
 [Shared Naruto v1.6.0 and this novel’s AU exceptions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md)
 
 - **Folder:** `naruto-the-empty-graves/`
-- **Status:** ARC 1 DRAFTED / ARC 2 PROPOSED, Chapter 16 drafted
+- **Status:** ARCS 1 AND 2 DRAFTED
 - **Primary genre:** Naruto AU / dark research progression / clan restoration
 - **POV / tense:** Close third person, past tense, mostly Sasuke. A few scenes switch, such as the Hokage scene from Orochimaru's side
 - **Target length:** 17 arcs to the migration, about 202 chapters of about 2,000 words; Arc 1 is 15 chapters
-- **Draft progress:** Arc 1 drafted (15 chapters) and Chapter 16, no independent review. Later chapters wait for Umair's word on Chapter 16's voice and the Arc 2 outline
+- **Draft progress:** Arc 1 (15 chapters) and Arc 2 (14 chapters) drafted, no independent review. Arc 1 is still in the older voice
 
 ## Premise
 
@@ -21,8 +21,9 @@ During the Konoha invasion, Sasuke glimpses two dead Hokage walking. He joins Or
 - [Characters](04-CHARACTERS.md)
 - [Story structure: 17 arcs, step by step](05-STORY-STRUCTURE.md)
 - [Full outline: Arc 1 chapters and planned scenes](06-FULL-OUTLINE.md)
-- [Arc 2 outline, chapter by chapter (PROPOSED)](06A-ARC-2-OUTLINE.md)
+- [Arc 2 outline, chapter by chapter (approved 2027-01-01)](06A-ARC-2-OUTLINE.md)
 - [Chapters](07-CHAPTERS/)
+- [Arc 2 in one file, for reading](READING-COPY/ARC-02.md)
 - [Open threads](08-CONTINUITY/OPEN-THREADS.md)
 - [Changelog](08-CONTINUITY/CHANGELOG.md)
 - [Alternate drafts](11-REVISION/)

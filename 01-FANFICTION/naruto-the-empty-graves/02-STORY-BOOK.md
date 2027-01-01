@@ -43,6 +43,11 @@ Franchise baseline: the original Naruto manga, except where this file differs.
 37. The plan is completed up to the migration first. Later parts wait.
 38. Only the Uchiha cross. Karin, Suigetsu and Jugo stay behind.
 
+39. **Arc 2, approved 2027-01-01 ("Write Arc 2"):** Sasuke learns the whole jutsu by sight and refuses to cast it. Tokuji, a prisoner he knows, dies as the sacrifice.
+40. The dead man who comes back is Heita, Kin's father.
+41. Kabuto gets the last piece of the jutsu only because Sasuke refuses to finish it. This is why he can use it in the war.
+42. Ritsu, the Sound kunoichi with the bell, leaves alive, knowing that Sasuke has somebody he wants back.
+
 ## PROPOSED additions (awaiting approval)
 
 - Orochimaru's arms were sealed by the Third, so he needs Sasuke's hands to work the jutsu until his arms are restored in Arc 8.

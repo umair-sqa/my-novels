@@ -10,4 +10,4 @@ Claude's Chapter 3 replaced this draft in `07-CHAPTERS/` by mistake in commit `b
 
 ## Arc 2 working files
 
-`ARC-02/` holds the beat sheet and QA report for Chapter 16. The method comes from the Studio in `01-FANFICTION/uchiha-werewolf/12-STUDIO/`. None of that novel's story is used here.
+`ARC-02/` holds the beat sheet and QA report for Chapter 16 and the QA report for the rest of Arc 2. The method comes from the Studio in `01-FANFICTION/uchiha-werewolf/12-STUDIO/`. None of that novel's story is used here.
