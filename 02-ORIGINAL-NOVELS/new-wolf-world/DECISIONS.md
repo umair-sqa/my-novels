@@ -173,3 +173,21 @@ These hold unless Umair changes them.
 | Romance | None planned |
 | Names used so far | People: Rusk (Ansel), Hessa, Ivo, Marl, Ketta, Dunn, Benno, Teck, Pym, Berrand, Sorrel, Lennart, Coll, Brannoc, Tamsin Roe, Ulla, Odran, Soot. Places: Oldroot, Carrow, Stennet, Meridian, the Rime, Grayle, Tolbridge, Fellside, Highmark, Saltgate, Auster, Lodd. More small names came with the Arc 1 drafts and are listed in [ARC-01-STATE.md](08-CONTINUITY/ARC-01-STATE.md) |
 | Still unnamed | The other two empires and their Emperors (names are proposed), five continents and the languages. They get names when an arc needs them |
+
+### 2027-01-01: the new arc plan is approved
+
+Asked "Should I write the prologue and the rest of Arc 1 from this plan?", with "A yes covers the whole plan, the box and the deaths included", Umair wrote: **"Yes, start writing"**. That settles the eleven arcs, the new power, the first rise in Chapter 15, what is in the box and what it is made of, and the deaths of Berrand, King Brannoc, Marl and Odran.
+
+### 2027-01-02: decided by Claude while writing Arc 1
+
+Small things that the plan left open. Tell Claude to change any of these.
+
+- **Rusk was Ketta's nickname for him** when they were children, so "Rusk" in Umair's last line is right. He is Ansel only on the village roll.
+- **Iron doesn't fold.** Wool and leather do. It is why a collar works.
+- **The law has to ask "Whose are you?"** before a collar can close. Ketta's choice is her answer to that question.
+- **Cut people lose the feeling and keep the facts.** So Ketta's husband knows who she is and feels nothing.
+- **The jaw loses one tooth** when it snaps on Rusk and Ketta. Teck keeps it. The jaw itself goes into the river.
+- **130 people of Grayle are not saved.** They are taken to Highmark, which feeds Arc 4.
+- **Sorrel will tell the King** what she saw. Rusk lied to her and then pulled her out of the river.
+- **In the ledger, beside "Not sold", there is a price: "Paid."** Arc 4 explains it, as planned.
+

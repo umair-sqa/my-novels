@@ -51,6 +51,6 @@ Every event of the current chapter is there, in the same order: the border stone
 
 ## What happens next
 
-Umair scrapped the old chapters on 2027-01-01 and asked for new arcs. The plan is in [05-NEW-ARC-PLAN.md](../05-NEW-ARC-PLAN.md). Chapter 1 here fits it as it is. Each new chapter is written from its plan, in this voice, and each person gets a way of talking that nobody else shares.
+Umair scrapped the old chapters on 2027-01-01 and asked for new arcs. The plan is in [05-NEW-ARC-PLAN.md](../05-NEW-ARC-PLAN.md). Each new chapter is written from its plan, in this voice, and each person gets a way of talking that nobody else shares.
 
 **Canon kept:** Red against Orange (about 2 times a normal human against 5 to 7), the closed pasture, the law of the road, the black wolf in the deep snow, the quick young one who burns out, the old grey one who doesn't hurry, the strap in his teeth, 204 people on sledges, Ivo aged six, Rusk aged 13. **New to this page:** the reader hears about the village now. In the current draft that comes in Chapters 2 to 5. Nothing about the howl, his guilt or his old name is given away.

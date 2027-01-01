@@ -1,6 +1,6 @@
 # New Arc Plan
 
-**Status: PROPOSED by Claude, 2027-01-01, second version. Umair added the prologue, one more arc and the epilogue, and those three are settled. The rest waits for a yes, and no chapter is written before that.**
+**Status: APPROVED by Umair, 2027-01-01.** Asked "Should I write the prologue and the rest of Arc 1 from this plan?", with the box and the deaths named in the question, Umair wrote **"Yes, start writing"**. The prologue and Arc 1 are drafted in [07-CHAPTERS](07-CHAPTERS/README.md).
 
 Umair's words, 2027-01-01: "Add an arc at the end and Beginning Prologue and Epilogue. First Prologue would the Cosmic Alphas Battle and creation of the world. Epilogue: Regardless of what they are doing in the world they remain connected to the cosmic alpha but when he becomes a world world those in his pack break from Cosmic Alphas Pack and he senses and arrives to have a chat with him but we will end the book in the cliffhanger where he arrives and faces him."
 
@@ -8,7 +8,7 @@ Umair's words, 2027-01-01: "Add an arc at the end and Beginning Prologue and Epi
 
 **Third version, later the same day:** Umair sent a Chapter 1 of their own ([the text](NEW-VOICE/chapter-001-umair-sample.md)). It replaces Claude's Chapter 1, and Arc 1 below is rebuilt to follow from it.
 
-On 2027-01-01 Umair wrote "Ok scrape all chapters." and then "Both the revisions as well as the chapters, let's replan the arcs a new". So the old 100 chapters and every revision are out, and this plan starts again. It replaces [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md) and the three old outlines if Umair approves it.
+On 2027-01-01 Umair wrote "Ok scrape all chapters." and then "Both the revisions as well as the chapters, let's replan the arcs a new". So the old 100 chapters and every revision are out, and this plan starts again. It replaces [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md) and the three old outlines.
 
 ## The story in five sentences
 
@@ -75,7 +75,7 @@ Eight years ago a King cut Rusk's village apart and sold 204 people. Rusk is a p
 - It starts in the middle of the fight. Two Cosmic Alphas, one black and one white, as big as mountains, with seven stars in each black eye.
 - The black one loses. He falls off the edge with the white one's broken fang still in his shoulder, and the white one stays standing. He is exiled, and he howls for his pack. Nobody answers.
 - So he decides to make a pack of his own. He drags rocks and dead stars together and builds a world. He brings water, forests and animals. Last, he brings people, gives them some of his own strength, and takes away their memory of where they came from.
-- He throws the fang away, and it lands in his new world. Thousands of years later, people dig it up. It is the only thing that can cut what he gave them, and the King's blades and jaws are carved from it. *(Claude's idea. It needs Umair's yes.)*
+- He throws the fang away, and it lands in his new world. Thousands of years later, people dig it up. It is the only thing that can cut what he gave them, and the King's blades and jaws are carved from it. *(Claude's idea, approved with the plan.)*
 - It costs him nearly everything he has. He makes himself small, crawls under the roots of a tree, and waits for his pack to be born.
 - **Ends on:** he falls asleep listening for them. All over the new world, eyes light up red in the dark, and every one of them is already his. He doesn't hear it.
 
@@ -227,8 +227,8 @@ Some of them will be dead when he finds them, and some will choose to stay where
 | 12 | The Strays start moving people out through the mine, four at a time | The collars are a day early |
 | 13 | The mining yard. Sorrel has the jaw back. Berrand offers himself for his people, and she laughs | The first collar closes |
 | 14 | Rusk could still get away. He walks out into the yard at full size. **Fight** | The sergeant puts him down |
-| 15 | The collar is at Ketta's neck. She has no pack left, and she picks one | His eyes go orange |
-| 16 | He has her speed. **Fight, won.** One slow heartbeat under the ground. Sorrel snaps the jaw at them | Nothing breaks |
+| 15 | The collar is at Ketta's neck. She has no pack left, and she picks one. One slow heartbeat under the ground | His eyes go orange |
+| 16 | He has her speed. **Fight, won.** Sorrel snaps the jaw at them | Nothing breaks |
 | 17 | Berrand holds the gate | The gate falls |
 | 18 | Under the mountain in the dark, with everyone who could run | The tunnel behind them fills with lights |
 | 19 | The flooded level. **Fight in the water.** Teck is afraid of the dark, and leads them anyway | Daylight, and boot prints |
@@ -239,7 +239,7 @@ Some of them will be dead when he finds them, and some will choose to stay where
 | 24 | The list. Forty-five names with places. Beside Rusk's own name: "Not sold" | A seal he has never seen |
 | 25 | Ketta has to choose between a safe house and her father | A poster: the champion of Tolbridge, and she knows that wolf |
 
-## What needs Umair's word
+## What Umair's yes covered
 
 1. **The plan as a whole,** and what the new Arc 11 is about. Umair asked for the arc, and its story is Claude's idea.
 2. **A new power:** people who choose Rusk make him stronger, and the 204 each bring their own gift.
@@ -249,7 +249,7 @@ Some of them will be dead when he finds them, and some will choose to stay where
 
 ## Questions Umair's Chapter 1 leaves open
 
-- **His name.** Ketta calls him "Rusk", but that is his road name. She last saw him when he was thirteen, and she would know him as Ansel. It reads best if she says "Ansel" in the last line, and the reader learns that he had another name. The text isn't changed.
+- **His name. Settled in the draft.** Umair sent the chapter a second time with "Rusk" still in the last line, so it stays. Chapter 3 explains it: Rusk was Ketta's own nickname for him from when they were six, and he kept it on the road.
 - **The true shape.** The plan takes it that the giant wolf is what everybody really is, that it can walk on two legs, and that going to full size burns heat and food. That keeps the three forms of the story book.
 - **Style.** Chapter 1 keeps Umair's wording, dashes included. New chapters follow its mood and its pace, and still have no em dashes, as the contract says.
 
