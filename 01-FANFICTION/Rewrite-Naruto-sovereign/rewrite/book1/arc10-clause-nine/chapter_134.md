@@ -8,27 +8,13 @@ Shikamaru spread the land's papers across the low table in the side room and let
 
 Ink. Dust. A copy of the border accord open to clause nine. Kakashi's packed report from the strip. Karin's clinic list with forty-one rings and one thread marked up. Homura's motion, already dry, already circulating among men who counted votes before they counted pulses.
 
-Morning light cut the shutters into thin bars. Somewhere in the yard sticks cracked. Ordinary Leaf noise. Under it, August ran toward noon on the first of September like a fuse somebody else had lit.
-
 He dipped the brush and started with the words.
 
 "Stand at the stone," he muttered. "Body present. Proxy barred. Letter barred. An heir's spear does not count as the keeper's body."
 
 An aide hovered with fresh sheets. Shikamaru waved him into a seat without looking up.
 
-"Copy the clause once in a large hand," Shikamaru said. "Then copy Homura's motion under it. Then copy every place Homura's motion adds a word the clause never grew. I want the additions ugly and obvious."
-
-"Yes, Nara."
-
-Shikamaru blotted his first line with his sleeve. He kept writing, lazy hand, sharp cuts.
-
-He drew a box around the verb stand and another around the place word stone. He left the date alone. Dates already had Homura's fingerprints on them.
-
-He added a fourth sheet for himself and kept it off the packet: names of advisors who owed Minato a favor, names who owed Homura a warehouse, names who owed Kushina nothing and might still flinch if she spoke in a corridor. He folded it into his vest anyway.
-
 A runner brought a hawk strip from the land: forty-one marked, a second walk on the twenty-first, one broken wrist and nobody drowned, Kakashi drilling jumps in a ditch. Shikamaru copied the casualty count onto sheet two and tucked the strip into his vest and wrote *held* in the margin, then underlined it once because twice would look like he was counting on it.
-
-He poured cold tea, tasted dust, and kept working. Homura's motion sat at the edge of the table like a clean knife. Shikamaru left it there on purpose. He wanted every visitor to see the blade and then see the clause beside it.
 
 ---
 
@@ -46,14 +32,6 @@ Heir with spear. Bench. Clinic. Yard. Night of the twelfth held with nobody dead
 
 Sheet three: security against vacancy. Brands were a wire problem. Wire problems took eyes and steel. They did not rewrite a calendar Homura himself had locked to noon.
 
-He set the three sheets where an advisor would have to touch them in order. Angles mattered. Paper that arrived wrong lost rooms.
-
-An aide asked if they should add Kakashi's jump drills as evidence of Leaf support. Shikamaru shook his head.
-
-"Support is a hallway word," he said. "The clause asks for a body. Keep the jumps off the packet until somebody tries to call the strip abandoned while Hatake is still collecting bruises there."
-
-Minato came once, hatless, hands flat at his sides.
-
 "How many," Minato asked.
 
 "Seven for him if nobody blinks," Shikamaru said. "Two of the gift-men get a warehouse and a kind word, he's got nine votes. Homura knows which two."
@@ -63,18 +41,6 @@ Minato rubbed the bridge of his nose. "I can't vote."
 "I know. Stay quiet at the head of the table and trust your clerk out loud. I'll do the loud work in small writing."
 
 Minato almost smiled. He left the room to Kushina's hawk list and the map pins over Fire country roads.
-
-Shikamaru stared at the pin over the land's ditch until his eyes watered, then went back to sanding margins.
-
-In the hall outside, two of Homura's allies argued in soft voices about provisional ward language. Shikamaru left the door cracked and wrote their phrases in the margin of sheet three, each one tagged with the name of the mouth that owned it. Paper remembered better than hallway air.
-
-He spent an hour after that copying clause nine onto cards small enough for a sleeve. If a vote turned on a forgotten verb, he meant to have the verb in somebody's hand before Homura could replace it with spirit.
-
-One gift-man stopped by with a question about warehouse space dressed as concern for orphans. Shikamaru offered him sheet one and a smile that did not reach anywhere useful.
-
-"Read the words," Shikamaru said. "Orphans get eyes and steel. Vacancy gets a date that has not failed yet."
-
-The gift-man left without his warehouse.
 
 ---
 
@@ -101,8 +67,6 @@ She set the cup on the sill hard enough to click.
 "Read Nara's sheets. Read the clause. Standing on the rock means a body there in person. Homura's impatience does not rewrite it. Change your chalk mark before I change how the tower hears your nephew's name."
 
 She walked on. The advisor stood with his mouth open and his slate hand slack.
-
-Shikamaru turned a page he had already read. Troublesome woman. Useful woman. He made a small note: one soft yes in motion toward no. He did not need her method written down. The corridor had kept it.
 
 By evening the chalk tally on Homura's slate had shifted. Six soft yeses. Five lean nos. The gift-men still waited. Homura's jaw, when Shikamaru passed him near the map room, had gone tight enough to shine.
 
@@ -158,13 +122,7 @@ When he had gone Shikamaru sat on with his chin in his hand. He got out his priv
 
 On the twenty-sixth he finished the packet the land would need if noon went wrong and the packet Homura would tear if noon went right.
 
-Copies for the hall. Copies for Minato's silent place at the table. A narrow brief for Kakashi's next hawk: keep the stone clear for a body; keep jumps ready; keep the marked breathing.
-
-He checked angles one more time. Sheet one on top. Sheet two under it. Sheet three last, because security arguments made men brave after they had already accepted the calendar.
-
 He wrote one line on a scrap for Minato and left it under the cold teapot: *Recuse holds. Clause holds. Votes still for sale. Kushina collected one.*
-
-He checked the aide's stack one last time for smudges and missing pages. Angles again. The hall would see what he aimed them to see, or Homura would invent a fog and call it spirit. Shikamaru preferred ink that stayed where he put it.
 
 Kushina stopped in the doorway with travel dust already on her sleeves again.
 
@@ -175,8 +133,6 @@ Kushina stopped in the doorway with travel dust already on her sleeves again.
 She took it. Her mouth twitched. "You talk like a man who wants a nap more than a war."
 
 "I want the nap. I'll settle for keeping the war off the schedule."
-
-She left. Shikamaru sealed the hall packet with ordinary wax and sent the aide to stack chairs. He had done what paper could do. Votes still lived in other men's hands. Minato still could not touch them. Homura still wanted a vacancy with a clean empty middle.
 
 Near dusk Shikamaru crossed the tower yard and saw Homura under the eaves with a rider already mounted.
 

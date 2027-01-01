@@ -6,8 +6,6 @@
 
 Sasuke could still hear Haruka over the runners.
 
-Twelve August. Already late. The calendar page sat stiff against her ribs under the borrowed coat, and every pull of the sledge seemed to count against that night. Sasuke heard it in the rope creak. He heard it in Naruto's shortened jokes. He heard it in his own breath, cut short on purpose so he would not waste air on anything but south.
-
 The sea began again where the ice forgot how to be land.
 
 Sasuke felt it first in the runners: a softer give, then a hollow boom under the crust, then the salt smell that meant open water was near. Gray light sat low. Wind came off the black gaps between plates and cut the insides of his wrists.
@@ -32,8 +30,6 @@ They made a short camp in the dugout while Naruto checked the cache and Toma wra
 
 Seal fat. Dry fish. A coil of spare line. A spare coat that still smelled of someone else's smoke. A note in Saeko's hand that said only: tide turns mean after noon. Naruto read it aloud and cursed the noon they had already missed.
 
-Haruka sat with her back to the dugout wall and counted their packing by sound. Fat pot. Line coil. Kirie's bandage tug. Sasuke's boots on crust. She did not ask for the page. She already wore it. The Matron sat at the back with her cord tied to a cache stake and watched the fish being shared out.
-
 "We signal," Naruto said. "Smoke. Clone shout. Toad if the toad's still speaking to me."
 
 "Do it," Sasuke said. "Fast. The date does not wait for a polite mast."
@@ -48,13 +44,7 @@ Naruto crouched in the lee of the dugout with the toad in his cupped hands. It w
 
 It blinked at him, once, and went over the edge of the floe with the scroll case under its belly.
 
-"If Saeko is late," Toma said, "we build a raft out of spite."
-
-"If Saeko is late we swim," Naruto said. "Spite floats worse than wood."
-
 Sasuke watched the southern haze for a scrap of sail and found only gray. Madara's red armor was a dark cut against the west tongue of floe. The man had not looked back once since he walked off.
-
-A gull fought the wind over the black gap and lost ground. Spray sheeted the dugout rim and ran into the fat pot. Kirie wiped the rim with her sleeve without looking up from the bandage Toma was tying.
 
 "South first," Haruka said, as if anyone had offered another direction. "Boat second. Arguments third."
 
@@ -80,9 +70,13 @@ Sasuke waited.
 
 "You came for that," Sasuke said.
 
-"Sleep failed." Madara's gloves flexed once on empty air. "I owe your village nothing. I owe the thing inside me a path that ends short of my bones."
+"Sleep failed." Madara's gloves flexed once on empty air. "I can tell you one thing, and it costs me nothing. The night you burned that girl's hand, it was quiet for an hour. It has not been quiet for an hour since spring."
 
-Sasuke's chakra kicked hot under his skin. "You left us on the plain. You let the world wake. Then you vanished."
+Sasuke's head came up. "Cutting them quiets her."
+
+"One did," said Madara. "For an hour."
+
+It was the first plain thing the man had ever told him. Sasuke's chakra kicked hot under his skin all the same. "You left us on the plain. You let the world wake. Then you vanished."
 
 "I left you alive."
 
@@ -94,19 +88,11 @@ Sasuke stepped closer. Ice cracked under his heel. "Why alone?"
 
 "Company asks for plans. Plans become banners. Banners become the same war." Madara's face stayed flat. "I have worn enough paint."
 
-"That is cowardice," Sasuke said, heat up.
-
-"Name it," Madara said. "The husk still dreams."
-
 ---
-
-Sasuke's jaw locked. In the Well he had gone for Madara and found no counterstroke, only stillness. The stillness had stopped him harder than a blade. Here it was the same.
 
 "Zetsu took the ledger into the stone," Sasuke said. "You let it."
 
 "I failed to keep it."
-
-"They land the same."
 
 "For you." Madara tipped his head toward the dugout. "Your friends will run south for a date. You will burn the road. I stand off it."
 
@@ -142,10 +128,6 @@ Madara gave him little. "If I go south, I become a story your village must feed.
 
 "I remain where the singing is thinnest. When it thickens, I move."
 
-Sasuke laughed once, sharp. "That fails as a plan."
-
-"It succeeds as survival."
-
 ---
 
 They stood without speaking while a plate of ice calved off the edge and rolled, showing its black wet belly.
@@ -160,8 +142,6 @@ Sasuke kept his eyes on Madara.
 
 Sasuke's throat worked. He kept his face hard. "Spend less next time."
 
-"I intend to."
-
 Madara turned fully toward him now. Up close the armor smelled of old metal and cold. The man inside it was older than any clan story Sasuke had been fed as a child, and somehow still only a man with ringed eyes and a weight under his ribs.
 
 "You burned the girl's hitch," Madara said.
@@ -169,20 +149,6 @@ Madara turned fully toward him now. Up close the armor smelled of old metal and 
 "She asked."
 
 "More than once." Madara's mouth almost moved toward approval and stopped. "Amaterasu forgives nothing. That is Uchiha arithmetic."
-
-"She walks," Sasuke said.
-
-"She walks. The Voice screamed. Accounts unsettled."
-
-Sasuke glanced toward the water, then back. "You will stay off the south road."
-
-"I will ask for no berth on it."
-
-"I was never being polite."
-
-"I know."
-
----
 
 Naruto's voice cracked across the ice. "Sasuke! Sail's real! Saeko's rag on the mast! Move your dramatic reunion!"
 
@@ -200,13 +166,7 @@ Sasuke took one step and stopped. "If the husk wakes wrong."
 
 Far down the floe, Naruto had already lit a smoke twist from seal fat and scrap cloth. The column leaned south. A small shape on the water answered with a darker scrap of sail.
 
-Kirie stood at the dugout lip with her ruined hand tucked against her coat. Haruka had risen from the sledge, head tilted toward the slap of oars still too distant to hear cleanly, one palm flat over the date against her ribs. Toma checked the Matron's line twice and then a third time because his hands needed a job.
-
 Sasuke turned toward them.
-
-He remembered the Well rim, the black shape rising from water, the ledger vanishing into stone. He remembered Haruka's still hands when he said Akane's name. He remembered Kirie's palm under black fire and the scream that ran down the thread. All of it pointed south now, and the page under Haruka's coat said they were already late. Madara pointing anywhere else split the road under Sasuke's feet.
-
-Sasuke refused a third ask. Asking twice had already cost him something he refused to show on his face. He spat salt spray off his lip. Spray found the cut on his lip from the Well fight and stung.
 
 He took three steps toward the dugout, then six. The crust broke under one heel and held under the next. Naruto waved both arms hard enough to tip his own balance.
 
@@ -227,12 +187,6 @@ Haruka angled toward the sound of his boots. "Is he coming?"
 "Good," Haruka said. "I have room for only one set of ghosts on a boat."
 
 Naruto snorted. "We've got room for fish. Ghosts pay extra."
-
-Kirie watched the tongue of floe a breath longer, then turned her face to the sail. Toma touched her good elbow and she allowed it. The page under Haruka's coat crackled once when she shifted her weight.
-
-Sasuke put his body between the camp and Madara's silence and kept it there. The south road was theirs. The ice edge was Madara's. The date under Haruka's coat belonged to both whether Madara walked or stayed.
-
-He checked the rings in his eyes against the gray water once, a habit from nights when the moon still carried a dent. The water gave him only chop and the distant sail. Good enough. The fight ahead would be on land, under Leaf watch, at a border stone he had left behind to chase tracks north.
 
 Sasuke had one foot in the dugout when Madara spoke across the gap, voice level, almost bored, and final enough to stop his next step.
 

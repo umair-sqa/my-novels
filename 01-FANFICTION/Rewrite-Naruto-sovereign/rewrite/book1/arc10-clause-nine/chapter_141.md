@@ -72,8 +72,6 @@ They worked the strip palm by palm while the light slid from afternoon into copp
 
 Ferry boy first after Asa, brand three nights old when Hinata had first counted four. Older woman from the east row with the cooking burn treated beside her mark. Wool-carder who had hung on Kenzō's hand half the night of the second walk.
 
-Onion seller from the wells. West-ditch wheelwright. A White Hayato had pulled off the sealed cover the morning the ring woke in his sleep.
-
 Each brand opened under the eye as script. Each thread ran north along the same invisible road. Each cut took a black spark and a little more control.
 
 By the tenth his hands had begun to shake. With twelve done, he could count the hairs on the carter's wrist and still put his finger down a nail's width off the thread.
@@ -85,14 +83,6 @@ Hinata's fingers closed on his wrist and steered him back to center.
 He cut on her count. The carter gasped. Karin called thirteen.
 
 Naruto brought water and forced the cup into Sasuke's hand between palms. Sasuke drank because the throat demanded it. He wiped blood with the heel of his palm and went on.
-
-Outside, Homura's rider wrote in the shade of the alder without being asked to leave. Okabe passed once with a blank sheet and left when Karin pointed at the door. Mori measured the line of waiting palms from the bench-house end and did not add a speech.
-
-Ukai stopped at the clinic rail with a tally sheet and then turned away when he saw the red tracks under Sasuke's eye. Genta led a goat past the mats and apologized to nobody. Ordinary strip noise tried to continue around the cutting and mostly failed.
-
-Sasuke took the next palm, then the next: a ferryman's cousin, then a woman who sold sewing thread by the wells and flinched when anyone said the word near her mark. He cut both. On the second cut a spark jumped to the buckle of his belt.
-
-He paused once with both hands on his knees and let Hinata rinse the blood from his lashes with clean water. It helped with the sting. His fingers still shook.
 
 ---
 
@@ -106,25 +96,15 @@ Sasuke caught the doorframe with one bloody hand.
 
 "Sixteen," Karin said at his shoulder.
 
-Hinata took his elbow and walked him back toward the clinic lane without asking permission. He let her. His mouth could argue later. Threads could not.
-
 A grandmother who had taken a mark for a ferry wage came next on a mat in the mud court. Then Sōta the yard hand, with his brother Eiji holding on to the back of his shirt. Sōta said "Eiji" out loud before the smoke had cleared. Then a boy who sold melons and had woken humming on the twelfth. A ditch digger held out his hand for the twentieth cut.
 
 Lanterns came out before the light fully failed. Mats filled the court. Marked folk reformed a line as word spread that the burning eye had come off the rock and started paying the debt the Count had written into skin.
-
-Shun sat on the clinic step and counted aloud when Karin asked for numbers, voice thin, sensing thrown wide. "Twenty bright still. North braid thinning. One up still separate."
-
-"Leave the up," Sasuke said. "North first."
 
 Kenzō held the stone through the dark with the spear planted in the groove and Black close under both forearms. His marked hand stayed clamped around the climb-ring. He did not join the line. Duties first, heir last.
 
 The closed fist was one bright wrong note among the fading threads. Morning, he thought.
 
 ---
-
-Twenty-one through twenty-four went in a stretch that blurred into cloth, spark, and Karin's flat count.
-
-Each cut landed. Each one cost.
 
 By twenty-five Sasuke could see every stitch in Hinata's cuff. What he couldn't do was keep the north road separate from the fine blue lines in the next patient's hand. He took his hand away. One wrong cut and she'd lose somebody.
 
@@ -135,16 +115,6 @@ By twenty-five Sasuke could see every stitch in Hinata's cuff. What he couldn't 
 He cut.
 
 Blood ran from both eyes now. Karin packed the corners with clean cloth between palms and swore at him for blinking wrong. He ignored her. He kept cutting.
-
-Naruto stopped joking after twenty-eight. He held wrists and talked to the marked in a low steady stream about rice and goats and how a cleared palm meant sleep without a song.
-
-Sasuke heard the voice more than the words. The voice kept the line from breaking into shouts while his own world narrowed to wire and spark and Hinata's even count.
-
-Hayato paced the Whites around the mats and rapped ankles that drifted toward the stone out of old habit. Suzu stood ready with frost in her knuckles and never used it. Hisame watched the frost and the cutter both, scarred hands quiet.
-
-Between palms Sasuke wiped his face and found the cloth already wet. He could smell the iron of his own blood over the clinic's boiled cloth. He kept quiet and left his hands open for the next wrist.
-
-Thirty.
 
 The tomoe in his left eye went still. The right gave him a thread for the length of a breath before it tangled in the blue again.
 
@@ -157,10 +127,6 @@ The tomoe in his left eye went still. The right gave him a thread for the length
 "Count them for me. Then shut up."
 
 She counted. He took the ten. He stood again and the mud court tilted, then leveled when Hinata's shoulder found his.
-
-Kakashi tipped his head once from the alder and said nothing useful. His job tonight was feet and doors. Sasuke's job was wire.
-
----
 
 Near dawn the north braid had thinned to a handful of bright notes.
 

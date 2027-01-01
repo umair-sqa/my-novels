@@ -22,17 +22,11 @@ Kakashi waited under the alder shade, watching the dust on the north road. His p
 
 Kushina stood near the clinic rail with her arms folded and her hair tied hard. She left the rider alone. Her face stayed on the road, hard enough to drag dust into shape.
 
-Karin's glasses sat low. "Forty-one still loud," she said. "Nobody humming yet. Save the grins."
-
-"I save nothing for clocks," Kenzō said.
-
 ---
 
 The well bell marked twenty minutes before noon.
 
 Kenzō counted the number once and put it away. Numbers never filled stone.
-
-Black thickened a hair along his forearms without asking. He forced it back to a thin plate and kept the spear shaft vertical. Sweat ran into the closed fist. The upward ring hummed its separate note under the skin, thinner than the forty north threads, still present, still waiting for a hand that could cut.
 
 Akane checked the long-house latch twice. Ren counted heads behind her. Natsu stacked colored caps on a porch board, knocked them over, stacked them again. Asa's mother held the child's shut palm against her skirt and watched the chalk line, daring the rock to stay empty.
 
@@ -42,37 +36,15 @@ Akane checked the long-house latch twice. Ren counted heads behind her. Natsu st
 
 He kept his voice level. Heirs who shouted at calendars lost rooms. He set his feet wider in the groove and kept the spear where a keeper would take it.
 
-The rider's brush scratched. Kenzō tracked the sound as he tracked a wire under a wall. Duties first. Every time his men moved, the brush moved too.
-
-Okabe uncapped his brush, then capped it again. "I record the watch."
-
-"Record the living," Kenzō said. "Save empty ink for empty proof."
-
-Mori kept his face blank and measured the ring, the clinic door, the sealed well, the heir on the rock, and the Leaf man with the writing case. Then he folded his hands and waited, patience used like a tool.
-
 Hinata stood at the clinic step with veins quiet at her temples. Hisame kept Suzu by the ice house track with frost held under skin. Jūgo waited in shade with open hands. Shinjirō held a waterskin and kept it for a mouth that earned water.
 
 A marked fisherman flexed his branded palm and stared at clinic plaster. Genta quieted a goat with a palm on its nose. Hayato walked the Whites once more and rapped a spear wrapping when grips went tight too early.
 
-Kenzō shifted his weight under the thin Black plate. The coat wanted more. The rock wanted a keeper. He gave both the same answer: wait.
-
-Shun called a soft count from the annex slit. Karin answered without turning her head. Hotaru perched on the long-house boards, a melon seed pinched between finger and thumb, and refused to eat it until someone told her the hour had passed clean.
-
 At the sealed well, a pair of Whites kept the bar without blinking. Kenzō counted them present and left them alone. The water stayed shut. He tipped the spear a fraction their way and gave them the praise of silence.
-
-Jūgo shifted in the shade when a marked carter's stool scraped. Hisame's hand found Suzu's wrist before frost could climb. Suzu nodded once, raw hands hidden in her sleeves. The strip knew its habits now. Habits beat speeches.
-
-Kenzō checked the chalk line again. The rider's horse had drifted a half step closer. Hayato saw it too and planted a White between saddle and rock without a word. The rider wrote that as well.
-
-Akane kept the children back from the chalk. Ren's count drifted through the cracked door once, soft as a habit. Natsu's caps clicked once and went still. The long house held its own boundary, and Kenzō left that boundary to Akane's fork.
-
-Okabe finally wrote the rider's distance from the chalk in neat figures. Mori read the figures upside down from the bench and offered no comment. Ukai scrubbed a tally mark and rewrote it darker. Ordinary strip work under an extraordinary clock.
 
 ---
 
 Fifteen minutes by the sun-cut on the well post.
-
-A hawk circled once and flew on. Empty sky. Empty mercy.
 
 Kakashi tipped his head toward the north braid of road. Dust hung there without a runner inside it. He flexed the hand that had once kept lightning after a strike, then let it hang loose.
 
@@ -94,19 +66,11 @@ Kenzō cut his eyes once toward the rider. The brush kept moving. The horse stam
 
 The strip held itself in small ways. A White's grip locked on a wrapping. A grandmother on a stool mouthed a prayer without sound. Akane's fork hand rested on her belt. Kushina's fingers stayed pale on her own folded arms.
 
-Kenzō sorted tasks between cicada screams. Keep the rock. Protect marked skin. Track Kakashi's feet. Stop Whites from rushing the chalk when the Leaf man wrote a sentence that smelled like vacancy.
-
 "Ten," Hayato said, reading the sun on the post without a tower clock.
 
 Black itched for a full coat. Kenzō held it at the plate. A coat on an empty rock would read as a claim. Claims belonged to keepers. He was the heir until the body arrived.
 
-Karin scrubbed a spot on the clinic rail that needed no scrubbing. "If Hatake misses, we still have a rock and a problem."
-
-"We have a rock and a duty," Kenzō said. "Homura owns the rest of the vocabulary."
-
 Ukai chalked a mark on his slate. Mori shifted once on the bench. Okabe wrote two careful lines about who stood where, then stopped, brush hovering over the space reserved for a name that had yet to appear.
-
-Kenzō reset his grip on the spear. Grain bit sweat-slick palm. He kept the shaft vertical. His arms had begun to shake an hour ago.
 
 Kushina spoke without taking her eyes off the road. "When he lands, you give him the spear. Skip the speech."
 
@@ -136,25 +100,13 @@ Akane's fork hand tightened. "He comes back with him," she said. Flat. An order 
 
 "That is the boundary I want," Kenzō said.
 
-A marked aunt on a stool began to hum, one low note. Hinata's fingers rose. Karin barked the woman's name and shoved a cup into her good hand. The hum frayed and died. The ring in the aunt's palm stayed pale. The north pull slept in daylight. For now.
-
 Okabe wrote two more lines and stopped. Mori watched the empty alder shade. Ukai's slate chalk squeaked. Shun called again from the annex and received only Karin's grunt.
 
 Five minutes, if Hayato's sun-cut held true.
 
-Kenzō reset his feet in the groove. The spear shaft shivered once when his own pulse hit it. He locked the shake out of his wrists.
-
 The rider leaned forward in the saddle, brush hovering, hungry for a noon with a hole in it.
 
 Hayato moved a White two steps left so the chalk stayed clean. "Hold the ring. Talk later."
-
-Kenzō swallowed a snort. Talk later was the whole land's religion on a day like this.
-
-Black climbed another hair. He pushed it down. Heir's coat on an empty rock would give the pen a picture Homura could frame. He refused the picture.
-
-Kushina took one step toward the chalk and stopped herself. Her sandals dug a shallow crescent in dust. She stayed off the rock. She knew whose feet belonged there.
-
-Asa's mother whispered the child's name once. The child stayed silent. The shut palm stayed shut. Kenzō kept his eyes on empty air.
 
 ---
 
@@ -164,7 +116,7 @@ Sasuke hit the stone on one knee, coat torn, dust in his hair, left eye open and
 
 Naruto had come down on his back in the lane, well clear of the rock, with a kunai in his fist and the wind knocked out of him.
 
-Kakashi's sandal skidded. He kept Sasuke upright by the elbow for one breath, then let go because keepers stood alone when paper was watching.
+Kakashi's sandal skidded. He'd had one fold of his own left in him. The other half of this one had been Naruto's, and the gold was still running off his sleeve like water. He kept Sasuke upright by the elbow for one breath, then let go because keepers stood alone when paper was watching.
 
 The rider's brush froze.
 

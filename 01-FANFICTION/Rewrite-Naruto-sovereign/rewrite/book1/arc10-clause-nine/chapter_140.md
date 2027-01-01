@@ -14,23 +14,9 @@ All morning Shikamaru had read them names off slips, one for every living soul i
 
 Homura's last throw still hung in the beams: a quarter to noon, and where was the keeper. Shikamaru had answered with the verb stand, the place word stone, and the date Homura himself had locked. Paper work. Necessary. Incomplete.
 
-An aide hovered with a fresh brush. Shikamaru waved him down without lifting his shoulders from their slouch.
-
-"Leave the clause cards in the sleeves," Shikamaru said. "If anybody forgets the verb, put it in their hand before Homura swaps it for spirit."
-
-"Yes, Nara."
-
-Homura stood with his papers squared, a man who treated noon as a tool. His allies watched the clock with clerk faces, ledger-close tension in every jaw. Shikamaru counted without moving his head: soft yeses still soft, lean nos still lean, gift-men still waiting for a warehouse that had yet to arrive.
-
-He kept his breath slow and his attention on the second hand.
-
-A runner crossed the outer corridor with a hawk tube and left again empty-handed. The land sent nothing. Distance offered nothing. Shikamaru yawned, for the look of it.
-
-Outside the shutters, a genin class cracked sticks in the yard. Ordinary Leaf noise under a noon that had been aimed at this table since August.
-
 Shikamaru squared the corner of sheet two and pretended the chalk tally in the corridor had never existed. Soft yeses still outnumbered lean nos. Gift-men still waited for lunch. He had walked past that slate twice in the morning with cold tea and a sleepy face. The numbers stayed ugly.
 
----
+Homura stood with his papers squared, a man who treated noon as a tool.
 
 Homura tapped the packet once on the table edge.
 
@@ -52,8 +38,6 @@ Homura did not blink. "Teeth do not stand on stone."
 
 Minato's hands stayed flat. He offered no nod. He offered no frown. He studied the wood grain as if grain could vote.
 
-Shikamaru wanted that silence. Silence from the head kept the recusal clean. Loud work stayed in small writing and in a Nara's lazy mouth.
-
 An advisor who owed Kushina a corridor flinch cleared his throat. "If the keeper arrives late by a breath..."
 
 "Late is late," Homura said. "The clause refuses to grade nearness."
@@ -64,10 +48,6 @@ Shikamaru picked a slip off the heap, and spoke to the room without rising.
 
 Homura's eyes narrowed a fraction. He sat. The packet stayed in his hands, edges aligned, ready.
 
-The clock's minute hand crawled. Stick cracks faded in the yard. A chair creaked on the soft-yes side and went still.
-
-Shikamaru poured cold tea, tasted dust, and left the cup full. He checked the aide's sleeve cards by touch under the table. Verbs still there. Place words still there.
-
 Another advisor asked whether Hatake's presence on the strip counted as Leaf occupation of a vacant holding. Shikamaru shook his head once.
 
 "Occupation is a hallway scare," he said. "Clause nine wants a body on a rock. Keep Hatake out of this packet until somebody invents abandonment while he is still collecting bruises there."
@@ -76,25 +56,15 @@ Homura's ally with the grain contracts smiled without warmth. "Bruises are not s
 
 "Neither is your smile," Shikamaru said. "Sit on both until the bell."
 
-A gift-man leaned toward his neighbor and whispered warehouse. Shikamaru let the whisper live. He had already denied that man space in August. Hunger made poor voters and honest tells.
-
 Minato's thumb moved a hair on the tabletop, then stopped. Recusal held. The hall watched that stillness harder than it watched Homura's papers.
 
 Shikamaru flipped sheet three face down. Security talk made men brave after they accepted a calendar. He wanted bravery late, if at all. He wanted the bell first. He wanted a strip from a toad, or a hawk, or a sweating chunin, anything with ink that belonged to Homura's own eyes on the rock.
 
-The aide mouthed a question about water. Shikamaru shook his head. Water meant leaving the table. Leaving the table meant missing a hand count. He stayed put and let his throat stay dry.
-
 Across from him, Homura aligned a brush in its case and clicked the lid shut. Ready. Patient. The kind of patient that owned warehouses and dated boys' feet against stone.
-
-Shikamaru ran the angles one more time in his head. Sheet one on top when the bell hit. Rider strip, if it arrived, pinned to the verb. Sheet two for the holding nights. Sheet three kept face down until somebody tried to turn brands into calendar. Minato silent. Kushina absent on the strip where faces mattered more than polish. Homura armed with a packet and a rider.
 
 He'd have traded all three sheets for a nap.
 
 A soft yes coughed into a sleeve. A lean no stared at the empty hawk sill. The chair clerk inked the time in the margin of the hearing record and underlined noon twice, needlessly.
-
-Shikamaru's shoulders sagged another fraction. He let them. Lazy posture bought him the right to speak sharp when the room needed cutting.
-
-He touched the sleeve cards once more. Stand. Stone. First of September. Noon. Four cues Homura had tried to stretch into a vacancy. Four cues Shikamaru meant to shove back down Homura's throat with Homura's own rider attached.
 
 If the toad failed, Homura won the hour. If the toad arrived late, Homura would call lateness a spirit reading. Shikamaru had a point of order ready for that too, ugly and small, the kind that bought thirty breaths and lost friends. He preferred a strip. He kept the ugly order in reserve.
 
@@ -159,8 +129,6 @@ He let that land. Advisors' eyes dropped to the strip.
 "Brands remain a wire problem," Minato said. "Wire problems take eyes and steel. They leave met dates alone."
 
 He sat. Hands flat again. Done.
-
-Shikamaru exhaled through his nose and left the packet open on the table for every eye that needed the angle. Sheet one. Rider strip. Failed motion. A win, the kind that cost him a nap.
 
 An aide whispered whether they should copy the rider's strip for the archive. Shikamaru nodded once.
 

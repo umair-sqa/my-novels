@@ -8,20 +8,6 @@ Early on a clear September morning in Konoha's council room, Shikamaru set Kanoe
 
 Ink. Dust. Polish. The five house names sat in Okabe's small hand. Fire still a blank square. Wind and Water and Lightning and Earth written hard enough to score the fiber.
 
-A relay of ink birds had brought the packet east overnight. Sai had handed it over at dawn on the sixteenth. Salt miles. Tide marks. Mine trail. Quarry dust. Four roads and one shrug. It was all in better handwriting than Homura liked.
-
-A tower clerk drifted close with wet ink. Shikamaru flicked two fingers flat and kept his spine soft in the chair.
-
-"Keep the house cards in the sleeves," he said. "If anybody tries to turn Wind into a Leaf errand, put the country name in their palm before Homura invents a spirit reading."
-
-"Yes, Nara."
-
-Minato held the head seat with both palms quiet on the wood. Homura already held a sheaf. Koharu tapped once and stopped. Advisors filled the curve in warehouse order. Soft yeses. Lean nos. Gift-men waiting for a lunch that had never been promised.
-
-Shikamaru brushed grit from a corner he had already cleaned and let the room smell Okabe's ink on the sheet.
-
----
-
 Midmorning light came through the slats and lay in bars across the table. Homura stood first, as expected.
 
 "Four named doors on foreign ground," Homura said. "One unnamed door on Fire ground that a salt woman refused to put in ink. I move Leaf keep its own tools at home and leave Wind's caravanserai to Wind. We are not the world's clerks."
@@ -31,10 +17,6 @@ A murmur ran the right side. Shikamaru let it spend itself. Loud rooms made men 
 He slid Okabe's sheet an inch forward so Wind sat in the light.
 
 "Wind keeps Wind," Shikamaru said. Flat. Exact. "Water keeps Water. Lightning keeps Lightning. Earth keeps Earth. Fire keeps Fire. Each village sweeps the house on its own dirt."
-
-He tapped the sheet once.
-
-"Joint strikes stay off the packet. Shared command stays off the packet. Leaf captains stay out of Mist caves. That is the whole point."
 
 Homura turned his cup a quarter round. "Then what is the land asking for?"
 
@@ -74,19 +56,11 @@ He turned a second sheet. Assignments in dry ink. Hinata for Wind with Gaara's c
 
 Debate ate the seventeenth under low gray clouds and spilled into the eighteenth.
 
-Homura handed in three objections before noon of the seventeenth and two more after tea. He called foreign readers a leak. He called waiting for Sasuke to heal a delay dressed as mercy. He called five simultaneous sweeps a circus that would wake every Count clerk still breathing.
-
 Shikamaru answered each with the same four nails.
 
 Own ground. Own strike. Land reader. Cutter later.
 
-He kept his voice lazy and his facts sharp. He let Homura climb and then cut the ladder with Okabe's lines. Soft yeses shifted. Lean nos found spine. Gift-men discovered that warehouses preferred quiet doors closed by their own Kage over Leaf theater on foreign sand.
-
 Between filings he paced the tower hall once and tallied return slots on the hawk board. Empty still. The plan lived only in Konoha ink. That suited him. Ink could move before bodies did, and bodies could move before Homura invented a sixth objection.
-
-On the morning of the eighteenth Koharu asked whether Mist would accept Kanoe in chains as a guide. Shikamaru nodded once.
-
-"Mist already asked at the trial," he said. "Kanoe knows those caves from her own boats. Mei can smile while she burns a tunnel. Put the salt woman under Mist iron and let her point. She finishes the page she started."
 
 Homura stood again. "I object to the whole packet. Leaf should seal its borders and audit Root posts. Foreign houses are foreign problems."
 
@@ -112,23 +86,13 @@ The chair clerk inked the count. Shikamaru dusted the wet line himself. Minato l
 
 "Outvoted," Shikamaru said, soft enough for the head of the table. "File it."
 
-Evening of the eighteenth he copied Okabe's house sheet once more for the tower archive and once for the strip. He wrote Fire's blank square larger than comfort allowed. Homura would point at that square later. Shikamaru wanted the square honest when he did.
-
 ---
 
 The nineteenth dawned cool and dry and went to riders and ink.
 
-Shikamaru wrote five packets in the same dry hand Okabe favored. Wind: caravanserai on the salt road, wrist brands, dry well under courtyard stone. Water: sea caves, tide marks, children waiting for sail. Lightning: mine, sleepwalkers' hum, deepest shaft. Earth: quarry, new well, new circle. Fire: blank square, hunt deferred to Leaf tools after the first four moved.
-
-He pinned a land reader name to each of the four live doors. He wrote *cutter follows when cleared* under every seal. He wrote *do not invent shared command* twice on Homura's copy and once on Minato's.
-
-Ino dropped by the clerk desk with a rice ball and a look that measured his sleep. He took the rice ball. He left the look alone. She told him Chouji had already bet on Sand moving first. Shikamaru said Chouji should bet on food instead and kept writing.
-
 Kakashi drifted through the tower corridor at dusk with dust still on his sandals and read the Wind and Water drafts and handed them back.
 
 "Gaara will move," Kakashi said. "Mei will smile first."
-
-"Good," Shikamaru said. "I need answers I can stand in a room. Speeches don't stand."
 
 Hinata came up from the land on the twentieth with a travel pack and the Byakugan dark. She took the Wind assignment with a small nod and checked the salt miles against her own memory of desert pathways. Shun arrived thinner than the clinic liked and took Water with a list of sensing ranges written on his palm in charcoal he kept wiping and rewriting.
 
@@ -152,8 +116,6 @@ Outside the shutters a genin class snapped practice rods until a chunin yelled t
 
 The twenty-second opened gray and ordinary.
 
-Tower smoke rose clean. The yard rods started early. Shikamaru kept Okabe's sheet under his palm and watched the hawk sill the way he had watched Homura's clock on the first of September. He was no better at waiting than he had been then.
-
 At midmorning a runner from the Mist delegation brought a sealed reply by hawk from the coast. Mei would sail when the tide and the chains agreed. Lightning's tube stayed empty. Earth's stayed empty. Fire's blank stayed blank.
 
 Shikamaru poured cold tea, found only dust in it, and set the cup aside full. He checked the sleeve cards by touch. Own ground. Own strike. Land reader. Cutter later. Four nails still true.
@@ -171,12 +133,6 @@ Minato stopped at the desk long enough to read the empty return row and the sing
 Minato's mouth tipped a fraction. He left the hat on its stand and went to a different fire.
 
 Shikamaru folded down a corner of the Wind packet copy and listened to the yard sticks. Ordinary Leaf noise under a plan that had already left the village on four roads and one blank square.
-
-The aide returned with water. Shikamaru waved it away. Leaving the sill meant missing a tube. He held the seat and ignored the dry scratch in his throat.
-
-Homura's soft yes drifted past the door, glanced at the empty row, and kept walking. He was waiting to be right. Shikamaru left him to it.
-
-Before noon he walked the hawk board once more and found the same empty slots. A chunin asked whether to open Homura's objection folder for afternoon reading. Shikamaru told him to leave the folder shut and dusted. Paper that had already lost a vote deserved a quiet shelf.
 
 Near noon the Sand liaison came through the tower gate with dust to the knees. A relay bird from Suna had reached his quarters at breakfast.
 

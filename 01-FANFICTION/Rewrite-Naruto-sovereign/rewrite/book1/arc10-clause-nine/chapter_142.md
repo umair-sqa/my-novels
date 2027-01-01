@@ -8,16 +8,6 @@ Morning found Kenzō on the rock with the spear grounded and forty quiet palms b
 
 North threads gone. The strip smelled of boiled cloth, dust, and the thin iron bite of spent work. Cicadas had started again. Homura's rider still sat his stool with the writing case open, pen ready for a vacancy that had failed to arrive at noon yesterday and had kept failing through the night.
 
-Karin had scrubbed the clinic step at first light and still found blood in the grain. Shun had counted the north braid three times and come up empty each time, then gone quiet when his sense snagged on the climb in Kenzō's fist.
-
-Hayato walked the chalk once and called half the Whites off their night posts. The sealed well bar got a second hand check from a man who had drawn duty there since August and still trusted wood more than speeches. Kenzō let them work without adding orders they already knew.
-
-A granary door banged and settled. Somewhere a nanny argued with a goat over a bean row. Ordinary morning noise tried to claim the strip back from a night of cutting, and the strip allowed it in pieces. Kenzō kept the rock through that noise the same as he had kept it through the hum: both feet planted, spear true, list still in order.
-
-The strip was clearer than it had been since August and still wrong in one place. Whites moved softer without a hum to chase. Clinic mats that had held walkers now held sleepers who snored in ordinary rhythm, mouths slack, palms empty of coin-light.
-
-Okabe noted the clear count on a fresh sheet and left the upward mark as a separate line with a question beside it. Mori read the sheet once and put it under a stone on the bench so the wind could not argue.
-
 Kenzō's right fist stayed closed over the ring that climbed. Stone, lane, marked bodies, heir last: that was still the order. Sasuke had called for him at dawn, and then the road had sent a different problem first.
 
 Cart wheels. Slow. A farm axle complaining on every rut.
@@ -46,10 +36,6 @@ Somewhere behind him Sasuke's breath came rough from the clinic mat where the fo
 
 Hinata's voice carried once from that mat, soft and exact, asking for another basin of clean water. Karin answered with a short curse at wet cloth. The cutter stayed seated. The cart was the louder problem now.
 
----
-
-Akane did not run.
-
 She walked into the road until the cart's shadow touched her sandals and stopped there, fork hand loose, chin level, eyes on the woman who had been a ledger name for eleven years and was now a body in dust.
 
 Haruka's head tipped toward that stillness. Toward the fork's small metal sound when Akane's thumb found the tine out of habit. Toward hands.
@@ -66,8 +52,6 @@ Akane's mouth opened and closed once. Her fingers flexed as Haruka's flexed at h
 
 Kirie turned her face toward the wells and gave the road what privacy her shoulders could buy. Toma kept the Matron two paces back and watched doors, because Toma's duties were cords and exits.
 
-Kenzō watched the road edges for a Count trick that might ride a reunion. None came. Only dust and the same hands held at the same angle by two women who had not stood in one place since a winter neither would name here.
-
 Akane's fork stayed at her belt. She did not offer it. She did not step into a hug the strip had no script for. She lifted one empty hand, palm out, and waited.
 
 Haruka found the hand by air and set her own against it. Fingers mismatched in length and matched in how they held: ready for work, ready for a door, ready for a fight that might still be coming from under a well.
@@ -78,25 +62,7 @@ Akane's throat worked. "Come off the road. Eat. Then we talk where Homura's pen 
 
 She turned without dropping the contact until the last inch, then led toward the long house. The children parted.
 
-Natsu held up a bottle cap and put it away when Ren shook his head. Hotaru's lids stayed shut. Shun watched from the clinic step with sensing pulled in tight, braced for a mother arriving to ring as loud as a brand.
-
-Kenzō counted the cart's arrival against his morning list and found no column for it. He added one anyway in his head: road clear, prisoner held, mother returned, mark still his. The spear butt stayed true in the groove while the list grew teeth.
-
-Kenzō let them pass the stone without a challenge. He tipped the spear a fraction in acknowledgment Haruka could not see and Akane would refuse to thank. The Matron watched the heir's courtesy with her head on one side. Toma jerked her cord onward toward a holding shed Hayato pointed out with his stick.
-
 Kushina met them at the long-house porch with a cup already poured and a face that knew better than to invent a speech for eleven missing years. She pressed the cup into Haruka's hands, nodded once at Akane, and left them the doorway.
-
-The horses stood blowing in the lane. Morning kept going.
-
-A White asked Hayato if the Matron should be fed before she was locked. Hayato said yes and sent two men with rice and a bucket. Kirie sat on the cart rail a minute longer with her burned hand open to the air, then followed Toma toward water. Naruto hovered between clinic and long house until Kakashi tipped his head at the clinic mat and Naruto went back to Sasuke.
-
-Kenzō stayed on the rock through all of it. The border did not keep itself.
-
-He checked the sealed well by eye from the stone and saw the bar hold. He checked Homura's rider and found the pen still moving. He checked his own closed fist and found the climb still answering daylight.
-
-Three checks. One problem he could not assign to a White.
-
-Kenzō shifted his weight against the Black itch along his arms and kept the spear in the groove. Reunion was not his order to give. The mark in his shut hand kept its climb-note, fainter under sun and still present, waiting for the cutter who had spent his last steady breath on other people's palms.
 
 ---
 
@@ -130,21 +96,9 @@ Script came. It was wrong.
 
 The north brands had worn a clerk's hitch, empty-circle grammar, the Count's soft ledger language burned shallow. This mark carried a heavier stroke, older, laid by a hand that had not cared about wage books or ferry windows. The wire did not aim at any braid under the hill. It aimed at sky.
 
-"Again," Sasuke said.
-
-"You're empty," Karin said.
-
-"Again."
-
-Hinata guided his hands higher along the path she could see, chasing the climb. "There is no hitch in reach. It does not seat in the pathways I know. It seats under them and goes out."
-
-Sasuke cut anyway.
-
 Black fire crawled the upward line and failed to part it. The thread rang once, a note Kenzō felt in his teeth and in the closed duties of his chest, and then the fire guttered. Smoke rose from nothing. The ring in the palm stayed.
 
 Kenzō checked his own hand because that was a boundary he could still verify. Pale circle. Intact. Pull still there, soft as a held breath.
-
-Homura's rider wrote without lifting his eyes, pen scratching the fact into a page that would ride east. Kenzō could guess the line. Heir marked. Cutter spent. Thread remains.
 
 The scratch of the nib carried across the packed dirt. Sasuke lifted his face toward the stool, jaw hard under the dried blood on his cheeks, and he pushed up off his knee before anyone could catch him.
 
@@ -169,10 +123,6 @@ Naruto came up at his shoulder and folded his arms. A grin spread wide across hi
 The rider looked from Sasuke's face to Naruto's grin and back down at the paper. His hand shook hard enough to splash a drop of ink beside the margin, and the words went crooked across the foot of the page.
 
 Sasuke listened until the scratching stopped. One corner of his mouth ticked upward, then smoothed flat. He turned back to Kenzō, dropped to one knee beside the stone and reached for the mark again.
-
-Kakashi stood near the alder watching feet and hands, his lightning quiet in his skin for once. The strip held. The sealed well stayed barred. Hayato's Whites kept their ring without a speech.
-
-Sasuke tried a third time with what spark he had left. The upward wire refused him. His hands shook once and stilled when Hinata covered them and pressed them back to his own knees.
 
 "I can't cut it," Sasuke said. The admission came out raw. "Different hand laid it. It does not seat like the forty."
 

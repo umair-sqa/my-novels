@@ -6,10 +6,6 @@
 
 On the thirty-first Kushina set a kettle on the long-house stove before the morning heat thickened and listened for the boil over the yard noise.
 
-Onion skins. Wet cloth from the clinic line. Dust already lifting off the north road in a pale ribbon. Somewhere a White called a soft correction and a goat answered with an opinion.
-
-She had come back with travel grit in her cuffs and Shikamaru's clause copy folded against her ribs. The strip took her without parade. Kenzō had nodded once at the stone. Karin had pointed her at clean cups and then at work.
-
 Akane stood in the long-house doorway, fork handle tucked at her hip, and counted heads with a clerk's exactness.
 
 "You're early," Akane said.
@@ -27,8 +23,6 @@ She spoke plain. Kitchen plain. No council polish.
 "Noon tomorrow is a clock," she told the porch. "Clocks do not get to own your children. We hold the strip. You hold each other. That is the whole speech."
 
 Natsu sorted bottle caps along the porch board in red and blue and yellow. Ren recited door counts under his breath. Hotaru sat with her eyes shut and her face turned toward the north road as if sound lived there.
-
-Kushina watched that turn and made no comment.
 
 Kakashi crossed the yard with dust to his knees and a crackle still ghosting across the knuckles of his right hand. The light under the skin refused to finish dying. He flexed once. Sparks jumped and came back.
 
@@ -50,13 +44,9 @@ Karin shouted once about boiled cloth and then quieter about a marked palm that 
 
 In the lane Hisame passed with a roll of bandage cloth and nodded once. Kushina nodded back. On the strip, nods carried more weight than speeches. Speeches belonged to Konoha corridors and men who counted votes.
 
-Kushina checked the long-house latch because Akane's knot was a language, and languages wanted reading. The knot held. Inside, the nine's mats lay in their usual order. Outside, the north road kept offering its empty promise.
-
 ---
 
 The evening before, Kushina had followed Akane up the north road. The girl had taken a coil of cord for the fence and stood with her back to the posts until the last light went. Kushina had let her keep the excuse.
-
-At breakfast Kushina set bowls for the other eight first and for Akane second and for herself last, because that order kept rooms quiet. Akane noticed and said nothing. Saying nothing was how Akane said she had been seen.
 
 Shikamaru's clause copy stayed folded against her ribs. Stand at the stone. Body present. She could recite it in her sleep. She preferred to recite it over rice, where clocks had to share a table with living mouths.
 
@@ -96,25 +86,13 @@ It vanished in pond-smelling air. Dust settled on the stone. Kakashi's hand stay
 
 "Now we hold a strip," Kushina said. "Waiting is what cowards call holding when they want a nap."
 
-Kakashi's mask shifted. He almost sounded amused. "Yes, Lady Kushina."
-
-"Kushina. The lady is for men who need polish. You need jumps."
-
 He went back to the fold. She checked the sealed well bar with her own eyes because bars liked witnesses, then returned to the long house and put rice on.
 
-Okabe passed her in the lane with a custody book under his arm and said, "You're back," and wrote it down. Kushina told him to note the rice too. He almost smiled. Mori, from the bench house window, tipped a cup in her direction and said nothing, which from Mori was a full greeting.
-
 Hayato drilled Whites along the ditch and barked soft corrections until ankles remembered the line. Kushina watched one drill set and then left him the ditch. Heirs and Whites and Leaf jumpers each owned a piece of the holding. Her piece was kitchens, mothers, and the road Akane refused to name.
-
-She washed rice until the water ran clearer. She set the pot where steam would meet the door and tell anyone entering that the strip still fed its own. Food was a claim. Homura understood paper. Kushina understood pots.
 
 Minato was still in Konoha with his hands flat and his vote locked away. Kushina carried the part of their work that lived in yards. She could live with that split. Yards kept people breathing while halls argued verbs.
 
 Before the rice finished she stepped once to the border stone and set her palm on warm rock. Kenzō did not ask her business. She did not offer any. The stone already knew the date. So did every marked palm on the strip. So did Homura's rider, somewhere on the north road with a pen and orders.
-
-Kushina took her hand back and returned to the pot.
-
----
 
 Near dusk the yard smelled of rice steam and boiled cloth.
 
@@ -143,8 +121,6 @@ Akane did not turn. "Someone has to know if dust means carts or worse."
 Akane's jaw flexed. Her fingers brushed the fork and left it. "I keep doors. Doors face lanes. Lanes face roads. That is inventory."
 
 "That is family waiting in the dust," Kushina said. "I have stood in worse dust for the same reason."
-
-A hawk turned high and drifted west. Ordinary sky traffic. Akane tracked it once and then put her eyes back on the road, where the real answers came on foot or hoof or not at all. Kushina let the hawk go without comment and kept her own quiet watch on the pale strip.
 
 Akane's weight went forward. Kushina planted her feet and let the wind push her hair against her cheek.
 
