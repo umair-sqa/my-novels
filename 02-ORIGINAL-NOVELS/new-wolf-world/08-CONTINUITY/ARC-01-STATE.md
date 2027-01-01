@@ -1,5 +1,7 @@
 # Arc 1: state after each chapter
 
+> **Out of date since 2027-01-01.** This belongs to the first version of the book, which Umair scrapped. It is kept as a record and for ideas, and links in it to chapters no longer open. The plan that is waiting for Umair's word is [05-NEW-ARC-PLAN.md](../05-NEW-ARC-PLAN.md).
+
 Kept by Claude from the drafts, so that every chapter starts from what the last one left. Names marked * were made up for the draft and can still change.
 
 ## Fixed numbers

@@ -1,5 +1,7 @@
 # Arc Plan
 
+> **Out of date since 2027-01-01.** This belongs to the first version of the book, which Umair scrapped. It is kept as a record and for ideas, and links in it to chapters no longer open. The plan that is waiting for Umair's word is [05-NEW-ARC-PLAN.md](05-NEW-ARC-PLAN.md).
+
 **Status: PROPOSED (Claude, 2026-12-28, last arc reworked 2026-12-30).** Umair has approved the lead and his backstory, the eye colours and an ending about the first World Wolf only, with no white wolf. The rest is a plan, and the table just below says where each part of it stands. The fixed points come from Umair's story book: the ranks, the map, the kinds of conflict, and the lead becoming the first World Wolf at the end.
 
 > **2026-12-30:** the rules of power and the clue table below are the first proposal. The current ones are in [World mechanics](12-STUDIO/01-WORLD-MECHANICS.md) and the [Revelation matrix](12-STUDIO/05-REVELATION-MATRIX.md). The arcs, the climb and the count of 204 in this file still hold.

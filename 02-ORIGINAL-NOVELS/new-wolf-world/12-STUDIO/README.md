@@ -1,5 +1,7 @@
 # Studio Integration Spec, v1.3
 
+> **Out of date since 2027-01-01.** This belongs to the first version of the book, which Umair scrapped. It is kept as a record and for ideas, and links in it to chapters no longer open. The plan that is waiting for Umair's word is [05-NEW-ARC-PLAN.md](../05-NEW-ARC-PLAN.md).
+
 **Written by Claude, 2026-12-30.** Umair asked for it with "Can we get this for this novel?" and a review of v1.0. This is the working version. It says which file owns what, who reviews a chapter, what counts as proof of a fix, and when a chapter is locked. Version 1.2, the same day, came after a second review that he sent. It splits the mechanical check from the editor's, adds a release gate, and says what kind of authority a fact has. Version 1.3 came after a third review and the handoff that Umair posted with it. The findings register is the authority, nothing writes among the drafts, and what an AI has passed is kept apart from what somebody outside has accepted and what Umair has approved.
 
 It adds what was missing and moves nothing. The 100 drafts, the approved backstory, the writing contract, the outlines and the continuity files stay where they are.
