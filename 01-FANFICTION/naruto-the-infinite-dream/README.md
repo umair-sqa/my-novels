@@ -27,6 +27,7 @@ Konoha is never founded. The story begins with Izuna's death. Madara sets out, o
 - [Arc II outline](06A-ARC-2-OUTLINE.md)
 - [Arc II in one file](READING-COPY/ARC-02.md)
 - [Arc II report](11-REVISION/ARC-02-report-v1.md)
+- [Outside review of Arcs I and II](11-REVISION/OUTSIDE-REVIEW-2027-01-02.md)
 - [Open threads](08-CONTINUITY/OPEN-THREADS.md)
 - [Changelog](08-CONTINUITY/CHANGELOG.md)
 - [Canon and chronology audit](09-RESEARCH/AUDIT-2026-12-29.md)

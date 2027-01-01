@@ -21,3 +21,4 @@
 - 2027-01-01 · Claude: Chapter 1 redone in plain style as draft v5 (sample, v4 kept), a review of Arc I v4, and a PROPOSED Arc II outline. Nothing in them is approved yet.
 - 2027-01-01 · AUTHOR: "Rewrite Arc 1". Claude rewrote Chapters 2 to 12 in plain style as draft v5 and made a one-file reading copy. Same events. The doubter in Chapter 3 is now named Ryota. Prose approval pending.
 - 2027-01-02 · AUTHOR: "Write Arc 2", with the 10 choices in its outline. Claude drafted Chapters 13 to 29 as v1 and made a one-file reading copy. Prose approval pending.
+- 2027-01-02 · AUTHOR: "Review both arcs". ChatGPT and Gemini reviewed them. Findings are in `11-REVISION/OUTSIDE-REVIEW-2027-01-02.md`. No chapter changed.
