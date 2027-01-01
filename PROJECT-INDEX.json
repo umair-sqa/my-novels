@@ -40,12 +40,12 @@
     },
     {
       "projectId": "ember-of-the-fallen-leaf",
-      "title": "Ember of the Fallen Leaf",
+      "title": "Ember of Konoha",
       "type": "fanfiction",
-      "status": "PAUSED / REBUILD PLANNED",
+      "status": "PAUSED / AUTHOR REVIEW PENDING",
       "genre": "Naruto × DOTA: Dragon's Blood crossover / cosmic progression fantasy",
-      "path": "01-FANFICTION/ember-of-the-fallen-leaf",
-      "manifest": "01-FANFICTION/ember-of-the-fallen-leaf/project.json",
+      "path": "01-FANFICTION/ember-of-konoha",
+      "manifest": "01-FANFICTION/ember-of-konoha/project.json",
       "legacyFolderSlug": "ember-of-the-fallen-leaf",
       "stateKey": "ember-of-the-fallen-leaf",
       "universes": [
