@@ -1,19 +1,24 @@
 # New Arc Plan
 
-**Status: PROPOSED by Claude, 2027-01-01. Nothing here is settled until Umair says yes, and no chapter is written before that.**
+**Status: PROPOSED by Claude, 2027-01-01, second version. Umair added the prologue, one more arc and the epilogue, and those three are settled. The rest waits for a yes, and no chapter is written before that.**
+
+Umair's words, 2027-01-01: "Add an arc at the end and Beginning Prologue and Epilogue. First Prologue would the Cosmic Alphas Battle and creation of the world. Epilogue: Regardless of what they are doing in the world they remain connected to the cosmic alpha but when he becomes a world world those in his pack break from Cosmic Alphas Pack and he senses and arrives to have a chat with him but we will end the book in the cliffhanger where he arrives and faces him."
+
+"A world world" is read here as "a World Wolf".
 
 On 2027-01-01 Umair wrote "Ok scrape all chapters." and then "Both the revisions as well as the chapters, let's replan the arcs a new". So the old 100 chapters and every revision are out, and this plan starts again. It replaces [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md) and the three old outlines if Umair approves it.
 
 ## The story in five sentences
 
-Eight years ago a King cut Rusk's village apart and sold 204 people. Rusk is a packless nobody with the weakest rank in the world, and he is looking for all of them. Then he finds the first one, and when she chooses him, his eyes change color. Every person who chooses him makes him stronger. So the weakest wolf alive goes after a King, then an Emperor, and ends as the first World Wolf.
+Eight years ago a King cut Rusk's village apart and sold 204 people. Rusk is a packless nobody with the weakest rank in the world, and he is looking for all of them. Then he finds the first one, and when she chooses him, his eyes change color. Every person who chooses him makes him stronger. So the weakest wolf alive goes after a King, then an Emperor, and ends as the first World Wolf. That is when the one who made the world wakes up and comes to see him.
 
 ## What stays, because Umair approved it
 
 - The world, the seven ranks and the eye colors.
 - Rusk, his village, the 204, and his mother kneeling in the snow.
 - The new first page of Chapter 1, and its plain style. The rest of the new Chapter 1 fits this plan too.
-- No white wolf. The book ends with the first World Wolf, whose eyes go violet and then sky blue.
+- The first World Wolf, whose eyes go violet and then sky blue.
+- No white wolf in the story itself. Umair said no to that on December 30. The prologue needs two Cosmic Alphas for the battle, so that is the only place where the white one appears.
 - The videos are the hidden past of this world.
 
 ## What is new
@@ -30,9 +35,15 @@ Eight years ago a King cut Rusk's village apart and sold 204 people. Rusk is a p
 
 **3. Fights come often.** There is a wolf fight at least every five chapters. He loses the early ones.
 
-**4. Every arc has its own kind of fun.** A siege, a fighting pit, a war, a prison break, an ice crossing, an academy, a clash of kings.
+**4. Every arc has its own kind of fun.** An escape, a fighting pit, a war, a prison break, an ice crossing, an academy, a clash of kings, a siege, a duel with an Emperor, a race to save everyone.
 
-**5. The black wolf from the videos is there from the start.** Each time a bond forms, Rusk hears one slow heartbeat, deep under the ground, and dreams of a huge black wolf who howled and got no answer. Nobody can tell him what it is until Arc 8.
+**5. Everybody belongs to the Cosmic Alpha, and nobody knows it.** This is Umair's rule, and it ties the prologue to the epilogue.
+
+- The black Cosmic Alpha gave the first people some of his own strength. So every person born since then is part of his pack.
+- Nothing they do changes that. They can swear to a King, be cut, or be thrown out on the road. Even a stray like Rusk was never really packless.
+- The Cosmic Alpha doesn't know it either. He is asleep, and he believes that his pack was never born.
+- Rusk can hear a little of it. Each time a bond forms, he hears one slow heartbeat, deep under the ground. Nobody in the book ever finds out what it is. The reader knows, from the prologue.
+- Only one thing can break it. When Rusk becomes the World Wolf, the people who choose him become his pack for real, and they leave the old one.
 
 ## The climb
 
@@ -47,7 +58,20 @@ Eight years ago a King cut Rusk's village apart and sold 204 people. Rusk is a p
 | 7 | Blue | He breaks the Emperor's hold on a whole army. Then he can't change shape for months |
 | 8 | Blue | He has to win it back from nothing |
 | 9 | Indigo | Three empires come for him at once |
-| 10 | Violet, then sky blue | The whole world is asked, and it says yes |
+| 10 | Indigo | No new rank. He beats a false World Wolf without becoming one |
+| 11 | Violet, then sky blue | The whole world is asked, and it says yes |
+
+## Prologue: The Two Cosmic Alphas
+
+**Place:** broken rock between the stars, and then a world that doesn't exist yet. One chapter, seen from the black wolf's side.
+
+- It starts in the middle of the fight. Two Cosmic Alphas, one black and one white, as big as mountains, with seven stars in each black eye.
+- The black one loses. He falls off the edge, and the white one stays standing. He is exiled, and he howls for his pack. Nobody answers.
+- So he decides to make a pack of his own. He drags rocks and dead stars together and builds a world. He brings water, forests and animals. Last, he brings people, gives them some of his own strength, and takes away their memory of where they came from.
+- It costs him nearly everything he has. He makes himself small, crawls under the roots of a tree, and waits for his pack to be born.
+- **Ends on:** he falls asleep listening for them. All over the new world, eyes light up red in the dark, and every one of them is already his. He doesn't hear it.
+
+Chapter 1 follows, ten thousand years later: "Three wolves were hunting Rusk." The prologue doesn't say why the two fought, because only Umair can decide that.
 
 ## Book 1: The Stray (chapters 1 to 125)
 
@@ -116,41 +140,62 @@ He is hired as a practice target. Rich cadets are paid to hit him. He has to los
 Rusk escapes with his mother's help and has to talk six Kings into one alliance. They lose the first battles. In the last one he can't win by strength, so he does the one thing he hasn't done since he was thirteen. He howls.
 
 - **Big moments:** his mother tells him about that night. Marl dies holding a door for him. The One Howl: for nine heartbeats everybody alive can feel everybody else, and every forced oath in the world breaks.
-- **Ends on:** far away, under the old tree at Oldroot, something opens its eyes. They are black, with seven stars in them.
+- **Ends on:** far away, in Oldroot, snow falls on the ground under the old tree. In ten thousand years it has never done that.
 
-## Book 3: The First World Wolf (chapters 236 to 350)
+## Book 3: The First World Wolf (chapters 236 to 365)
 
-### Arc 8. The Black Wolf Wakes (236 to 270)
+### Arc 8. The Town With No Walls (236 to 268)
 
-**Because** the forced oaths broke, millions are free, and nobody is in charge. **Place:** Oldroot. **Enemy:** warlords, hunger, and not knowing what the black wolf wants.
+**Because** the forced oaths broke, millions are free, and nobody is in charge. **Place:** Oldroot. **Enemy:** Lord Harrow, now a warlord with an army of hungry soldiers, and winter.
 
-Rusk can't change shape anymore. He rebuilds his village for anyone with nowhere to go, and a strange black wolf that never turns into a person walks out of the forest. The children call him Soot. He made this world, and he doesn't know that everybody in it is his family.
+Rusk can't change shape anymore. He goes home and rebuilds his village for anyone who has nowhere to go. The world's most wanted man has to defend a town with no walls, and he has no power at all.
 
-- **Big moments:** a town of strays with no walls. A warlord's attack when Rusk has no power at all. Winning his wolf back. Seventy more of the 204 coming up the road by themselves.
-- **Ends on:** Soot tells Rusk where people came from, and that he never asked them.
+- **Big moments:** the first family that comes up the road, and then a thousand. Harrow's attack. Winning his wolf back. Seventy more of the 204 coming home by themselves.
+- **Ends on:** a letter with three seals on it. Three Emperors have signed the same order.
 
-### Arc 9. Three Emperors (271 to 310)
+### Arc 9. Three Emperors (269 to 303)
 
 **Because** one man freed the world with a howl, three Emperors agree on one thing: kill him. **Place:** everywhere the 204 have settled. **Enemy:** the three empires.
 
 - **Big moments:** the siege of Oldroot. A duel with an Emperor. Choosing which town to save. Ivo on the other side of the battlefield.
-- **Ends on:** Rusk reaches Indigo and wins the battle. It was a distraction. Odran has taken the black wolf.
+- **Ends on:** Rusk reaches Indigo and wins. It was a distraction. While everyone was fighting, Odran's men dug under the old tree. They don't know what they found there. They only know that the ground is full of strength, and Odran is drinking it.
 
-### Arc 10. The First World Wolf (311 to 350)
+### Arc 10. The False World Wolf (304 to 335)
 
-**Because** Odran is drinking a god's strength, his eyes are turning violet. **Place:** Meridian, the Emperor's own city. **Enemy:** Odran, stronger than anything that has ever lived.
+**Because** Odran has that strength, his eyes turn violet. **Place:** Meridian, the Emperor's own city. **Enemy:** Odran, stronger than anything that has ever lived.
 
-Rusk can't beat him with 204 people. He has to ask the whole world, and this time he has to tell them they can say no.
+Everybody believed Violet was a children's story. Now it is real, and it is the wrong man. His violet won't hold by itself, so he burns through people to keep it. Rusk comes for him with an army, his mother, and every one of the 204 who can still run.
 
-- **Big moments:** Ivo choosing him, the last of the 204. Everyone he ever helped, in every land, answering. The final fight. Violet, and then sky blue.
-- **Ends on:** first snow in Oldroot, a whistle from a doorway, and the black wolf lifting his head, because this time it is for him too.
+- **Big moments:** the march on Meridian. Old enemies on his side. His mother against the guard she used to lead. The fight with Odran, which Rusk wins because his people can let go of him and don't, and Odran's people finally can.
+- **Ends on:** Odran is dead, and the crowd is cheering. Then a child asks why her mother's eyes have gone out.
+
+### Arc 11. The First World Wolf (336 to 365)
+
+**Because** Odran tore so much strength out of the world, the wolf in people is dying. **Place:** from one end of the world to the other, and home to Oldroot. **Enemy:** time.
+
+All over the world, eyes go dark. People can't change shape, and then they get cold, and then they don't wake up. The Reds go first. Somebody has to carry all of them at once, and no Alpha, King or Emperor ever could. Rusk would have to hold everyone alive. He can only hold people who choose him.
+
+- **Big moments:** the race across the seven continents to ask. Rulers who would rather die than say yes to a stray. Rusk telling each crowd the truth, that it may kill him and that they can say no. Ivo choosing him, the last of the 204. The night the whole world answers, his eyes going violet, and then sky blue.
+- **Ends on:** first snow in Oldroot. Everyone is home. A mother whistles three notes from a doorway, and Rusk goes in to supper. He has heard that slow heartbeat under the ground since the day Ketta chose him. Tonight, for the first time, it has stopped.
+
+## Epilogue: The One Who Made the World
+
+**Place:** under the old tree, and then the snow outside Oldroot. One short chapter.
+
+- Deep under the roots, the black Cosmic Alpha wakes up, because something hurts. Threads are snapping in his chest, thousands of them, and then millions.
+- He had a pack. He had one the whole time, for ten thousand years, and he never knew. He finds out as it leaves him.
+- All of them are going to one man. So he gets up, and he goes to see who it is.
+- In Oldroot, the children stop playing. The snow stops in the air. Rusk puts down his spoon, walks out to the road by himself, and looks up.
+- **The last lines of the book:** a black wolf the size of a mountain is standing over the valley, with seven stars in each eye. He lowers his head until they are face to face. He has come to talk.
+
+The book stops there. Nobody knows yet whether he is angry, or proud, or only lonely.
 
 ## The count of 204
 
-| Arc | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | Total |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Found | 1 | 6 | 5 | 33 | 9 | 30 | 41 | 70 | 8 | 1 | **204** |
-| So far | 1 | 7 | 12 | 45 | 54 | 84 | 125 | 195 | 203 | 204 | |
+| Arc | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | Total |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Found | 1 | 6 | 5 | 33 | 9 | 30 | 41 | 70 | 6 | 2 | 1 | **204** |
+| So far | 1 | 7 | 12 | 45 | 54 | 84 | 125 | 195 | 201 | 203 | 204 | |
 
 Some of them will be dead when he finds them, and some will choose to stay where they are.
 
@@ -186,13 +231,16 @@ Some of them will be dead when he finds them, and some will choose to stay where
 
 ## What needs Umair's word
 
-1. **The plan as a whole.**
+1. **The plan as a whole,** and what the new Arc 11 is about. Umair asked for the arc, and its story is Claude's idea.
 2. **A new power:** people who choose Rusk make him stronger, and the 204 each bring their own gift.
 3. **Rusk's first rise moves from Chapter 29 to Chapter 15.** "Keep it in Chapter 29" was said about the old book.
 4. **Deaths:** Berrand in Arc 1, the King in Arc 4, Marl in Arc 7, Odran in Arc 10.
 
 ## Checked against the lessons
 
+- **The epilogue has a cause.** People only leave the Cosmic Alpha because Rusk has to carry them in Arc 11, and he only has to carry them because of what Odran did in Arc 9.
+- **The sleeper stays asleep.** In the first version of this plan he woke in Arc 8 and lived in the village. That would spoil the last page, so he is never seen between the prologue and the epilogue.
+- It matches the videos' own story: he lost, he was exiled, he built the world, and he doesn't know that he already has a pack.
 - Each arc starts with "because" of the one before, and the night at Oldroot and the One Howl drive all of it.
 - The King and the Emperor don't come in person early on, for a reason. Brannoc holds 400,000 oaths and never leaves his city, and Odran thinks a stray is beneath him until the King falls.
 - The 204 add up, and the count goes on the fact sheet from Chapter 2.

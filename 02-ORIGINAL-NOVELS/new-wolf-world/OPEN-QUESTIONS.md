@@ -4,7 +4,7 @@ Updated by Claude, 2026-12-30. Settled answers live in [DECISIONS.md](DECISIONS.
 
 **Only Umair can answer**
 
-- Whether the [new arc plan](05-NEW-ARC-PLAN.md) is right, with the new power, the earlier first rise and the four deaths in it.
+- Whether the [new arc plan](05-NEW-ARC-PLAN.md) is right, with the new power, the earlier first rise, the four deaths and the story of Arc 11 in it.
 - Why the two Cosmic Wolves fought.
 - Whether the writing contract may have exceptions.
 - How the One Howl works. He said "later". There is a [proposal](12-STUDIO/01-WORLD-MECHANICS.md) in section 13, and it is needed before Arc 6.
