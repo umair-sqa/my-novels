@@ -124,6 +124,16 @@ Asked "Should I rewrite Chapters 2 to 30 the same way?", Umair wrote **"Ok scrap
 - **The arcs are planned again from zero.** The proposal is [05-NEW-ARC-PLAN.md](05-NEW-ARC-PLAN.md). Until Umair says yes to it, no chapter is written.
 - **Claude's reading, for Umair to correct:** the world, Rusk and his backstory, the title, the eye colors, the ending without a white wolf, and the new first page all stay, because Umair approved each of them by name. Everything marked "Decided by Claude" above belongs to the old book and no longer holds. "Keep it in Chapter 29" was about the old book too, and the new plan asks again.
 
+### 2027-01-01: prologue, one more arc, and the epilogue
+
+While reviewing the new arc plan, Umair wrote: **"Add an arc at the end and Beginning Prologue and Epilogue. First Prologue would the Cosmic Alphas Battle and creation of the world. Epilogue: Regardless of what they are doing in the world they remain connected to the cosmic alpha but when he becomes a world world those in his pack break from Cosmic Alphas Pack and he senses and arrives to have a chat with him but we will end the book in the cliffhanger where he arrives and faces him."**
+
+- **Settled:** the prologue (the battle of the Cosmic Alphas and the making of the world), an eleventh arc, and the epilogue, which ends as he arrives and faces Rusk.
+- **Settled, a rule of the world:** everybody stays connected to the Cosmic Alpha whatever they do. The people who choose Rusk leave that pack when he becomes the World Wolf, and the Cosmic Alpha senses it.
+- **Claude's reading, for Umair to correct:** this Cosmic Alpha is the black wolf, who made the world. "No, it's only first world wolf" still holds for the story itself, and the white wolf is only in the prologue, because the battle needs two.
+- **Changed to fit:** he no longer wakes in Arc 8 or lives in the village.
+- **Still open:** the rest of the plan, and why the two fought.
+
 ## Title check (2026-12-30)
 
 - **Rules:** nothing found in WebNovel's public author pages forbids it. An editor says the title is the first thing they look at and that it "needs to be engaging". WebNovel's own publishing guide says the title can't be changed once a contract has been offered, so it has to be right before applying.
