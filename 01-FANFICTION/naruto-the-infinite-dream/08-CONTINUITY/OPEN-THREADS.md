@@ -4,7 +4,7 @@ Nothing here is approved by implication.
 
 ## Before Arc 1
 
-Settled. See the names and narration notes in `06-FULL-OUTLINE.md`. Arc I has twelve v4 drafts awaiting independent review. The [story book](../02-STORY-BOOK.md#arc-i-decisions) governs approved changes.
+Settled. See the names and narration notes in `06-FULL-OUTLINE.md`. Arc I has twelve v5 drafts awaiting independent review. The [story book](../02-STORY-BOOK.md#arc-i-decisions) governs approved changes.
 
 ## Arc II handoff
 

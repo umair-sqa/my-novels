@@ -35,7 +35,7 @@ Chosen by Claude at Umair's request. Any of them can be changed.
 
 ### Draft status
 
-Read the 12 `CHAPTER-NNNN-draft-v4.md` files in `11-REVISION/`. See [revision notes](11-REVISION/ARC-01-report-v4.md) and [approved AU decisions](02-STORY-BOOK.md#arc-i-decisions). Earlier drafts and reports are historical. Prose approval is pending.
+Read [Arc I in one file](READING-COPY/ARC-01.md), made from the 12 `CHAPTER-NNNN-draft-v5.md` files in `11-REVISION/`. See [revision notes](11-REVISION/ARC-01-report-v5.md) and [approved AU decisions](02-STORY-BOOK.md#arc-i-decisions). Earlier drafts and reports are historical. Prose approval is pending.
 
 ### Key exchange (sketch, not chapter text)
 

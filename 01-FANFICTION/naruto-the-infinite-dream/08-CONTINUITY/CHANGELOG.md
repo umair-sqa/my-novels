@@ -19,3 +19,4 @@
 - 2026-12-30 · Draft v4: readability edit of v3 by Claude. No story decisions changed.
 - 2026-12-30 · AUTHOR approved the Arc I recommendations and twelve-chapter structure. Draft v3 builds on 767ab39 and addresses both v1 reviews. See the story book for AU decisions and the v3 report for implementation choices. No promotion or release approval.
 - 2027-01-01 · Claude: Chapter 1 redone in plain style as draft v5 (sample, v4 kept), a review of Arc I v4, and a PROPOSED Arc II outline. Nothing in them is approved yet.
+- 2027-01-01 · AUTHOR: "Rewrite Arc 1". Claude rewrote Chapters 2 to 12 in plain style as draft v5 and made a one-file reading copy. Same events. The doubter in Chapter 3 is now named Ryota. Prose approval pending.
