@@ -6,6 +6,8 @@ Umair's words, 2027-01-01: "Add an arc at the end and Beginning Prologue and Epi
 
 "A world world" is read here as "a World Wolf".
 
+**Third version, later the same day:** Umair sent a Chapter 1 of their own ([the text](NEW-VOICE/chapter-001-umair-sample.md)). It replaces Claude's Chapter 1, and Arc 1 below is rebuilt to follow from it.
+
 On 2027-01-01 Umair wrote "Ok scrape all chapters." and then "Both the revisions as well as the chapters, let's replan the arcs a new". So the old 100 chapters and every revision are out, and this plan starts again. It replaces [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md) and the three old outlines if Umair approves it.
 
 ## The story in five sentences
@@ -16,7 +18,7 @@ Eight years ago a King cut Rusk's village apart and sold 204 people. Rusk is a p
 
 - The world, the seven ranks and the eye colors.
 - Rusk, his village, the 204, and his mother kneeling in the snow.
-- The new first page of Chapter 1, and its plain style. The rest of the new Chapter 1 fits this plan too.
+- **Umair's own Chapter 1,** word for word. It settles several things: the world is called **Ashmara**. Everyone is a shifter, and the giant beast is their true shape. In cities they fold themselves down to human size. Rusk carries a worn list of the 204 names. The cutter's blade caught him in the middle of a shift and left a half-sealed scar on his neck. His village was marched away in iron collars. Ketta works in the mine, and she knows him at once.
 - The first World Wolf, whose eyes go violet and then sky blue.
 - No white wolf in the story itself. Umair said no to that on December 30. The prologue needs two Cosmic Alphas for the battle, so that is the only place where the white one appears.
 - The videos are the hidden past of this world.
@@ -31,7 +33,12 @@ Eight years ago a King cut Rusk's village apart and sold 204 people. Rusk is a p
 - It costs him. He feels their pain. If one of them dies, he loses that strength and feels the death. They can leave whenever they want, and then it goes with them.
 - His body has to be trained to carry it. So there is a fight, a teacher or a test behind every rise.
 
-**2. The danger starts at once.** The box in Chapter 1 holds the knife for Grayle itself, and soldiers are three days away.
+**2. The danger starts at once.** What clicks in the box is a jaw: two rows of white teeth on a spring. When it snaps shut, it cuts every oath within hearing. A whole town loses its pack in one second, and by the King's law, people without a pack belong to him.
+
+- It is the King's new weapon. Before, cutters had to go from person to person with a blade.
+- Seven boxes went out that week, to seven towns, and all seven were carried by Strays who didn't know.
+- Strays don't feel it, because they have nothing to cut. When Grayle falls, the only people left who can act are the ones it called nobody.
+- **It can cut an oath. It can't cut a choice.** So the bond between Rusk and the people who choose him is the one thing the King has no answer to.
 
 **3. Fights come often.** There is a wolf fight at least every five chapters. He loses the early ones.
 
@@ -49,7 +56,7 @@ Eight years ago a King cut Rusk's village apart and sold 204 people. Rusk is a p
 
 | Arc | Rank at the end | How he earns it |
 |---|---|---|
-| 1 | Orange | Ketta chooses him while a knife is at her chest |
+| 1 | Orange | Ketta chooses him with a collar at her neck |
 | 2 | Orange | No new rank. He learns to fight, and learns the half-wolf form |
 | 3 | Yellow | He holds a mountain pass with 300 strangers behind him |
 | 4 | Green | His found people and a yard full of prisoners stand up to a King |
@@ -66,23 +73,26 @@ Eight years ago a King cut Rusk's village apart and sold 204 people. Rusk is a p
 **Place:** broken rock between the stars, and then a world that doesn't exist yet. One chapter, seen from the black wolf's side.
 
 - It starts in the middle of the fight. Two Cosmic Alphas, one black and one white, as big as mountains, with seven stars in each black eye.
-- The black one loses. He falls off the edge, and the white one stays standing. He is exiled, and he howls for his pack. Nobody answers.
+- The black one loses. He falls off the edge with the white one's broken fang still in his shoulder, and the white one stays standing. He is exiled, and he howls for his pack. Nobody answers.
 - So he decides to make a pack of his own. He drags rocks and dead stars together and builds a world. He brings water, forests and animals. Last, he brings people, gives them some of his own strength, and takes away their memory of where they came from.
+- He throws the fang away, and it lands in his new world. Thousands of years later, people dig it up. It is the only thing that can cut what he gave them, and the King's blades and jaws are carved from it. *(Claude's idea. It needs Umair's yes.)*
 - It costs him nearly everything he has. He makes himself small, crawls under the roots of a tree, and waits for his pack to be born.
 - **Ends on:** he falls asleep listening for them. All over the new world, eyes light up red in the dark, and every one of them is already his. He doesn't hear it.
 
-Chapter 1 follows, ten thousand years later: "Three wolves were hunting Rusk." The prologue doesn't say why the two fought, because only Umair can decide that.
+Chapter 1 follows, ten thousand years later: "On Ashmara, everyone is a shifter." The prologue doesn't say why the two fought, because only Umair can decide that.
 
 ## Book 1: The Stray (chapters 1 to 125)
 
-### Arc 1. The Knife in the Box (1 to 25)
+### Arc 1. The Box from the King (1 to 25)
 
-**Place:** the mining town of Grayle. **Enemy:** Captain Sorrel and the King's cutters.
+**Place:** the mining town of Grayle. **Enemy:** Captain Sorrel, the King's soldiers, and what was in the box.
 
-Rusk delivers a sealed box and finds Ketta, the first of the 204. Then he sees what he carried. It is a cutter's knife, the kind that cuts people out of their pack, and the list beside it names Ketta's whole street. Berrand, the Alpha, is giving 41 of his people to the King to save the other 365. Nobody will believe a stray. The soldiers come a day early, and Rusk walks into the mine yard to fight them, alone and Red.
+Rusk delivers a sealed box and finds Ketta, the first of the 204. She has heard that click once before, in the King's prison yard, and she tells him to run. He doesn't get the chance. The lid opens, the jaw snaps shut, and four hundred people lose their pack in one second. Husbands look at their wives like strangers. Alpha Berrand can't feel a single one of his people. Then horns sound at the gate. The soldiers were waiting down the road the whole time.
 
-- **Big moments:** his first beating at the gate. The chase on the border, where the old gray wolf from Chapter 1 lets him go. The cutting in the yard. Ketta choosing him, and his eyes turning orange. The escape through the mine. A duel with Sorrel on a frozen river.
-- **Berrand** can't go through with it in the end. He holds the gate so that the others can run, and he dies there.
+Rusk carried it in. So he stays. He has until the collars arrive, and the only people on his side are the town's Strays.
+
+- **Big moments:** the lid opening. Losing his first fight, badly. Stealing the jaw out of Sorrel's tent. Ketta choosing him, and his eyes turning orange. Sorrel snapping the jaw at them, and nothing happening. The escape through the mine. A duel on a frozen river.
+- **Berrand** was paid to take the box, and he didn't ask what was in it. In the end he holds the gate so that the others can run, and he dies there.
 - **Ends on:** Berrand's ledger. It says where 45 of the 204 were sold. The other 159 have a seal from across the sea, a ship under a crown. And the first name on the list is fighting for money in a pit.
 
 ### Arc 2. The Fighting Pits (26 to 55)
@@ -98,7 +108,7 @@ The blacksmith Wendel, Ketta's father, is the champion. He was cut so badly that
 
 **Because** the King now knows about him, every village that hides him is in danger. **Place:** the free mountain villages of Fellside. **Enemy:** Lord Harrow, Green rank, and two thousand soldiers.
 
-Fourteen villages have hated each other for a hundred years. Rusk is the only one who can walk into all of them, because he belongs to none. He has until the snow melts to turn them into one army. He isn't asked to lead it, and nobody trusts what he is.
+One of the seven boxes was meant for these mountains, and there are more on the way. One click would finish any village here. Fourteen of them have hated each other for a hundred years. Rusk is the only one who can walk into all of them, because he belongs to none. He has until the snow melts to turn them into one army. He isn't asked to lead it, and nobody trusts what he is.
 
 - **Big moments:** the first raid, which he loses because he shuts people out. Training with the Alphas, each with a different strength. The battle of the pass, where he finally lets 300 strangers in and his eyes go yellow.
 - **Ends on:** they win, and the King answers with a box. There is a child's hat in it. He has taken their children to the capital.
@@ -203,30 +213,30 @@ Some of them will be dead when he finds them, and some will choose to stay where
 
 | Ch | What happens | Ends on |
 |---|---|---|
-| 1 | The chase, the gate, the whistle **(written)** | He runs the wrong way |
-| 2 | He follows the whistle to Tin Lane and finds Ketta | "Ansel is dead" |
-| 3 | Her kitchen. She has a life, and she won't leave it | "Is he the one who howled?" |
-| 4 | Eight years ago: his first run, the howl, and the soldiers | His mother kneels |
-| 5 | The same night: the cutting, and the cutter who stopped | He is left on the road alone |
-| 6 | Berrand opens the box. A white knife, and a list | Tin Lane is on the list |
-| 7 | He runs back to warn her, and the guards catch him. **Fight, lost** | They throw him out and lock the gate |
-| 8 | The strays' shed: Marl, and a boy called Teck. "Let it go" | He goes back out into the storm |
-| 9 | He finds the King's column on the road and steals the written order. **Chase** | Captain Sorrel: "A Red can't run like that" |
-| 10 | The old gray wolf catches him at the border, and has family in Tin Lane | He opens his hand and lets him pass |
-| 11 | The way in through the mine. Ketta's husband Dunn has the key | Dunn turns it |
-| 12 | The street reads the order. Half of them won't believe it | The bell rings. The soldiers are a day early |
-| 13 | The mine yard. Berrand reads out 41 names | The first person is cut |
-| 14 | Rusk could still get away. He walks out into the yard. **Fight** | The sergeant puts him down |
-| 15 | The knife is at Ketta's chest. She reaches for him | His eyes go orange |
-| 16 | He has her speed. **Fight, won.** One slow heartbeat under the ground | Every soldier turns toward him |
-| 17 | Berrand changes sides and holds the gate | The gate falls |
-| 18 | Under the mountain in the dark with 41 people | The tunnel behind them fills with lights |
+| 1 | Rusk delivers the box and finds Ketta **(Umair's own chapter)** | "Run. Right now. Before he opens that lid" |
+| 2 | He goes for the box and is two steps too late. The jaw snaps shut | Every eye in the yard goes dark |
+| 3 | Nobody in Grayle can feel anybody. Ketta's husband Dunn doesn't know her. She tells Rusk where she heard that click before | Horns at the gate |
+| 4 | Captain Sorrel rides in to "help". **Fight, lost:** Rusk tries to get Ketta's little boy out | They throw him over the wall |
+| 5 | The Strays' shed: Marl, and a boy called Teck. None of them felt a thing | "Seven of us got a box this week" |
+| 6 | Eight years ago: his first run, the howl, the soldiers, and his mother kneeling | The blade stops halfway |
+| 7 | "I carried it." Marl tells him to walk away. He looks at his list, and goes back | He climbs the wall |
+| 8 | Inside the town, nobody looks at a Stray. He finds out when the collars come | Two nights |
+| 9 | He steals the jaw out of Sorrel's tent. **Chase** | "A Red can't run like that" |
+| 10 | Holding it makes his scar burn. Teck finds out what it is made of: it isn't metal, and it isn't from any animal | It clicks by itself |
+| 11 | Dunn has the only key to the deep mine, and no reason to trust anyone. His son changes his mind | The key turns |
+| 12 | The Strays start moving people out through the mine, four at a time | The collars are a day early |
+| 13 | The mining yard. Sorrel has the jaw back. Berrand offers himself for his people, and she laughs | The first collar closes |
+| 14 | Rusk could still get away. He walks out into the yard at full size. **Fight** | The sergeant puts him down |
+| 15 | The collar is at Ketta's neck. She has no pack left, and she picks one | His eyes go orange |
+| 16 | He has her speed. **Fight, won.** One slow heartbeat under the ground. Sorrel snaps the jaw at them | Nothing breaks |
+| 17 | Berrand holds the gate | The gate falls |
+| 18 | Under the mountain in the dark, with everyone who could run | The tunnel behind them fills with lights |
 | 19 | The flooded level. **Fight in the water.** Teck is afraid of the dark, and leads them anyway | Daylight, and boot prints |
 | 20 | Sorrel offers him a fair deal: himself for all of them | He says yes |
 | 21 | The frozen river. He was lying. **Duel, part one** | The ice cracks |
 | 22 | **Duel, part two.** He pulls her out of the water | She asks him why |
-| 23 | The border pack takes in Tin Lane. They bury Berrand | His ledger is in Dunn's bag |
-| 24 | The list. Forty-five names with places. His mother's line: "Not sold" | A seal he has never seen |
+| 23 | A village over the hill takes them in. They bury Berrand | His ledger is in Dunn's bag |
+| 24 | The list. Forty-five names with places. Beside Rusk's own name: "Not sold" | A seal he has never seen |
 | 25 | Ketta has to choose between a safe house and her father | A poster: the champion of Tolbridge, and she knows that wolf |
 
 ## What needs Umair's word
@@ -234,7 +244,14 @@ Some of them will be dead when he finds them, and some will choose to stay where
 1. **The plan as a whole,** and what the new Arc 11 is about. Umair asked for the arc, and its story is Claude's idea.
 2. **A new power:** people who choose Rusk make him stronger, and the 204 each bring their own gift.
 3. **Rusk's first rise moves from Chapter 29 to Chapter 15.** "Keep it in Chapter 29" was said about the old book.
-4. **Deaths:** Berrand in Arc 1, the King in Arc 4, Marl in Arc 7, Odran in Arc 10.
+4. **What is in the box,** and what it is made of: the jaw, and the white Cosmic Alpha's broken fang.
+5. **Deaths:** Berrand in Arc 1, the King in Arc 4, Marl in Arc 7, Odran in Arc 10.
+
+## Questions Umair's Chapter 1 leaves open
+
+- **His name.** Ketta calls him "Rusk", but that is his road name. She last saw him when he was thirteen, and she would know him as Ansel. It reads best if she says "Ansel" in the last line, and the reader learns that he had another name. The text isn't changed.
+- **The true shape.** The plan takes it that the giant wolf is what everybody really is, that it can walk on two legs, and that going to full size burns heat and food. That keeps the three forms of the story book.
+- **Style.** Chapter 1 keeps Umair's wording, dashes included. New chapters follow its mood and its pace, and still have no em dashes, as the contract says.
 
 ## Checked against the lessons
 

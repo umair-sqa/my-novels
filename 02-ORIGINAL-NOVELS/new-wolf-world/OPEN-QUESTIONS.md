@@ -4,6 +4,8 @@ Updated by Claude, 2026-12-30. Settled answers live in [DECISIONS.md](DECISIONS.
 
 **Only Umair can answer**
 
+- What is in the box in Chapter 1. The plan proposes a jaw that cuts every oath within hearing.
+- Whether Ketta should call him Ansel in the last line of Chapter 1.
 - Whether the [new arc plan](05-NEW-ARC-PLAN.md) is right, with the new power, the earlier first rise, the four deaths and the story of Arc 11 in it.
 - Why the two Cosmic Wolves fought.
 - Whether the writing contract may have exceptions.
