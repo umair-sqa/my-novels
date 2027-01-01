@@ -111,4 +111,4 @@ One reviewer, Claude, who also helped write this book, so this is not an outside
 
 ## Checks
 
-Every changed chapter went through a fast gate: style limits, canon rules, dashes, banned pivots, long paragraphs and seven-word echoes, with only new faults shown. Sixteen were also run through the full `check.py`. What it still flags there (paragraphs of more than four short sentences, one or two six-word echoes) was in those chapters before this pass. Nobody has read the whole book front to back since these edits. The joins at each cut were read one by one.
+Every changed chapter went through a fast gate: style limits, canon rules, dashes, banned pivots, long paragraphs and seven-word echoes, with only new faults shown. Thirty-two were also run through the full `check.py`, and fifteen passed clean. What it flags in the others is short: fewer than 2,000 words (now allowed, D-155), paragraphs of more than four short sentences, a few adverbs on speech tags, and one or two echoes of a common phrase such as "on the morning of the twenty-ninth". Nobody has read the whole book front to back since these edits. The joins at the cuts were read.
