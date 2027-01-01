@@ -36,9 +36,7 @@ Naruto watched him eat, rocking back on his heels with a grin that stretched ear
 
 "Where's everyone?" Sasuke said.
 
-"All over." Naruto waved across the plain. "Kage are in the big tent yelling. Sakura's running the medical line. Granny Tsunade's yelling louder over there. Half of Sand marched out before dawn." His arm dropped. "Nobody's seen him since he left."
-
-Sasuke needed no name.
+"All over." Naruto waved across the plain. "Kage are in the big tent yelling. Sakura's running the medical line. Granny Tsunade's yelling louder over there. Half of Sand marched out before dawn." His arm dropped. "Nobody's seen Madara since he left."
 
 He turned toward the grove. It stood where they had left it, green in the middle of the gray plain, saplings taller than the morning before. Nobody stepped near the trunks. A wide ring of bare ash curved around its edge, the same gap crowds had left around Madara.
 
@@ -142,7 +140,7 @@ Sasuke dropped to a knee in the ash so his eyes sat level with hers. He kept his
 
 Three steps behind Sasuke's shoulder, Naruto suddenly stood very close to a guy line, examining its knot.
 
-The kind answer was ready on his tongue. Tell her it was a draw. Tell her the war was over and everything would hold from here on. Itachi had stood over him once, feeding him clean stories until the floor rotted underneath them.
+The kind answer was ready on his tongue. Itachi had fed him a few of those once.
 
 "No," Sasuke said.
 
@@ -175,8 +173,6 @@ Sakura glanced down at Sasuke's empty hand, then at the scroll case jutting from
 Her mouth flattened into one pale line. She had grown up behind those walls, and she knew what a guard on a porch meant.
 
 "And who sends a box for her?" Sakura said, turning back to the next stretcher.
-
-Sasuke lingered on the strip a moment longer. A Mist fighter swore loudly at a crooked splint. Two Cloud medics argued over the last roll of gauze. Down the lane, a Leaf genin walked stretcher to stretcher handing out water cups with both palms, careful not to spill a drop.
 
 Hibiki's voice had already vanished into the noise.
 
@@ -246,20 +242,32 @@ Gaara halted three paces out, his shadow falling neat along the edge of the tree
 
 "Naruto." Gaara's eyes moved to Sasuke and stayed there. "I came to tell you ahead of the others."
 
-Sasuke stayed seated in the grass.
+Sasuke stayed seated in the grass. "The black thing," he said. "The one that rode on his back. Where did it go?"
 
-"Tomorrow," Gaara said, "the alliance reads Madara's terms. Short page. Most lines settle the beasts and the moon. One line settles land."
+"North. My trackers found the trail at dawn. It went under the rock, deep, faster than they could run." Gaara's pale eyes didn't blink. "They lost it at the first river. The others have stopped looking."
 
-"Whose land?" Sasuke said.
+"I wouldn't."
 
-"Nobody's, now. Fire and Rivers will cede it. He asked for it by name." Around Gaara's sandals, every drifting grain stopped dead. "And he named the man who holds it."
+"No," said Gaara. "I haven't."
+
+He let the wind have a moment.
+
+"Tomorrow the alliance reads Madara's terms," he said. "There are six. You'll know some of it already. He told you about the land. He told all of us who keeps it."
 
 Naruto swung round and stared down at Sasuke.
 
-Sasuke was on his feet before he knew he'd moved. His fresh-knit ribs pulled sharp across his left side; he ignored the sting and set his jaw square.
+"Listen to the sixth before you answer anybody," Gaara said, and his eyes went to Naruto when he said it. "Both of you."
 
-"Where," Sasuke said.
+He bowed his head an inch and went back the way he had come, and the sand went with him.
 
-Gaara turned his gaze past both of them, south toward the dark ridge along the horizon.
+Naruto talked for a while after that. He guessed what the sixth might be, nine different ways, and somewhere in the tenth he fell asleep sitting up.
 
-"The Valley of the End."
+Sasuke drew out the folded page and opened it on his knee under the moon.
+
+Two lists, in that neat small hand. Places on the left, dates on the right. He had taken them for old business. Every line he tried had its tick beside it, and every tick had its day, last month, last winter, the year before.
+
+He ran his thumb down to the bottom.
+
+*Jetty, Rivers coast.*
+
+There was no tick beside it. The date was six days away.

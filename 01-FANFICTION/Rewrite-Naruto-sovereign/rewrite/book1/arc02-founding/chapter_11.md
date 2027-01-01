@@ -212,6 +212,6 @@ Behind him he heard Naruto get up off the wheel and come to stand at his shoulde
 
 Sasuke gave no answer. He sat in the wet grass with the disc in his palm, and the morning came up gray over the ford, and forty people started loading their carts to walk to a land none of them had seen.
 
-Then he reached into his jacket, into the inside pocket, where the ledger page from the eye cellar had been riding since the third day, folded small.
+Then he reached into his jacket for the ledger page from the eye cellar, which had been riding there since the third day, folded small, and opened it just far enough to see the last line. *Jetty, Rivers coast.* No tick. Three nights from now.
 
-He put the disc in with it.
+He folded the page round the disc and put them both away.

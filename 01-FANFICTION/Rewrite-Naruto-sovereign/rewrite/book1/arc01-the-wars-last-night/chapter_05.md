@@ -40,6 +40,8 @@ The grain stood in its rows yet. It stood gray. He reached out and touched a sta
 
 He crouched and pressed his palm flat to the soil.
 
+*Look down,* the Uchiha boy had said, with blood in his teeth.
+
 The Rinnegan showed him the ground as it showed him everything, in threads and flows of chakra. Under the field there should have been a dense, slow web of life. Roots of the grain. Worms. The thousand small hungry things that turn a dead leaf back into earth.
 
 There was only the tree.

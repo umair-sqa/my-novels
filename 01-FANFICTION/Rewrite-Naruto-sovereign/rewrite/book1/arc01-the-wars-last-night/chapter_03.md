@@ -232,7 +232,23 @@ Sasuke's breath went short. Something hot and painful climbed his throat. He sho
 
 "No." Madara agreed with him easily. "You belong to nobody. You're two boys who found out tonight what they could do together."
 
-He looked at them a while longer. Up on his shoulders, the black shape that had been staring at the moon all this time turned its face downward. Its one yellow eye found Sasuke, then Naruto, and stayed on them. It wore no smile.
+Sasuke's eye had dropped past Madara's sandals. Something down there had been nagging at the edge of his sight since the last swap, and now, with nobody swinging at him, he saw it.
+
+Moss grew in the crack of the slab. It had been wet under his boots when they landed. It was ash now. While he watched, a thread of chakra no thicker than a hair slid out of it, down through the crack, and into a white root.
+
+"Look down," he said.
+
+Naruto blinked at him. "What?"
+
+"Him." Sasuke lifted Kusanagi and pointed it at Madara's feet. When he bared his teeth there was blood between them. "That's your perfect world. It's eating the ground you're standing on."
+
+Madara kept his chin up.
+
+"And he isn't in there. Izuna." Sasuke's voice scraped. "You hung everybody up in sacks and gave them toys to look at. You think one of the toys is your brother?"
+
+For less than a breath, the ringed eyes went to the moss.
+
+Up on his shoulders, the black shape that had been staring at the moon all this time turned its face downward. Its one yellow eye found Sasuke, then Naruto, and stayed on them. It wore no smile.
 
 Madara was rolling his wounded shoulder, testing it.
 

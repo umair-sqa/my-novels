@@ -116,13 +116,9 @@ His sun seal flared against the black and did nothing.
 
 He went over the wall. Madara was waiting on the other side.
 
-"Again," Sasuke snarled, from somewhere.
+They tried it again. Every time they closed, something came between them. A rod. A shadow. Madara himself, knocking one wrist aside just before the other palm reached him.
 
-Again. And again. Every time they closed, something came between them. A rod. A shadow. Madara himself, knocking one wrist aside just before the other palm reached him.
-
-He knew. Of course he knew. He could see chakra. He could probably see the seals burning right through their skin.
-
-On the fifth try Naruto got close enough to see the blood in Sasuke's eyelashes. Their hands were a foot apart. Less.
+On the third try Naruto got close enough to see the blood in Sasuke's eyelashes. Their hands were a foot apart. Less.
 
 The staff came down between them and drove into the ground, and the shockwave threw them twenty paces apart in opposite directions.
 
@@ -158,7 +154,7 @@ That is the only reason he knows it was gone by then. He saw the empty shoulders
 
 He ran past a cocoon with a dark-haired girl inside it, her face peaceful and empty under the white wrapping. Hinata. He knew her by the shape of her hands. Then he was past her and the orb hit where he had been, and the ground jumped under his feet.
 
-All of them were in there. Iruka. Granny Tsunade. Every single person who had ever stood up for him. They were all hanging in the roots, dreaming, and the only thing between them and forever was two half-dead teenagers.
+All of them were in there. Iruka. Granny Tsunade. Every single person who had ever stood up for him.
 
 The end came fast.
 
@@ -204,9 +200,11 @@ Then he turned and walked away into the dark between the cocoons.
 
 Naruto lay on his stomach with his cheek on the stone and watched Sasuke's chest. It was moving. Barely. A little up. A little down.
 
+Something cool touched the side of his hand. In the crack of the stone, under his fingers, a green thread no longer than an eyelash had pushed itself up out of dead rock. He stared at it. He had no idea what it was, or that it had come to him.
+
 He had seen Sasuke lie this still once before. On a bridge in the Land of Waves, in the fog, with needles sticking out of him, when they were twelve and Naruto had thought for a whole terrible minute that he was dead.
 
-He had been wrong that time. Sasuke had opened his eyes in the end, and Sakura had cried all over him.
+He had been wrong that time. Sasuke had opened his eyes in the end.
 
 "Get up," Naruto said. "Come on. You always get up. You got up on the bridge. You got up every single time I knocked you down, you stubborn jerk."
 

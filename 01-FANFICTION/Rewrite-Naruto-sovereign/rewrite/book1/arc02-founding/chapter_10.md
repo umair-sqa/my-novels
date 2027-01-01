@@ -16,7 +16,7 @@ One side of Obito's mouth lifted. On the scarred half of his cheek, the skin bar
 
 "And Madara?"
 
-"Lives in the grove. Unsought." Kakashi shifted his weight from one heel to the other. "And if the land ever leaves the boy's hand, the whole deal ends and Madara walks back out."
+"He'll live on it too. Nobody's to go looking." Kakashi shifted his weight from one heel to the other. "And if the land ever leaves the boy's hand, the whole deal ends and Madara walks back out."
 
 Outside, someone split firewood beyond the cook tents: one dull crack, a slow wait, then another. Obito stared up at the bright seams for a long stretch.
 
@@ -54,13 +54,13 @@ A short laugh leaked from the Mist corner. Nobody had offered to claim the stone
 
 Down on the Leaf bench, the dry elder shifted hard on his stool, staring straight at the side of Kakashi's jaw. Kakashi kept his eye on the brush strokes.
 
-"Seven. No hidden village may be built inside those borders," he read. "The land may keep a guard from its own people for its own roads. Eight. Outside shinobi may work there only under a written contract, set for a fixed term, posted where anyone can read it."
+"Seven. No hidden village may be built inside those borders," he read. "The land may keep a guard from its own people for its own roads. Eight. Outside shinobi may be stationed there, at the signers' expense, for the keeper's safety."
 
 He lowered the sheet an inch.
 
 The tent breathed out together, a long rustling sound from people who had braced for steel and been handed ink.
 
-"Well," Mei said, tipping her chin toward the canvas peak with a curved smile. "So that's who foots the bill. The boy himself, with his own bandits."
+"Well," Mei said, tipping her chin toward the canvas peak with a curved smile. "So we're all to feed the boy's guards for him. How generous we are."
 
 "There's a ninth," Kakashi said.
 
@@ -78,7 +78,7 @@ One season. A long mission, a bad winter fever, a chase across two countries. An
 
 Across the canvas hall, Sasuke leaned against a back support post with Naruto crowding his elbow, both squinting at the second draft over a Cloud clerk's shoulder. Sasuke's eyes hit the foot of the sheet, jumped back to the top line, and stayed there. His thumb ground a crease into the clerk's margin.
 
-While the table broke into overlapping chatter over mutual defense, Kakashi reread clause eight. The strip had no academy and no time to train a guard before winter. It would have to hire outside hands, and every Kage in this tent would gladly send men there on posted contracts with pleasant smiles.
+While the table broke into overlapping chatter over mutual defense, Kakashi reread clause eight. Every Kage in this tent would gladly station men on that strip with pleasant smiles, and nothing on the sheet said when they had to go home.
 
 Eight was a door. Nine was a chain.
 
@@ -96,7 +96,7 @@ Naruto paced back and forth past a stack of flour crates, gripping the second dr
 
 "You said Konoha!" Naruto said, louder with every step, closing the gap until his toes nearly scraped Sasuke's. "On the field, in front of everybody, you said we'd fix things side by side. That doesn't mean living in mud beneath two old statues!"
 
-"Madara wrote clause six," Sasuke said. "I didn't."
+"Clause six is Madara's," Sasuke said. "So is the land."
 
 "Then don't sign it!"
 
@@ -104,29 +104,25 @@ Naruto paced back and forth past a stack of flour crates, gripping the second dr
 
 "Then we fight him again, dattebayo!"
 
-Sasuke shoved hard off the pole. Before Naruto blinked, Sasuke snatched the rolled paper clean out of his fist and slammed his palm down onto the top flour crate. Dry cedar split with a sharp crack down the corner strip.
-
-Pale rings flashed in Sasuke's left eye. One sharp heartbeat, and the eye went black again. His free hand hovered off his hip, fingers stiff and curled, wanting something solid to push.
+Sasuke snatched the rolled paper out of his fist and slammed it down on the top flour crate. Dry cedar split with a sharp crack.
 
 "With what?" Sasuke said, inches from Naruto's chin. "You've got a fox half asleep. I can't hold Susanoo for ten breaths. Gai can't walk. Last time he beat us both, and you were standing right beside me."
 
 Naruto's mouth fell open, then clamped hard. For once he had nothing ready behind his teeth.
 
-His eyes dropped past Sasuke's clenched knuckles to the torn paper curling over the splintered crate. Fire's red wax sat blank at the bottom, waiting for five stamps fifty paces away.
-
 Something cold settled under Naruto's ribs. Two days back, Konoha's elders had packed Sasuke into a black box while he slept, tacked four guards onto his future porch, and written a Hyūga ledger straight over his eyes. Today Tsunade sat ready to stamp a calendar chain onto his ankle and call it peace.
 
 "If I put that hat on someday," Naruto said, his voice dropping rough from the smoke, "I figured it meant I could stop people from getting jammed into boxes. Now Granny's about to sign a leash with nine lines on it."
 
-He dug his right thumb hard into the seam of his trousers, glaring at the blank bottom line. The old certainty in his chest felt cracked, uneven, and much smaller than it had at sunrise.
+He glared at the blank bottom line, where five stamps would go.
 
 Heavy boots crunched charcoal at the corner of the canvas. Kakashi stepped into the lane of smoke with both hands buried in his pockets.
 
-Naruto's shoulders snapped up toward his ears. Sasuke spun on one heel, snatched the split draft off the crate, and shoved it out toward Kakashi's chest.
+Sasuke spun on one heel, snatched the split draft off the crate, and shoved it out toward Kakashi's chest.
 
 "Clause nine," Sasuke said. "Say what it means. Plainly."
 
-Kakashi looked at the boy's tight mouth. Two days earlier he had seen Sasuke wake in that palanquin and drive his palm out through its lacquered side. Softening bad news would buy nothing here.
+Kakashi looked at the boy's tight mouth. Softening bad news would buy nothing here.
 
 "It means you live there every year," Kakashi said. "You leave for one season at most, and then you stand on that ground again and the count starts over. A long mission, a war over the border, a slow winter trip home, one day too many, and you've let go of the land."
 
@@ -138,33 +134,65 @@ Color drained around Naruto's mouth. "That isn't fair!" His voice cracked straig
 
 "I didn't write it," Kakashi said.
 
-"I know you didn't write it!"
-
 Sasuke stepped sideways and set one hand flat across Naruto's shoulder. The grip sat heavy enough that Naruto stopped dead mid-breath.
 
 "Nobody puts a box or a lock on whoever sleeps there," Sasuke said, thumb digging once over the crease in clause nine. "If he puts the key in my fist, I hold it myself. Nobody hands me off again."
 
-He glanced straight into Naruto's wide eyes. "Two days on the road. You said you'd come every week."
+Then he took the hand away. "It's two days by road. Come every two weeks."
 
-Naruto stared at the fingers on his shoulder. "That was before."
+Naruto blinked wet eyes at him. "What?"
 
-"So come every two weeks." Sasuke dropped his hand and tucked the draft under his elbow. "Tell me when you're Hokage. I'll come for a day."
+"Once a month they'd call a visit. Every two weeks it's a habit, and nobody can close a road on a habit." Sasuke tucked the draft under his elbow. "You tell me what they're saying in that tower. I'll know who's moving on the old road. Anybody asks, you're carrying the mail."
 
-He turned on his heel and walked straight back toward the command tent without glancing back through the smoke.
+"I'm going to be Hokage! I can't carry mail!"
 
-Naruto stood rooted beside the cracked crate, fists bunched white at his thighs. He wiped both eyes hard across his damp cuff and muttered an insult at the skillet smoke drifting past his boots.
+"Then be Hokage. I'll come for a day." Sasuke's eyes dropped to the foot of the sheet, then climbed again, and stopped halfway. His thumb moved up one line. "Nine's his. They can't change it. Eight is theirs."
 
-"He's going to sign it," Naruto said.
+He turned on his heel and walked straight back toward the command tent.
 
-"Yes," Kakashi said.
+Naruto wiped both eyes hard across his cuff. "What's he going to do?"
 
-"Even if he never gets out."
+"Sign it," Kakashi said. "After."
 
-"Yes."
+Naruto shoved both sleeves back up past his wrists.
 
-Naruto stared down at the splintered cedar strip for two slow breaths. Then his jaw squared, and he shoved both sleeves back up past his wrists.
+"Then I'm standing right beside that table when he does," he said.
 
-"Then I'm standing right beside that table when he does," Naruto said.
+---
+
+Sasuke laid the draft on the lacquer table in front of the two envoys and put one finger on the eighth line.
+
+"Change that."
+
+The envoy in brown gave him a clerk's smile. "The draft has been agreed in substance."
+
+"Konoha offered me four men on a porch," Sasuke said. "This is five villages on a porch. Nobody's written down who pays them or what day they leave."
+
+"It is for the keeper's safety."
+
+"There's a cellar two hours north of here." He said it no louder than the rest, and the talk along the benches died anyway. "You all sent somebody to count the jars. There was a desk at the back of it. There was a page in the desk."
+
+He laid two fingers flat against his shirt, over the ribs. Paper crackled.
+
+"It says where some of them went. Places. Days." His eyes moved to the envoy in brown, then to the one in gray. "Your lord's name isn't on it. Neither is yours." He let them breathe. "I haven't said whose is."
+
+Kakashi took a sudden interest in the tent pole. Three racks was a long way to read a page, even for him, but he had read enough of it. Places and days. There wasn't a lord on it, or a village, or a single name for anybody in this tent to be afraid of.
+
+On the Leaf bench, the dry elder was examining his own knees. Somewhere among the Cloud seats a stool creaked. Nobody asked to see the page. Kakashi counted the faces that should have asked, and remembered them.
+
+The man in gray wet his lips. "What does the keeper propose?"
+
+"Under a written contract," Sasuke said. "Set for a fixed term. Posted where anyone can read it."
+
+The man in brown looked at the man in gray, and both of them winced, and the clerk reached for a clean sheet.
+
+"Nine too!" said Naruto, from the corner of the table.
+
+"Nine is Uchiha Madara's sixth term with a date on it," said the man in brown, and here he had found his feet again. "Strike it out, and you may explain to him what *leaves his hand* means."
+
+Sasuke's jaw set. For three breaths his finger stayed on the paper, one line lower.
+
+"Nine stands," he said, and took the finger away.
 
 ---
 
@@ -182,15 +210,11 @@ One blank line waited at the foot, labeled KEEPER in plain block strokes.
 
 Sasuke stepped forward from the corner post. Every whisper inside the wide tent died.
 
-Naruto had squeezed straight to the front corner of the lacquer table, close enough to smell warm wax. His palms gripped the edge hard enough to whiten his knuckles, yet he kept clear of the sheet and watched Sasuke's hand.
+Naruto had squeezed to the front corner of the lacquer table, close enough to smell warm wax. He kept clear of the sheet and watched Sasuke's hand.
 
-Sasuke picked up the brush. A single dark drop swelled at its tip and hung there.
+Two quick, hard strokes crossed the bare line. Sasuke dropped the brush back into the brass rest, offered no bow and no speech, and stepped one pace clear.
 
-Two quick, hard strokes crossed the bare line. Sasuke dropped the brush back into the brass rest, offered no bow and no speech, and stepped one pace clear with his arms hanging straight. Having watched this boy since he was twelve, Kakashi caught his chest lifting twice before his breath evened out.
-
-Beside the table corner, Naruto let out a rush of air loud enough that three clerks jumped back.
-
-Then Naruto cracked a huge crooked grin and punched Sasuke solidly on the upper arm. "Still terrible handwriting," he said, loud enough for the Mist bench to hear.
+Naruto let out all his breath at once. Then he cracked a huge crooked grin and punched Sasuke solidly on the upper arm. "Still terrible handwriting," he said, loud enough for the Mist bench to hear.
 
 Sasuke's lip twitched at the corner, almost giving way. He reached out and flicked one pale flake of ash off Naruto's collar. "Yours looks like a duck dragged its tail across mud."
 
@@ -203,8 +227,6 @@ Lee marched straight up the center pushing Gai in a patched cart whose back whee
 "If this historic treaty requires a witness," Gai boomed, flashing white teeth into the sunset, "who knows the full bloom of youth..."
 
 "It doesn't," Tsunade said, her laugh slipping clean past her knuckle. "Thank you anyway, Gai."
-
-Lee puffed his chest tight against his green straps, eyes shining wet. Gai saluted smartly from the cushions, nearly tipping the uneven wheel.
 
 Mei, still holding her brush wet, leaned right across the table corner and added tiny neat characters beside Mifune's witness seal. Kakashi tilted his chin sideways to read them: *Also present: Might Gai.*
 

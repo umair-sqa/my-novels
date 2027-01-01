@@ -24,6 +24,8 @@ Off to the left, Gai lay where Naruto had set him down, his skin still smoking f
 
 Sasuke's eyes went to them once. Then back to Madara.
 
+A few hours ago he had faced the whole army and told it he would be Hokage. He had meant it. It was the last night of his life that he would.
+
 Naruto hit the ground beside him in a spray of grit. Gold came off him in sheets, and black orbs drifted behind his back. On his right palm, through all that light, a sun.
 
 "He's slowing down!" Naruto's eyes were huge and bright. "Sasuke, look at him. He's slowing down!"
@@ -130,13 +132,9 @@ Madara's gaze came down from all of it and settled on them.
 
 The orbs behind him turned, once.
 
-"Hashirama and I built a village to end it. It changed nothing. The killing went on under a new name, and the children kept dying for it."
+"Hashirama and I built a village to end it. The killing went on under a new name, and the children kept dying for it."
 
-His voice stayed low. It carried anyway.
-
-"This world runs on a simple rule. Where there is light, there is a shadow. Where there is a winner, there is a loser."
-
-Below him, Naruto's jaw worked.
+He never raised his voice. It carried anyway. "Where there is a winner, there is a loser. Where there is light, there is a shadow."
 
 "Even love breeds hate, because people will kill for what they love." He opened his hand and turned it over. "Nobody can fix that rule from inside it. So I will leave it."
 

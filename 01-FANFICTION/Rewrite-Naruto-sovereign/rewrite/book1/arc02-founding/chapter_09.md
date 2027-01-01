@@ -18,7 +18,7 @@ A big Mist jōnin with a scarred chin had stepped back out of the doorway to let
 
 A Sand girl with her arm in a sling had given Sasuke a stiff little nod, as if she wasn't sure she was allowed to. Two Stone ninja by the water barrel had stopped talking, and then, after he passed, started again, low and fast, and one of them had glanced back over her shoulder with something that looked almost like curiosity.
 
-Only the Konoha elders, seated near the front, had watched him the old way.
+Only the Konoha elders, seated near the front, had watched him as they used to.
 
 Sasuke had walked through all of it without turning his head. But Naruto had seen his shoulders. They'd gone stiff at the Mist jōnin, and stayed stiff the whole way.
 
@@ -80,7 +80,7 @@ Over by the Sand delegation, Gaara closed his eyes for a moment. Darui let out a
 
 "Third. The land is the river country south of the old battlefield, from the falls to the old road. Fire and Rivers will give it up."
 
-Gaara had told them last night. Hearing the clerk read it out to a tent full of strangers still made Naruto's stomach drop.
+Madara had said as much to Sasuke's face. Hearing the clerk read it out to a tent full of strangers still made Naruto's stomach drop.
 
 He knew that river. He had been there once, at twelve, in the rain.
 
@@ -144,7 +144,7 @@ Shikamaru, slouched against a tent pole near the Leaf seats with a bandage aroun
 
 Nobody volunteered.
 
-The tent flap opened at the back, letting in a slice of bright noon. Kakashi ducked inside and stayed by the entrance, the way he always did, half in and half out. He had plainly not slept since the moon went white.
+The tent flap opened at the back, letting in a slice of bright noon. Kakashi ducked inside and stayed by the entrance as he always did, half in and half out. He had plainly not slept since the moon went white.
 
 "Sorry," he said to the room. "I was sitting with a patient." His eye found Naruto's and held it. "He's awake. He asked me what the terms say."
 
@@ -158,75 +158,47 @@ Naruto shifted on the bucket. Sasuke had not moved. His eyes were fixed on the p
 
 Sasuke looked down at him. "I haven't agreed to anything."
 
-"You're standing there like you've already got one foot out the door."
+"So come home. That kid with the blanket too. All of them. Konoha's got room."
 
-"I've been standing here the whole time."
+"Konoha's got forms." Sasuke's eyes had gone to the doorway. Outside, the boy had got the blanket up over his shoulders, and the runner had moved on to the next name. "Grass orphans go to a camp in Fire. At the camp they get sorted. Who has a clan. Who has chakra. Who's worth a bed."
 
-"That's not what I mean."
+"Who told you that?"
 
-Sasuke's mouth tightened. "Then say what you mean."
+"A girl on Sakura's line told me about the camp." His fingers pressed the cloth flat. "I've been sorted. I know the rest."
 
-Naruto leaned forward, forearms on his knees. "Come home."
+Naruto's fists bunched on his knees. "Then I'll go and stand in that camp and I won't move until..."
 
-Sasuke looked toward the Leaf seats.
+"There are nine camps."
 
-"There's nothing there for me."
+Naruto shut his mouth. His knee had started to bounce. "So what, you'd put them under two statues? There's no roof out there! You can't even cook!"
 
-"There's a village. There's people. There's work that needs doing. There's me."
+"I know there's no roof."
 
-"You're asking me to go back and help rebuild the same place that put a guard on my door."
+It came out too fast. Naruto turned all the way round on the bucket.
 
-"Then help me change it."
+"You're thinking about it," he said.
 
-Sasuke's eyes cut back to him.
+Sasuke said nothing.
 
-Naruto kept going before he could shut the conversation down. "You think I don't know what they did? You think I'm going to stand beside those two elders and pretend that offer was fine? I'll fight them. I'll fight the council. I'll build it with you."
+"You're thinking about it, and you're mad that you're thinking about it, and you weren't going to tell me!"
 
-"You want me beside you because you don't want to do it alone."
+"You'd have shouted."
 
-"Yeah!" Naruto's hand struck his own knee. "I do. We said we'd do it together."
+"I'm not shouting!"
 
-Sasuke's fingers curled. "You said that."
+Three rows of Sand shinobi turned to look at him.
 
-"We both did."
+Naruto hunched down on the bucket with his ears burning. When he looked up again, Sasuke was still watching the boy.
 
-"I didn't promise to spend my life repairing their village."
+"If he comes, he gets a place to sleep," Sasuke said, low. "He gets told the truth about who he is. Nobody decides the rest for him and calls it protection."
 
-Naruto stood up so quickly the bucket tipped behind him. "Then what are you promising? A patch of dirt and a title somebody else wrote down?"
+"And if Granny signs something that says all that? For Konoha?"
 
-Sasuke took one step toward him. "Watch your mouth."
+"Then he can pick."
 
-"Make me."
+Naruto had been ready to argue with nearly anything else. He scratched his neck and squinted out at the torn sleeve, and the ash on the kid's cheek.
 
-Their faces were close now. Naruto's fists had closed at his sides. Sasuke's right hand had gone to the strap across his chest, gripping it hard enough to pull the fabric tight.
-
-For a second, neither moved.
-
-Then Sasuke looked past him, toward the doorway. The boy outside had wrapped the blanket around his shoulders. The supply runner had moved on to the next name.
-
-"I know what happens when nobody claims you," Sasuke said.
-
-Naruto's fists loosened.
-
-Sasuke looked back at him. "After the massacre, they handed me from one adult to another. A room. A stipend. A name on a list. They called that a home."
-
-Naruto's throat worked. He glanced toward the boy again.
-
-"I won't build another place where a child gets passed around because nobody wants the trouble," Sasuke said. "If someone comes there, they get a place to stay. They get told the truth about who they are. Nobody decides their life for them and calls it protection."
-
-"Then come back and help me make Konoha that place."
-
-Sasuke's eyes narrowed. "You think one promise fixes it?"
-
-"No. I think we start."
-
-"You still believe you can fix everyone."
-
-"No," Naruto said. His voice dropped. "I believe I can stand beside you while we try."
-
-Sasuke's hand fell from the strap. For a while he only held Naruto's stare. Then he turned toward the front of the tent.
-
-Naruto set the bucket upright and sat back down on it. The argument wasn't finished. He knew it. Sasuke knew it too.
+"He's going to want more than a blanket," he muttered.
 
 ---
 

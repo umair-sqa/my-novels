@@ -140,7 +140,15 @@ They stood in a loose half circle around him, and he spoke to them. Sasuke could
 
 So did Madara.
 
-Then Madara turned back and said something else, short. The old Tsuchikage threw up both hands and shouted. Madara waited until he was done.
+Then Madara turned back and said something else, short. The old Tsuchikage threw up both hands.
+
+"A *boy*?" His cracked shout carried right over the grass, and half the camp turned round. "You'd cut a country out of two others and hand it to a boy?"
+
+Madara waited until he was done.
+
+"And if he puts it down?" That was the Mizukage, high and sharp.
+
+Madara's mouth made two short words. They didn't reach the grass where Sasuke sat. The Tsuchikage's feet came down out of the air and touched the ground.
 
 Sasuke started to get up.
 
@@ -152,7 +160,7 @@ Sakura put one hand flat on his chest and pushed, very gently, and he went strai
 
 "Then they can tell you after." Her eyes flicked toward the Kage, and back. "Sit."
 
-He sat. His jaw ached from clenching it.
+He sat.
 
 It took a long time. Sasuke's ribs knit under Sakura's hands. The sun came up clear of the hills.
 
@@ -208,9 +216,7 @@ Behind them, a sparrow landed in one of the new saplings and shook the dew off i
 
 The strongest man in the world had just put the world down and walked into the trees.
 
-Sasuke pressed his palm flat over his cracked ribs and held it there. He stared at the gap in the saplings where Madara had gone. One branch still swung where a shoulder had brushed it. His jaw worked. He watched that branch until it hung still.
-
-Then he went on watching the dark between the trunks. Any second now the man would turn around and walk back out of it to finish the job.
+Sasuke pressed his palm flat over his cracked ribs and held it there. He stared at the gap in the saplings where Madara had gone. One branch still swung where a shoulder had brushed it. He watched that branch until it hung still.
 
 "Sasuke," said Sakura, behind him, in a very strange voice. "Sasuke. Look."
 
