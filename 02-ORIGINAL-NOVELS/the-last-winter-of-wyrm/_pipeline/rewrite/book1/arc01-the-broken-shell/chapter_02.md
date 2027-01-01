@@ -2,13 +2,13 @@
 
 *Cinderfall Wild Dungeon, the nesting chamber. Late Thaw, CR 612.*
 
-Warmth held her from every side.
+The air inside the egg was running out.
 
-It pressed through the shell under her belly and gathered along her curled body. It had a rhythm. It deepened until the whole egg seemed to pulse, then thinned, then returned with a low hum that ran through the stone and into her bones.
+Kesh kicked. One hindfoot struck the shell, and the blow cost her more than she had to give. The shell held.
 
-Something huge shifted outside. The egg rocked.
+Warmth pressed through it from every side. A low hum ran through the stone and into her bones. Then something huge shifted outside, and the egg rocked.
 
-Kesh kicked. One hindfoot struck the shell, and the blow cost her more than she had to give. She lay still, her sides working, and drew on the thin, used-up air inside the egg. There was less of it than there had been. There had been less of it every time she woke.
+She lay still, her sides working, and drew on the thin air. There was less of it every time she woke.
 
 A scent seeped through the shell: hot stone, wet mineral, and something alive under both, heavy and close. She had known that smell before she had known she had a body. It was the smell of the warmth itself.
 

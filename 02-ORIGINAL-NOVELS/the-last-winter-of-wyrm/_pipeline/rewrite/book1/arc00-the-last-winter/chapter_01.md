@@ -2,25 +2,27 @@
 
 *The Crownspine, above the Cinderfall Basin. Longcold, CR 3712.*
 
-The snow on the Crownspine came sideways that year, and it came for forty days.
+Ilse Marr had come up the Crownspine to put a spear into a dragon that had already outlived her family.
 
-Ilse Marr climbed through it with a spear across her back and a book inside her coat. The book was wrapped in oilcloth and tied with two cords, and it sat against her ribs where she could feel its corners with every step.
+The Guild wanted the beast dead. The book inside her coat said the beast had let Marrs go for three thousand years. She had brought six people, because forty would wake it.
 
-She had carried it up three thousand feet of switchback since dawn. Her legs had stopped hurting an hour ago. She took that as a bad sign and kept climbing.
+Her legs had stopped hurting an hour ago. She took that as a bad sign and kept climbing.
 
-Above her, Bram Holt broke trail. He was sixty-one and moved like a man of forty, short steps, weight forward, his boots finding the old rock under the drift without looking. Every hundred paces he stopped and lifted his face to the wind with his eyes closed.
+The book sat against her ribs, wrapped in oilcloth and tied with two cords. She could feel its corners with every step. The spear rode across her back.
+
+Above her, Bram Holt broke trail. He was sixty-one and moved like a man of forty. Every hundred paces he stopped and turned his face to the wind, eyes closed.
 
 "Well?" Ilse said, when she reached him.
 
-"Nothing on the wind." He wiped ice off his beard with the back of his mitten. "That's good. Means she isn't out."
+"Nothing on the wind." He wiped ice off his beard. "She isn't out."
 
 "Or she's dead."
 
-"Then we'll have climbed a long way to look at bones." He grinned at her, and three of his teeth were gold. "I've done stupider things for money."
+"Then we climbed a long way to look at bones." Three of his teeth were gold. "I've done stupider things for money."
 
-Behind them, the rest of the line came through the white: Sefa with her ward-lamps clinking on their frame, the two Haskel brothers bent under the winch and the coils of chain, and old Corran at the back with the medicine box and the face of a man who had already decided where they would bury him.
+Behind them the rest of the line came on: Sefa with her ward-lamps, the two Haskel brothers under the winch and the chain, and old Corran with the medicine box. Corran already looked like a man choosing a grave.
 
-Six people. The Guild had offered forty. Ilse had said six, and the Guild had argued for a month, and then the Ledger had argued for her.
+The Guild had offered forty. Ilse had said six. The Guild argued for a month. Then the Ledger argued for her.
 
 ---
 
@@ -38,7 +40,7 @@ The mouth was black. Snow fell into it and did not lie.
 
 "That's her." He did not raise his voice. "Stone doesn't breathe."
 
-Ilse took the spyglass from her belt and found the cave mouth. It took her a while to see what he meant. Steam left the dark, a thin gray breath, and it rose, and then it stopped. She counted. Eleven. Twelve. Thirteen. The steam came again, slow and long, and thinned, and stopped.
+Ilse took the spyglass from her belt and found the cave mouth. Steam left the dark, a thin gray breath, and it rose, and then it stopped. She counted. Eleven. Twelve. Thirteen. The steam came again, slow and long, and thinned, and stopped.
 
 She lowered the glass. Her fingers had gone stiff around it.
 
@@ -164,6 +166,6 @@ One eye opened.
 
 *Cinderfall Wild Dungeon. Late Thaw, CR 612.*
 
-The heat was the first thing she knew, before light or sound or the shape of her own body. Heat on every side of her, holding her. A beat inside it, slow and deep.
+Heat held her. A beat moved inside it, slow and deep.
 
-Three thousand and one hundred years before the snow, under the same mountain, in the dark, the dragon began.
+Under the same mountain, three thousand years before the snow, the egg began to stir.

@@ -1,6 +1,6 @@
 # Chapter 66: The Old Gallery
 
-*The Greywater valley and the old mountain. Longcold, CR 619.*
+*The Greywater valley and the old mountain. Longcold, CR 618.*
 
 The first bright time after the bird cliffs, Mother lay up under a slab of rock on the valley side and did not move until dark.
 

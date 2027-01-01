@@ -1,6 +1,6 @@
 # Chapter 54: The Gully Herd
 
-*The upper Greywater valley. Early Highsun, CR 618.*
+*The upper Greywater valley. Early Highsun, CR 617.*
 
 The herd fed along the meltwater stream while the first sun touched the ridge.
 

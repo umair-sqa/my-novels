@@ -1,6 +1,6 @@
 # Chapter 71: The Warden
 
-*The Cinderfall rift camp. Late Longcold, CR 620.*
+*The Cinderfall rift camp. Late Longcold, CR 619.*
 
 Warden Aldous Fenn rode into the rift camp a little before noon, twenty-two days after the fight in the deep, with two clerks and six riders of the March behind him.
 

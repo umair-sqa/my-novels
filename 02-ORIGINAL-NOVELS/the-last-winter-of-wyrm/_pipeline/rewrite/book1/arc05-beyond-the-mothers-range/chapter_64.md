@@ -1,6 +1,6 @@
 # Chapter 64: Wisp's Ledge
 
-*The bird cliffs east of the north crags. Fall, CR 619.*
+*The bird cliffs east of the north crags. Fall, CR 618.*
 
 The farthest pillar stood a little apart from the others, tall and narrow, its face white with old droppings and split from top to bottom by cracks.
 

@@ -1,6 +1,6 @@
 # Chapter 67: Lamps Again
 
-*The Cinderfall rift camp, then the deep. Longcold, CR 619.*
+*The Cinderfall rift camp, then the deep. Longcold, CR 618.*
 
 Corrick found the tracks under the crag in the first light after the first snow, while the camp fires below were still smoking.
 
@@ -34,7 +34,7 @@ Edda took her place by the tent pole and opened the Company book.
 
 She put one finger on the deep plan, on the oldest galleries past the black water. "Three dragons are now inside those workings. One of them has killed men in them before."
 
-"Nearly three years ago," said Brisk.
+"More than two years ago," said Brisk.
 
 "In the same galleries. Teague Mallon. Osk Bray." She did not look at Edda. "The ruling at Hearthmere lets a holding defend its stock on its own ground. The charter lets the Company defend its people on its own ground. I am not asking the March for a licence, Lieutenant. I am defending my delvers."
 
@@ -102,7 +102,7 @@ The old cut marks went past on the walls, rounded by damp. The floor sloped down
 
 Edda kept one hand on the wall where it narrowed.
 
-She had walked this way three years ago with a pencil and a measuring cord, when the deep was the Company's newest working and there were lamps in every gallery. Now the lamp brackets were empty. The timbers holding the roof in the wider cuts had gone dark with wet.
+She had walked this way four years ago with a pencil and a measuring cord, when the deep was the Company's newest working and there were lamps in every gallery. Now the lamp brackets were empty. The timbers holding the roof in the wider cuts had gone dark with wet.
 
 At the first big gallery Ashe had the springald unloaded. The pieces went onto men's arms.
 

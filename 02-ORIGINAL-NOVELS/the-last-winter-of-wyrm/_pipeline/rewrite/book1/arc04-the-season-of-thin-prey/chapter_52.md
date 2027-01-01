@@ -1,6 +1,6 @@
 # Chapter 52: Open Sky
 
-*The high slopes above Cinderfall, then the bird cliffs. Thaw into Late Thaw, CR 618.*
+*The high slopes above Cinderfall, then the bird cliffs. Thaw into Late Thaw, CR 617.*
 
 Many sleeps after the iron, Mother walked out of the shelter.
 

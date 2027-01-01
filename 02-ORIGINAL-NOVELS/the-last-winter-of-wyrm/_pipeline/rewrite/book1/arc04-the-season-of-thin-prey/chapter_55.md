@@ -1,6 +1,6 @@
 # Chapter 55: Corrick's Camp
 
-*The Cinderfall rift camp, then the ridge above the upper Greywater valley. Late Thaw into Highsun, CR 618.*
+*The Cinderfall rift camp, then the ridge above the upper Greywater valley. Late Thaw into Highsun, CR 617.*
 
 Varro came into the record tent without waiting to be asked.
 

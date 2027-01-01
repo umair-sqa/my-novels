@@ -1,6 +1,6 @@
 # Chapter 70: The Last Den
 
-*The old gallery and the high country. Longcold, CR 619 to CR 620.*
+*The old gallery and the high country. Longcold, CR 618 to CR 619.*
 
 Once, while Mother lay by the black water after the fight, fire-cages came into the gallery again. Kesh got up. But the humans did not come in.
 

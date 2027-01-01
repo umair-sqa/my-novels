@@ -1,6 +1,6 @@
 # Chapter 74: Above the Storm
 
-*The escarpment and the lowland beyond. Thaw, CR 620.*
+*The escarpment and the lowland beyond. Thaw, CR 619.*
 
 Kesh slept at the edge.
 

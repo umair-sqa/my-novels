@@ -1,6 +1,6 @@
 # Chapter 63: Smoke on the Crags
 
-*The cave under the north crags. Fall, CR 619.*
+*The cave under the north crags. Fall, CR 618.*
 
 The smell came before the light.
 

@@ -1,6 +1,6 @@
 # Chapter 59: The Hollin Lease
 
-*The Cinderfall rift camp. Early Thaw, CR 619.*
+*The Cinderfall rift camp. Early Thaw, CR 618.*
 
 The thaw came into the rift camp as brown water.
 

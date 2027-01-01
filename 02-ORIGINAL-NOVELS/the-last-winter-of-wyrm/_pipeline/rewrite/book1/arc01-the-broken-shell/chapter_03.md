@@ -2,11 +2,11 @@
 
 *Cinderfall Wild Dungeon, the nesting chamber. Late Thaw, CR 612.*
 
-Kesh slept, and woke, and the beat was still there.
+The last egg was failing.
 
-It came from the last egg, very faint, once and then a long wait and then once again. She lay with her nose against the shell and waited.
+Kesh woke with her nose against the shell. The beat inside came late, once, and then a long wait, and then once again.
 
-Every time she began to drift down into sleep, the beat came, and pulled her up again.
+Every time she began to drift down into sleep, the beat pulled her up. If it stopped, the last of them would not come out.
 
 The chamber had gone dim while she slept. The orange seams in the walls glowed low and dark red, the way coals glow when the fire has been left alone. Drops fell from the ceiling and rang on the stone. Mother lay where she had lain before, curled around the bowl, and her slow warmth moved the air over the nest.
 

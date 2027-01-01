@@ -11,7 +11,7 @@ Approved Jan 1, 2027, for WebNovel paid readiness. `ARC-PLAN.md` stays as the ea
 - First spark: chapter 21. Small controlled flame: chapter 30. True flame at the grate: chapter 48. The breakout is chapter 49.
 - Underground glide: chapter 33, a controlled drop across the drained shaft. Open-sky flight: chapter 52.
 - Five thin pairs merged. Book 1 is 75 chapters.
-- The sealed winters in chapter 43 are one winter.
+- The sealed winters in chapter 43 are one winter, Longcold CR 615 to Thaw CR 616. The breakout is Thaw CR 617. Book 1 ends in Thaw CR 619.
 - The far-ridge male stays unnamed in Book 1.
 - The Ordel live-capture letter in chapter 75 is a story beat. It does not change the world files.
 

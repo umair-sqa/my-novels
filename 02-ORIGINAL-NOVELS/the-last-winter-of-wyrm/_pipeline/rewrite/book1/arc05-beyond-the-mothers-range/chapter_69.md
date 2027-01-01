@@ -1,6 +1,6 @@
 # Chapter 69: The Count
 
-*The Cinderfall rift camp. Longcold, CR 619.*
+*The Cinderfall rift camp. Longcold, CR 618.*
 
 By morning the canvas over the dead had frozen stiff.
 
@@ -186,7 +186,7 @@ Its corners had gone soft from years inside the coat. Some of its pages were wri
 
 She dipped her pen.
 
-She wrote *Longcold, CR 619. The old gallery.*
+She wrote *Longcold, CR 618. The old gallery.*
 
 Then the names, one under another, slowly, in her own writing, as large as she wanted them.
 

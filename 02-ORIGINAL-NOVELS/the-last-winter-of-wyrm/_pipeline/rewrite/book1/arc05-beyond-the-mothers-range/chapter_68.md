@@ -1,6 +1,6 @@
 # Chapter 68: The Fight in the Dark
 
-*The old gallery, the deep of the old mountain. Longcold, CR 619.*
+*The old gallery, the deep of the old mountain. Longcold, CR 618.*
 
 Mother heard them before Kesh did.
 

@@ -1,6 +1,6 @@
 # Chapter 51: The Iron
 
-*A rock shelter on the high slope above the Cinderfall rift. Early Thaw, CR 618.*
+*A rock shelter on the high slope above the Cinderfall rift. Early Thaw, CR 617.*
 
 The barking animal came up through the pines alone.
 

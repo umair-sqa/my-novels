@@ -1,6 +1,6 @@
 # Chapter 62: The Clearance
 
-*Hollin, under the north crags. Fall, CR 619.*
+*Hollin, under the north crags. Fall, CR 618.*
 
 The lights came down from the crags a little before midnight.
 

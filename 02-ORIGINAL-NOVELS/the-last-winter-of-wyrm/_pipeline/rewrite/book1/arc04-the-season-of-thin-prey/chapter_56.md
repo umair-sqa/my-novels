@@ -1,6 +1,6 @@
 # Chapter 56: Ashbarrow
 
-*The high grazing above Ashbarrow. Fall, CR 618.*
+*The high grazing above Ashbarrow. Fall, CR 617.*
 
 The tall grazers had gone down out of the high valleys.
 

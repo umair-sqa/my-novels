@@ -1,6 +1,6 @@
 # Chapter 57: The Renewal
 
-*The Warden's hall at Hearthmere. Fall, CR 618.*
+*The Warden's hall at Hearthmere. Fall, CR 617.*
 
 The rain followed them all the way down the road into Hearthmere.
 

@@ -1,6 +1,6 @@
 # Chapter 53: The Bolt Head
 
-*The Cinderfall rift camp. Thaw, CR 618.*
+*The Cinderfall rift camp. Thaw, CR 617.*
 
 Ten days after the grate, the snow had drawn off the rift camp and left the ground soft enough to swallow a boot.
 

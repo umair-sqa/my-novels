@@ -1,6 +1,6 @@
 # Chapter 50: The Broken Grate
 
-*The crag above the Cinderfall rift. Early Thaw, CR 618.*
+*The crag above the Cinderfall rift. Early Thaw, CR 617.*
 
 The hounds had the smell before the men had the tracks.
 

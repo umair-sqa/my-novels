@@ -86,7 +86,7 @@ one-to-four-word italic meanings, with posture and scent on the page.
 - Corrick's belief (ch 54): a thinking animal should be kept and known; the duke's bear cub he sold, eleven years in a pit. He covers for Edda and wants Kesh alive.
 - The far ridge (ch 63): an old scent mark of a big male dragon (claw grooves and a burned patch) far to the west; Kesh and later Rook mark the slab under it. This is the first sign of other dragons; who he is stays open (possibly Greyhorn).
 - Rook challenges Mother over a carcass and is pinned (ch 61); he is netted at Hollin and Kesh burns the net (ch 64); he leaves west for good in Fall CR 619 (ch 65), past the scent-marked slab.
-- Ages: Kesh is about 7 at the end of Arc 4 (Fall CR 619). Edda is 21.
+- Ages: Kesh is about 7 at the end of Arc 4 (Fall CR 619). Edda is 21. Superseded by the Jan 1, 2027 calendar fix below.
 
 ### Arc 4 review fixes (Dec 20)
 - The March's licence named Cinderfall only and ran out at midsummer CR 619. Brisk says so at the grate (51).
@@ -117,7 +117,7 @@ Umair delegated the open structural choices. These decisions override the older 
 - Arc 1 ends on the dawn fight and a face-to-face look between Kesh and Edda. No sparing yet.
 - Fire: first spark in chapter 21, small controlled flame in chapter 30, true breath at the grate in chapter 48.
 - Glide: underground first glide in chapter 33, across the drained shaft. The exit stays chapter 49. Open-sky flight is chapter 52.
-- Chapter 43, The Long Cold, compresses the sealed winters into one, Longcold CR 615 to Thaw CR 616. Later Arc 3 dates move back one year. Arc 4 keeps its later calendar where the chapters already sit in CR 618 and after.
+- Chapter 43, The Long Cold, compresses the sealed winters into one, Longcold CR 615 to Thaw CR 616. Later Arc 3 dates move back one year. On Jan 1, 2027 the same shift was carried through Arc 4 and Arc 5, so the breakout stays in Thaw CR 617 and Book 1 ends in Thaw CR 619. Kesh is about 6 at the end of Arc 4 and about 7 when she goes west. Edda is 21 at the end of Arc 4 and 22 at the end of Book 1. The licence granted in Highsun CR 616 runs out at midsummer CR 617.
 - The far-ridge male stays unnamed in Book 1. He can be named in Book 2.
 - The locked numbering is the 75-chapter map in `ARC-PLAN-REVISED.md` and the Book 1 README.
 - The crown letter in chapter 75 (old chapter 80) is a story beat only. It is logged here. The world files are unchanged.

@@ -1,6 +1,6 @@
 # Chapter 73: The Escarpment
 
-*The western ridges and the escarpment. Thaw, CR 620.*
+*The western ridges and the escarpment. Thaw, CR 619.*
 
 Kesh slept outside now, on the ledges under the crag.
 

@@ -1,6 +1,6 @@
 # Chapter 65: The Captain
 
-*Hollin camp, then the Ashbarrow road. Fall, CR 619.*
+*Hollin camp, then the Ashbarrow road. Fall, CR 618.*
 
 The cave was empty by noon.
 

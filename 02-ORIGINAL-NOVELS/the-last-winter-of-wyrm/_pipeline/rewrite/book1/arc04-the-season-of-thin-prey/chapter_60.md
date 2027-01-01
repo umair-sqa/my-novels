@@ -1,6 +1,6 @@
 # Chapter 60: The Net Under the Crags
 
-*The north crags and the ridges beyond. Highsun, CR 619.*
+*The north crags and the ridges beyond. Highsun, CR 618.*
 
 The warm air lifted Kesh off the ridge.
 

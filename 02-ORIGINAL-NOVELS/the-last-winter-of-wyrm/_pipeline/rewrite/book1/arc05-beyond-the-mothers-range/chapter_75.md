@@ -1,6 +1,6 @@
 # Chapter 75: The Ledger
 
-*The western ridges, then the rift camp. Thaw, CR 620.*
+*The western ridges, then the rift camp. Thaw, CR 619.*
 
 Col was waiting at the bottom of the grazing track before it was light, sitting on a stone with his staff across his knees.
 

@@ -1,6 +1,6 @@
 # Chapter 72: Thaw
 
-*The old gallery and the crag. Thaw, CR 620.*
+*The old gallery and the crag. Thaw, CR 619.*
 
 Water began to come down the chimney.
 

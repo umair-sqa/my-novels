@@ -1,6 +1,6 @@
 # Chapter 58: The Carcass
 
-*The high grazing above Ashbarrow, then a cave under the crag. Late Fall into Longcold, CR 618 to 619.*
+*The high grazing above Ashbarrow, then a cave under the crag. Late Fall into Longcold, CR 617 to 618.*
 
 The first snow came while the sheep were still on the high slope.
 

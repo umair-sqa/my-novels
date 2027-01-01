@@ -1,6 +1,6 @@
 # Chapter 61: Rook Goes
 
-*The crag and the western ridges. Fall, CR 619.*
+*The crag and the western ridges. Fall, CR 618.*
 
 The burns on Rook healed as the light shortened.
 
