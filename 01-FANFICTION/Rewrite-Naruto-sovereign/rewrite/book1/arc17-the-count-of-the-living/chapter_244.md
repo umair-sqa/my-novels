@@ -4,7 +4,7 @@
 
 The seam in the trunk had stayed shut for five hours.
 
-Okabe had counted them. He counted everything, and there was nothing else left to count. The light went orange over the west fields, then red, then a dull brown, and the place where Sasuke had stood stayed empty the whole time, a patch of trampled ground with one sandal print in it.
+Okabe had counted them. The light went orange over the west fields, then red, then a dull brown, and the place where Sasuke had stood stayed empty the whole time, a patch of trampled ground with one sandal print in it.
 
 He sat on the stone, the register open across his knees, and kept his thumb in the north lane pages from habit.
 
@@ -136,11 +136,7 @@ It went slowly after that, and then less slowly.
 
 Karin learned to feel the thread before it lit and call it out. Okabe learned to wait a breath after each name, then a breath and a half. Twice he read a name and Karin shook her head and he read it again, louder, and the second time someone woke.
 
-Once a man woke screaming and fought the clone that came for him, and Sakura had to go out with a lamp and put a hand on his chest.
-
 By full dark they had eleven. Naruto stopped arguing with the tree and started fetching water for the woken, a bucket in each of his clones' hands.
-
-Natsu kept the tally on a slate. He stood at Okabe's shoulder and made a mark each time somebody came up out of the barley, and he never once looked up from the slate, and his lips moved as he counted.
 
 ---
 
@@ -190,7 +186,7 @@ Kirie took the book from him when his voice went, a little after midnight. She r
 
 Kushina read for an hour after that, slowly, sounding out the farm names. Naruto read for ten minutes and then gave it back because he kept losing his place.
 
-Natsu's slate filled. He cleared it with his sleeve, then started on the back. Then he started on a second slate.
+Natsu kept the tally on a slate. He filled the front, and then the back, and then he started on a second one.
 
 By the small hours, three hundred and six.
 

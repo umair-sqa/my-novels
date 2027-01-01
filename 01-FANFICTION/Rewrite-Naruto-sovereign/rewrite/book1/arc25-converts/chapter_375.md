@@ -158,6 +158,12 @@ He knew how it would read in ten years. He wrote it anyway, because it was true,
 
 They broke up in the dark. The sleet had turned to rain. Shikamaru stood at the top of the Gate Hall steps with his collar up and watched them go out across the square in ones and twos, Temari's lantern bobbing toward the bridge, Darui walking alone with his arm against his chest.
 
+The Grass envoy had gone first. She had left her seat card lying on the table, and when he held it out to her at the door she had looked at it and kept her hands in her sleeves.
+
+"You have it," she had said. "You can put it up for us next time. It'll come to the same thing."
+
+It was in his pocket now. It weighed nothing at all.
+
 He had known since January that it would come to this. He had known, if he was honest, for sixteen years. You could build a table as long and as fair as you liked, and you could fill it with good people. The table still stood in a room. Somebody had built the room.
 
 Sasuke and Naruto were the last. They came down the steps past him without a word and stood at the bottom in the rain, side by side, facing east. Toward the river. Toward the bay.

@@ -106,10 +106,6 @@ Minato flickered out of nowhere beside her and was gone again with two of the ro
 
 Behind her, Kirie read.
 
-The register had passed from Kirie to Hinata to Kushina and back again. Every name went out of the ring in a low clear voice. Every name, Karin called the thread, and Sasuke turned the eye, and somewhere out in the white field a sleeper twisted and was gone into the room.
-
-Akane did not look back at them. She did not have to. She could hear it.
-
 Name. "There." A small hiss of breath from Sasuke. A tick.
 
 Name. "There." Breath. Tick.
@@ -156,10 +152,6 @@ He had a mother in the north lane who baked for the guard on feast days and sent
 
 Naruto came over the north face at the third hour, the fox's red-gold coat round him, and stayed there. He stood outside the wall on the frozen ground with his back to the Enjin and took what came at the north face on his own arms, bones and ash, and the coat flared and smoked and held. Whenever it thinned he stepped back inside to breathe, and went out again.
 
-Goro caught the next one on his forearm and lost the skin off it to the elbow and kept walking.
-
-Akane stopped counting the hurt after that. She made herself start again.
-
 ---
 
 The night was short. It was July, two weeks past midsummer. But it went on a long time, longer than any night Akane could remember.
@@ -167,8 +159,6 @@ The night was short. It was July, two weeks past midsummer. But it went on a lon
 Kaguya never tired. That was the worst of it. She stood at the edge of her shadow and turned, and turned, and the ash and the bones and the white edges came, and the Purples knelt and held and wept and held, and Kaito's ribs went up and broke and went up again, until Kaito himself was gray in the face and Masu was holding him upright from behind.
 
 But the cords were getting fewer.
-
-Akane could see it, even without Karin's sense. Out in the frost, the sleepers were going. One by one, then ten by ten. The barley that had been full of bodies was emptying into dents.
 
 And as the cords went, Kaguya's turning slowed.
 

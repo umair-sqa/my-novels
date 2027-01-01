@@ -6,8 +6,6 @@ Jūgo knew what was happening to Naruto before anyone else did, because it had h
 
 He knew it from the color first. The gray-green creeping up from the wrists. Then from Naruto's face, which had gone soft and wide-eyed and far away, smiling at nothing. And then from the smell, which was coming off Naruto now in waves: crushed leaves and sap and wet bark, the smell of the bull, the smell of the whole place.
 
-When he was six it had been a different color. Darker. And it had come with the other thing, the hot thing behind the eyes that wanted to break whatever was nearest. But it had started the same. Something outside had come in, and kept coming, and there was no door in him to shut.
-
 "Let go of him," he said to Sasuke.
 
 Sasuke still had Naruto by the collar. He didn't let go. His left eye was open, ringed and bright, and fixed on Naruto's hands.
@@ -52,15 +50,11 @@ It took all afternoon.
 
 The others kept away, mostly. Kakashi set up a camp in the roots of the next tree, laying out the blankets and the water skins and a ring of stones for a fire, and then sat down on a root with his notebook open on a blank page.
 
-Sasuke took up a post where the trees began, his back to them, watching the forest, and stayed there an hour at a time without shifting his feet. Shun sat hugging his shins with his eyes shut, and every so often he said something quietly to Kakashi, and Kakashi nodded.
-
 Jūgo stayed with Naruto.
 
 He talked to him, about nothing much. About the hill farm, the goat that ate the gate latch, the hens that laid in the woodpile and never once in the boxes. About the crows.
 
-He talked as Kimimaro had talked to him through the bars of the cell, long ago, when he had been thirteen and chained to the wall and the hot thing had had him by the throat. 
-
-Kimimaro had never said *calm down*. Kimimaro had just talked, about nothing, about the weather and the food and a book he was reading, low and steady, until Jūgo started to hear the words again.
+He talked as Kimimaro had talked to him through the bars of the cell, long ago, when he had been thirteen and the hot thing had had him by the throat. Kimimaro had never said *calm down*. He had just talked, about the weather and the food and a book he was reading, low and steady, until Jūgo started to hear the words again.
 
 "Out," he said, every so often, and pressed Naruto's palm into the earth. "Out through here."
 
@@ -104,15 +98,11 @@ By dusk it was gone from his fingers, too, except for the very tips, which staye
 
 Kakashi lit the fire. It was small, on the stones, with dry wood he'd found under the overhang of a root.
 
-Sasuke stood over it while it caught, watching the flames as if they might walk off into the grass. They ate their own food again, rice and dried fish, and drank their own water. Naruto ate everything he was given and then ate half of Shun's, and Shun let him.
-
 Shun came and sat by Jūgo while the others ate, close, with his shoulder almost touching Jūgo's arm. He picked at the moss.
 
 "When it was in him," Shun said at last, very low, "I couldn't find him. He went all one color. Same as the ground. If I'd shut my eyes I'd have said there was nobody sitting there at all."
 
-Jūgo thought about that. "And now?"
-
-Shun shut his eyes. His breathing slowed until Jūgo could hardly hear it. "Now he's loud again," he said. "Orange. Like always." Something in his narrow shoulders came down a little. "I'll tell you if it starts going green."
+He shut his eyes. His breathing slowed until Jūgo could hardly hear it. "Now he's loud again." "Orange. Like always." Something in his narrow shoulders came down a little. "I'll tell you if it starts going green."
 
 "Thank you."
 
@@ -144,8 +134,6 @@ Another came. Then three more, onto his shoulder, onto the root by his hand.
 
 Then more. They came quietly out of the dark, one or two at a time, small ones and larger ones, brown and gray and one with a long blue tail, and they settled on him and around him, on his arms, along the root, in the grass by his feet, and tucked their heads under their wings.
 
-He kept very still. He hardly breathed. After a while there were forty or fifty of them, a soft warm weight all over him, and the little noises they made in their sleep.
-
 Across the fire, Kakashi had stopped pretending to read his notebook. He had one eyebrow up.
 
 "They do that," Jūgo whispered. "At home. Sometimes."
@@ -153,8 +141,6 @@ Across the fire, Kakashi had stopped pretending to read his notebook. He had one
 "At home they don't do that," Kakashi whispered back.
 
 Jūgo didn't answer, because it was true.
-
-He sat in the dark with the birds on him and listened to the forest. The noise was different at night. Deeper. The booming from the river, and something like crickets, but slower, and wind far up in the canopy. Under it, if he listened past it, the quiet. The patient ground, taking back the rain.
 
 He was almost asleep himself when the birds woke.
 

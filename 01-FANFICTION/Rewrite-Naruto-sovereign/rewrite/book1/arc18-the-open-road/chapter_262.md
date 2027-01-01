@@ -50,10 +50,6 @@ Behind Sasuke the camp was waking. He heard Naruto groan, and Kakashi say someth
 
 "Finding out."
 
-"Finding out what?"
-
-"Whether I can hold this clearing against it." His eyes stayed on the bull. "Somebody will come through that door. Next month or next year. Stone tunnelers, or Cloud's runners, or something worse, and I'll be the one who opened it. I need to know what's on this side. What it does when somebody pushes back."
-
 "Sakura said..."
 
 "Sakura said if the eye bleeds I come home. It isn't bleeding."
@@ -78,7 +74,7 @@ Sasuke let the Susanoo come.
 
 It came up round him as it always came, in a rush of violet bones, ribs first, then the spine, then the great arms.
 
-Then the flesh over them, the armor over the flesh, the long face with its hooded eyes, until he stood inside it and above it, and the giant stood in the clearing as tall as the bull. Its feet sank into the soft ground. The grass round them laid itself flat in a ring.
+Then the flesh over them, and the armor over the flesh, until the giant stood in the clearing as tall as the bull, and its feet sank into the soft ground.
 
 The bull stopped.
 
@@ -91,10 +87,6 @@ The shock went through the giant and into Sasuke's bones. His knees buckled. The
 He set his teeth and pushed.
 
 ---
-
-For a while it was only that. The two of them locked, head to hands, in the middle of the clearing, neither moving. Sweat ran into his eyes. He could feel the bull's weight through the giant's arms, enormous and steady and calm, leaning, as patient as a hill.
-
-Then the bull leaned harder, and the Susanoo went back another two meters.
 
 He let go of the right horn. The giant's hand went to its hip and came up with the sword, a long blade of violet light, and he swung it down hard into the bull's shoulder, just above the foreleg.
 
@@ -146,10 +138,6 @@ Across the mouth of the seam.
 
 Sasuke let the Susanoo go. The violet bones went out round him in a long sigh of light and he was standing in the mud on his own two feet, breathing hard, his clothes black with sweat.
 
-His hand went to his left eye. It came away dry.
-
-He stood there and breathed, and stared at the bull, and the bull lay there with its eyes half closed and chewed something, and paid him no attention whatsoever.
-
 The fallen tree lay in the grass where it had come down, its roots in the air. The bird's nest was still wedged in a fork of it, tipped half over. Three small speckled eggs had rolled into the bottom of it, and by some luck none of them had broken.
 
 Sasuke walked over and worked the nest free with two fingers, carefully. He searched for a safe place. Finally he set it in the crook of a root at the edge of the clearing, upright, out of the sun.
@@ -168,7 +156,7 @@ When he straightened, the bull had opened one eye.
 
 Kakashi came across the clearing slowly. He had his notebook open and a pencil in his hand, and he wasn't looking at the bull, or at Sasuke. He was looking at the ground.
 
-He walked along the ditches the Susanoo's feet had cut in the mud. Then he walked back along them. Then he stood on a root and turned in a full circle, staring at the clearing, at the trampled grass and the fallen tree and the long torn trenches, and at the seam hanging in the air behind the bull, and back.
+He walked along the ditches the Susanoo's feet had cut in the mud. Then he walked back along them.
 
 "Kakashi."
 

@@ -38,9 +38,9 @@ Sasuke looked at the hole for a moment longer.
 
 Kakashi nodded. He reached into the pouch at his hip and took out a kunai, an ordinary one, three-pronged, with a seal wound round the grip in thin black lines. He stepped to the gallery wall beside the hole and drove the kunai into a crack in the stone, hard, until it stood there humming.
 
-Minato's mark. He had learned it sixteen years ago, in a hurry, in a ditch on the land, with the Count's people coming down the north road and no time to learn it well.
+Minato's mark. He had learned it nearly seven years ago, on the land, in one long day, and drawn it wrong twenty-one times before he drew it right.
 
-Minato had stood over him in the mud, one hand gripping Kakashi's shoulder, and said, *Again. Faster. You're thinking about it. Stop thinking.*
+Minato had stood over him with one hand on his shoulder and said, *Again. Faster. You're thinking about it. Stop thinking.*
 
 He had stopped thinking. Now he could feel the kunai in the wall from anywhere, a small bright pin in the dark at the back of his mind.
 
@@ -98,16 +98,6 @@ Five. Back. Five. Back. His hands began to shake on the eleventh trip. On the tw
 
 Sasuke had stayed in the ice world, standing over the Enjin dome in his purple plates with his left eye open on the road, holding it, holding it, and every time Kakashi came back through the fold the road was a little narrower.
 
-"How long?" Kakashi said on the twenty-ninth trip, crouching to take the next five.
-
-"Minutes," said Sasuke. His voice was strained. "It's closing faster."
-
-"How many left?"
-
-"Fifty."
-
-Ten more trips. Kakashi took a breath of the bitter air and put his hand on a shoulder.
-
 ---
 
 Obito would have known these places.
@@ -142,15 +132,11 @@ It came down like a lid closing. Slowly. A long straight line where the sky met 
 
 There were fifteen soldiers left in the dome and the three Enjin. Eighteen. Four trips. Kakashi grabbed the nearest five and went.
 
-The gallery. The blankets. The Mist captain's face, white. *How many?* Back.
-
 The lid was halfway across the plain. The ice ahead of it was cracking in long lines, and the cracks ran toward the dome faster than the lid did.
-
-Five. Gallery. Back.
 
 The lid was a quarter of a mile away. Sasuke stood with his feet apart on the ice in front of the dome and both arms out, purple to the fingertips, and Kakashi could see the road his left eye was holding: a ring of gray light behind him in the air, the road home, shrinking.
 
-Shrinking. Sasuke's teeth were bared and blood was running out of his right eye again, down the purple of the helm.
+Sasuke's teeth were bared and blood was running out of his right eye again, down the purple of the helm.
 
 Five. Gallery. Back.
 

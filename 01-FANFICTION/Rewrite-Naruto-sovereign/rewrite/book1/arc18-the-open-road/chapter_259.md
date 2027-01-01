@@ -32,10 +32,6 @@ It rose over a black line of trees to the east and filled that part of the sky t
 
 The heat came up with it, out of the ground. In half an hour the five of them were steaming.
 
-"Is it the same sun?" Naruto asked. He had his headband off and was wringing it out.
-
-"I don't think it's our sun at all," Kakashi said.
-
 Sasuke had shut his left eye. He stood with his head tilted back, the orange light full on his face, and when he spoke it was to the sky. "It isn't her world. She never made this. It was here."
 
 "How do you know?"
@@ -56,7 +52,7 @@ Shun had been sick twice in the grass in the first hour. He was pale and quiet a
 
 Jūgo walked a little apart from the rest of them, and the noise changed near him. Kakashi noticed it after a while. Where Jūgo went the grass went quiet, the clicking and whirring falling away in a ring round his feet, and then, a few breaths later, starting up again behind him, softer. 
 
-Small things came out to see him. A lizard the size of a cat, bright blue along the throat, climbed onto a root beside his foot and sat there with its sides going in and out. Something with a long soft nose, rust red, about as tall as a goat, walked right up to him out of the ferns and smelled his hand.
+Small things came out to see him. Something with a long soft nose, rust red, about as tall as a goat, walked right up to him out of the ferns and smelled his hand.
 
 Jūgo stood still for it. He made a sound in his throat, very low.
 
@@ -70,15 +66,11 @@ At noon, Kakashi climbed a tree.
 
 It took a while. The trees here were enormous, wide gray trunks with bark like old elephant skin, rising sixty or seventy meters before the first branch. He walked up the trunk with chakra in his feet, the old way, and the bark was so full of its own chakra that his feet kept slipping, as if he were trying to stand on a moving river.
 
-Twice he nearly came off. He reached the first branch breathing hard and sat on it a while with his back against the trunk.
-
 Then he climbed to the top, and looked out.
 
 Green. It went on and on in every direction, in every shade of green there was, dark in the valleys and bright on the ridges, broken here and there by the silver of water. To the north the land fell away into a wide flat plain with a big brown river wandering across it in loops.
 
 Beyond the river, very far, a line of blue mountains. To the west, forest. To the east, more forest, and the swollen orange sun hanging over it.
-
-He searched for smoke and saw none. There were no roofs, roads or fields anywhere, and nothing cut square. He searched the river for a boat and found none. He searched the plain for a herd's trampled path, or a wall, or a single straight line, and found none of those either.
 
 Out on the plain, something moved.
 
@@ -132,7 +124,7 @@ Kakashi turned that over. "Madara's note."
 
 They kept to the edge of the forest all afternoon and went no further than Kakashi could pace back.
 
-He mapped as they walked. A stream with clean cold water that none of them drank. A stand of trees with blue-black fruit hanging in bunches, which Naruto stared at, walked past, came back to, and did not pick, muttering "Sakura" under his breath with every step.
+He mapped as they walked. A stream with clean cold water that none of them drank. A stand of trees with blue-black fruit hanging in bunches, which Naruto stared at, and walked past, muttering "Sakura" under his breath with every step.
 
 They found a clearing where the grass had been pressed flat in a wide circle, recently, by something heavy that had lain down there to sleep. Sasuke crouched at its edge and put his palm on the flattened stems.
 

@@ -8,8 +8,6 @@ Naruto saw it before he saw Sasuke. He came over the last rise of the hill road 
 
 There it was at the bottom of the yard: a pale green stem as tall as his hand, two leaves, three. Every leaf was tipped toward the drill post at the far end of the yard, as if the post had something to say.
 
-There was nothing at the post. Just the post, and the rope Sasuke's Reds used for climbing drills, coiled at its foot.
-
 Sasuke sat on the step beside the pot with a bowl of rice in his lap. He didn't get up.
 
 "You said come," Naruto said.
@@ -96,8 +94,6 @@ The fourth finger. She picked the bandage roll up and set it down again. "Kakash
 
 "Then I pull." She folded her hands. "Somebody has to be here to count you back."
 
-Sasuke said nothing. Rain began to drum on the roof, soft at first, then harder, and somewhere upstairs a shutter knocked until someone fixed it.
-
 "Yes," he said. "All four."
 
 Sakura let out a breath through her nose. She picked up her bandages and went out again into the wet without another word, and Naruto watched through the window as she crossed the yard, stopped beside the blue pot on the step, and moved it under the eave so it wouldn't drown.
@@ -138,7 +134,7 @@ Minato was silent. Naruto stood by the stove with the kettle in his hand and fel
 
 Minato turned to Naruto.
 
-Naruto put the kettle down. He thought about it honestly, because his father was looking at him with Kushina's long steady stare, which could shut a room up faster than shouting. He thought about fifty people in the yard. He thought about Kurotsuchi's flag.
+Naruto put the kettle down. He thought about fifty people in the yard. He thought about Kurotsuchi's flag.
 
 "He's right about the order," Naruto said. "Five first. But you tell them the minute we're back. The same night, before anybody sleeps. And you tell them you knew."
 
@@ -146,7 +142,7 @@ Minato smiled a little, tired, at the cup. "That last part I was going to do any
 
 "Then we agree."
 
-"No," his father said, "we don't. But I'll stand behind it." He drank the tea, which must have been cold by now, and set the cup down. Then he turned back to Sasuke, and his voice was different. "Bring my son back for supper."
+"No," his father said, "we don't. I'll stand behind it. And when Kurotsuchi hears that you knew on the ninth, she'll want something for it, and she'll be right." He drank the tea, which must have been cold by now, and set the cup down. Then he turned back to Sasuke, and his voice was different. "Bring my son back for supper."
 
 "Back by dark," Sasuke said. "Sakura's terms."
 

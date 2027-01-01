@@ -102,13 +102,37 @@ Ino had been there. Ino's runner told it: Sakura had stood in front of the beds,
 
 *She hit it,* the runner said again, as if Natsu might not have understood. *Once.*
 
-In the long hall itself, the sixth. It had come up through the floor under the war table and Shikamaru had been at the table. Natsu had his hand pressed flat on the open book when the runner told him that, and kept it there.
+The sixth came to Natsu.
 
-Shikamaru's shadow had held it. Just held it, for eleven seconds, his face white and the veins standing out on his neck, until Hiruzen came in through the door with his staff and his old pipe in his teeth and finished it.
+He heard it before he saw it, a grinding in the wall behind the shelves, low down. The old stone tablets began to walk along their shelf by themselves. Then the floor in the corner folded back like wet paper, and something stood up out of it with dust running off its shoulders, and it had to bend its neck to fit under the ceiling.
 
-Shikamaru was alive. He had a cut on his scalp and a sprained wrist. He had sent the runner down himself with the count, and a note, in his cramped hand, folded in four.
+It was very thin. One of its horns was broken off short. It looked at the lamp, and at the runner flat against the door. It looked at Natsu. Then it looked at the book.
 
-*Natsu. Don't come up. Keep writing. S.*
+Natsu had both arms round the book. He didn't remember putting them there.
+
+A long white finger came down and touched the part of the page that still showed. *Of a world called Teshen, with two suns.* It moved along under the line slowly, stopping at each word, and the pale lips moved with it.
+
+It came to the end of the column, where the paper was blank. The finger stopped there.
+
+"It goes on," said Natsu. It came out very high. "I'm not finished."
+
+The white eyes lifted to his face.
+
+Overhead the bells started again. Somebody in the hall shouted. And the thing's whole face went smooth, all at once, like a plate being wiped, and it went up. It took no notice of the stair. It went through the ceiling with its hands over its head, like a man diving, and the stones fell in where it had been.
+
+Natsu ran up after it with the book against his chest.
+
+The war table was in two halves. Shikamaru stood behind one of them with his hands locked in a seal and blood running into one eye. His shadow lay across the floor of the hall, thin as a ribbon, and at the far end of it the thing stood with its arm drawn back and could not bring the arm down.
+
+"Four," Shikamaru was saying, through his teeth. "Five. Six."
+
+The veins stood out on his neck. At eight the arm began to move. At ten he went down on one knee. At eleven the side door banged open and Hiruzen came through it at a run, his old pipe still in his teeth and his staff in both hands, and finished it.
+
+It fell across the half of the table that was still standing. One long finger lay out straight on the wood.
+
+Shikamaru wiped the blood out of his eye and saw Natsu in the doorway.
+
+"Go back down," he said. "Keep writing."
 
 ---
 
@@ -122,9 +146,15 @@ Six names. Ishiki came down at dawn on the sixth and gave them, one after anothe
 
 At the last name, Ishiki stopped. He held the cup a while, saying nothing.
 
-"That one taught me to read," he said. "On the long road. When I was very young. Before I understood what we were." He drank the cold tea. "Write it carefully."
+"That one taught me to read," he said. "On the long road. When I was very young. Before I understood what we were."
 
-Natsu wrote it carefully.
+"It read my page," said Natsu. "Last night. With its finger."
+
+Ishiki set the cup down. It took him two tries to find the table.
+
+"Yes," he said. "That was how."
+
+Natsu wrote that one very carefully.
 
 ---
 

@@ -46,11 +46,7 @@ The cliff road ran south from the arch along the top of the coast, with the sea 
 
 It was June. The broom was out on the cliff tops in great yellow drifts. Bees were in it. The air smelled of salt and pine sap and hot rock.
 
-Jigen walked slowly. He walked with a staff, an old one, of plain wood, that Natsu had found in the register room's lost property and given him. He stopped often. To rest, he said, but Lee watched him and saw that he was stopping to look.
-
-At the broom, at the bees, at a hawk riding the wind off the cliff, at the light on the water. Each time he stopped, his face had the same expression. A kind of slow startled pleasure, as if he had never seen any of it before.
-
-Perhaps he had not. Or had, and could not remember. It came to the same thing.
+Jigen walked slowly, with a plain old wooden staff that Natsu had found for him in the register room's lost property. He stopped often. To rest, he said, but Lee watched him and saw that he was stopping to look.
 
 ---
 
@@ -96,8 +92,6 @@ One room. A tiled roof, mossy, sagging in the north corner. A bell on a frame by
 
 Jigen stopped at the wall and stood there.
 
-Lee waited. His son waited beside him, quiet for once, with the notebook closed in his hand.
-
 The monk stood at the gap in the wall with both hands on his staff and studied the shrine. The wind came off the sea and moved the pine, and moved his robe, and the bell's rope swung a little and was still.
 
 "It's smaller," he said.
@@ -112,7 +106,7 @@ He went through the gap in the wall and up the path, slowly, and pushed open the
 
 It was a mess inside. Of course it was. Nine years and more.
 
-The north corner of the roof had come in altogether at some point, and been patched by somebody, badly, with planks and a sheet of tarred canvas, and the patch had rotted too. Rain had come in for years. The floor mats were black with it and soft underfoot.
+The north corner of the roof had come in, and been patched by somebody, badly, with planks and a sheet of tarred canvas, and the patch had rotted too. The floor mats were black with rain and soft underfoot.
 
 The altar was there under the hole, a plain wooden shelf, with a dish on it for offerings and a little carved figure that might once have been a fox. In front of the altar, on the ruined mat, stood a wooden bowl.
 
@@ -154,8 +148,6 @@ Lee went up the north wall with his bare hands and toes, the way he went up anyt
 
 Jigen sat on the stone wall and watched them. He did not offer to help, and Lee did not ask. The monk sat with his staff across his knees, his chin lifted toward the roof, and his soft brown eyes followed every tile from the boy's hands to Lee's and into its place.
 
-Twice, Lee caught him wiping his eyes.
-
 When the last tile was in, Lee came down off the roof and stood back beside his son to judge it. It was not straight. It sagged a little still, in the north corner. The new tiles were a different color from the old ones, paler, cleaner, a bright patch on the gray.
 
 "It'll hold," said Lee.
@@ -170,7 +162,7 @@ Jigen got up off the wall.
 
 He went to the bell by the door.
 
-He stood beside it with his hand on the rope and looked up at the moon over the water, white and quiet, with a city on it now, and air, and a dead tree that the wind was taking away a flake at a time. He stayed there.
+He stood beside it with his hand on the rope and looked up at the moon over the water.
 
 "Up there," he said. "That's where I woke."
 

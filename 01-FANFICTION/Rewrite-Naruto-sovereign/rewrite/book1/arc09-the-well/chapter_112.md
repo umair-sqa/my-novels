@@ -150,7 +150,9 @@ Sasuke paused at the far side and cracked his left eye. Blood ran pink into the 
 
 "I know the pull."
 
-They walked. Naruto lasted forty breaths before he talked.\n\n"When we get her out," he said, "first thing she eats is real kitchen food. Rice. Eggs. Something that remembers a stove."
+They walked. Naruto lasted forty breaths before he talked.
+
+"When we get her out," he said, "first thing she eats is real kitchen food. Rice. Eggs. Something that remembers a stove."
 
 "She gets what we can carry," Sasuke said.
 

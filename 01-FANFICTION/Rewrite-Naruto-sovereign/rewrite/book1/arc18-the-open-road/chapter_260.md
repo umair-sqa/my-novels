@@ -66,12 +66,6 @@ Naruto slept in the bench-house loft that night, or lay there, with Kakashi snor
 
 Naruto lay and listened to the drip. "It ate grass in front of us. It didn't care."
 
-*It stared at us for a long time first.*
-
-"So it decided we were fine."
-
-*It decided we were small,* Kurama said. *That's a different thing.*
-
 In the morning Kakashi wrote a heading on a fresh page of his notebook, under the one that said *Greenreach*, and turned the book so Naruto could read it. *The Old Bull.*
 
 "It needs a name," Kakashi said. "Everything we can't fight needs a name."
@@ -90,15 +84,11 @@ The others came through one by one behind him and stopped. Nobody spoke. Jūgo p
 
 The huge head came round. The dark wet eyes, set deep in moss, found them and held. Then, with a groan of wood and a long hiss of breath, the bull got up.
 
-It stood in stages. Its front legs first, and the moss on its shoulders rocking, and the two little trees on its back swaying. Then its back legs. When it was up the five of them were standing in its shadow, and the sun hadn't risen high enough yet to get over it.
-
 "Hey," Naruto said. He got to his feet. He held up both his hands, open. "Hey. Big guy. We're not here to..."
 
 The bull put its head down and pushed him.
 
 It was the slow push a cow gives a calf that's standing in front of the gate. The broad flat front of its skull, between the horns, came down and pressed against Naruto's whole body, and he slid backward through the mud toward the seam with his heels digging trenches.
-
-He made a clone out of habit. It took the push and popped. He made ten. The bull walked through them as if they were grass.
 
 "Naruto!" Sasuke snapped. "Get clear of the door."
 
@@ -146,15 +136,11 @@ Naruto stopped fighting. He planted his feet in the mud, and shut his eyes, and 
 
 It came in all at once, a river through a burst bank.
 
-At home Sage Mode was a slow pull, a careful thing, a long breath held at the top. Here he barely had to reach.
-
 The energy rose from the soil, through his heels and the arches of his feet, and poured into him, warm and thick and sweet, so sweet it was almost a taste, ripe fruit and honey and green sap all at once.
 
 His eyes snapped open, and the world was gold and green and blazing, and he could see the bull.
 
 He could see all of it. It was made of the same stuff as the ground. The roots of the grass under it went into its feet. The roots of the trees on its back went down through its body and out through its belly into the soil.
-
-Its heart beat slow and huge and every beat went out through the ground in rings, and the forest round them took each beat and passed it on, tree to tree, out and out to the river and the mountains.
 
 He was laughing, he realized. He couldn't remember starting.
 

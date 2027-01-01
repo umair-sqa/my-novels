@@ -8,9 +8,7 @@ There were nine of them in the bench-house, mismatched, borrowed from every kitc
 
 The table was new. Masu had cut it from the white tree.
 
-A limb had come down in the night after the sealing, a great pale arm of wood as thick as a man, and it had lain across the south road for a week while the carts went round it.
-
-On the twentieth Masu had walked out with a saw and three of her forge boys. They had split it, and planed it, and pegged it together on trestles of ordinary pine.
+A limb had come down in the night after the sealing, a great pale arm of wood as thick as a man. Masu had walked out with a saw and three of her forge boys, and they had split it, and planed it, and pegged it together on trestles of ordinary pine.
 
 It was very smooth. It had no grain that Kenzō could find. When he put his palm flat on it, it was cool, and it stayed cool.
 
@@ -36,8 +34,6 @@ In the end he put it on the east side, between Rain and Iron, where it would get
 
 The camp woke slowly round him.
 
-Most of the families had gone home now. The fields along the south road were trampled flat and yellow, scarred with old fire pits, and only a few hundred people were left in them: the Stone tunnelers, Darui's runners, the guards the Kage had sent ahead. Somebody was already frying something. A child was crying, and then laughing.
-
 Akane came up the road with the Reds behind her in their two lines. She had her mother's cane in one hand and the iron fork through her belt. Her face was still. She put the Reds in a wide ring round the table, eleven of them, facing out, and the Purples outside them in a second ring, seven, with a gap on the east side for Sugi.
 
 "Too many?" Kenzō said.
@@ -51,8 +47,6 @@ She went and stood at the stone with her back against it.
 They had come in over the last two days, and slept wherever the land could find them a roof.
 
 Gaara had come first, with four of his people, and had asked to see the grave on the rise before he asked for anything else. Chōjūrō had come with his boxes of paper. Kurotsuchi had come down the north road on foot, as she always came, with mud to her knees.
-
-Mifune had come on a horse so old it seemed to be asleep, with Kurogane walking at its head. Saeko of Frost had come up from the coast with two of her sailors and a barrel of salt fish as a gift, and had asked twice to see the room in the air.
 
 The Rain envoy had come under her paper umbrella in full sun.
 
@@ -106,7 +100,7 @@ Then the big hand came down, heavily, on Sasuke's shoulder, and stayed there a m
 
 They sat down as the sun cleared the eastern hills.
 
-Minato took the north end, facing the stone, with his hat beside him on the white wood. Kenzō had meant to give that end to Mifune, because Iron had kept the summits for a hundred years. Mifune had shaken his head and taken a chair on the west side, and Minato had looked at Kenzō, and then gone where he was put.
+Minato took the north end, facing the stone, with his hat beside him on the white wood.
 
 Gaara. Chōjūrō with his glasses pushed up. Kurotsuchi, sitting forward. The Raikage, filling his chair and some of the next one. Mifune. Saeko in her sealskin coat. The Rain envoy, folding her umbrella across her knees.
 

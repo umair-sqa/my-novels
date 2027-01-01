@@ -72,23 +72,15 @@ Shikamaru chalked it. *The ring: Namikaze Minato.* Minato signed under it in a n
 
 "The land," said Shikamaru.
 
-Kenzō opened his case. "The land feeds itself through winter. Farms, schools, workshops, the medical hall all stay open. Shelters under every village by the twentieth. Two months of stores in each. The knights keep their posts under the old command."
-
-"Who answers for the settlements?" said Homura.
-
-"Kenzō," said Shikamaru, before Kenzō could.
+Kenzō opened his case. "Shelters under every village by the twentieth. Two months of stores in each. The knights keep their posts under the old command."
 
 *The land: Kenzō.*
 
 Mei had her map unrolled before he reached her. "The coast holds the harbors, guards the fishing towns, and keeps one sea road open for the wounded and the grain. I need ships from every allied village and the right to move them without asking anyone's leave."
 
-"You'll have it," said Mifune.
-
-"Then write me down."
-
 *Coast: Terumī Mei.*
 
-Gaara laid both palms flat on the desert. "Water first. Every well guarded. Every town a reserve. The old border posts manned." His voice was quiet. Temari, beside him, said nothing at all and did not need to.
+Gaara laid both palms flat on the desert. "Water first. Every well guarded. Every town a reserve. The old border posts manned."
 
 *Desert: Gaara.*
 
@@ -106,7 +98,7 @@ Kurotsuchi turned her head toward him and kept it there. Darui closed his mouth.
 
 *Quarries: Kurotsuchi.*
 
-Darui's passes took longer. The northern roads were narrow, half of them abandoned since the war, and some so tight that two carts could not pass. "Hard to cross," he said. "That makes them easy to hold. And hard to supply." They argued it for a quarter hour and gave him the passes and the Cloud riders and two more battalions than he had asked for.
+Darui's passes took longer. The northern roads were narrow, half of them abandoned since the war, and some so tight that two carts could not pass. "Hard to cross," he said. "That makes them easy to hold. And hard to supply." They gave him the passes and the Cloud riders and two more battalions than he had asked for.
 
 *Mountains: Darui.*
 

@@ -178,4 +178,12 @@ He looked out over the lamps without speaking.
 
 "Good," he said at last.
 
-Below them, among the lamps, the old city breathed.
+Hinata had stopped looking at the lamps.
+
+She was looking past them, over the rim of the bowl and on through the rock, mile after mile, to where the light ran out. It ended in a clean round edge, like the edge of a plate. Inside that edge she couldn't see anything at all. But somebody was standing on the line of it, very straight, with the new light on one side of its face, and as she watched it turned its head.
+
+"Neji," she said.
+
+"Yes," said Neji. "I see it." His fingers had closed on hers so hard the knuckles ground together. "It's looking at the lamps."
+
+Sasuke had already turned round. He set his sword against his shoulder and looked where they were looking, and he didn't put it away.

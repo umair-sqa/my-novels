@@ -338,6 +338,14 @@ Sakura checked her properly in the medical hall afterward: balance, chakra flow,
 
 The girl's face lit up.
 
+"What were you thinking about?" Sakura asked her. "When you came at him that last time."
+
+The girl's feet stopped swinging.
+
+"His bag's by the door," she said. "It's been by the door since Tuesday. Yours is under the bed." She went to rub her eye, and remembered, and took the hand away. "I thought if I hit him he'd have to stay and teach me the rest."
+
+Sakura found that she had wound the end of a bandage round her own finger, twice, tight.
+
 Sasuke leaned on the wall, arms crossed, turning a wooden kunai slowly over and over in his fingers. He had said nothing since the yard.
 
 Their daughter slid off the table and planted herself before him. She looked up at him with her own dark eyes again, very serious.

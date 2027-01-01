@@ -162,4 +162,6 @@ Beside Sakura on the bank, Tsunade sat down heavily on a rock, breathing hard, a
 
 Sakura looked up the slope at the rows of torn tents, and the cellar mouths, and the stretcher teams leaning on their poles, and the Reds pouring down past them toward the plain.
 
-"Held," she said.
+She waded out, and took hold of the front end of the nearest stretcher.
+
+"Later," she said. "Lift."

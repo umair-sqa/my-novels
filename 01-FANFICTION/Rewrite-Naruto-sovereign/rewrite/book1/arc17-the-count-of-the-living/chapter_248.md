@@ -144,12 +144,6 @@ He did not say anything at first. He dipped a rag in the bucket and wiped the bl
 
 ---
 
-The trunk was quiet that morning.
-
-Naruto's clones were still marking it, slower now, in shifts. Kaguya stood in the seam, arms hanging, eyes half closed, while crack after crack in the bark drew slowly shut. The pull on the sleepers did not come back. She was mending with what she had left. And every time Kirie read a name and Sasuke turned the eye, she had a little less.
-
----
-
 By noon the count was a thousand.
 
 Natsu had run out of slates and was keeping tally on the back of a door one of the Reds had brought down from the bench-house. Kirie's voice had gone hoarse.
@@ -185,10 +179,6 @@ Kakashi was ten paces off, crouched by a boy with a cut on his knee. He looked u
 Sasuke went back out.
 
 ---
-
-Sasuke stopped feeling his face at around two in the afternoon.
-
-He did not tell anyone. He kept turning the eye. It had become a kind of rhythm, almost easy, name and pull and turn, name and pull and turn, and the pain sat so deep behind his brow that he lived inside it without noticing.
 
 Inside the room, the cold stone floor was filling up. He could feel them all. Fifteen hundred people sitting on the gray blocks with blankets round their shoulders. Kakashi moving among them with a lamp. Someone singing. A child asking for water.
 

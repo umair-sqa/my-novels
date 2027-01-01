@@ -38,26 +38,6 @@ Between the tower and the water he had introduced himself to a baker, two fishwi
 
 ---
 
-The harbor was busy. It always was in the morning. The fishing fleet was going out past the breakwater in a long ragged line of brown sails, and the ferries were coming in from the outer islands, and on the quays the nets were being spread and mended and the fish sellers were calling.
-
-Some of the ships at the far wharf were warships. Or had been. The Mist navy had lost most of its fleet in the war, the western line and more, and what was left lay tied up three deep at the navy wharf with patched hulls and no crews to speak of.
-
-Chōjūrō's eyes went there every morning, out of habit. He had stood on the deck of every one of them, at one time or another.
-
-The Second followed his gaze.
-
-"She'll build it back," he said. "The Fifth. With you to sign for the timber."
-
-"She means to."
-
-"She'll do it. That one does what she says." He stroked his mustache. "I like her. She has a temper. A Mizukage should have a temper. Mine was famous. I once threw a Kumo envoy off this very quay."
-
-"Into the water?"
-
-"Into a fishing boat. It was going past. I timed it." He sighed with pleasure at the memory. "There was a treaty that spring. Nobody was ever quite sure whether it was because of the fishing boat."
-
----
-
 Walking back along the quay, they passed the academy yard.
 
 It was a walled square of packed sand behind the harbor master's house, and at that hour it was full of children. Two rows of them faced each other with wooden practice knives, eight and nine years old, in loose gray tunics.
@@ -82,7 +62,7 @@ The Second straightened up from the gate. He raised one hand to the children, a 
 
 Mei came down from the tower at the second bell.
 
-She had come back from the Water coast the night before, through the arch and up the coast road by fast boat, for this. Ten ships lay on the beach under the headland now. Chōjūrō had heard her say so in the tower, flat and tired, to the clerk who brought her tea.
+She had come back from the Water coast the night before, through the arch and up the coast road by fast boat, for this.
 
 She walked down the quay toward them in her blue robe, with Karin beside her in a borrowed Mist coat.
 
@@ -106,7 +86,7 @@ He did it properly.
 
 He gave his full name, which Chōjūrō had never heard him give before, and his clan, and the date of his birth, and the year he took the hat, and the year he died, and how. He listed his titles. The list ran long.
 
-Several of them Chōjūrō was fairly sure he had made up on the spot. He described his technique, the long slow mirage that had fooled two Kage and a Tsuchikage's whole army at the Valley of Clams. He mentioned the fishing boat.
+Several of them Chōjūrō was fairly sure he had made up on the spot. He described his technique, the long slow mirage that had fooled two Kage and a Tsuchikage's whole army at the Valley of Clams.
 
 Then he stopped, and was quiet a moment, and when he went on his voice was different.
 
@@ -160,13 +140,13 @@ The Second sat on the bollard, palms on his thighs, face to the water. His musta
 
 "I don't believe," he said to the horizon, very softly, "that we've..."
 
-Karin opened her hand.
+He didn't finish it. Karin had already taken her hand away.
 
 ---
 
-First the color left him, and then the man left the clay. The husk sat on the bollard, empty, in the shape of him.
+The husk sat on the bollard in the shape of him, its palms on its thighs.
 
-And then the steam came.
+Then the steam came.
 
 It rose off the husk in a soft white cloud, all at once, all the water that had been his, the long slow mirage of his clan held all spring in borrowed clay.
 

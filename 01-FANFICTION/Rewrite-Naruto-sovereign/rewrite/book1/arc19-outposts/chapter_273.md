@@ -4,13 +4,7 @@
 
 Okabe had to borrow chairs.
 
-The bench-house had one long table and two benches, made for eating, and the Council had ten seats. So in the afternoon Okabe and Kenzō carried eight chairs down from the house and two from the kitchen, and set them round the table in the long room where the walkers had eaten their first meals in July, and Okabe counted them twice and moved one an inch to the left.
-
-Sasuke watched him do it from the doorway.
-
-"It's a table," he said.
-
-"It's the Council," said Okabe, without turning round. "In a room. With the shutters shut. Nobody has ever done that before." He moved the chair back again. "I want it right."
+The bench-house had one long table and two benches, made for eating, and the Council had ten seats. So Okabe and Kenzō carried eight chairs down from the house and two from the kitchen, and Okabe moved one of them an inch to the left, and then moved it back.
 
 ---
 
@@ -18,11 +12,9 @@ They came to the bench-house after dark, one at a time across the hardening fros
 
 Minato came first, by his mark in the yard, and walked across the frost to the door with his hands in his sleeves. Gaara came out of a soft hiss of sand in the lane.
 
-The Raikage came on foot, which nobody had seen him do in a year, wrapped in a bearskin with the empty sleeve pinned up, and stamped the frost off his boots on the step without a word. Chōjūrō came alone, without his clerks, and looked naked without them.
+The Raikage came on foot, wrapped in a bearskin with the empty sleeve pinned up, and stamped the frost off his boots on the step without a word. Chōjūrō came alone, without his clerks, and looked naked without them. Mifune bowed in the doorway.
 
-Mifune bowed in the doorway.
-
-Saeko came in white wool. The Rain envoy came under her umbrella, folded it at the door, which nobody at the table had ever seen her do, and stood it in the corner, dripping, though it hadn't rained in a week.
+Saeko came in white wool. The Rain envoy folded her umbrella at the door, which nobody at the table had ever seen her do, and stood it in the corner.
 
 Kurotsuchi came last, alone, and sat down hard.
 
@@ -88,8 +80,6 @@ The towns with paved roads. The fields gone back to grass. The tree on the hill,
 
 He told it plainly and briefly and then he stopped.
 
-Chōjūrō had gone pale. Mifune sat very still with his hands on his knees. Saeko's lips had pressed into a thin line. Under the table, Sasuke saw Naruto's fist close on his own thigh.
-
 Nobody looked at the monk.
 
 Then everybody did.
@@ -99,8 +89,6 @@ Ishiki was sitting exactly as he had been, hands resting loose between his knees
 "May I?" he said.
 
 Sasuke slid the paper toward him.
-
-The monk didn't touch the stone. He bent over it without uncurling his fingers, and studied the ring under it, and the line running back from it across the empty paper to the land. The lamp hissed through a long silence.
 
 "How large was the stump?" he said.
 
@@ -128,13 +116,9 @@ His gaze passed over every face at the table. "The clan counts trees. I told you
 
 ---
 
-Okabe had stopped writing. His pencil hung over the page.
-
 "Is that what's coming?" said Naruto. His voice was rough. "Somebody to finish the job?"
 
 "I don't know." The monk said it simply. "The stone tells me somebody has been near. A few years. That is all it tells me."
-
-Chōjūrō took his glasses off and rubbed his eyes. Gaara had his hands steepled under his chin. Mifune hadn't moved at all.
 
 It was the Rain envoy who spoke next. In three months at the table she had said one thing, which was that Rain would watch.
 
@@ -191,7 +175,5 @@ The Fourth had not said a word since he sat down. He had sat leaning his cheek a
 Minato let a breath go by. Then he reached into his sleeve and drew out a three-pronged kunai, the kind he had carried all his life, and set it down before Sasuke with the seal on its handle turned up.
 
 "I've never taught it to anyone outside the Leaf," he said. "Kakashi's the only one I ever taught it to, and that took me most of his life to decide." He pushed the kunai an inch closer. "There's a written form of the formula. I'll give it to you. It's not enough. Most of it, the part that makes it work, I never wrote down."
-
-Sasuke picked up the kunai and turned it in the lamplight, and felt the seal on the handle hum faintly against his palm.
 
 "Then teach me the part you don't write down," he said.

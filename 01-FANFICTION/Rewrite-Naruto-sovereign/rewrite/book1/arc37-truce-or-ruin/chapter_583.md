@@ -202,6 +202,8 @@ The borrowed body had split across the chest now, from the fight at the trunk, a
 
 He didn't tap anything. There was nothing to tap, at that distance. He only held them up, the two fingers, and let Sasuke see them.
 
+The last time those two fingers had touched his forehead, there had been blood on them, and the black fire had come to him with the blood. He reached for it now. He hadn't meant to. Behind his right eye, where it had sat for half his life, there was only an eye.
+
 Sasuke lay on his back in the wooden palm and felt something in his chest give way that had been held tight for a very long time.
 
 Naruto laughed against his chest. It came out as a wheeze.

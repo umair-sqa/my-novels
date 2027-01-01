@@ -76,24 +76,6 @@ They went north, toward the river plain, because that was what the Council had a
 
 Shun went first. That was the arrangement. He walked with his eyes half shut and his hand out in front of him a little, feeling his way through the forest as you'd cross a dark house at night, and the others came behind in a line.
 
-It was easier than the first time. The loudness was still there, the whole ground humming with green chakra, every tree and fern and blade of grass, but he had learned it now. He could hear past it. 
-
-If he held still and let the green go by, he could pick out the shapes moving in it: a lizard on a branch, a family of small red long-nosed things in a hollow, a snake as long as a cart, curled asleep in the roots of a tree. He steered them round the snake.
-
-"How do you do that?" Temari asked him. She'd come up beside him at a stream crossing, with her big fan folded on her back.
-
-"Do what?"
-
-"Know where everything is."
-
-He thought about it. Nobody had ever asked him before. In the land they just said *Shun can feel things* and went where he pointed.
-
-"It's like a market," he said finally. "A really loud one. Everybody shouting. And you're looking for one voice. If you stand still, after a while you stop hearing the shouting and you just hear the voices, one at a time."
-
-Temari considered him. "That's a good answer," she said, and went on across the stream.
-
-His ears went hot again.
-
 ---
 
 They came out of the trees at noon onto the edge of the plain, and stopped.
@@ -142,10 +124,6 @@ He climbed down into it and came up with clay, red as rust, and a handful of gra
 
 "Iron in that," he said. "Lots. And that's flint." He put the samples in a canvas bag and tied it off and wrote on the bag with a stick of charcoal. "The Tsuchikage is going to cry."
 
-Darui walked the riverbank, pacing. He walked with a long, loose, lazy stride.
-
-Shun watched him count under his breath, and every hundred paces he stopped and put a small white stone on the ground. He looked like a man out for a stroll. When he came back he gave Kakashi the numbers and they agreed to within a dozen paces with Kakashi's own.
-
 Suigetsu went down to the river and lay on the bank with his hand in the water for an hour, his eyes shut.
 
 "Well?" Kakashi said, when he came back.
@@ -154,7 +132,7 @@ Suigetsu went down to the river and lay on the bank with his hand in the water f
 
 Kakashi wrote that down too, and underlined it.
 
-Hōki wrote everything. Shun saw him count the white stones Darui had put down, and write the number. He saw him count Akatsuchi's samples, and write the number. He saw him count the eight of them, twice, and write the number.
+Hōki wrote everything. Shun saw him count Akatsuchi's samples, and write the number. He saw him count the eight of them, twice, and write the number.
 
 ---
 

@@ -42,7 +42,7 @@ He drew the formula right on the twenty-second try, a little after ten. Minato h
 
 "Again," he said. "Ten more, all the same. Then we'll put one on something."
 
-By eleven Kakashi had drawn it right thirty times without a mistake, and his hand had stopped shaking. Minato took a kunai from the rack, an ordinary drill-yard blade with a nick in the edge, and handed it to him.
+By eleven Kakashi had drawn it right thirty times without a mistake. Minato took a kunai from the rack, an ordinary drill-yard blade with a nick in the edge, and handed it to him.
 
 "On the handle. Leave the brush, this time. Use your chakra. Draw it with your thumb."
 
@@ -94,9 +94,7 @@ The bull blinked at him. Then it laid its chin back down in the grass.
 
 ---
 
-Kakashi had driven his line stakes on the third, the afternoon Naruto came out of the bull's dream with the bargain in his head. There were forty of them now, cut hazel with red cord strung between, running away from the clearing along the edge of the forest and out of sight. The first stood ten paces from the seam.
-
-Minato went to it and laid his palm on its top. He shut his eyes. When he took his hand away, there was a mark burned into the pale wood, small and black and precise, with a gap in its third ring the width of a hair.
+Kakashi's line stakes ran away from the clearing along the edge of the forest and out of sight, forty of them, cut hazel with red cord strung between. Minato went to the first and laid his palm on its top. He shut his eyes. When he took his hand away, there was a mark burned into the pale wood, small and black and precise, with a gap in its third ring the width of a hair.
 
 "There," he said. "Now there's a piece of home on this side."
 
@@ -113,10 +111,6 @@ He stepped back. There were two black marks now, on two hazel stakes ten paces a
 "Go," said Minato.
 
 He went. Stake to stake. He landed on his feet this time, and didn't fall, and stood swaying, and the bull lifted its head again and stared at him.
-
-"Again," said Minato.
-
-He went back. And again. By the tenth time he wasn't swaying anymore.
 
 "Now a far one," said Minato.
 
