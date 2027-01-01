@@ -37,7 +37,7 @@ The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 ch
 | 18 | Three Young, One Dam | Edda | `arc01-the-broken-shell/chapter_18.md` |
 | 19 | The Slope at Dawn | Kesh | `arc02-lamps-in-the-deep/chapter_19.md` |
 | 20 | The Company Office | Edda | `arc02-lamps-in-the-deep/chapter_20.md` |
-| 21 | Two Against the Herd | Kesh | `arc02-lamps-in-the-deep/chapter_21.md` |
+| 21 | The Failed Hunt | Kesh | `arc02-lamps-in-the-deep/chapter_21.md` |
 | 22 | Wisp's Chimney | Kesh | `arc02-lamps-in-the-deep/chapter_22.md` |
 | 23 | Snow on the Slope | Kesh | `arc02-lamps-in-the-deep/chapter_23.md` |
 | 24 | The Wolf Ring | Kesh | `arc02-lamps-in-the-deep/chapter_24.md` |
@@ -59,7 +59,7 @@ The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 ch
 | 40 | The High Country | Kesh | `arc03-the-narrowing-dungeon/chapter_40.md` |
 | 41 | The Net at the Door | Kesh | `arc03-the-narrowing-dungeon/chapter_41.md` |
 | 42 | Corrick | Edda | `arc03-the-narrowing-dungeon/chapter_42.md` |
-| 43 | The Grate | Kesh | `arc03-the-narrowing-dungeon/chapter_43.md` |
+| 43 | Bolted Shut | Kesh | `arc03-the-narrowing-dungeon/chapter_43.md` |
 | 44 | Two Winters | Kesh | `arc03-the-narrowing-dungeon/chapter_44.md` |
 | 45 | Breach | Kesh | `arc03-the-narrowing-dungeon/chapter_45.md` |
 | 46 | The Inquiry | Edda | `arc03-the-narrowing-dungeon/chapter_46.md` |
@@ -72,18 +72,18 @@ The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 ch
 | 53 | Thin Prey | Kesh | `arc04-the-season-of-thin-prey/chapter_53.md` |
 | 54 | The Bolt Head | Edda | `arc04-the-season-of-thin-prey/chapter_54.md` |
 | 55 | First Glide | Kesh | `arc04-the-season-of-thin-prey/chapter_55.md` |
-| 56 | The Herd | Kesh | `arc04-the-season-of-thin-prey/chapter_56.md` |
+| 56 | The Gully Herd | Kesh | `arc04-the-season-of-thin-prey/chapter_56.md` |
 | 57 | Corrick's Camp | Edda | `arc04-the-season-of-thin-prey/chapter_57.md` |
 | 58 | Ashbarrow | Kesh | `arc04-the-season-of-thin-prey/chapter_58.md` |
 | 59 | The Renewal | Edda | `arc04-the-season-of-thin-prey/chapter_59.md` |
 | 60 | The Sitting Up | Kesh | `arc04-the-season-of-thin-prey/chapter_60.md` |
-| 61 | Rook | Kesh | `arc04-the-season-of-thin-prey/chapter_61.md` |
+| 61 | The Carcass | Kesh | `arc04-the-season-of-thin-prey/chapter_61.md` |
 | 62 | The Hollin Lease | Edda | `arc04-the-season-of-thin-prey/chapter_62.md` |
 | 63 | The Far Ridge | Kesh | `arc04-the-season-of-thin-prey/chapter_63.md` |
 | 64 | The Net Under the Crags | Kesh | `arc04-the-season-of-thin-prey/chapter_64.md` |
 | 65 | Rook Goes | Kesh | `arc04-the-season-of-thin-prey/chapter_65.md` |
 | 66 | The Clearance | Edda | `arc05-beyond-the-mothers-range/chapter_66.md` |
-| 67 | The Smoke | Kesh | `arc05-beyond-the-mothers-range/chapter_67.md` |
+| 67 | Smoke on the Crags | Kesh | `arc05-beyond-the-mothers-range/chapter_67.md` |
 | 68 | Wisp's Ledge | Kesh | `arc05-beyond-the-mothers-range/chapter_68.md` |
 | 69 | The Captain | Edda | `arc05-beyond-the-mothers-range/chapter_69.md` |
 | 70 | Thin Snow | Kesh | `arc05-beyond-the-mothers-range/chapter_70.md` |

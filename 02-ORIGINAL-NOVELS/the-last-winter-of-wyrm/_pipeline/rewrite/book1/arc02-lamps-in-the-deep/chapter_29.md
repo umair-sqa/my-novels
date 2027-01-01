@@ -2,31 +2,31 @@
 
 *Cinderfall Wild Dungeon, the domed room and the new crack below it. Early Thaw, CR 614, the morning after the hounds.*
 
-The humans came back in the bright time, and Mother did not get up.
+The humans returned in the bright time, and Mother did not get up.
 
-Kesh heard them before anything else. The clank of the cage at the bottom of the stair, far off. Then their feet in the passage, many of them, coming slowly. Then their lights, a faint orange wash along the passage walls that she could see past Mother's shoulder through the gap.
+Kesh heard them before anything else. The clank of the cage at the bottom of the stair, far off. Then their feet in the passage, many of them, coming slowly. Then their lights, a faint orange wash along the passage walls that she could see past Mother through the gap.
 
-Mother lay across the mouth of the domed room the way she had lain all through the dim time. Her torn wing was folded loose along her side. The flap of her jaw had stopped bleeding in the night and gone dark and stiff, and she breathed slow and deep, and her eyes were open.
+Mother lay across the opening of the domed room as she had lain all through the dim time. Her torn wing was folded loose along her side. The flap of her jaw had stopped bleeding in the night and gone dark and stiff, and she lay slow and deep, and her eyes were open.
 
-When the lights came, she lowered her head. She put her chin flat on the stone, and her eyes went half closed, and every part of her went still.
+When the lights came, she lowered herself. She set her face flat on the stone, and her eyes went half closed, and every part of her went still.
 
 Kesh knew that stillness. It was the stillness Mother used at the pool, before the plated swimmer came up. It was a waiting.
 
-Kesh lay flat behind her shoulder and waited too.
+Kesh lay flat behind her and waited too.
 
 ---
 
 The humans stopped at the fork.
 
-Kesh could smell them there. Sweat and oil and iron and the burned stink of their lights, and the bent human's smell, sour and old, and under them, faint, the dry dust smell of the small one. She was there. Kesh lifted her nose and breathed her in, and her breath went out of her in a small soft sound before she could stop it.
+Kesh could smell them there. Sweat and oil and iron and the burned stink of their lights, and the bent human's smell, sour and old, and under them, faint, the dry dust smell of the small one. She was there. Kesh lifted her nose and drew her in, and a small soft sound slipped out before she could stop it.
 
 Mother's tail twitched. Once. Kesh went silent.
 
 Then the humming started.
 
-It came up through the stone of the domed room floor, into Kesh's belly and her chest and the roots of her teeth. It was the same hum as the lines in the gallery, but closer, and it set her scales prickling all along her back.
+It came up through the stone of the domed room floor, into Kesh's belly and along her scales. It was the same hum as the lines in the gallery, but closer, and it set her prickling all along her sides.
 
-Rook got up and turned in a circle and lay down again with his head under his foreleg. Wisp went up the wall of the domed room and pressed herself into a seam near the roof.
+Rook got up and turned in a circle and lay down again with his face under his foreleg. Wisp went up the wall of the domed room and pressed herself into a seam near the roof.
 
 Mother did not move at all. Only her nostrils opened wide, and closed.
 
@@ -42,9 +42,9 @@ It started under Mother.
 
 Kesh felt it come up through the stone, a shiver first, then a long grinding lurch, and the domed room swayed around her the way it had swayed on the day the mountain fell. Grit came down from the roof. A piece of the dark seam broke off beside Wisp and fell and shattered. Rook cried out.
 
-Mother's head came up off the floor.
+Mother came up off the floor.
 
-She made the short hard sound, the one that meant flat, down, still, and the three of them went flat, and she put her body over them. Kesh pressed her face into the stone and felt Mother's weight come down along her back, and the roar went on and on around them.
+She made the short hard sound, the one that meant flat, down, still, and the three of them went flat, and she put her weight over them. Kesh pressed her face into the stone and felt Mother come down along her, and the roar went on and on around them.
 
 And under it, from beyond the gap, from the fork, a human scream.
 
@@ -52,9 +52,9 @@ High and short. Then a long sliding crash of rock. Then the humans shouting, all
 
 The roar faded. The swaying stopped. The grit stopped falling.
 
-Mother lifted her body off them slowly. Kesh came up out from under her with her crest flat and her heart going.
+Mother lifted off them slowly. Kesh came up out from under her with her crest flat and her heart going.
 
-Out at the fork, the humans were still shouting. Their feet went back and forth. Then they were moving, all of them, away, back up the passage toward the gallery, their lights swinging and shrinking. Kesh heard the bent human's voice and the gray-faced one's, loud and harsh, one against the other.
+Out at the fork, the humans were still shouting. Their feet went to and fro. Then they were moving, all of them, away, up the passage toward the gallery, their lights swinging and shrinking. Kesh heard the bent human's voice and the gray-faced one's, loud and harsh, one against the other.
 
 Then they were gone, and the hum of the line was still there, and the domed room was quiet.
 
@@ -62,7 +62,7 @@ Then they were gone, and the hum of the line was still there, and the domed room
 
 Wisp found the new crack first.
 
-It had opened at the back of the domed room, where the floor met the wall. It was a black slot as wide as Kesh's body, running down and away into the rock at a steep slant. Cold air came up out of it. Wisp stood over it with her head down, breathing, and then she looked at Kesh.
+It had opened at the far wall of the domed room, where the floor met the stone. It was a black slot as wide as Kesh, running down and away into the rock at a steep slant. Cold air came up out of it. Wisp stood over it, drawing the air, and then she looked at Kesh.
 
 Kesh went and put her nose to it.
 
@@ -70,25 +70,25 @@ Stone. Water, somewhere far down. Fresh dust, sharp, from the new break. The gre
 
 And the small one.
 
-It came up the crack on the cold air, faint and clear. Her dry dust smell. Blood with it, fresh. And the warm burned sweetness of the brown lumpy thing, so strong that Kesh's mouth filled with water.
+It came up the crack on the cold air, faint and clear. Her dry dust smell. Blood with it, fresh. And the warm burned sweetness of the brown lumpy thing, so strong that Kesh's tongue went wet.
 
 She was down there. Alone. Kesh could hear nothing else down there with her. No other feet. No voices.
 
-Kesh looked back at Mother.
+Kesh turned to Mother.
 
-Mother had lain down again across the gap with her head toward the passage and the humming line. Her eyes were closed. Her sides went in and out, slow.
+Mother had lain down again across the gap, facing the passage and the humming line. Her eyes were closed. Her sides went in and out, slow.
 
 Kesh went down the crack.
 
 ---
 
-It was steep and it was narrow, and the walls were fresh broken and sharp. She went head first, braced with all four feet, sliding where she could not climb. Twice the rock shifted under her and she froze until it stopped. Wisp came behind her for a little way and then stopped, high up, and stayed there, a pale shape against the dark, watching.
+It was steep and it was narrow, and the walls were fresh broken and sharp. She went first, braced with all four feet, sliding where she could not climb. Twice the rock shifted under her and she froze until it stopped. Wisp came behind her for a little way and then stopped, high up, and stayed there, a pale shape against the dark, watching.
 
 The crack turned. It leveled out. It opened into a longer crack, running across it, with high walls and a floor of broken stone and pale moss.
 
 At the bottom of the slant something lay on the stones. It was flat and square, made of many thin layers pressed together, and it smelled so strongly of the small one that Kesh stopped beside it. She put her nose to it.
 
-It fell open under her breath. The thin layers were covered in dark marks, lines and curves, and on one of them was a shape that Kesh's eyes went over and over without finding a kind for it.
+It fell open under her. The thin layers were covered in dark marks, lines and curves, and on one of them was a shape that Kesh's eyes went over and over without finding a kind for it.
 
 A long body. A crest. A notch.
 
@@ -110,60 +110,58 @@ She took one step forward.
 
 The knife came up.
 
-The small one made a sound. It was not loud. It was a low, shaking sound, the shape of the *Stay* sound, and she held the knife out with her arm straight, and her breath went fast and short.
+The small one made a sound. It was not loud. It was a low, shaking sound, the shape of the *Stay* sound, and she held the knife out with her arm straight, and the air went fast and short off her.
 
 Kesh took another step.
 
 She could smell the blood on the small one's face now. Up close, it was the same as any blood. She could hear the small one's heart. It was going fast, very fast, like a hare's.
 
+This was the smell from the stair, from the Thaw before. The small one had not thrown a stick then. She held the knife, and she did not throw it.
+
 And Kesh was full.
 
-Her belly was still tight from the barking animal. Her body did not want meat. It wanted the other thing, the sweet smell, which was not on the small one at all but on a pouch at her side, a canvas thing tied to her belt. Kesh's head turned toward it before she meant it to.
+Her belly was still tight from the barking animal. She did not want meat. She wanted the other thing, the sweet smell, which was not on the small one at all but on a pouch at her side, a canvas thing tied to her belt. Kesh turned toward it before she meant to.
 
-The small one saw her head turn.
+The small one saw her turn.
 
-She stopped making the sound. She looked down at her belt, and back at Kesh. Then, slowly, with her free hand, never taking her eyes off Kesh, she reached down and untied the pouch.
+She stopped making the sound. She glanced at her belt, then at Kesh. Then, slowly, with her free hand, never taking her eyes off Kesh, she reached down and untied the pouch.
 
 She held it out.
 
 It hung from her fingers. It swung a little. The sweet smell came off it in a warm cloud.
 
-Kesh looked at it, and at the hand, and at it again.
+Kesh looked at it, and at the offering, and at it again.
 
-Then she stepped in, close, closer than she had ever been to a human, so close she could feel the warmth of the small one's breath on her crest. She took the pouch in her teeth.
+Then she stepped in, close, closer than she had ever been to a human, so close she could feel the warmth of the small one on her crest. She took the pouch.
 
 The small one's fingers let go.
 
-Kesh backed away. One step. Two. The pouch swung from her jaws. The small one's knife hand had come down onto her knee, and she sat there with her mouth open, breathing, and watched.
+Kesh backed away. One step. Two. The pouch swung from her. The small one's knife had come down onto her knee, and she sat there, watching.
 
-Kesh turned around and went back up the crack.
+Kesh turned around and went up the crack.
 
 ---
 
-She came up out of the slot into the domed room with the pouch in her mouth and her legs shaking from the climb.
+She came up out of the slot into the domed room with the pouch and her legs shaking from the climb.
 
 Wisp was waiting at the top. Rook came over at once with his nose out, smelling, his tail going.
 
 Kesh dropped the pouch on the floor and tore it open with her foreclaws. There were two round brown things inside, each as big as her forefoot, wrapped in cloth, and a pale hard lump that smelled of milk.
 
-She took one of the brown rounds in her jaws and tore it in half and pushed one half at Rook and one half at Wisp, and they fell on it, and she put her face into the torn cloth and ate the crumbs.
+She took one of the brown rounds and tore it in half and pushed one half at Rook and one half at Wisp, and they fell on it, and she put her face into the torn cloth and ate the crumbs.
 
-Sweet. Warm. Deep in her mouth.
+Sweet. Warm. Deep.
 
 Then a shadow came over her.
 
-Mother was standing. She had got up from the gap without a sound. She stood over the three of them with her torn wing held out from her side and her head low, and her nostrils were working. Kesh heard them. Short sharp breaths, one after another.
+Mother was standing. She had risen from the gap without a sound. She stood over the three of them with her torn wing held out from her side and her face low, and her nostrils were working. Kesh heard them. Short sharp pulls of air, one after another.
 
 She was smelling Kesh's face.
 
 She was smelling the small one on it.
 
-Mother's crest came up. It came up slowly, every spine of it, until it stood stiff along her neck. A sound came out of her chest, so low that Kesh felt it more than heard it.
+Mother's crest came up. It came up slowly, every point of it, until it stood stiff. A sound rose from her, so low that Kesh felt it more than heard it.
 
-Then she lifted her head and turned it, slowly, toward the black slot at the back of the domed room.
+Then she turned, slowly, toward the black slot at the far wall of the domed room.
 
-And far above them, through the rock, through the roof of the domed room and the gallery and the mountain, there came a new sound. A ring of iron on stone.
-
-Then another.
-
-Then another.
+And far above them, through the rock, through the roof of the domed room and the gallery and the mountain, iron rang on stone. The ring came again, and again, a steady cutting that did not stop.

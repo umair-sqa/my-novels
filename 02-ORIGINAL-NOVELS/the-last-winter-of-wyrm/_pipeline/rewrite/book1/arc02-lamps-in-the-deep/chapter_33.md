@@ -4,7 +4,7 @@
 
 The assembly hall in Hearthmere had been built for a hundred people, and on the morning of the charter hearing there were nearly three hundred in it.
 
-Edda came in late, on her crutch, with her leg in its splint and her book under her arm, and had to stand at the back. Every bench was full. People stood along the walls under the tall narrow windows, and in the doorways, and on the gallery stair.
+Edda came in late, on her crutch, with her leg in its splint and her book under her arm, and had to stand at the rear. Every bench was full. People stood along the walls under the tall narrow windows, and in the doorways, and on the gallery stair.
 
 The air was thick with wet wool and pipe smoke and the smell of the rushes on the floor. It had rained all the way from Brackenford, and it was still raining, a steady gray drumming on the slates high overhead.
 
@@ -12,7 +12,7 @@ She knew some of the faces. Brackenford merchants in good coats, sitting togethe
 
 And on the left side of the hall, in a dense dark block, the hill people. Shepherds and farmers from the high pastures. Charcoal burners. Men from Reedwater with their sleeves rolled. Men from Ashbarrow.
 
-Her brother Rafe was among them. He saw her and lifted his chin, once, and looked away.
+Her brother Rafe was among them. He saw her and turned away.
 
 ---
 
@@ -54,9 +54,9 @@ Fenn wrote. "Ashbarrow."
 
 Rafe stood up.
 
-He had grown over the winter. He was broader in the shoulders, and there was a scar along his jaw that had not been there at harvest. He held his cap in both hands.
+He had grown over the winter. He was broader now, and there was a scar along his face that had not been there at harvest. He held his cap in both hands.
 
-"Rafe Marr. Ashbarrow." He did not look at Edda. "We lost forty-one sheep this past winter to the dragon and her young. Forty-one. And two cows. We set blades for her on the old track, and she walked through them, and she's still walking."
+"Rafe Marr. Ashbarrow." He did not turn toward Edda. "We lost forty-one sheep this past winter to the dragon and her young. Forty-one. And two cows. We set blades for her on the old track, and she walked through them, and she's still walking."
 
 He turned the cap in his hands. "We don't want a charter. We don't want the Company in our water and on our pastures for twelve years. We want her dead. Her and her young. Kill them now, while she's hurt, and be done."
 
@@ -66,7 +66,7 @@ The left side of the hall stamped its feet on the boards. It went on a long time
 
 "The Company," said Varro, "is asking to operate the site. What becomes of the animal is a matter of safety." She paused. "We would prefer not to destroy something so valuable. But we will not risk men for sentiment."
 
-Fenn looked at her for a long moment. Then he looked down at the map, and at his notes.
+Fenn studied her. Then he bent to the map, and to his notes.
 
 "There is a surveyor," he said. "Marr. Edda Marr. Is she here?"
 
@@ -74,7 +74,7 @@ Fenn looked at her for a long moment. Then he looked down at the map, and at his
 
 Edda went up the hall on her crutch with three hundred people watching her.
 
-It was a long way. The boards were wet from boots. Her crutch slipped once and a delver on the end of a bench put out a hand and steadied her elbow. She reached the front and stood beside Varro, a little apart, and Fenn looked down at her over the edge of the table.
+It was a long way. The boards were wet from boots. Her crutch slipped once and a delver on the end of a bench put out a hand and steadied her elbow. She reached the front and stood beside Varro, a little apart, and Fenn peered at her over the table.
 
 "This is your map."
 
@@ -114,13 +114,13 @@ The hall went quiet.
 
 "Tell it."
 
-She told it. She told it plainly, the way she had written it, with her eyes on the book. The crack. The dark. The click on stone. The knife. The pouch. The second night. The bread on the stone an arm's length from her foot. The young one lying down at the edge of the light.
+She told it. She told it plainly, as she had written it, with her eyes on the book. The crack. The dark. The click on stone. The knife. The pouch. The second night. The bread on the stone an arm's length from her foot. The young one lying down at the rim of the light.
 
 When she finished, nobody in the hall said anything at all.
 
 Then Rafe's voice, from the left side, low and hard. "It was after the bread."
 
-"Yes," said Edda. She looked at him for the first time. "It was. And I couldn't stand, Rafe. And it was the size of one of Holloway's hounds, and I had a knife the length of my hand. If it had wanted me, it could have had me."
+"Yes," said Edda. She faced him for the first time. "It was. And I couldn't stand, Rafe. And it was the size of one of Holloway's hounds, and I had a knife the length of my hand. If it had wanted me, it could have had me."
 
 She closed the book.
 
@@ -128,7 +128,7 @@ She closed the book.
 
 ---
 
-Fenn sat with his chin on his ink-stained hand.
+Fenn sat with his ink-stained hand under his face.
 
 Then he took a clean sheet and began to write. He wrote steadily, without stopping, while the hall shifted and whispered and the rain drummed on the roof. When he was done, he sanded the sheet and shook it and held it up.
 
@@ -138,19 +138,19 @@ The merchants began to stir. Fenn raised a hand.
 
 "With these conditions. The Company does not own the basin, the water, the grazing, or the living things within the bounds. It will monitor the water of the lower stream and answer for proven damage to the mill and the wells of Reedwater within the year.
 
-It will not extract from any chamber marked by its own surveyor as a breeding chamber, during any breeding period its own surveyor records." He looked over the sheet at Varro. "And it will not destroy the dam or her young except in the immediate defense of life."
+It will not extract from any chamber marked by its own surveyor as a breeding chamber, during any breeding period its own surveyor records." He tapped the sheet toward Varro. "And it will not destroy the dam or her young except in the immediate defense of life."
 
 Varro did not move. "Warden. With respect. A breeding clause is written for fisheries and rookeries. This animal has killed six of our men."
 
-"Then the Company may decline the charter." Fenn set the sheet down. "In which case the March closes the Cinderfall under the emergency provision, for collapse with loss of life, which you have now had twice. I post a garrison at the rift, and no one goes down that stair until Stonewake sends me a Factor who will sign." He looked at her over his ink-stained fingers. "Your choice, Factor."
+"Then the Company may decline the charter." Fenn set the sheet down. "In which case the March closes the Cinderfall under the emergency provision, for collapse with loss of life, which you have now had twice. I post a garrison at the rift, and no one goes down that stair until Stonewake sends me a Factor who will sign." He held her gaze over his ink-stained fingers. "Your choice, Factor."
 
 The left side of the hall erupted.
 
 Men were on their feet. Rafe was shouting. Holm was shouting. Somebody threw a cap. The garrison men along the wall stepped forward, and Fenn sat at his table and let it go on, and went on writing, and did not look up.
 
-Varro stood very still. Then she turned her head and looked at Edda.
+Varro stood very still. Then she turned her head toward Edda.
 
-There was nothing in her face at all. She looked at Edda for a long moment, the way she had looked at the map in the Company office a year ago. Then she bowed to the warden, once, short, and said, "The Company accepts."
+There was nothing in her face at all. She held Edda the way she had held the map in the Company office a year ago. Then she bowed to the warden, once, short, and said, "The Company accepts."
 
 ---
 
@@ -164,21 +164,21 @@ Varro came out and stopped beside her.
 
 "No. He gave it to you." Varro pulled on her gloves, one finger at a time. "Which means that from today, any chamber you write down as a breeding chamber is closed to my delvers. And any chamber you don't write down is open."
 
-She settled the second glove. "You'll come back to Brackenford with me. You'll have a desk in the office and a wage, and the title of recorder. And you'll go down again as soon as that leg will hold you."
+She settled the second glove. "You'll come to Brackenford with me. You'll have a desk in the office and a wage, and the title of recorder. And you'll go down again as soon as that leg will hold you."
 
 "And if I write the nest down?"
 
-"Then you'll write it down. In ink. In the Company's book." Varro looked at her. "I'd think very hard about what you write in that book, Marr. A lot of people are going to want to read it."
+"Then you'll write it down. In ink. In the Company's book." Varro faced her. "I'd think very hard about what you write in that book, Marr. A lot of people are going to want to read it."
 
-She turned to go, and turned back.
+She turned to go, and stopped.
 
 "And you heard the warden. The Company may not destroy them." She smiled, very slightly. "He said nothing at all about taking them."
 
 She walked away across the wet square toward the Company coach.
 
-Edda stood under the eaves a while longer. Then she felt someone at her shoulder, and turned, and it was Rafe.
+Edda stood under the eaves a while longer. Then she felt someone at her side, and turned, and it was Rafe.
 
-His jaw was tight. The new scar on it stood out white.
+His face was tight. The new scar on it stood out white.
 
 "You took its side," he said.
 
@@ -188,4 +188,6 @@ His jaw was tight. The new scar on it stood out white.
 
 "I know."
 
-"Then know this too." He looked up the valley, east, toward the mountains he could not see through the rain. "Ashbarrow won't wait for the warden's paper. Or the Company's. We'll go up when the snow's off the high pasture." He turned to go. "We'll go up with the blades, and we'll go up with fire, and we'll do it ourselves."
+"Then know this too." He faced the valley, east, toward the mountains he could not see through the rain. "Ashbarrow won't wait for the warden's paper. Or the Company's. We'll go up when the snow's off the high pasture." He turned to go.
+
+"We'll go up with the blades, and we'll go up with fire, and we'll do it ourselves."
