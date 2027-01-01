@@ -18,19 +18,13 @@ The boy went off with his forty behind him into the dusk. The grass of the plain
 
 The old bull had come up out of his own grave two autumns before. He rooted like a tree, and he had died like one, down to the ground and no further. Kenzō had set the stone on that mound with his elbows. The first evening he saw those horns against the sky, he had sat down in the road.
 
-Eight rings a night. Three hundred and twenty people, sitting in circles on the root ground from dusk to dawn with their palms flat on the earth, while the Kindlers walked among them and the medics watched their faces and the stars turned overhead.
-
-In the morning they went home through the gate, yawning, and some of them could make a leaf spin on their palm and some could only feel the warmth in their fingers and wonder at it.
-
-It had been like that every night since the end of May. Kenzō had counted every one of them through.
+Eight rings a night. Three hundred and twenty people, sitting in circles on the root ground from dusk to dawn with their palms flat on the earth. It had been like that every night since the end of May.
 
 ---
 
 At the ninth hour he walked the rings.
 
 He did it every night, because the medics were tired by then and the Kindlers were more tired, and a third pair of eyes did no harm. He went with a covered lamp, along the paths Masu's crew had cut through the grass, and he stopped at each ring and stood a while outside the circle without speaking.
-
-In the third ring a fisherman from the Mist was crying silently with his eyes shut and his palms pressed down hard, which happened, and which the medics left alone. In the fifth a woman had fallen asleep sitting up. The Kindler there, a Sand woman with a scarred chin, had her hand on the back of a boy's neck and was breathing slow with him.
 
 Between the fifth ring and the sixth, Kenzō stopped and crouched and put his left palm on the ground.
 
@@ -59,8 +53,6 @@ Bean plants, pulled up whole. The pods were small and pale and half of them were
 Kenzō picked up one of the plants and turned it in his left hand. The roots were thin and brown and broke when he touched them.
 
 "The goats won't graze near the rings," said a woman at Gonpei's shoulder. Kumi, she was called; she kept the goats. "They walk round the edge. They won't put a foot inside. My best nanny went in once after a lamb, and came out, and she's been dry since."
-
-"The bull doesn't come down to the river now," somebody else said from the back. "Every evening since he came back, he's drunk at the bend. He hasn't been down since June."
 
 Kenzō set the bean plant back in the basket.
 
@@ -100,7 +92,7 @@ Gonpei turned his hat round once in his hands.
 
 He said it before he had decided to, and the headman lifted his head and looked at him. Kenzō made himself look back.
 
-"Shikamaru has the figures," he said. "Every month it takes twice the people. By winter we'll need four times the ground we're sitting on tonight. By next summer, sixteen. The land's white roots can take maybe three rings a night before the trees start dropping their leaves. That's already happening. This plain is the biggest sage ground we've got."
+"Shikamaru has the figures," he said. "Every month it takes twice the people. This plain is the biggest sage ground we've got."
 
 "Then you've got a problem," Gonpei said, "and it's yours, and you're making it mine."
 
@@ -124,9 +116,7 @@ Kumi, beside him, was looking at the table with her mouth pressed thin.
 
 "Mine might," she said.
 
-It still came to four rings a night, where they had run eight. Shikamaru wrote the figure on his slate and drew a box round it and sat back.
-
-"We're short," he said. "Half short. From next month on, and getting worse."
+It still came to four rings a night, where they had run eight. Shikamaru wrote the figure on his slate and drew a box round it. Nobody at the table needed it read out.
 
 ---
 
@@ -141,8 +131,6 @@ Kenzō stood in the red dust and looked up at the mountain, where the old hive g
 "How much did the rock give this month?" he said.
 
 Tetsuji's jaw worked.
-
-"Less," he said.
 
 ---
 

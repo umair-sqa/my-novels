@@ -42,7 +42,7 @@ Sasuke's hand went still against his hip.
 
 "So distance doesn't help," said Kakashi.
 
-"Three stations a long way apart. He sent all three back." Shikamaru took up the chalk and made marks on the slate. "One attack, one return. Two attacks, two returns. Every one bigger. If we put every shinobi on the ring behind one jutsu, we'd hand him the biggest return in history and he'd drop it on us."
+"No." Shikamaru took up the chalk. "If we put every shinobi on the ring behind one jutsu, we'd hand him the biggest return in history and he'd drop it on us."
 
 "Then we stop throwing things at him," said Naruto.
 
@@ -52,7 +52,7 @@ Sasuke's hand went still against his hip.
 
 Sasuke came off the wall. "Get to the point."
 
-"The rod holds what's thrown one breath and then gives it back. We need something that reaches him without giving the rod anything to hold." Shikamaru turned to the old man at the far end. "Ishiki. What's next?"
+"We need something that reaches him without giving the rod anything to hold." Shikamaru turned to the old man at the far end. "Ishiki. What's next?"
 
 ---
 
@@ -91,14 +91,6 @@ He lifted his right hand. A thin line of lightning crawled up out of his knuckle
 Lee's shoulders came up. "Then we strike with our bodies."
 
 "That's the idea."
-
-Shikamaru drew a circle on the slate. "And then what? A hundred people with fists and swords round him at once? He can still defend himself. We don't know how strong he is just as a body."
-
-"Strong," said Ishiki.
-
-"How strong?"
-
-The old monk thought about it. "Strong enough that most of your strongest would not move him a step."
 
 ---
 

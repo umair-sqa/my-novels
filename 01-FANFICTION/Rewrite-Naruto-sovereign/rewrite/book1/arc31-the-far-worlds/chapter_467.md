@@ -172,10 +172,10 @@ The rope pulled again.
 
 She thought of the roof of the shed, the salt warm under her back on summer nights, Suzu lying beside her counting the strange stars out loud in a whisper and getting the number wrong on purpose so Hisame would correct her.
 
-She thought of the first glacier, in that first spring, and how frightened she had been, and how afterward Suzu had sat by her bed for a week and read her the harbor master's dull reports in a solemn voice until she laughed. She thought of her mother's hands, which she barely remembered, cold and kind.
-
 Above her, through the green, she could see the light of the surface. It had gone from gray to gold. The sun was coming up over Saltglass. The island was level.
 
 She hung there in the cold, with her hands on the salt and the Glass Tide's water holding her gently from behind, and she watched the light.
 
 The rope pulled a third time, hard, and then went slack.
+
+Something broke the gold above her. Two boots, a coat spreading, a dark head turning to look down. Suzu was coming down the rope, hand over hand.

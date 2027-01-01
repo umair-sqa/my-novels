@@ -8,8 +8,6 @@ Then he sat down on the stool outside the bars and opened his notebook on his kn
 
 It was the twelfth night of the watch and his third turn at it. Shikamaru had set the schedule himself, in pencil, on the back of a supply sheet pinned to the yard door. Two to a shift, four hours each, round the clock.
 
-Toki's name was on it three times, between Minato's and Gai's. He had asked for it. Shikamaru had studied him over the sheet with his tired eyes, and then written him in.
-
 His partner tonight was a Purple named Bunta, from Akane's watch, who sat at the top of the stairs by the yard door and was asleep by eleven.
 
 Toki let him sleep.
@@ -19,8 +17,6 @@ Toki let him sleep.
 Momoshiki was worse.
 
 Tane had said so at the change of shift, standing in the yard with her green book under her arm and the lamp light making deep lines down her face. The wound in his side had closed. The fever hadn't.
-
-He had stopped eating the porridge on the twentieth, the day the letter came back from Greenreach, though he had listened to it read out, and said the name over to himself twice, and then turned his face to the wall.
 
 "It's the seals," Tane had said. "I think. His kind live on what they draw in. He drew through his palms. Now he can't." She had rubbed her eyes. "Karin won't take them off and I wouldn't ask her to. So he's starving, and there's nothing I can put in a bowl that will feed him."
 
@@ -60,7 +56,7 @@ Toki looked down at his notebook.
 
 ---
 
-He had been asked that question a hundred times. By Cloud's own instructors, when he was nine, and could outrun the twelve-year-olds. By the Raikage, at fourteen, in the big room with the open roof, after the accident with the storm line that had left the burn up his neck. By Shikamaru, in March, with the stopwatch. By Kakashi, two weeks ago, in the Gate Hall.
+He had been asked that question a hundred times. By the Raikage, when he was fourteen, after the accident with the storm line that had left the burn up his neck. By Kakashi, two weeks ago, in the Gate Hall.
 
 He gave the same answer every time, and every time it was the true one.
 
@@ -70,7 +66,7 @@ He gave the same answer every time, and every time it was the true one.
 
 "The lightning went into me when I was fourteen. It didn't go back out. It's in my legs and my lungs and my heart. The healers said it should have killed me. It didn't. It stayed." He touched the burn on his neck, without thinking. "So I go."
 
-For a while the young one on the cot was silent. His eyes had gone up to the ceiling, to the thirty-one bricks of the arch, and his ribs rose in small quick pulls, and Toki counted them. Eleven. Twelve. Thirteen.
+For a while the young one on the cot was silent. His eyes had gone up to the ceiling, to the bricks of the arch, and his ribs rose in small quick pulls.
 
 "My grandmother," said Momoshiki, "would have wanted you."
 
@@ -86,11 +82,9 @@ Toki closed the notebook.
 
 Toki didn't move.
 
-He sat on the stool with the closed notebook on his knee. His eyes went over the prisoner through the bars: the boards, the gold chains over each palm, Minato's black rings of script round each shut eye. Then the four bands round the door frame. Then up the twelve steps to Bunta's boots, still and slack at the top.
+He sat on the stool with the closed notebook on his knee. His eyes went over the prisoner through the bars: the boards, the gold chains over each palm, Minato's black rings of script round each shut eye. Then up the twelve steps to Bunta's boots, still and slack at the top.
 
 "I can't take anything," said Momoshiki. "Look at me. I can't take water. I'm dying, Cloud. Tonight, I think. Before your shift ends." He breathed. "Come here. I want to see your face. I've been looking at the wall for twelve days."
-
-Toki weighed it, and kept weighing it, while the lamp ticked on its hook.
 
 Then he stood up, and took the key off its nail by the lamp, and unlocked the barred door, and stepped through it into the cellar. The script round the frame hummed against his skin as he passed. He crouched down by the cot.
 
@@ -138,7 +132,7 @@ Momoshiki smiled, very slightly, at the thirty-one bricks.
 
 The ringed eyes didn't move from the bricks. "Whoever comes looking," said Momoshiki. "They'll want to know where I went. Somebody always comes."
 
-His chest went down. Toki waited for it to come up. He waited a long time, crouched by the cot, with the warm mark in his palm and his own heart going very fast and very steady in his chest, the way it always went. He counted. Ten. Twenty. Forty.
+His chest went down. Toki waited for it to come up. He counted. Ten. Twenty. Forty.
 
 It didn't come up.
 
@@ -159,8 +153,6 @@ He told her he had gone in at the end because the prisoner had asked to see a fa
 Tane studied his face in the lamplight, her gray hair loose round her shoulders, for longer than he had words for. Then she picked up her bag and went down the cellar steps.
 
 Toki stood in the yard.
-
-He would write it up for Shikamaru before dawn. He would write it out a second time, as he wrote everything out a second time, in a clean copy for the Raikage. He knew already what would be in both copies. The time. The words. The broken horn on the pillow.
 
 In all his years as Cloud's envoy he had never held back a single line from either copy, about anything, for anyone. That was the bargain he had made with the Raikage and with Shikamaru both, out loud, the first week, and it was why either of them trusted a single line he wrote.
 

@@ -4,13 +4,7 @@
 
 ---
 
-Tsugumi had been in the dark for eleven years, and she knew it better than other people knew their own kitchens.
-
-The cell at the bottom of the Well had been six paces by four. She had counted it the first night, on her hands and knees, by touch. The second night she had counted the stones in each wall.
-
-The third night she had counted the drops of water that fell from a crack in the ceiling into a puddle by the door, and how many breaths there were between drops, and how many drops there were between the footsteps of the guard on the stair above.
-
-After a year she had known the dark completely. After two she could hear a rat change its mind. After five she had stopped being afraid of it, because there was nothing in the dark she did not already know.
+Tsugumi had been in the dark for eleven years, and she knew it better than other people knew their own kitchens. After a year in the cell at the bottom of the Well, she could hear a rat change its mind. After five she had stopped being afraid, because there was nothing in the dark she did not already know.
 
 In her last spring there they had moved her, to a cell on the far side of the rock. Haruka had tapped on an empty wall for a month and decided she was dead. So when the rescue came, in the summer of year three, Tsugumi only heard it.
 
@@ -30,9 +24,7 @@ The light had hurt. That was what she remembered most, after the counting. Lamps
 
 She had put her arm over her face. The woman with the mallet, whose name was Saeko, had stopped on the stair and set her down on a step and sat beside her, and waited, saying nothing for once, until she could bear it.
 
-Then she had told her to count the steps if it helped. As if she needed telling. She had counted them anyway, out loud, so the woman would hear, and somewhere around the fortieth step Saeko had started counting with her, in a terrible hoarse whisper, and got two of them wrong, and Tsugumi had very nearly laughed.
-
-It would have been her first laugh in eleven years. She had held it back out of pride, and regretted it since. She had counted the steps. Sixty-one from the cell to the first lamp. She still remembered the number.
+She had counted the steps on the way up, out loud, and somewhere around the fortieth Saeko had started counting with her, in a terrible hoarse whisper, and got two of them wrong, and Tsugumi had very nearly laughed. It would have been her first laugh in eleven years. She had held it back out of pride, and regretted it since.
 
 Station Nine was a much bigger room. That was all.
 
@@ -149,8 +141,6 @@ Halfway, the plate on the right flared red as she passed it, and Kanta's voice s
 "Tsugumi. Seventeen still standing. Nine at the back, fighting your six. Four at the door, drinking. Four between." A gasp. "Takeshi's down. He's breathing. Rin's got him."
 
 She had already known. Takeshi's knee had stopped clicking.
-
-"Seventeen," she said to the dark. "Thank you, boy."
 
 She kept going, hand over hand, silent as she could make herself.
 

@@ -6,7 +6,7 @@
 
 Hibiki had two hundred and eleven people still outside the cellars when the sky went white.
 
-She knew the number exactly because she had been counting all morning. Three thousand and forty settlers on Greenreach's roll. Two thousand eight hundred and twenty-nine through the cellar doors. Two hundred and eleven still on the slope, in a long untidy line, with their children and their baskets and their goats.
+She knew the number exactly because she had been counting all morning. Two hundred and eleven, in a long untidy line, with their children and their baskets and their goats.
 
 Somebody had brought a goat. Of course somebody had.
 
@@ -22,17 +22,13 @@ The line kept moving. A woman at the front had stopped to stare. Her husband too
 
 The cellars had been Hibiki's idea, four years ago.
 
-Greenreach had good soil and too much rain, and in the first two winters half the barley had rotted in the barns. So she had sat down with Tane and the settlement elders and a pile of drawings.
-
-Together they had worked out root cellars: long low rooms cut back into the hillside under the houses, lined with fired brick, with thick wooden doors and drains in the floors. Eleven of them in a row along the slope. Dry and cool and dark, and big enough to hold a year's grain.
+She and Tane and the settlement elders had worked them out together: long low rooms cut back into the hillside under the houses, lined with fired brick, with thick wooden doors and drains in the floors. Eleven of them in a row along the slope, big enough to hold a year's grain.
 
 Big enough, it turned out, to hold three thousand people standing shoulder to shoulder, if nobody minded being close.
 
 Nobody minded. She had drilled it twice in the autumn, after the war register went round. Both times the settlers had grumbled. Both times they had done it.
 
-Now she stood on the slope above the cellar mouths with her slate and her chalk and her wet hair stuck to her face, and counted them in.
-
-"Two hundred and four," she said under her breath. "Two hundred and three."
+Now she stood on the slope above the cellar mouths with her slate and her chalk and her wet hair stuck to her face, and called them in.
 
 At the nearest door, Nanami stood with her spear grounded and her other hand waving people through. The Purple's coat was soaked black with rain, and she had a long scratch down one cheek from something earlier that morning. She caught Hibiki's eye and raised her chin.
 
@@ -152,15 +148,11 @@ Hibiki ran down the line.
 
 She grabbed a little girl by the hand and pulled her the last twenty yards to cellar nine and pushed her in through the door. She turned and grabbed an old woman and half-carried her. She shouted at a man with a goat to leave the goat. He would not leave the goat. She left him to it.
 
-"Thirty," she gasped, to no one. "Twenty-six. Twenty."
-
 The Purples were pushing doors shut along the row. Cellar one. Two. Three. The heavy wooden doors swung closed on their great iron hinges and the bars dropped into their brackets on the inside, one after another, a row of dull thuds.
 
 The Swarmers were in the lower field now. She could see their faces.
 
 They had no faces. Only smooth white curves where the faces should be, and on some of them, low on the head, a mouth.
-
-"Ten," Hibiki said.
 
 The man with the goat went through the door of cellar eleven. The goat went with him. Nanami's Purple swung the door after them and dropped the bar.
 

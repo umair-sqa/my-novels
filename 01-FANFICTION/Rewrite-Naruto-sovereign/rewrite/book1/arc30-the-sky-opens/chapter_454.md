@@ -18,8 +18,6 @@ Hibiki shook her head slowly. She had felt this before.
 
 Once, six years ago, on the first night anyone from the land had slept on Greenreach. She had been lying in a tent near the ring stone, unable to sleep, and the ground under her had rolled just like this, long and deep and slow.
 
-By the end of that summer Naruto had walked into the forest and laid his palm between its eyes, and come back covered in sap, laughing, saying it was the strongest thing he had ever lost an argument to.
-
 "It's the Bull," she said.
 
 Tane's eyes flicked up to her face. Then she went back to her stitching, faster.
@@ -86,6 +84,28 @@ Hibiki watched it disappear, swallowed whole. The silver bark closed over its gr
 
 All down the slope, the same.
 
+But not everywhere.
+
+Lower down, on the open ground in front of the barred doors, the saplings bent against the gray plates and slid off. Nobody had burned those Shells. There were no cracks in them for a root to find. They tore their feet out of the ground, one and then ten and then a whole rank of them, and they came on up the slope, straight for the Old Bull.
+
+"It can't get in!" Hibiki shouted. She had left the wall before she knew it. She ran out into the rain and waved the lamp over her head. "Akane! These ones! It can't get in!"
+
+Red light moved along the tree line. Then it came down the slope, fast.
+
+Akane came at the front of it with fire running off her blistered hands. Her Reds came behind her, a ragged dozen that could still stand, and on both sides of them, gray and silent, ran Kaito and his bone guards.
+
+"Hold them still!" Akane shouted.
+
+Kaito hit the first Shell low. A long white spike slid out of his forearm, and he drove it down through the thing's foot and into the earth behind, and he leaned on it. The blade-arm came round at his neck. He put up his other arm and took it on the bone.
+
+"Now," he said, through his teeth.
+
+Akane put both palms on the knee joint. The plate glowed and cracked. She snatched her hands back, and a root shot up through the mud as if it had been waiting for her, and went in.
+
+"Next!"
+
+They went along the rank like that. A bone guard to pin it. A Red to burn it. Hibiki ran ahead of them in the mud with the lamp, hunting for the plates that had no cracks in them, and wherever she stopped and swung the light, they came.
+
 ---
 
 Down at the water, the Drinkers tried to fight it.
@@ -109,8 +129,6 @@ They had tried to drink from something that drank deeper.
 It took until dawn.
 
 Hibiki stayed on the slope the whole time with her back against the door of cellar six. Sometimes she sat. Sometimes she stood. Once Tane put her head out and told her to come in, and she said no, and Tane took in the forest growing on the slope and went back in without another word.
-
-The Shells stopped coming up from the river a little after three. By four the slope was a forest, young silver trees standing close together from the cellar doors to the water, each one with something gray locked in its roots. By five the valley floor was the same, all the way down past the ford, past the barley fields, as far as she could see in the gray light.
 
 The Old Bull stood at the forest edge the whole time, head lowered, roots in the ground. It did not move. It only breathed, slow and deep, every few minutes.
 
@@ -141,8 +159,6 @@ Hibiki took it. It was a list, in Tane's sharp quick hand.
 *Reds: 6 dead, 9 wounded. Whites: 31 dead, 58 wounded. Purples: 2 dead, 4 wounded (Nanami among them, stitched, walking). Knights: 11 dead, 23 wounded. Bone guards: 0 dead, 2 wounded.*
 
 Under it, a total. Fifty dead. Ninety-six wounded.
-
-Hibiki read it twice. Her hand holding the sheet was perfectly steady. She could not make it shake if she tried.
 
 "The two Whites at the ford," she said. "Kaname's line. The ones who were breathing."
 

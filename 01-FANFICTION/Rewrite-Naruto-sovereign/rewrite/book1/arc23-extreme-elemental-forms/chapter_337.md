@@ -16,12 +16,6 @@ Under that, in smaller writing: *What else stays on?*
 
 "Seven things," said Akane.
 
-"Two of them are people nobody else can copy." He tapped the last two lines. "Naruto has a fox. Sasuke has those eyes. That leaves fists and blades, which everyone has and which he walked through in the meadow, and Suzu, and one man from Cloud who can't tell me how he does it."
-
-Akane read it again. Below them a White lost the line, a big farm girl from Greenreach, and her corporal said her name in a flat voice and she went back to the start of the chalk without a word.
-
-"Gai's on there," Akane said.
-
 "Gai's on there because nothing leaves Gai. He opens the gates and it all stays in his body until it tears him." Kakashi folded the chit along its old crease. "That's what I keep coming back to. The gates hold it in. The worn Susanoo holds it in. Suzu's frost held it in. The palm only gets what you throw away."
 
 Sasuke said, "The skin holds it in."
@@ -84,11 +78,7 @@ Suzu's jaw set. The skin crept down her ribs and down her thighs, unevenly, and 
 
 "Good," said Akane. "That's Red. Keep breathing."
 
-"I'm going to fall over."
-
-"Then fall over."
-
-She didn't. She stood in the full skin for a count of twenty, her lips pale, and Akane stood in front of her and counted it out loud.
+She stood in the full skin for a count of twenty, her lips pale, and Akane stood in front of her and counted it out loud.
 
 "Now dance water," Akane said.
 
@@ -124,11 +114,7 @@ The frost on her forearms was gone too. It was three weeks since anyone had seen
 
 ---
 
-Akane crouched down level with her.
-
-"Eyes on me."
-
-Suzu looked up. Her eyes were clear and her lips had gone blue.
+Akane crouched down level with her. Suzu's eyes were clear and her lips had gone blue.
 
 "Can you stand?"
 
@@ -149,8 +135,6 @@ Sasuke had stayed where he stood. His eyes had turned, both of them, the rings o
 "So it's useless," said Suzu, from the ground.
 
 "So it's ten breaths," said Kakashi. "On the quay you got one punch. Ten breaths is ten punches."
-
-She sat back on her heels and pushed her damp hair off her forehead. Her hands were shaking. She held them together in her lap to make them stop.
 
 "Do it again," said Akane.
 
@@ -195,8 +179,6 @@ Suzu stared at him.
 "The festival dances," said Akane slowly.
 
 "They're not for the festival." Naruto stood up and brushed the dust off the seat of his trousers with his right hand. He offered the plums round. Kakashi took one. "Sasuke built them. I always thought they were too pretty for him."
-
-Sasuke kept quiet. His eyes were on the yard, at forty Whites walking the chalk in their slow lines, and his face had gone still, as it went when he was counting something very large.
 
 Suzu got up off her knees. She swayed and Akane caught her elbow.
 

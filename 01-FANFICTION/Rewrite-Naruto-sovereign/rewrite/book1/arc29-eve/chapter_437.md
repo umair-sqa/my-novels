@@ -56,19 +56,9 @@ Ren came up with a brass tube wrapped in dark cloth and set it on its wooden sta
 
 "And I still can't say."
 
-"That's going to make for a short report."
-
-"Then you can write it."
-
-Shun hid a grin in his notebook.
-
 ---
 
 The tower was older than the shield ring, built back when the east road was a patrol route and the land was more empty ground than houses. Its foundation was old stone and its top floor was new timber, open on three sides so the watchers could see the sky without craning over the parapet. Somebody had scratched a cooking pot into the stone of the east wall. 
-
-Ren claimed it had been there when the tower was built. Shun claimed Ren had done it on a night shift. Neither had ever produced proof.
-
-Hotaru liked the tower better than the Gate Hall. Fewer people asked her for reports up here, and the sky did not care who had been named commander of what.
 
 She tried, again, what she had been trying for days: following one point alone.
 
@@ -154,45 +144,7 @@ Shun eyed the cold breakfast wrapped in cloth beside the chest. "That's another 
 
 ---
 
-The sun came over the mountains not long after.
-
-Below the tower, the land woke. Smoke rose from the east villages. Two supply carts crawled along the lower road with their drivers bundled in coats to the eyes. On the far side of the field, a company of Reds was going through its morning drill, and when the wind turned, Hotaru could hear them counting.
-
-She found Naruto before she meant to look for him. He stood by the medical yard's fence with the gray arm out of its sling, and Sakura faced him, fists set on her hips.
-
-"Again," Sakura said, faint and small at that distance.
-
-Naruto lifted the gray hand. The fingers closed halfway, slowly, and stopped.
-
-"I got farther that time!"
-
-"You got farther because you ignored it hurting."
-
-Hotaru watched them a moment longer. Four weeks ago he had put that hand's partner through the back of one of the Ten. Now he was being made to practice closing his fingers.
-
-Sasuke came into the yard. He stopped beside Naruto and said something that made Naruto laugh, and Sakura pointed both of them at the gate. Halfway to the gate, Sasuke tipped his head up toward the tower.
-
-Hotaru lifted two fingers off the rail.
-
-He lifted two back, and went on.
-
-She turned back to the sky.
-
----
-
-By midday the second reading was done. Ren had mounted the brass tube on a frame with a small marked wheel to keep the angle. Shun had drawn a clean chart.
-
-The nine had moved again. The middle point had slipped a hair south. The two at the ends of the curve had drawn closer in.
-
-"Three readings," said Hotaru.
-
-"Four." Ren tapped the chart. "I took one while you were watching the yard."
-
-"You didn't tell me."
-
-"I wanted to check it twice first."
-
-"Good."
+The sun came over the mountains not long after, and the land woke below the tower. In the medical yard Sakura was making Naruto practice closing the fingers of the gray hand. Sasuke, on his way past the fence, tipped his head up toward the tower, and Hotaru lifted two fingers off the rail. He lifted two back, and went on.
 
 A bird had come up from the north ridge watch the evening before with their own count. Ordinary eyes there. Hotaru laid their sheet beside hers. The nine sat in the same places on both. The long body stretched across the same piece of sky.
 

@@ -6,8 +6,6 @@ Toki wrote with his left hand now, and his left hand was slow.
 
 He had trained it all autumn. He had sat up at night in his room above the Cloud house in Kōgetsu copying out old reports from his own files, line after line, until the letters stopped wandering off the rule and started standing up straight.
 
-They still leaned. Okabe had noticed. Okabe noticed everything that was written down. He had said nothing about it, only, once, in October, set a better pen on the corner of Toki's desk and gone away again.
-
 The right hand stayed in his coat pocket.
 
 It was warm in there. It was always warm in there. One bitter morning early in the month, with ice furring the panes, Toki had put his right hand flat against the glass to see, and the frost under it had gone to water in the shape of his palm.
@@ -20,7 +18,7 @@ The Council sat on the fourteenth to talk about the sky.
 
 Every chair was taken.
 
-Snow had been falling since dawn and the light through the high windows was white and flat, and the rings stood in their bays down the length of the hall below with snow blown in across the floor in front of the eleventh. The eleventh frame was still bent. Masu had come to look at it twice and gone away shaking her head.
+Snow had been falling since dawn and the light through the high windows was white and flat, and the rings stood in their bays down the length of the hall below with snow blown in across the floor in front of the eleventh.
 
 Shikamaru sat in his usual place at the head. He began with Okabe.
 
@@ -28,33 +26,19 @@ Okabe stood up with the gray register in both hands. He didn't open it. He had e
 
 "Forms schools," he said. "As of yesterday evening. Greenreach, the white roots, Ironfall, the Saltglass quay, the shelf on Thunderhead. Five schools. All five full." He turned a page anyway, out of habit.
 
-"Four hundred and twelve students on the rolls. Ninety-one at White rank. Six at Black. One at Red." He glanced down the table to where Hisame sat with her hands, healed now, folded in her lap. "One Glacier. One Ember Coat. One Storm Crown, which has a long waiting list nobody is on."
-
-Somebody laughed. It was Kurotsuchi.
-
-"Live Wire," said Okabe, "has one, and he's back on his feet as of Tuesday, with Sakura's permission, for walking only."
-
-Kakashi, at Minato's elbow, lifted one hand off the table about an inch.
-
-"Nobody gone to stone since Ginta. Every student alive." Okabe closed the book. "Three hundred and forty names on the list for spring."
+"Four hundred and twelve students on the rolls. Ninety-one at White rank. Nobody gone to stone since Ginta. Every student alive." Okabe closed the book. "Three hundred and forty names on the list for spring."
 
 He sat down.
 
-Toki wrote it all. *Five schools full. 412. 91 White. One Red.* His left hand was slow, and he was still writing when Shikamaru moved on, so that he heard the next part with his eyes on the page.
+Toki's left hand was slow, and he was still writing when Shikamaru moved on, so that he heard the next part with his eyes on the page.
 
 "Stations," said Shikamaru.
 
 ---
 
-Toki had heard the word for months.
-
-He had heard it from Shikamaru, in corridors, and from Kakashi at supper, and once from Sasuke in a voice so low he had only half caught it. *Up there. Above the air. Somewhere they have to come past.* He had written it in his reports for the Raikage, carefully, every time. He had known for months what it meant.
-
 He hadn't heard it in this room before.
 
 His right hand, in his pocket, went warm.
-
-He kept writing.
 
 "The scouts came down," said Shikamaru, "on the moon's side of the sky. We know that much. Sasuke traced the road they used until it left his reach, and it went up."
 
@@ -122,21 +106,11 @@ His left hand was slow. The letters leaned.
 
 Across the table, Kakashi was watching him.
 
-Toki knew that look. Kakashi had given it to him in the ninth bay before the Thunderhead road, in June, a short flat glance at his pocket and then away. He had given it again in the corridor outside the infirmary in November. It was a look that came and went before you could answer it and left nothing behind but the fact that it had been there.
-
 Kakashi looked away.
 
 ---
 
-They argued for three hours.
-
-Toki wrote all of it.
-
-The Raikage wanted to know who would sit on the stations and who would pay for them, and how many seats Cloud had on the ring.
-
-Chōjūrō wanted to know what happened to a man if a station cracked. Kurotsuchi said Stone could cut stone faster than any jutsu if somebody would only lift it for them, and Sasuke said he would think about it in a voice that meant he wouldn't.
-
-Minato said very little. When he spoke, everyone stopped.
+They argued for three hours, about who would sit on the stations and who would pay for them and what happened to a man if one cracked, and Toki wrote all of it.
 
 At the end of it Shikamaru put his two piles of paper together and said, "The first in spring. A test. One stone. Sasuke pulls it, Masu fits it, Minato marks it, the Frost fleet's barrier team goes up and sits on it for a week and tells us what breaks."
 

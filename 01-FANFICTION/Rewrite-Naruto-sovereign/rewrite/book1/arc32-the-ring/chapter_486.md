@@ -18,19 +18,7 @@ The anchor ring hummed behind her. Five Enjin hung around it in their harnesses,
 
 They had been holding the ring steady since the lamps died, and something beyond the door was drinking through it at their chakra, and they could feel it, all of them.
 
-"Forty-one minutes," said Lee, beside her.
-
-He was counting. He had been counting since the lamps went. He did it under his breath, as Gai had taught him on the long nights at the training ground when they were young and Lee couldn't sleep, one number for every breath.
-
-"I know," Tenten said.
-
-"I'm only saying it because you keep checking."
-
-"I'm not checking."
-
-"You are." He didn't look at her. His eyes were on the door. "You check every time the door bends. Your left eyebrow goes up."
-
-She lowered her left eyebrow.
+"Your left eyebrow goes up," said Lee, beside her. "Every time the door bends."
 
 She thought about Seventeen.
 
@@ -41,8 +29,6 @@ Lee opening the gates one after another to save the ash-haired Enjin girl, and s
 *Six. And no further.*
 
 Her hands had shaken for an hour after that minute, worse than in the old war, worse than at Gai's funeral, when there was nothing to put under the folded vest and Lee shouted his whole speech at the sky.
-
-She had seen the seventh gate in Lee's face, the wish for it, and she had put her palm flat on his chest and kept it there.
 
 He hadn't. He had stopped at six, with her hand still on him, and stood there breathing hard through his teeth.
 
@@ -93,8 +79,6 @@ It came through the gap in the door, very faint. A woman's voice, soft and dry. 
 "Tsugumi," Lee said. His face lit up. "That's Tsugumi. The Reds are outside."
 
 "Outside with twenty of those things," Tenten said.
-
-*A hundred and twenty-four.*
 
 The sounds beyond the door changed.
 
@@ -170,13 +154,7 @@ Yoshie's crew had done it. As soon as the last Void-walker went down, the five E
 
 Isshin read the list. He stood at the log table with a slate in his square hands and read it in his flat few-word voice.
 
-Three Purples. Kōhei, in the rim corridor. Two others, Saburō and Naoki, on the galley side, where the second group had come in. Takeshi of the Reds with his knee crushed and his left arm gray to the shoulder, alive.
-
-Eleven touched, the gray in their limbs, who would heal or wouldn't. Chōji's right arm burned from fingertips to elbow where the Void-walkers had grabbed his giant hand and drunk at it.
-
-"And them?" Tenten asked.
-
-"Eighty-four," Isshin said. "Kanta counted."
+Three Purples. Kōhei, in the rim corridor. Two others, Saburō and Naoki, on the galley side, where the second group had come in. Takeshi of the Reds with his knee crushed and his left arm gray to the shoulder, alive. Chōji's right arm burned from fingertips to elbow where the Void-walkers had grabbed his giant hand and drunk at it.
 
 Chōji was sitting by the ice window with his burned arm in a sling, eating his last rice ball left-handed. He kept his eyes on the dark outside. Tsugumi was asleep in her corner with her short blades still in her hands.
 

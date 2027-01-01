@@ -96,10 +96,6 @@ Gai looked up at the ring.
 
 ---
 
-They had sat on a great many roofs, the two of them.
-
-The Academy roof. The old mission office. The heads on the Hokage Monument, which was forbidden, and the top of a watchtower closed for repairs, which was more forbidden. Gai had climbed every one and declared it the proper ground for a contest. Kakashi had refused most of them. Gai had counted each refusal as a win.
-
 "I am ahead," Gai announced.
 
 Kakashi blinked at him. "At what?"
@@ -109,12 +105,6 @@ Kakashi blinked at him. "At what?"
 "When was that?"
 
 "Before your father's house was rebuilt."
-
-"And how many have you counted since, when I wasn't there?"
-
-"Those were training victories. They count for less."
-
-"How convenient."
 
 Gai lifted one finger. "And there is a race from when we were thirteen that you still dispute."
 
@@ -130,39 +120,9 @@ The corner of Kakashi's mouth moved under the mask.
 
 ---
 
-The laugh went soft as it faded across the roof. Kakashi watched him. The broad shoulders. The straight back. The big scarred hands resting easy on his knee. The same boy who had challenged him to races down the Leaf's streets was sitting under a shield in the sky that every nation on earth had carried stone for.
+The laugh went soft as it faded across the roof. Kakashi watched him. The broad shoulders. The straight back. The big scarred hands resting easy on his knee.
 
-"Do you remember the first time I challenged you?" said Gai.
-
-"At the Academy."
-
-"Before that."
-
-"The training field."
-
-"Before that."
-
-"So I have to guess."
-
-"Yes!"
-
-Kakashi thought. "You were standing outside my house."
-
-"Correct!"
-
-"You challenged me to a race."
-
-"Correct again!"
-
-"I went inside and shut the door."
-
-"And I waited."
-
-"Until morning. You fell asleep against the gate."
-
-Gai laughed until his shoulders shook. "An unfortunate detail."
-
-Then the laugh settled, and Kakashi heard himself say it before he had meant to.
+Kakashi heard himself say it before he had meant to.
 
 "You were always there. Even when I told you to go away."
 

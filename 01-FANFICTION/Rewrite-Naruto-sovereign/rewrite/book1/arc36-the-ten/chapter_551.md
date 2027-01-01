@@ -6,13 +6,9 @@ The moon had been shivering for two days when the wall split.
 
 Kaito had an upturned crate for a seat in the west galleries and a bowl of cold rice on his knee. Around him the six of his ward slept on bedrolls along the gallery floor, packed close for warmth under the faint green shimmer of the Enjin skin that held their air.
 
-Lamps on poles. Water barrels. A cracked statue of one of Hamura's people with its face worn smooth by a thousand years of nothing.
-
-Daichi sat beside him with his own bowl, eating one-handed. The left arm lay across his knees in Masu's sleeve, gray seal-steel from elbow to fingertip, jointed at every finger, with a dull red seal glowing at the elbow where the steel met what was left of the bone. He could still push a spur out of that elbow when he counted to thirty.
+Daichi sat beside him with his own bowl, eating one-handed. The left arm lay across his knees in Masu's sleeve, gray seal-steel from elbow to fingertip, jointed at every finger, with a dull red seal glowing at the elbow where the steel met what was left of the bone.
 
 Masu had built it that winter in her forge at Kōgetsu. Before that he had worn a steel cup on the wrist for seven years, since the night the hands had held his arm under black water until there was no hand left on the end of it.
-
-She had built it with a pencil behind her ear and her tongue between her teeth, swearing at it, and when she put it on him she had said, *Hit something,* and he had hit the forge wall and cracked a brick, and she had laughed out loud.
 
 "It's doing it again," Daichi said.
 
@@ -23,8 +19,6 @@ The floor trembled under the crate. The rice shifted in the bowl. Down the galle
 "Every half hour." Daichi set his bowl down. "Hotaru says it's the roots. She says she can hear them growing. Down past the city, toward the middle." He flexed the steel fingers, a small whir and click. "How do you hear a root?"
 
 "You ask Hotaru."
-
-"I did. She said, *You listen.*" Daichi pulled a face. "Very helpful."
 
 Kaito ate. The rice was cold and tasted of the barrel. He had eaten worse in the salt house, years ago, before anyone had a name for what he was. He kept his left sleeve pulled down over his knuckles.
 
@@ -72,10 +66,6 @@ In two days the small thing had grown roots that reached the city.
 
 Kaito watched them cross the gallery and thought about the yard at home. The night of the hands, years ago, the whole land staring at his arms in the lantern light while the spurs came out of him wet and pale.
 
-A black hand reaching up out of a well toward him with his name in its fingers. He had stood in front of everyone with his bones out and his face hot, and Sasuke had come down the yard steps with his sword drawn and stood beside him without saying anything.
-
-He had kept his sleeves down since.
-
 "Kaito," said Sachi. "There's something in the crack."
 
 ---
@@ -86,17 +76,13 @@ The first of them stepped out into the lamplight and stood beside the root.
 
 It had been a white Zetsu once. The shape was still there, the smooth white head and the long white limbs. But its skin from the waist up was black glass, cracked all over, and the glass caught the lamp and threw it back in hard little sparks. Its hands ended in glass too, long and thin and sharp as knapped flint.
 
-The second came out behind it. This one's mouth was gone. A fish's gill had grown there, pulsing, and every time it pulsed a faint yellow haze breathed out.
-
-The third had a hole in its chest, a ragged round hole the size of a fist, and fire moved inside it.
+The second had a fish's gill where its mouth should be, and every time it pulsed a faint yellow haze breathed out. The third had a hole in its chest the size of a fist, and fire moved inside it. More came out behind them. Five. Eight. Twelve. All different.
 
 "Grafted," said Kunio. His spear point shook a little. "Those are the Smith's."
 
 "Air skins up," Kaito said. "Fusa, the yellow one. Don't breathe what it breathes."
 
 Fusa nodded once. She had never said much in the four years she had been with them. She pulled her sleeves back. Her bones came out of her forearms, short and broad, shields more than knives, and she walked toward the yellow Grafted with them raised in front of her face.
-
-More came out of the crack. Five. Eight. Twelve. All different. One with a crocodile's ridged hide. One with eyes all down its arms. One that moved in short jerks, appearing a yard further on each time, as if the space between had been cut out of it.
 
 "Daichi," said Kaito.
 
@@ -110,7 +96,7 @@ They came in a rush, and it was a bad fight from the first breath.
 
 The glass one went for Kunio and Kaito met it. His bones came out of his forearms with the crack he had heard all his life, long and white and black at the edges, and the glass hands rang off them like knives off a grindstone.
 
-Splinters of black glass sprayed across the gallery. The Grafted pressed. It was stronger than a Zetsu should be, and faster, and its glass face had no expression at all.
+The Grafted pressed. It was stronger than a Zetsu should be, and faster.
 
 Kaito turned its hands aside and drove his right forearm through its chest. Bone went into glass. The glass starred, and cracked, and the Grafted came apart in his arms in a heap of black shards.
 
@@ -136,9 +122,7 @@ They fought for a long time. The Grafted kept coming out of the crack, and the r
 
 Kaito began to see the pattern of it halfway through.
 
-The Grafted fought the others to kill. They went at Kunio's throat and at Yuzu's eyes and at the sisters' backs. They had already laid Sachi's partner on the floor with his air skin torn.
-
-They came at Kaito differently.
+They came at Kaito differently. The others they fought to kill. They went at Kunio's throat and at Yuzu's eyes and at the sisters' backs.
 
 They came at his arms. Every one of them. Glass hands, gripping. Crocodile jaws closing on his wrist and pulling, without biting through.
 

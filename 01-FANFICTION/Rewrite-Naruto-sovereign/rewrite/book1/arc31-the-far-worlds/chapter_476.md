@@ -8,7 +8,7 @@ Natsu kept the register at a plain pine table against the east wall of the Gate 
 
 He had moved the table there himself on the nineteenth of December, the day after the arches went dark. Before that it had stood in the war office above the Hall, beside Shikamaru's board.
 
-But the people who came to ask about the register never climbed to the war office. They came to the Hall. They came to stand in front of the dark arch that led to wherever their people were, and look at it, and then they turned around, and they wanted somebody to ask.
+But the people who came to ask about the register never climbed to the war office. They came to the Hall. They stood in front of the dark arch that led to wherever their people were, and then they turned around, and they wanted somebody to ask.
 
 So he had brought the table down to them.
 
@@ -16,13 +16,11 @@ The register sat on it open, the big leather-bound book, its two columns headed 
 
 Next to the book he kept a second, smaller one. He had started it on the nineteenth. On its first page he had written, in his small neat hand, *Outposts*.
 
-Under that, twenty lines, one for each of the small worlds Sasuke had opened over six years. The six great worlds had their own page. These were the others. The grain worlds and the timber worlds and the herb gardens and the sheep meadow.
+Under that, twenty lines, one for each of the small worlds Sasuke had opened over six years.
 
-Twenty lines. On the twenty-ninth of December, two of them had something written after them.
+*Reed marsh. Home. 24 Dec.*
 
-*Reed marsh. Home. 24 Dec. 212.*
-
-*Ice lake. Held. 26 Dec. 94.*
+*Ice lake. Held. 26 Dec.*
 
 And under those, five lines in a row, written the evening before in a hand that was very nearly steady.
 
@@ -70,15 +68,13 @@ On the thirtieth, Sasuke reached for two worlds.
 
 Sakura had agreed to two. Natsu stood at his table and watched them across the Hall: Sasuke at the arch, palm to the stone, the left eye bleeding again, Sakura beside him with her hand up, Naruto sitting cross-legged on the floor at his back, and Kakashi going through.
 
-The first was the Konoha grain world, the oldest of them. Paddies terraced into a long green valley under a pale sun. Three hundred and eighty farmers. They had walls and stores and Konoha's own guards, and the headman had sent word back with Kakashi: they would stay. Natsu wrote *Held*.
+Konoha's oldest grain world had walls and stores and would stay. Natsu wrote *Held*. Sand's date-palm world had seen white shapes in the sky at night for a week. It came home.
 
-The second was Sand's date-palm world, the small hot one at the edge of the desert sky, where Sand had sent its youngest settlers. Seventy-one people. They had seen white shapes in the sky at night for a week. They came home.
+Natsu wrote each name in the left-hand column of the register as they gave it to him, and then turned to the back, to their lines in November, and made a small mark beside each. Returned.
 
-Natsu counted them out loud as they came through the arch, one at a time, walking. Seventy-one. He wrote each name in the left-hand column of the register as they gave it to him, and then turned to the back, to their lines in November, and made a small mark beside each. Returned.
+A boy of perhaps fifteen, the last one through, waited at the corner of the table and watched him make his mark, and then asked whether there was anywhere to wash, because he had been on the date-palm world for three weeks without a bath.
 
-Seventy-one marks. He did them all before he let himself stop. A boy of perhaps fifteen, the last one through, waited at the corner of the table and watched him make his mark, and then asked whether there was anywhere to wash, because he had been on the date-palm world for three weeks without a bath.
-
-Natsu sent him to the medic house. Natsu found himself smiling, for the first time since the nineteenth, at nothing but a boy who wanted a bath.
+Natsu sent him to the medic house, and found himself smiling, for the first time since the nineteenth.
 
 ---
 
@@ -90,15 +86,11 @@ Sasuke reached for three worlds that day. Sakura had said two. Natsu did not hea
 
 It ended with Naruto standing up off the floor and putting a hand on each of their shoulders and saying something that made Sakura laugh in spite of herself. Then three.
 
-Frost's whaling world. A cold gray sea and a cliff town of eighty-six. Home.
+Frost's whaling world came home, and Hot Water's spring world, with its bathhouse village that had been built mostly so the Hot Water lords could say they had a world.
 
-Hot Water's spring world. Steam and green moss and a bathhouse village that had been built mostly so the Hot Water lords could say they had a world. Fifty-two. Home.
+The third was the live-fire world, where the land's battalions had drilled with Sasuke's falling stones for targets. There was only a garrison of forty who kept the ranges.
 
-The live-fire world, where the land's battalions had drilled with Sasuke's falling stones for targets. Nobody lived there. There was only a garrison of forty who kept the ranges.
-
-Kakashi came back and said they wanted to stay, and Sasuke said no, and there was a short sharp exchange through the thread that Natsu could not hear. Then the forty came home, one by one, the last of them the garrison captain, a big Cloud man who walked past Sasuke without looking at him.
-
-*Home. 1 Jan. 40.*
+They wanted to stay, and Sasuke said no, and there was a short sharp exchange through the thread that Natsu could not hear. Then the forty came home, one by one, the last of them the garrison captain, a big Cloud man who walked past Sasuke without looking at him.
 
 ---
 
@@ -142,17 +134,11 @@ Shikamaru was quiet.
 
 On the third of January, the last three.
 
-Cloud's copper world, a red hill country of smelting towns. A hundred and twelve. Home.
+Cloud's copper world. Grass's bamboo world, where the settlers lived in houses woven from the stalks. Waterfall's fern world. Home, home, home.
 
-Grass's bamboo world, where the stalks grew taller than the Hall and the settlers lived in houses woven from them. Sixty-three. Home.
+That made eight worlds home. Two held. Natsu went down the list in the small book in the evening, after the Hall had emptied. Five lines were still blank, the furthest of the small worlds, Rain's among them, where Sasuke's thread would not yet reach. And five, still, with *No answer* after them in his steady hand.
 
-Waterfall's fern world. Ninety-eight. Home.
-
-That made eight worlds home. Two held. Natsu went down the list in the small book in the evening, after the Hall had emptied, and checked each line twice against the register. Eight. Two. Five lines still blank, the furthest of the small worlds, Rain's among them, where Sasuke's thread would not yet reach. And five, still, with *No answer* after them in his steady hand.
-
-He counted the five on his fingers in the empty Hall. The second grain world. Grass's eastern timber world. Sand's salt-flat world. Waterfall's spring world. The meadow.
-
-Sasuke had reached for each of them again, on the thirtieth and the first and the third, one more time each, after the others. He had found the places. He had found nothing warm.
+Sasuke had reached for each of those again, one more time each. He had found the places. He had found nothing warm.
 
 ---
 

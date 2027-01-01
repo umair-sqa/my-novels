@@ -8,11 +8,11 @@ At first light on the root ground, the first day, Naruto made her sit.
 
 He chose the place himself. He walked her out past the barley and the fence and the line of moon stones to a patch of low turf by the ford where the ground rose, a few paces upstream of the bull's mound.
 
-There were three green shoots on the mound now, and somebody had put a string round them on pegs so the calf wouldn't eat them. Naruto kicked off his sandals and stood on the turf barefoot with his eyes half shut, and moved two steps left, and stood again.
+Naruto kicked off his sandals and stood on the turf barefoot with his eyes half shut, and moved two steps left, and stood again.
 
 "Here," he said. "Sit."
 
-Suzu sat. The turf was damp. The calf was grazing on the far side of the ford with its back to them, and beyond it the forest stood very green and very tall, and somewhere in it a bird was going *tok, tok, tok* like a stick on a fence.
+Suzu sat. The turf was damp. Somewhere in the forest a bird was going *tok, tok, tok* like a stick on a fence.
 
 "Now what?"
 
@@ -24,8 +24,6 @@ Suzu sat. The turf was damp. The calf was grazing on the far side of the ford wi
 
 She sat. After a while her legs went numb and she shifted them, and he opened one eye and kept it on her until she stopped.
 
-The sun came up over the forest. The bird stopped. A cart went by on the track behind them with Kenzō walking beside it, his hands still in their white wrappings, and he lifted one of them to Naruto and walked on without a word.
-
 At noon Jūgo came and sat down a little way off, on a stone, with a jug of water and three cups. He kept quiet as well. He had a way of sitting that made the people near him sit straighter without noticing, and Suzu noticed.
 
 "Why's he here?" she said, at last.
@@ -36,9 +34,7 @@ She stared at him.
 
 "It's fine," he said. "You won't. You've got days before that." He grinned. "Today you won't do anything at all."
 
-He was right. By dark she had done nothing, and her back hurt, and the frost had started to come up again on her wrists in a thin gray rime from the cold of the evening, and she had pulled every blade of grass within reach of her hands.
-
-She lay awake that night in the loft over the bench-house with her eyes open and listened to herself breathe.
+He was right. By dark she had done nothing, and her back hurt, and she had pulled every blade of grass within reach of her hands.
 
 ---
 
@@ -154,7 +150,7 @@ Suzu was still looking at her feet. The color had come back into them. They were
 
 She was in bed for three days, in the bench-house loft at Greenreach, with the window open on the wet fields.
 
-It wasn't the toes. Tane came up to the loft every morning and checked them and said they were fine. It was everything else. She couldn't get warm. She lay under two blankets and Hibiki's spare coat and shook, and when she slept she dreamed of the cell, and woke with frost up to her shoulders and the blankets stiff with it.
+It wasn't the toes. She couldn't get warm. She lay under two blankets and Hibiki's spare coat and shook, and when she slept she dreamed of the cell, and woke with frost up to her shoulders and the blankets stiff with it.
 
 On the second evening Kakashi came up and sat on the stool by the bed a long while without speaking.
 
@@ -167,10 +163,6 @@ On the second evening Kakashi came up and sat on the stool by the bed a long whi
 She knew what he meant. She thought about the young man's hand on her wrist on the quay, the hungry pull.
 
 "He couldn't drink it then," she said.
-
-"He couldn't drink it then. And it was a tenth of what you did today."
-
-She lay and watched the rafters.
 
 ---
 

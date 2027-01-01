@@ -44,15 +44,11 @@ His right hand was empty. His fingers ached from the cold, and when he opened an
 
 That was all right. He had more.
 
-He breathed. Five breaths. Six. On the seventh he reached for the mark on Station Eight's hull, where Kakashi had come out, and folded.
-
 ---
 
-They did it for an hour.
+They did it for an hour. He would come out on the hull of a station, with a fresh blade, and the cold would hit him. Strike. Fold. Strike. Fold. Back inside, gasping. Out again.
 
-He lost count of the folds after the first twenty minutes. He kept count of other things. Breaths, mostly. He would come out on the hull of a station, with a fresh blade, and the cold would hit him, and he would start counting. Strike. Fold. Strike. Fold. Back inside, gasping. Count to ten. Out again.
-
-Kakashi did the same. Minato saw him in flickers, at the edge of every fold. A white coat, Live Wire crackling silent over his arms, his face gray with cold and set in the old hard lines Minato remembered from the war.
+Kakashi did the same. Minato saw him in flickers, at the edge of every fold, Live Wire crackling silent over his arms, his face gray with cold and set in the old hard lines Minato remembered from the war.
 
 Kakashi was slower, half a breath behind every time, but he was never in the wrong place. Minato had taught him that too, a long time ago.
 
@@ -66,19 +62,7 @@ Twice, Minato felt the long white fingers brush his sleeve in the half-breath be
 
 And it grew back.
 
-He cut its left hand off at the wrist, near Station Ten. Kakashi cut the right arm through at the second joint, near Eleven. The pieces drifted away into the dark, slowly turning.
-
-Within a minute, white buds had pushed out of the stumps and unfolded into new hands, smooth and pale, and the long fingers flexed once, testing, and reached for him again.
-
-"It's eating while we fight it," Kakashi said, the third time they came out together in an anchor room.
-
-They were on Station Eleven. The crew had cleared out. Kakashi was hanging by the ring with his head down, breathing hard, frost in his gray hair.
-
-"I know."
-
-"Every time we hit it, it takes a bite of the line." Kakashi looked up. "It's past Nine now. It's halfway to Ten."
-
-"I know."
+It was no use. They cut off its hands and its arms, and within a minute, white buds had pushed out of the stumps and unfolded into new hands, smooth and pale, and the long fingers flexed once, testing, and reached for him again.
 
 ---
 
@@ -90,11 +74,7 @@ And he could feel, all round the ring, very faint, the line between the stations
 
 Where Monshiki had eaten, the warmth was gone.
 
-It was gone between Eight and Nine. Nine and Ten, half of it. And he could feel the cold edge of the gap creeping toward Ten, steadily, a little more with every minute, while they struck and folded and struck.
-
 When it reached Ten's anchor, the mark there would go dark. He was sure of it. He would lose a place to stand.
-
-And then Eleven. And Twelve.
 
 ---
 
@@ -124,7 +104,7 @@ Outside, through Ten's small thick port, he could see the gold line running away
 
 He said it flatly. He wasn't complaining. He was reporting, in the dry voice he had used for reports since he was thirteen. Minato had always liked that about him.
 
-"It grows back," Kakashi said. "Everything we cut, it grows back. Sasuke cut it four times in the road and it grew back. We've cut it, what, thirty times? It doesn't care. The only thing it cares about is the line. When it's eating, it's slow. When we come at it, it stops eating and gets fast."
+"It grows back," Kakashi said. "Sasuke cut it four times in the road and it grew back. The only thing it cares about is the line. When it's eating, it's slow. When we come at it, it stops eating and gets fast."
 
 He wiped frost off his eyebrows with his wrist. "We're losing."
 

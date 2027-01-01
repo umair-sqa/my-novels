@@ -28,9 +28,7 @@ Masu did not answer right away. She closed her eyes and felt the metal under her
 
 ---
 
-She had built every anchor ring in the shield herself. Forty of them. Two winters of work in the forge behind the cold store in the land, with the snow coming down outside and her crews sleeping on the floor between pours. Each ring stood a hand thick and the height of a man.
-
-She had cast them from Ironfall ore and Stone's sand and her own chakra, folded and beaten and sealed with a pattern she had invented and told no one but Hayate.
+She had built every anchor ring in the shield herself. Two winters of work in the forge behind the cold store in the land, with the snow coming down outside and her crews sleeping on the floor between pours.
 
 She knew what they could do. She knew their limits.
 
@@ -108,23 +106,13 @@ Fumi made a small hitching sound in her throat. Tetsuya, on her other side, bump
 
 They pushed for an hour.
 
-Masu measured it in breaths, because there was no other clock. Her hands went numb on the steel. Her arms shook. Sweat floated off her face and drifted away in little bright beads, and she did not have a free hand to wipe her eyes. Beside her, Sora began to shake. Tetsuya's lips went gray.
+Masu measured it in breaths, because there was no other clock. Her arms shook. Sweat floated off her face and drifted away in little bright beads, and she could not let go to wipe her eyes. Beside her, Sora began to shake. Tetsuya's lips went gray.
 
 Through the open hatch behind her she could see into the round room, where Eighteen's tree grew.
 
-It was a young pine, waist high in its ring of soil.
-
-She had carried the seedling up herself in the spring, in a clay pot tied to her harness. Now its needles were curling. The warmth that ran through the station's stone and kept the tree alive was draining out with everything else, east into the gap. As she watched, a few needles came loose and floated up into the dim air.
-
-She thought of Station Four's cedar.
-
-She had stood in Four's round room a month ago with Kōsuke and watched it take, the first new needle unfolding. *It's taken,* he had said. She thought of the trees on all forty stations, every one of them breathing for the crew inside. Every one of them feeling the cold come in.
+It was a young pine, waist high in its ring of soil. She had carried the seedling up herself in the spring, in a clay pot tied to her harness. Now its needles were curling.
 
 "Masu," Fumi said. "The tree."
-
-"I see it."
-
-"If it dies, the air..."
 
 "It won't die." Masu set her jaw. "Push."
 
@@ -174,13 +162,13 @@ Hayate stared at her.
 
 The Purples put their hands on the walls.
 
-They went round the anchor room, one at each quarter, palms flat on the stone where the seal-steel ran underneath it. Hayate showed them where. They breathed in. They breathed out fire.
+Hayate showed them where the seal-steel ran underneath the stone. They breathed in. They breathed out fire.
 
 It went into the walls. Masu felt it go through the station's skin, a sudden hot surge in the metal. It ran outward, through the inner plates and the stone and into the outer plates, into the hull.
 
 Into the hands of the Drinkers.
 
-She felt them let go. All at once. A dozen pulling hands on the outside of the station, suddenly gone. Through the ice window she saw white shapes tumble away from Eighteen's hull and drift off into the dark, their hands black and smoking.
+She felt them let go. All at once. Through the ice window she saw white shapes tumble away from Eighteen's hull and drift off into the dark, their hands black and smoking.
 
 The leak stopped.
 

@@ -36,8 +36,6 @@ Sasuke pushed himself off the wall. He was smiling. Kakashi hadn't seen him smil
 
 "And?"
 
-"I'm still not sure."
-
 ---
 
 They tried it on the fifth with Konoha's third grain world.
@@ -72,11 +70,11 @@ The buckwheat plateau was white with frost. Its headman was an old Konoha farmer
 
 He carried them two at a time.
 
-He took two by the hand at the far stone and reached back along the thread for his own mark on the twentieth arch, cold and blue and close, and jumped. They came out in the Hall in front of Natsu's table. He let go of them and turned and jumped back. Two more. Back. Two more.
+He took two by the hand at the far stone and reached back along the thread for his own mark on the twentieth arch, cold and blue and close, and jumped. They came out in the Hall in front of Natsu's table. He let go of them and turned and jumped back.
 
 It took a hundred and two jumps. The last one he made with the headman and his old wife, who held his hand very tightly and said nothing. When he let go of them in the Hall, he stood there for a moment swaying, and then sat down on the floor.
 
-Somebody put a cup of water in his hand. He drank it without tasting it and held out the cup for another. His legs had gone to string. A hundred and two jumps, and every one of them he had felt in his teeth.
+Somebody put a cup of water in his hand. He drank it without tasting it and held out the cup for another. His legs had gone to string.
 
 Across the Hall, Sasuke let the thread go and sat down too. Naruto caught him.
 
@@ -88,11 +86,7 @@ On the seventh they reached the other four.
 
 Sakura said two. Sasuke said four. Kakashi said nothing. He had learned long ago, with Gai, that there was no point arguing with someone who had already decided, and that the useful thing was to be standing next to them when they fell over.
 
-Mist's kelp world, a shallow warm sea with stilt villages over the water. Sixty-eight people. They had boats and nets and the kelp grew faster than they could eat it. They would hold.
-
-Stone's granite world, a quarry the size of a valley, with a garrison of a hundred and twenty. They had watched pale shapes drift across their sky for a fortnight and had built a wall. They would hold.
-
-Iron's pass world, a single mountain pass where Iron had built a fort to guard a valley of good grazing. Eighty. They would hold. Their captain was a woman of sixty with one ear who laughed at him when he asked.
+Mist's stilt villages over their warm sea would hold. They had boats and nets, and the kelp grew faster than they could eat it. Stone's quarry had built a wall. Iron's mountain fort would hold too. Its captain was a woman of sixty with one ear who laughed at him when he asked.
 
 Rain's world.
 
@@ -111,8 +105,6 @@ Amane came up the ladder behind her with her list. She listened to him with her 
 He told Yūdachi. She closed her eyes and nodded and put her hand on her furled umbrella.
 
 Natsu wrote four lines. *Held. Held. Held. Held.* Then he sat with the brush lifted, and added a small note beside Rain's: *flowers still on the doors*. Yūdachi came to the table that evening and read it, and went away again without a word.
-
-That made nine worlds home, and six held, and five with *No answer* after them. Twenty.
 
 ---
 

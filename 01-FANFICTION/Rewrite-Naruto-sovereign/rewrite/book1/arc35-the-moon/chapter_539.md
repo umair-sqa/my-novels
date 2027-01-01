@@ -60,15 +60,11 @@ The north gallery ran straight for a mile and then turned and went down. Konoham
 
 They were Zetsu, pale and smooth-headed like all the rest, but each was dressed in something else. Each one wore something from a dead world on its body, grafted on like a coat.
 
-One had plates of bone along its forearms, the bone clan's kind of bone, which made Konohamaru's stomach turn. One breathed fire. One left frost on the gallery floor where it stepped. One had eyes, red eyes, that turned like a Sharingan and saw too much.
-
-Konohamaru kept running.
+One had plates of bone along its forearms. One breathed fire. One had red eyes that turned like a Sharingan and saw too much. Konohamaru kept running.
 
 He went into the first of them with his spear in one hand and a Rasengan in the other, and he was in sage mode, and the Rasengan was the size of a cart wheel. It took the bone-armored Grafted and the two behind it and slammed them into the gallery wall so hard that the rock cracked.
 
-Behind him, his team spread out across the gallery. Six sage users in the narrow dark, fighting as Naruto had taught them on the mountain: never still, never alone, always moving to where the others were not.
-
-One of them, a girl from Cloud named Ranka, threw a Rasengan that bounced off the ceiling and came down on three Grafted from above. The Whites came after with their orange spears.
+Behind him, his team spread out across the gallery, fighting as Naruto had taught them on the mountain: never still, never alone, always moving to where the others were not. The Whites came after with their orange spears.
 
 They went through the turn. And the next. And down.
 

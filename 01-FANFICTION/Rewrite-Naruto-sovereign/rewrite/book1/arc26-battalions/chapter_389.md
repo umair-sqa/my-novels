@@ -42,15 +42,11 @@ Kirie came in from the stair with an armful of paper under her good arm. Her gla
 
 That night Natsu did the figures again.
 
-He did them on the slate first, as Shikamaru had done them in May in front of the Council, doubling down the side. Then he did them again on paper, in ink, so he could look at them properly.
-
-Thirty-one thousand on the last night of April, and hardly more in June, while Sakura tested. Then two lights each, and seven links to a chain. Sixty-two by the end of July. A hundred and twenty-five by the end of August. Two hundred and fifty in September. Half a million by the end of October, near enough.
+It came to half a million by the end of October, near enough, and it was doubling every six weeks.
 
 That was the number on the far side of the forty thousand he hadn't written yet. That was the number already walking around in five nations with its palms warm.
 
-He put the brush down and sat with the column in front of him. Six weeks from now it would be a million. Six weeks after that, two.
-
-Every name was a line in the book. Every line was a date, a ring, a Kindler or a link, a home, a medic's mark, the name itself. He could write perhaps four hundred lines a day if he did nothing else and his hand held out. Kirie, one-handed, could do two hundred. Okabe could do none.
+Every name was a line in the book. He could write perhaps four hundred lines a day if he did nothing else and his hand held out. Kirie, one-handed, could do two hundred. Okabe could do none.
 
 He did the figure. It came to about three years to catch up with what had already happened, if nobody else got lit at all.
 
@@ -130,9 +126,9 @@ When they had gone back down the steps, Kirie stood at the bottom with her burne
 
 Natsu wrote the report in the cart going home, with the board across his knees. Gosuke read it the next morning at the granary table and handed it back without a word, and then said, after a while, into his beard, "I told you."
 
-The Council read it on the eighth of December. Sakura went to the hills herself, with six medics. Two Leaf hunter squads went after the traveler and found him on the twelfth in a teahouse four valleys on, lighting a farmer's son for a string of coppers with a crowd round to watch.
+Sakura went to the hills herself. Two Leaf hunter squads found the traveler in a teahouse four valleys on, lighting a farmer's son for a string of coppers with a crowd round to watch.
 
-He was put before the Leaf's court. Natsu didn't go. He had the totals to do.
+He was put before the Leaf's court. Natsu didn't go. He had the lines to write.
 
 ---
 
@@ -140,15 +136,11 @@ The last of December's bundles came through the gate on the night of the twenty-
 
 Natsu sat under the lamps with the eleven totals in front of him in a row, eleven sheets in eleven different hands. Fuki's was tiny and perfect. The Mist brothers' was spattered. Gosuke's was in the old Cloud tax style, with a seal at the bottom in red that nobody had asked for either.
 
-Okabe was asleep by the stove in his blankets with his mouth open. Kirie had gone home across the river an hour ago, to Toma.
-
 Natsu added the column twice. Then a third time, on the slate, with his lips moving.
 
-The land's own book, which he had brought up to date himself on the tenth of December after three weeks of writing until his hand cramped. Every nation's sum. The hills, struck out and entered fresh by Sakura's medics, eleven of them marked with a small cross. The three who had died, in the column for deaths.
+He took a clean page in the land's register, the page for the sum, and dipped the brush. The three who had died were already in the book, each with a small cross.
 
-He took a clean page in the land's register, the page for the sum, and dipped the brush.
-
-His hand was steady. He wrote the date first, in the margin. Then the figure, one digit at a time, slowly, as Okabe had taught him to write a figure that mattered: so it could never be read as anything else.
+He wrote the date first, in the margin. Then the figure, one digit at a time, slowly, as Okabe had taught him to write a figure that mattered: so it could never be read as anything else.
 
 The stove ticked. Okabe coughed in his sleep and settled.
 

@@ -24,7 +24,7 @@ They fell out of the dark in a long slow rain, white against the black, thousand
 
 They struck the black ice below the ridge and burst into puffs of frost and lay still for a moment, and then they got up. They stood in their thousands on the black ice, pale and smooth and faceless, and more fell among them, and more.
 
-"A battalion," said Chiyo behind him. She was the oldest of the four, a Hyūga woman of forty with the veins standing out at the sides of her white eyes. She had been looking through the walls at them for an hour. "A whole one. A million. I stopped counting at two hundred thousand."
+"A battalion," said Chiyo behind him. She was the oldest of the four, a Hyūga woman of forty with the veins standing out at the sides of her white eyes. She had been looking through the walls at them for an hour. "A whole one."
 
 "Why here?" said Daiki. He was the youngest, nineteen, a sensor from Cloud. His voice was very small. "There's nothing here. There's us."
 
@@ -37,8 +37,6 @@ Nobody answered.
 ---
 
 The hut was stone. It stood on the spine of a ridge of black rock that ran down into the ice, a long pointing finger. The ring stone was at the foot of the ridge, on the shore, half sunk in frozen gravel. Behind the hut there was nothing but more black rock and more black sky.
-
-They had food for a winter. They had fuel. They had a sensor's stone set in the hut's floor that had warmed every morning for two years with the faint deep pulse of the thing under the ice, and four people who had learned to read that pulse as you would read a sick friend's breathing.
 
 They had no fighters.
 
@@ -56,9 +54,7 @@ At the fourth hour, Daiki had asked whether they should run.
 
 Masaru had spoken then, for the first time that day. He was an old Konoha sensor, and he almost never did. He was sitting by the stove mending a glove, and he did not look up from it.
 
-"They're not here for the rocks," he said. "Or for us. Four sensors in a hut. A battalion doesn't fall on a world for four sensors in a hut." He pulled the thread tight with his teeth.
-
-"They're here because this world is the one the land watches. If they hold it, the land loses its eye on the thing under the ice." He bit off the thread. "So we stay where the eye is."
+"They're not here for the rocks," he said. "They're here because this world is the one the land watches. If they hold it, the land loses its eye on the thing under the ice." He pulled the thread tight with his teeth and bit it off. "So we stay where the eye is."
 
 "And when they come up the ridge?"
 
@@ -86,7 +82,45 @@ It woke when gates opened. That was what Shikamaru had said. That was why the la
 
 Under his palm, the pulse came. Slow. Deep.
 
-Then it came again, too soon.
+"They're into the ice," Chiyo said. "Six feet. Eight." She frowned. "They're stopping. It's dead ice, it won't feed them. They'll lift their hands in a minute, and then they'll come up here."
+
+Under his palm, the pulse came. Slow. Deep.
+
+Tobio turned from the stone to Masaru.
+
+"How far down is it?" he said. "The warm part."
+
+"Forty feet," said Masaru. "On this shore." Then his hands stopped on the glove.
+
+"They follow chakra," said Tobio. "Like ants after honey. If somebody laid them a line of it..."
+
+Daiki's voice climbed. "You want to *wake* it?"
+
+"I want them to."
+
+"It'll take the ridge. It'll take the hut!"
+
+"It might."
+
+Nobody spoke. The scuffing had stopped. Out on the ice the first white heads were lifting, and turning toward the window.
+
+"Shikamaru said we weren't here to fight," said Chiyo slowly.
+
+"We're not fighting," said Masaru. He put the glove down and got onto his old knees beside the stone. "We're setting a table."
+
+He laid his palm next to Tobio's. Chiyo came down beside him. The three of them lifted their faces to Daiki, and waited.
+
+Daiki swore. He was crying. He came across the floor and slapped his hand down on top of Tobio's so hard that it stung.
+
+They pushed. It was not much, four sensors' worth, a thin warm thread let down through the rock and out under the ice like a fishing line. Tobio walked it down. Ten feet. Twenty. He felt the first of the Drinkers find it. He felt them turn, all along the front, thousands of them, and put their hands back on the ice, and come after it.
+
+"That's it," Masaru whispered. "That's it. Down you go."
+
+Thirty. Forty.
+
+Tobio let go of the thread.
+
+Under his palm, the pulse came again, too soon.
 
 ---
 
@@ -96,7 +130,7 @@ She turned her white eyes to the floor. To the ice. To what was under it.
 
 He saw her face change.
 
-"The Drinkers," she said. "They're drinking the ice. They're drinking down through it. They've reached…" She stopped. Her lips went white. "They've reached it. They're drinking from it."
+"They've reached it," she said. Her lips went white. "They're drinking from it."
 
 Under Tobio's palm, the pulse came again. And again. Faster. Faster. A deep rolling thud that came up through the stone of the floor and the ridge and his bones, and set the cold tea shivering in his cup.
 
@@ -140,9 +174,9 @@ Chiyo folded down onto the cold floor and covered her white eyes with her hands.
 
 Tobio sat with his hand on the stone and his forehead against the glass.
 
-"It ate them," he said. "A million. For walking on its ice."
+"It ate them," he said. "All of them."
 
-"For drinking from it," said Chiyo, behind her hands.
+"We set the table," said Masaru, and his hand shook on the kettle.
 
 He thought of the morning, four years ago, when Naruto and Sasuke had come back through the ring from this world, burned and bleeding, and Naruto had sat on the Gate Hall floor and laughed until he coughed, and said *we woke it up and it didn't like it.*
 

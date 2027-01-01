@@ -8,8 +8,6 @@ She had known it since the night of Second Sun, lying on the street stones with 
 
 Something in her chest that had always been warm had gone cold and quiet, like a hearth after the last coal. Kakashi had studied her the next morning with his two plain gray eyes and said, *A week. Maybe a month. Don't push it, or it'll be longer.*
 
-Four days. She had tried to light a candle with it on the second day, alone in the Reds' barracks with the door shut. Nothing had come.
-
 So she went down into the roots with a sword.
 
 ---
@@ -56,7 +54,7 @@ Hotaru walked in the middle with one hand on Ren's shoulder. Her ruined eyes wer
 
 "I can't tell. There are a lot of people. Most of them are wrong."
 
-Shun counted their steps aloud, under his breath. He had always counted. He had counted bodies in the lab under the aqueduct, at six years old, so somebody would know how many there had been. His lit eye was red in the lamplight. Four hundred and twelve. Four hundred and thirteen.
+Shun counted their steps aloud, under his breath. He had always counted. He had counted bodies in the lab under the aqueduct, at six years old, so somebody would know how many there had been. His lit eye was red in the lamplight.
 
 ---
 
@@ -68,15 +66,13 @@ She had been at the border stone when they brought Tsugumi in, sixteen years ago
 
 The woman in the next cell had said that name through the wall every night for eleven years, and Tsugumi had kept it for her.
 
-Sixteen years. Akane still caught herself sometimes, late on a long day, turning to say something to her before she remembered that she could.
-
 She had sat by the bed for an hour. Then Tsugumi's good eye had opened a slit, and she had found Akane without lifting her head, and said in a thick voice, *Go and eat something.*
 
 Akane had gone and eaten something.
 
 ---
 
-Eight hundred and ninety steps down, the channel opened.
+Far down, the channel opened.
 
 It opened into a hollow in the rock. The roots had made it, as Hotaru said, pushing through the stone from every side and bending and twisting and leaving a cave behind them, round and high, as big as the Reds' drill yard at Kōgetsu.
 
@@ -86,7 +82,7 @@ And the Smith had made it a workshop.
 
 There were frames. Tall frames of root and bone, a dozen of them, standing in rows across the floor. On each frame hung a Grafted, half made. Akane saw a white Zetsu with one arm gone to black glass and the other still white.
 
-A Zetsu with a gill half grown on its throat. A Zetsu with its whole chest opened like a door, and inside, where its heart should have been, a small fire burning in a cup of stone.
+A Zetsu with its whole chest opened like a door, and inside, where its heart should have been, a small fire burning in a cup of stone.
 
 On a long bench of root, laid out in a row, were the tools. Knives of glass. Needles of bone. Thread, thick and black, in coils. Bowls. Something wet in the bowls.
 
@@ -137,8 +133,6 @@ The Grafted on the frames began to move.
 All of them at once. The half-made ones. The glass one pulled its white arm free of the roots that held it. The one with the open chest closed it with a wet sound, and the little fire inside it flared.
 
 All along the rows the frames creaked and the Grafted climbed down off them, unfinished and moving anyway, and turned toward the channel mouth.
-
-"Sixteen," said Shun, very fast. "Twenty. Twenty-four. Akane, there's more behind the frames. Thirty."
 
 Akane drew her sword. No fire. The sword would have to do.
 

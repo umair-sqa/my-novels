@@ -58,10 +58,6 @@ They fought down the gallery for an hour, bend by bend.
 
 It was close and ugly work. The passages were narrow, six feet across in places, and the Drinkers filled them, and the only way through was through. The handlers fought in pairs with their dogs, one high and one low, knives and fists and elbows and teeth.
 
-Nobody could see. Nobody needed to. Every Inuzuka in the gallery knew where every Drinker was by its empty-jar smell, and every dog knew where every handler was, and they moved through the dark together like one body with sixty noses.
-
-At the fifth bend, a handler from the Inuzuka's southern house went down with a Drinker's palm over his face. Kiba smelled his blood. His dog stood over him and would not let the medics near until Kiba came back and put his hand on the dog's head and said its name.
-
 At the sixth, Kiba took a Drinker's hand across the back of his neck. Only a brush, the open palm sliding off his collar. It was enough. For one sick moment he felt the mouth in its palm pull at him, a cold suck behind his ears, and his knees went loose.
 
 Then Akamaru's jaws closed on the arm and tore it away, and Kiba was on his feet again, cursing, with a round raw welt on his neck that would stay there for a month.
@@ -95,8 +91,6 @@ Akamaru's tail moved once in the dark.
 Kiba remembered it better than the dog could. A cold arena in the Leaf, the stands full, Kiba at twelve with his jacket too big and Akamaru small enough to ride inside it, both of them so sure of themselves that it hurt to think about now.
 
 They had lost that fight. They had lost it to Naruto, of all people, in front of everyone. Kiba had cried in the medics' room afterward with the puppy licking his face, and sworn he would never lose like that again.
-
-He had lost plenty, since. He had never stopped going back in.
 
 ---
 

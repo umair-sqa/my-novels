@@ -180,7 +180,7 @@ Gaara almost smiled. "I won't."
 
 Behind them, Temari snorted, and then had to press her knuckles to her mouth.
 
-Karin opened her hand.
+Karin nodded once to Kankurō, and the thread went.
 
 ---
 

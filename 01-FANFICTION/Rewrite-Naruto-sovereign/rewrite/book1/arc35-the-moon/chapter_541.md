@@ -22,6 +22,8 @@ He kept his voice low. The hall did the rest. The great hall carried every word.
 
 Somewhere in the hall, a woman made a small sound.
 
+Near the front stood a woman from the land with a small boy asleep on her shoulder. She had stood there last night, and the night before. Each time Natsu drew breath for the next name, her free hand went flat against her chest, and each time the name was somebody else's, it came down again.
+
 He went on.
 
 ---
@@ -44,9 +46,11 @@ A farmer from the plains battalion. Fourteen farmers from the plains battalion. 
 
 Natsu read their names, and their villages, and the name of the old man they had followed, and where they fell.
 
-He left no pause between names. He kept his voice the same for each. Okabe had taught him that, from his sickbed, in his last winter. *If you stop, they'll think the name you stopped at mattered more.*
+He left no pause between names. He kept his voice the same for each. Okabe had taught him that, from his sickbed, in his last winter.
 
-*If your voice breaks, they'll hear the name it broke on. You don't get to choose, Natsu. Every name the same. Every one.*
+There was one list he had never read. It lay folded in the back of the register, where he had put it in August, the settlers of Cedarfall and thirteen of their own. He had written them under *Lost*. But Tamio had been counting when the arch closed, and nobody reads a man's name while he is still counting.
+
+*If you stop,* Okabe had said, *they'll think the name you stopped at mattered more. If your voice breaks, they'll hear the name it broke on. You don't get to choose, Natsu. Every name the same. Every one.*
 
 ---
 
@@ -56,19 +60,13 @@ Natsu finished the page. Then he raised his head.
 
 "How many?" said Shikamaru quietly.
 
-Natsu looked down at the totals column on the clerks' sheet. He had added it three times already. He knew it by heart.
-
-"Since the twenty-ninth," he said, "on the moon, two hundred and eleven thousand, four hundred and six."
-
-Shikamaru closed his eyes.
-
-"Out of ninety-four million," said Natsu. "Less than one in four hundred. Your people will tell you that's good." He paused. "Two hundred and eleven thousand names. I'll read every one."
+"Two hundred and eleven thousand," said Natsu. "I'll read every one."
 
 "I know you will."
 
 "The hundred?"
 
-Shikamaru opened his eyes. "Six dead that we're sure of, since we came up. Counting the tall one Konohamaru put through the far door, and the twins on the east stair. Maybe eight. Out of the hundred, minus the ones we've taken already." He turned the lighter over in his fingers. "They're testing us. Every gallery. Every wall. Looking for the one that breaks."
+Shikamaru opened his eyes. "Six dead that we're sure of, since we came up. Maybe eight." He turned the lighter over in his fingers. "They're testing us. Every gallery. Every wall. Looking for the one that breaks."
 
 "And if none breaks?"
 
@@ -76,11 +74,11 @@ Shikamaru opened his eyes. "Six dead that we're sure of, since we came up. Count
 
 ---
 
-Between nine and ten, he stopped for water, and a woman came to the table.
+Between nine and ten, he stopped for water, and the woman came to the table.
 
-She was from the land. He knew her face from the barley fields on the east slope, though he could not have said her name without the book.
+He knew her face from the barley fields on the east slope, though he could not have said her name without the book.
 
-She had a child on her hip, a boy of two or so with his thumb in his mouth, and she stood in front of the register with her free hand pressed flat against her chest.
+The boy on her shoulder was two or so, with his thumb in his mouth. She stood in front of the register and could not seem to begin.
 
 "Kenji," she said. "Of the east slope. The Reds, Tsugumi's company. He came across on the twenty-sixth. Is he..." She stopped. "Is he in there?"
 

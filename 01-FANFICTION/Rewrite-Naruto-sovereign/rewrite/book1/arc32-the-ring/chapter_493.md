@@ -92,10 +92,6 @@ Saeko let out a breath.
 
 The fleet came in around the slab from all sides. Lines went across the water. Hands caught them. The first of the crew of Station Three slid off the stone and into the black sea and was hauled across on a rope by Frost fishermen and dragged over the rail of the *Gull's Wing*, blue in the face and coughing.
 
-Saeko counted. She could not help it. It was what she did.
-
-One. Two. Five. Nine.
-
 ---
 
 The man who had waved was the station chief. Junpei. He came across to the *Grey Widow* on a line, the last of his group of six, and when Isao hauled him aboard he went down on the deck on his hands and knees and was sick into the scuppers.

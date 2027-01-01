@@ -36,8 +36,6 @@ The boy turned his face toward the lamps. His eyes were flat white from edge to 
 
 Sakura was already kneeling on the chalk. Her mouth went thin when she saw the bark. "West wall," she said to the stretcher-bearers. "Leave his boots on till I've looked at the seam."
 
-Natsu wrote. When someone came through without their wits, a Purple turned up their wrist tag and read it aloud, letter by letter, until he had it clean.
-
 ---
 
 By two the lamp smoke hung under the rafters.
@@ -220,11 +218,11 @@ Natsu waited with the pencil.
 
 "Two hundred and eighty-nine," said Naruto. "That was his last number. He said to tell you the rest were humming, and he'd been counting the humming ones as living, and he wasn't sure he should. He said you'd know where to put it."
 
-Natsu looked at his own columns. Two hundred and eleven under the hill, and thirteen of theirs. The clerk's number was too big by sixty-five.
+Natsu looked at his own columns. Two hundred and eleven under the hill, and thirteen of their own with them. Two hundred and twenty-four. The clerk had sixty-five more than that.
 
 Then he thought of Ritsu on Sakura's table with his root cut, still listening to the others hum.
 
-"He's counting the ones we got out as well," he said. "They're still on the line with him. He never took them off."
+"He's still counting some of the ones we got out," he said. "Sixty-five of them. They're on the line with him, and he never took them off."
 
 Naruto turned his face away toward the ring.
 

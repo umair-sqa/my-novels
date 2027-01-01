@@ -4,13 +4,11 @@
 
 Rock Lee had opened the Eighth Gate on the second of April and lived, and he had not stopped being surprised about it since.
 
-He thought about it most mornings, doing his push-ups on the barracks floor. One hand, then the other, five hundred each. He thought about it while he ran the spiral streets of the city before the lamps came up, twenty turns down and twenty up, while the night watch stared at him as if he were mad.
+He thought about it most mornings, doing his push-ups on the barracks floor. He thought about it while he ran the spiral streets of the city before the lamps came up, twenty turns down and twenty up, while the night watch stared at him as if he were mad.
 
 He thought about the red steam coming off his skin on the east stair, and the noise his heart had made, and the moment at the very top of it when he had known with perfect clearness that he was going to die and had not minded.
 
 Then two hands on his chest, hard, and Kakashi's voice. *Close. Close. And close.*
-
-And it had closed. Somehow.
 
 Sakura said his heart had been stopped for eleven seconds. Sakura said nobody came back from the Eighth Gate. Sakura had said a number of other things, in the medics' terrace afterward, very loudly, with her hands on his chest and green chakra pouring into him, that he did not think it would be polite to repeat.
 
@@ -62,8 +60,6 @@ Kakashi came up the spiral at the half hour, hands pocketed.
 
 He looked tired. He always looked tired, these days. In twenty-three years Lee had never seen him look rested, but this was a different tiredness.
 
-Lee had seen it on him since the folded worlds. Since the ice. Since he had carried a hundred and ninety Grass soldiers out of a closing dimension five at a time with his nose bleeding.
-
 He paused on the top step and peered down.
 
 "Two?" he said.
@@ -108,9 +104,7 @@ He had promised Sakura. He had promised Kakashi. He had made a promise once besi
 
 He went at the broad one with his hands and his feet.
 
-It was what he had. It was what he had always had, since he was a boy who could not mold chakra and everyone had told him he could not be a shinobi. Hands.
-
-Feet. Ten thousand kicks a day. He hit the broad one in the knee as it came up the stair, a low sweeping kick with everything behind it, and it stumbled.
+It was what he had. It was what he had always had, since he was a boy who could not mold chakra and everyone had told him he could not be a shinobi. He hit the broad one in the knee as it came up the stair, a low sweeping kick with everything behind it, and it stumbled.
 
 It turned on him. A fist like a boulder came down at his head and he wasn't there. He was under it, inside its arm, and he hit it in the ribs three times with the heel of his hand, and in the throat with his elbow, and it staggered back two steps down the stair.
 
@@ -150,7 +144,7 @@ It fell back down the stair, heavy, rolling, horns striking stone. Lee went afte
 
 He hit it.
 
-Once, with the heel of his good hand, in the center of the broad white forehead between the curling horns. Everything he had. Every kick he had ever kicked. Every morning on every barracks floor. Every push-up.
+Once, with the heel of his good hand, in the center of the broad white forehead between the curling horns. Every morning on every barracks floor.
 
 Something gave under his hand.
 

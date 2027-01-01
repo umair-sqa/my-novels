@@ -44,11 +44,9 @@ He held the register tighter and swallowed, as he had been told. His ears cracke
 
 The register for the summer ran to nine pages.
 
-He had kept it as he kept everything, in his small square hand, five columns ruled in pencil and then in ink. *Stone. Lifted by. Anchor. Crew. Date.* Each line had been checked against Minato's marks, which were the only proof that a stone was where people said it was.
+He had kept it as he kept everything, in his small square hand, five columns ruled in pencil and then in ink. *Stone. Lifted by. Anchor. Crew. Date.*
 
 *Station One. Tōge. Uchiha Sasuke. Masu's first ring. Temari's crew of twelve. 21 March.*
-
-*Station Two. From Stone's north quarry, squared by Kurotsuchi's cutters. Uchiha Sasuke. Masu's second ring. Hikaru's crew. 18 June.*
 
 *Station Three. From Stone's north quarry. Uchiha Madara. Masu's third ring. Frost fleet crew under the gray-haired woman, who gives her name as Aunt and nothing else. 14 July.*
 
@@ -56,13 +54,9 @@ He had written that last line and then held the brush over it, without dipping i
 
 Madara's name in a column called *Lifted by*. In his own register. He had put it down because it was true, and a register that left out what was true was only a story. After a while he had blotted it and gone on.
 
-The stations had gone up faster after that. The old man brought iron down out of the dark by night and lifted stone by day. Sasuke lifted when Sakura let him. Kurotsuchi's cutters squared the blocks in Stone's quarries, eight of them working in a line with their palms flat to the rock, and the stone came apart under their hands as clean as cheese under a wire.
+The stations had gone up faster after that. The old man brought iron down out of the dark by night and lifted stone by day. Sasuke lifted when Sakura let him. Kurotsuchi's cutters squared the blocks in Stone's quarries, and she had stood behind Okabe there in August, chewing a stalk of grass. 
 
-Kurotsuchi had come in August to see it done. She had stood behind Okabe at the quarry with her arms crossed, chewing a stalk of grass.
-
-"Stone cuts," she had said. "Uchiha lifts. Write it that way round."
-
-He had written it that way round.
+"Stone cuts," she had said. "Uchiha lifts. Write it that way round." He had written it that way round.
 
 ---
 
@@ -185,8 +179,6 @@ The boy stood at the end of the desk and watched him turn the pages.
 "Element?"
 
 "Earth. A bit." Sōji rubbed the yellow bruise. "A small bit, so far."
-
-Okabe let that pass. The law said only that a register should hold what was true, and it was true.
 
 "Why?" he said.
 

@@ -2,15 +2,13 @@
 
 *14 June, year fourteen. Thunderhead: the stone shelf, the valley of storms below it, and a bare peak on the far side.*
 
-Toki counted the eyes. Two.
-
-They were set very far apart, each one round and white and steady, and the distance between them was more than the length of the Gate Hall. He counted the seconds that they held on the shelf. Four. Five.
+The eyes were set very far apart, each one round and white and steady, and the distance between them was more than the length of the Gate Hall.
 
 Then the tower of cloud they sat in came on, out of the middle of the valley, and the rest of it came up out of the deep banks after the head.
 
 It was long. It went on coming. Coil after coil of dark cloud lifted from the storms and slid through the air toward the mountain, and lightning ran along the whole length of it underneath, under the skin of the cloud, in steady pulses, head to tail, like a fire running along a fuse.
 
-On top of the head the lightning stood up in spikes. Twelve of them. Toki counted them twice. They crackled and stood, white and branching, a crown.
+On top of the head the lightning stood up in spikes. Twelve of them. They crackled and stood, white and branching, a crown.
 
 The rain under it fell up harder.
 
@@ -74,19 +72,17 @@ Hikaru's bolt had left her. It had gone out into the air on its own, and anythin
 
 The Eel turned on him. Kakashi was already back on the shelf, at the corner post, crouched, with the blue flickering at his knees.
 
-"Twenty," said Sakura's voice in Toki's head, from the slate. *One minute at a time.* He found he was counting. "Twenty-one."
+*One minute at a time,* Sakura had written on the slate. Toki found he was counting.
 
 Kakashi went again.
 
 ---
 
-He hit it four more times in the minute. Toki counted each one. Left side of the head, under the eye. Top of the head, through the crown, which broke and came back. The long throat. The head again.
+He hit it four more times in the minute. Left side of the head, under the eye. Top of the head, through the crown, which broke and came back. The long throat. The head again.
 
 Each time the cloud jerked and went dim along its length, and each time the sound came after, and each time the Eel's mouth swung round to where Kakashi had been and found air.
 
 At fifty-five Kakashi came down on the shelf beside Sasuke and stayed there. The blue went out of him. He put one hand flat on his own chest and stood very still with his head bowed, listening to something.
-
-"Sixty," said Toki, out loud, and his voice cracked.
 
 The Eel drew back. Its head went up and up, until the eyes were above them, high against the dark cloud that roofed the valley. It hung there, coiled, with the pulses of lightning going steadily down its whole body.
 
@@ -134,7 +130,7 @@ Toki shut his hand.
 
 ---
 
-The Eel didn't follow. Toki watched it, lying flat on the peak with Yuuto's coat bunched in his left fist so the young Purple couldn't roll off the edge. It hung above the valley, coiled, its head turned toward him. The eyes held on him for a long time. Ten seconds. Twenty. Toki held his closed hand under his body, against the stone.
+The Eel didn't follow. Toki watched it, lying flat on the peak with Yuuto's coat bunched in his left fist so the young Purple couldn't roll off the edge. It hung above the valley, coiled, its head turned toward him. The eyes held on him. Toki held his closed hand under his body, against the stone.
 
 Then the head swung slowly back toward the shelf, and the tower of cloud began to sink, and the great body went down coil after coil into the deep banks, until there was nothing but storm again, and the lightning running through it.
 
@@ -172,7 +168,7 @@ Hikaru came and sat down beside him while the others righted the frame. She sat 
 
 She gave a short laugh with no breath behind it, and wiped her face with her wet sleeve, and got up and went to help Shōta.
 
-Toki sat and counted what he would have to write tonight. The shelf. The Eel. The crown, twelve spikes and then fourteen. Kakashi's five strikes and his minute. The tail. Yuuto over the edge. Cloud's envoy flashed across the valley as lightning and was fetched back by Sasuke's eye. Seven lines for the Raikage, in his slow left hand.
+Toki sat and went over what he would have to write tonight. The Eel. Kakashi's five strikes and his minute. The tail. Yuuto over the edge. Cloud's envoy flashed across the valley as lightning and was fetched back by Sasuke's eye.
 
 He knew already which line he would leave out.
 

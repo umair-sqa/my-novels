@@ -12,9 +12,7 @@ Her son was eight. He was on the land with the other children, under the bench-h
 
 Neji stood at her left, his hand on her shoulder. Her own hand rested on an old Uchiha woman she didn't know, with white hair in a knot, who had turned round once when Hinata came into line and looked at her pale eyes and nodded and turned back.
 
-The monk stood at her right. Jigen. He had come down from his bed that morning and asked, very politely, if he might stand in a line too, though he did not entirely understand what it was for.
-
-Somebody had found him a place. He stood with his old brown hand on the shoulder of a Leaf medic, his soft brown gaze on the trunk, curious.
+Jigen stood at her right. He had come down from his bed that morning and asked, very politely, if he might stand in a line too, though he did not entirely understand what it was for. Somebody had found him a place behind a Leaf medic, and he stood there with his soft brown gaze on the trunk, curious.
 
 Hinata's Byakugan was open.
 
@@ -24,9 +22,7 @@ She had opened it at noon and not closed it since. The veins had risen at her te
 
 She saw all of it.
 
-That was what the Byakugan was for. That was what her clan had always said, in the old house in Konoha, with its rules and its seals and its main house and its branch. *We see.*
-
-*That is our duty. We see what others can't.* She had hated it as a girl. The weight of it. Now she stood in the bowl at the heart of the moon and saw.
+That was what the Byakugan was for. That was what her clan had always said, in the old house in Konoha, with its rules and its seals and its main house and its branch. *We see. That is our duty.* She had hated it as a girl. The weight of it. Now she stood in the bowl at the heart of the moon and saw.
 
 She saw the threads.
 
@@ -64,7 +60,7 @@ It went out of the old woman's hand into the shoulder of the Uchiha man ahead of
 
 She didn't hold anything back. Shikamaru's note had told them so, and called it the last thing he would ask.
 
-Beside her the monk gasped softly. She felt his go too. It was very small, an old man's chakra, faint and gentle. It went down his arm into the Leaf medic's shoulder, and the medic swayed, and held.
+Beside her the old man gasped softly. His chakra was very small, faint and gentle. It went into the medic, and the medic swayed, and held.
 
 Up the rows. To the trunk. Into the great rope of threads going up the bark.
 
@@ -96,9 +92,7 @@ She thought of the first time.
 
 She had been fourteen. In the old house in Konoha, in the main house's training yard at dusk, alone, after her father had told her again, at dinner, without raising his voice, that she was not strong enough. She had stood in the yard after with her hands shaking and tried to remember why she kept getting up.
 
-And she had remembered a loud boy with a scraped face who never stayed down. Who got up every time, no matter how many times. Who said he would never go back on his word.
-
-She had got up.
+She had remembered a loud boy with a scraped face who never stayed down. And she had got up.
 
 She had been getting up ever since. Every time. Because of him. And now everyone was, the whole alliance, a hundred million people standing in lines, palm to back, getting up one more time because a loud boy with a scraped face had asked them to.
 
@@ -106,7 +100,7 @@ She had been getting up ever since. Every time. Because of him. And now everyone
 
 She saw others.
 
-Through the Byakugan, across the city, faint and far. The medics' terraces, where Sakura stood among the beds of the wounded with her hand on the shoulder of a man with no legs, and the wounded lay in their beds with their hands on each other where they could reach.
+The medics' terraces, where Sakura stood among the beds, and the wounded lay holding on to each other where they could reach.
 
 Tsugumi on her stool with her ribs bound, and Akane's hand on her shoulder, and as many of the nine as could be spared behind Akane in a chain, as they had stood in the street on the night of Second Sun.
 
@@ -150,15 +144,13 @@ She waited, and gave, and watched, and it went on.
 
 ---
 
-Beside her, under her tears, the monk was murmuring. He was saying something. A prayer. An old coast prayer for the harvest, for a good catch, the kind fishermen's wives said at the shrine with the leaking roof. He was saying it in a small cracked voice over and over, with his hand on the Leaf medic's shoulder, giving everything he had.
+Beside her the monk was murmuring. An old coast prayer for the harvest, for a good catch, the kind fishermen's wives said at the shrine with the leaking roof. He was saying it in a small cracked voice over and over.
 
 Neji's grip on her shoulder grew firmer.
 
 The old Uchiha woman under Hinata's own hand was trembling. She was very old. She was giving everything she had too.
 
 "Hold on," Hinata whispered to her. "Hold on. Nearly there. Nearly."
-
-She didn't know if it was true. She didn't know if it would be enough. She only knew that she could see it, all of it, the whole alliance from the bowl to the land, standing in its lines with their hands on each other.
 
 And above them all, up the trunk, through the ceiling, into the black, the rope of threads burning orange and white and climbing, climbing.
 

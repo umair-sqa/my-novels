@@ -50,11 +50,7 @@ As the Weight had broken, far up in the black, with Madara's whole life burning 
 
 The problem was the threads.
 
----
-
-Naruto had cut them on the nineteenth of April. A hundred million threads, five years of tying, cut in one moment on the trunk with the old man's hand round his wrist. The Kindling had stayed in the soldiers.
-
-The fire had relit from soldier to soldier, one to the next, Ino's count rising every day since. But the threads back to Naruto were gone. A hundred million people with a spark in them, and no road from the spark to him.
+Naruto had cut them on the nineteenth of April. The Kindling had stayed in the soldiers, and the fire had relit from one to the next. But the threads back to Naruto were gone. A hundred million people with a spark in them, and no road from the spark to him.
 
 *It spreads,* Naruto had told him on the terrace. *That's what I learned on Cedarfall. I don't have to tie every one. I only have to tie the first, and the first ties the next, and the next ties the next. Like Tamio's count. A rope being passed down a line.*
 
@@ -64,9 +60,7 @@ So Shikamaru planned a line.
 
 It took all day.
 
-He drew it on the sheet in the long hall and then on a bigger sheet, and then in chalk across the long hall's floor, a map of the whole alliance. Every battalion. Every station. Every Gate Hall on the land and the moon.
-
-Every village. He drew lines between them all, from battalion head to battalion head, from Gate Hall to Gate Hall, from the moon to the land through the one arch in Hamura's city.
+He drew it on the sheet in the long hall and then on a bigger sheet, and then in chalk across the long hall's floor, a map of the whole alliance, with lines from battalion head to battalion head, from Gate Hall to Gate Hall, from the moon to the land through the one arch in Hamura's city.
 
 At the center of all the lines, a circle. Naruto.
 
@@ -76,9 +70,7 @@ The runners went out at noon. Every runner the alliance had. Through the arch to
 
 Each runner carried the same thing. A sheet of paper with the line drawn on it, and the time: *Tomorrow, the second hour after noon, moon time. Everyone. Stand where the line says. Hand on the shoulder of the one in front. Wait.*
 
-And a note at the bottom, in Shikamaru's cramped hand, that he had written a hundred times until his wrist ached in its strapping.
-
-*When it comes, don't hold anything back. Give it all to the one in front. It's the last thing we'll ask.*
+And a note at the bottom, in Shikamaru's cramped writing. *When it comes, don't hold anything back. Give it all to the one in front. It's the last thing we'll ask.*
 
 ---
 
@@ -116,9 +108,9 @@ The battalion heads came to him first. One by one, through the arch from the lan
 
 Darui for the Cloud. Gaara for the Sand, who had never been kindled, because he had never needed it, and who stood in front of Naruto now and asked to be.
 
-Naruto pressed his palm to each one's chest.
+Naruto pressed his palm to each one's chest. A small warm light, orange, and then gone, into them.
 
-Some of them said something. Most didn't. The Leaf's First commander, a heavy man named Hōjō with a scar through one eyebrow, said *Thank you* very quietly and then looked embarrassed. Kurotsuchi said nothing at all, but she put her gray hand over Naruto's on her own chest and pressed it there, hard, before she let go.
+Some of them said something. Most didn't. The Leaf's First commander, a heavy man named Hōjō with a scar through one eyebrow, said *Thank you* very quietly and then looked embarrassed. Kurotsuchi said nothing at all, but she pressed his palm harder against her before she let him have it back.
 
 Gaara stood very still while Naruto's hand was on him. When it was done he looked down at his own chest, at the place where the hand had been. Then up at Naruto.
 
@@ -129,8 +121,6 @@ Gaara stood very still while Naruto's hand was on him. When it was done he looke
 Gaara thought about it.
 
 "Warm," he said, and went back through the arch to the Sand.
-
-Shikamaru saw it every time. Nothing much. A small warm light under Naruto's palm, orange, and then gone, into them. And a thread. He couldn't see it, but he saw Naruto feel it, every time. Naruto's eyes closing. His jaw moving.
 
 Each of them went back through the arch, or back down the spirals, to their battalions. To put their hands on the shoulders of the ones under them. To pass it on.
 

@@ -36,11 +36,7 @@ And the old man drank.
 
 He had felt it drink in April, down in the bowl, on the bark. A flood out of him through his wrist, his own chakra and the fox's and a hundred million threads behind it, pulled out by that dry warm hand faster than he could think. It had been the worst thing he had ever felt.
 
-This was not like that.
-
 In April the old man had pulled. Now it had no need to. Naruto was pushing. Everyone was pushing. A hundred million people pouring everything they had down the threads into him and through him and into it, faster than it had ever pulled anything in its long life.
-
-He felt it notice.
 
 It had been drinking calmly. Steadily. As it always drank, he thought, from every world it had ever eaten, with that patient farmer's face. A long slow swallow, and another, and another.
 
@@ -95,7 +91,6 @@ Another pause. The fox's breath, if a fox made of chakra breathed, going slow an
 *I remember.*
 
 *So I'm telling you,* said Kurama. *I've been held. And I've been let go of. And let go of is better.* The fox's chakra surged up through him, the deep red heat of it, hotter than before, pouring into the channel with everyone else's. *Burn the arm, then. I'll grow you another one. Go on.*
-
 
 ---
 
@@ -176,8 +171,6 @@ They stayed shut.
 Naruto understood then.
 
 It had no idea how. It had never once in its long life let go of anything: a world, a soul, a drop of anything it had ever taken. It had held on to everything forever, and it had never learned how to open its hand. There was nothing in it that knew how.
-
-It pulled at its own hand with everything it had, and the hand held on.
 
 The fruit beside them throbbed. Once. Twice. Faster and faster, the pale light in it brightening, pulsing, as the overflow came back down out of the old man into the flower and the crown and the trunk.
 

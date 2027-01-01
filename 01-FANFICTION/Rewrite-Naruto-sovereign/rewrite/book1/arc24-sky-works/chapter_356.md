@@ -14,11 +14,9 @@ Hayashi brought it up at a quarter past nine.
 
 ---
 
-Hayashi was the Fire Daimyō's man. He was small and round and very well dressed, in a gray silk coat with the Daimyō's crest picked out in thread on the breast, and he had come up from the capital three days ago with two clerks and a lacquered box of papers and an expression of permanent mild surprise. He had sat through Okabe's report and Masu's report.
+Hayashi was the Fire Daimyō's man. He was small and round and very well dressed, in a gray silk coat with the Daimyō's crest picked out in thread on the breast, and he had come up from the capital three days ago with two clerks and a lacquered box of papers and an expression of permanent mild surprise. He had sat through two hours of reports with his small soft hands in his lap.
 
-He had sat through the report on the cellar at Tōgeshita, too, where Temari described three days in the dark with a tree in a voice so flat that half the table missed the part where she nearly died. Shikamaru had not missed it. He had kept his eyes on his papers through the whole of it and his pen had gone through the paper twice.
-
-Then he had folded his small soft hands on the table and said:
+Then he had folded them on the table and said:
 
 "Forgive me. Where is the stone? Exactly?"
 
@@ -42,21 +40,11 @@ It went the way Shikamaru had known it would go.
 
 Kurotsuchi said that Stone's sky was Stone's sky and she'd like to see somebody try to put a rock in it without asking. Chōjūrō said, more mildly, that Mist would want its own people on any stone that passed over Mist.
 
-The Raikage said nothing and then said, very loudly, that Cloud wanted its own stones, with its own crews, under its own flag, and he didn't care who owned the sky so long as Cloud owned some of it.
-
 Gaara, who had come straight in from Sand with the road still on his boots, said nothing at all. He sat very upright with his hands folded and listened to every word.
 
 Minato sat for the Leaf. He said, quietly, that the Leaf would follow the Council.
 
-Hayashi wrote it all down in his lacquered box with a little ivory brush.
-
-At eleven the rain started.
-
-At noon they ate at the table, rice and fish brought up from the kitchens, and kept arguing with their mouths full.
-
-Kurotsuchi got fish on Hayashi's sleeve and apologized in a way that wasn't an apology. Hayashi dabbed at it with a silk cloth and said it was nothing, and it was clear from his face that it was not nothing. By two Shikamaru had crossed out a third of his own charter and written in the margins of the rest, and the headache had moved to both eyes.
-
-At half past two Hayashi said:
+They argued until half past two, through the rice and the fish, and by then Shikamaru had crossed out a third of his own charter and the headache had moved to both eyes. Then Hayashi said:
 
 "His Lordship proposes a small duty."
 
@@ -116,8 +104,6 @@ Kurotsuchi had her arms folded. Her eyes went to Sasuke, and then to Naruto, sti
 
 "Mist," said Chōjūrō quietly, "is in."
 
-Gaara inclined his head. That was all. It was enough. Sand had never once in fifteen years said more at this table than it needed to, and every Kage in the room knew to the grain what a nod from Gaara weighed.
-
 Minato said, "The Leaf follows the Council," again, exactly as he had said it in the morning, and something in his voice made Shikamaru want to laugh.
 
 Hayashi sat with his little brush in the air and his lacquered box open in front of him. His eyes went round the table. His raised brows had come down flat. Then he set the brush down very carefully on its rest.
@@ -128,9 +114,7 @@ Hayashi sat with his little brush in the air and his lacquered box open in front
 
 ---
 
-At four the table broke for a quarter of an hour so the clerks could copy what had been agreed. Shikamaru went out onto the covered steps at the back of the hall to breathe air that nobody had argued in.
-
-Sasuke was already there. He stood with his shoulder against a pillar, watching the rain come down on the Tōgeshita road below, with his arms folded.
+At four the table broke for a quarter of an hour so the clerks could copy what had been agreed. Shikamaru went out onto the covered steps at the back of the hall to breathe air that nobody had argued in. Sasuke was already there, with his shoulder against a pillar, watching the rain come down on the road below.
 
 Shikamaru took the next pillar. For a while the rain did all the talking.
 

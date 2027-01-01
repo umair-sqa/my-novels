@@ -118,14 +118,6 @@ Ishiki considered him. "The Ten choose. Which worlds are fields. Which are kept,
 
 "Some of them. The Judge was not the eldest."
 
-Naruto's hand had tightened on the edge of the paper. "We killed the Judge."
-
-"Gai killed the Judge," Sasuke said.
-
-"Gai broke the rod," said Naruto, very low. "We finished it."
-
-Ishiki let them have that. Two young men across a table, one with a gray arm in a sling, one with a torn eyelid. They had killed one of the Ten. They had paid a teacher for it. He could see the price sitting in their shoulders.
-
 "The nine will know he is dead," he said. "They will know the rod broke. They will know this world can reach one of them. That is why they are coming together."
 
 "Good," said Naruto.

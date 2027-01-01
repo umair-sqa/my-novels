@@ -24,11 +24,7 @@ At first there was only the drip of water somewhere, and the tick of the cooling
 
 They had caved the long eastern gallery on the twentieth.
 
-Gonpachi's deep gang had worked at it for a day and a night, setting the last of the camp's blasting powder in the roof timbers, and at dawn on the twentieth Kurotsuchi had stood at the top of the main shaft and given the word.
-
-The whole camp had felt it go. A long deep cough, far under their feet, and then the ground had shivered once and gone still, and red dust had come puffing up out of the shaft mouth.
-
-Half a mile of the best ore on Ironfall, gone. Gonpachi had stood beside the shaft afterward with his pipe in his teeth, silent, until the dust settled.
+They had caved the long eastern gallery on the twentieth. Half a mile of the best ore on Ironfall, gone. Gonpachi had stood beside the shaft afterward with his pipe in his teeth, silent, until the dust settled.
 
 Then the Shells had found the western gallery instead.
 
@@ -47,8 +43,6 @@ Gonpachi went back with them. Kurogane stayed at the face.
 He had learned in the last six days how the Shells came through. They did not burst out of the rock. They ground through it slowly, their blade-arms working like picks, and the rock in front of them thinned and thinned until it cracked.
 
 Then a blade came through. Then another. Then the gray armored head, too big for the hole, shoving and grinding to widen it.
-
-The first one had taken two of his men before they learned that.
 
 Now they waited.
 
@@ -69,8 +63,6 @@ The second blade came through lower.
 His spears came forward in a rush, two by two, and the gallery filled with the clang of iron on armor.
 
 ---
-
-It took eleven minutes. He counted them afterward.
 
 When it was over, the Shell was dead in its hole, wedged in the rock face to the shoulders, its gray head split down the middle.
 
@@ -126,17 +118,11 @@ Kurotsuchi took her hand away. The white powder on her arm cracked and flaked of
 
 ---
 
-At midday he went to look at the ore.
+At midday he found himself walking down to the quarry yard in the white glare, past the empty ore carts with their wheels chocked, to the long shed at the end where Masu's ore was kept.
 
-He did not know why. He had no business with the ore. But he found himself walking down to the quarry yard in the white glare of noon, past the empty ore carts with their wheels chocked, past the silent crushers, to the long shed at the end where Masu's ore was kept.
-
-Masu's ore. Everyone on Ironfall called it that. The seal-steel for the shield ring's forty anchors had come out of this quarry, two winters of it, carried through the ring in sacks to Masu's forge in the land. When the ring went dark, there had been nine tons of it here, sorted and graded and bagged, waiting for the next carry.
-
-It was still here. Nine tons of the most valuable stone in two worlds, in neat stacked sacks in a dim shed, going nowhere.
+The seal-steel for the shield ring's anchors had come out of this quarry, two winters of it, carried through the ring in sacks to Masu's forge in the land. Nine tons of it had been waiting for the next carry when the ring went dark. It stood in neat stacked sacks in a dim shed, going nowhere.
 
 Kurogane stood in the doorway with his arms folded.
-
-"They want this," said a voice beside him.
 
 It was Shino. He had come up without a sound, his hands in the pockets of his long coat.
 

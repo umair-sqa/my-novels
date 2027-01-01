@@ -22,9 +22,7 @@ The post was a long gallery cut into the rim of the crater from the inside. Its 
 
 Behind the mouth, the gallery ran back into the rock for half a mile, branching into chambers: sleeping rooms, store rooms, a forge, and at the very back, deep under the rim, the shelter.
 
-Four thousand Uchiha lived in the post now. Suzu still could not quite believe the number.
-
-They were the ones who had come home with Madara. Out of the wild worlds, out of the old buyers' houses, out of farm towns and harbors and mountain villages where Root and the Count had sold them, one by one, for forty years. Men and women who had grown up with red eyes and no name for them.
+Four thousand Uchiha lived in the post now. They were the ones who had come home with Madara. Out of the wild worlds, out of the old buyers' houses, out of farm towns and harbors and mountain villages where Root and the Count had sold them, one by one, for forty years. Men and women who had grown up with red eyes and no name for them.
 
 Their husbands and wives. Their children. When the land opened its border to the clan, they had come. And when Madara had gone out behind the moon to sit above the enemy's crater, a great many of them had followed, because he was the eldest of the clan, and he was going.
 
@@ -66,8 +64,6 @@ She had looked at it every morning for three weeks. It had always been dark. Thi
 
 Shells. Swarmers. Grafted. More than she had ever seen in one place. They came out of the violet light in an endless column and spread across the crater floor in a great gray stain, and kept coming.
 
-And among them, walking, the hundred. Suzu counted nine, and stopped counting.
-
 "They have been holding them back," Madara said. "For the galleries. For the city. Now they've stopped." He set his stick upright on the rock and leaned his hands on it. "Now they want the rim."
 
 "Why the rim?" said Suzu. "Why us? There's nothing here. The city's half the moon away."
@@ -88,11 +84,7 @@ He had been out all night in the tunnels under the crater, with his wood. He sto
 
 "Yes," said Madara.
 
-"They're coming up the walls."
-
-Suzu looked. They were. Shells, climbing the crater's inner walls like ants up the side of a bowl, a mile of sheer rock, without any hurry, without any effort. Thousands of them. Toward the rim. Toward the post.
-
-"Nine of the hundred," said Hashirama. "I counted from below. Two that I know. The Weight is not one of them. The Lantern isn't either." He looked down at Madara in his chair. "Somebody is telling them where to go."
+"They're coming up the walls. Nine of the hundred with them," said Hashirama. "I counted from below. Two that I know. The Weight is not one of them. The Lantern isn't either." He looked down at Madara in his chair. "Somebody is telling them where to go."
 
 "The Lantern," said Madara. "Its eyes. It sees through rock."
 

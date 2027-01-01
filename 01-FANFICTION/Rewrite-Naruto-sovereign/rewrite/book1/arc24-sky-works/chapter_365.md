@@ -44,7 +44,7 @@ They popped out of the dust round him in a ring, all grinning, all with their ho
 
 The Council had argued for two days about the city, and Hinata had won.
 
-Naruto had sat at the long table and listened to it, and kept quiet, and Kurotsuchi looked across at him twice. Kurotsuchi wanted the houses cleared and used. They were good houses, she said. They had roofs. The Raikage agreed. Shikamaru wrote it all down and said nothing, and waited, as he always did.
+Naruto had sat at the long table and listened to it, and kept quiet. Kurotsuchi wanted the houses cleared and used. They were good houses, she said. They had roofs. The Raikage agreed.
 
 Then Hinata had got to her feet.
 
@@ -58,13 +58,7 @@ So that was where they built.
 
 The galleries ran right round the edge of the great cave, a wide shelf of stone cut into its outer wall, roofed over with the white rock of the moon. Hamura's people had stored things there, maybe, or walked there.
 
-Now it was empty and bare and lit by a long single row of the white lamps, which had woken the first time Hinata walked the length of it and stayed lit ever since.
-
-The clones carried. Up from the plain through the door, down the four hundred and something steps, out through the arch and round the edge of the city to the galleries, and back. Crates of oil. Rolls of bedding. Masu's ring frames in pieces, for the gates. 
-
-Barrels of water from Hisame's ice store on the cold world, which Minato brought up to the plain six at a time. 
-
-Naruto's clones carried them all, and grumbled, and raced each other on the stair, and one of them fell down eleven steps and popped, and Naruto felt it, and laughed out loud alone on the plain.
+The clones carried. Up from the plain through the door, down the four hundred and something steps, out through the arch and round the edge of the city to the galleries, and back. They grumbled, and raced each other on the stair, and one of them fell down eleven steps and popped, and Naruto felt it, and laughed out loud alone on the plain.
 
 "Count," said Sakura's voice in his head. He sat down.
 
@@ -76,9 +70,7 @@ He paced the gallery from end to end with his chin up, reading the stone over hi
 
 Wood came up out of the moon.
 
-Naruto had seen it a hundred times on the land and it still made the back of his neck prickle. Pale clean timber, rising out of the rock as if the rock had been hiding it, branching and squaring off, shaping itself into frames and walls and roof beams.
-
-A long low barracks, two stories high, set back against the gallery wall. Bunks inside, in rows. Doors that shut. A kitchen with a hearth of fired brick that Masu's boys came up afterward to finish.
+Pale clean timber rose out of the rock as if the rock had been hiding it, branching and squaring off, shaping itself into frames and walls and roof beams. A long low barracks, set back against the gallery wall. Bunks inside, in rows. Doors that shut.
 
 It took Yamato four hours. Then he sat down on the floor with his back to his own new wall and closed his eyes.
 
@@ -86,11 +78,7 @@ It took Yamato four hours. Then he sat down on the floor with his back to his ow
 
 "You should sleep," said Naruto.
 
-"So should you." Yamato opened one eye and looked pointedly at his left arm, at the black glove that reached his elbow now. "Sakura said to say."
-
-"Sakura says a lot."
-
-"She does." Yamato closed the eye again. "Usually she's right."
+"So should you." Yamato opened one eye and looked at the black glove, which reached his elbow now. "Sakura said to say."
 
 ---
 
@@ -132,7 +120,7 @@ Minato marked the gates.
 
 He did it at the end of each day, when the clones had gone and the gallery was quiet. A mark at the top of the stair, inside the door. A mark at the arch. One by the dry basin in the square.
 
-One at the door of each new barracks. One on each of Masu's ring frames as they went up, so that when Sasuke keyed them to the stations, a man could step out of a station's anchor room and into the moon in a single breath.
+One at the door of each new barracks. One on each of Masu's ring frames, so that when Sasuke keyed them to the stations, a man could step out of a station's anchor room and into the moon in a single breath.
 
 Naruto walked with him on the fifth evening.
 

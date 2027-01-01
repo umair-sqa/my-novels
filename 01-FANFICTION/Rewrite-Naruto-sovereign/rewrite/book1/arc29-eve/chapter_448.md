@@ -124,14 +124,6 @@ Every wall of the gear room was lined with them, rows of canvas loops riveted to
 
 Kanta hooked a hand on the door frame and stayed to watch. Seiji had been a Purple for twelve years, one of the old treaty guard, and he did everything slowly and completely. He tested each loop. He tested the ropes between them. He tested the hand-straps over the hatch where the Purples would hang when they held it.
 
-"Do you think they'll come tonight?" Kanta asked.
-
-Seiji considered the question, a loop in each fist.
-
-"Ishiki said forty days," he said. "It's been forty-two. So either the old man was wrong, or they're late." He let go of the loops. "I've never known him to be wrong."
-
-He chalked another cross on the wall and moved on.
-
 Kanta gave up on sleep and went back up to the window.
 
 Yoshie had dozed off at her post with one arm through the rope loop, her chin on her chest. Kanta left her sleeping. He hung beside her and looked out.
@@ -170,9 +162,7 @@ Behind them, the rest.
 
 Hundreds. Then more than hundreds. They poured from the black in a long, unbroken stream, each one a point of cold light, and the stream went on and on.
 
-He tried to count them. He got to sixty and lost his place. He started again, from the front, and got to a hundred and forty and lost it again. Behind the bright ones, under them, came something else, a great pale smear like a cloud of dust lit from inside, and he understood, slowly, that each grain of it was a body.
-
-He stopped counting.
+He tried to count them, and lost his place, and stopped. Behind the bright ones, under them, came something else, a great pale smear like a cloud of dust lit from inside, and he understood, slowly, that each grain of it was a body.
 
 His left palm had gone hot.
 

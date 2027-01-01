@@ -4,7 +4,7 @@
 
 The new register had a gray cloth cover and four hundred pages, and on the third of October, at a little after seven in the morning, Okabe wrote the first line in it.
 
-He had bought it from a stationer in Tanzaku Town on his last trip south, because the land's own paper went soft in the damp and this would be a book people opened for a long time. He had sat with it closed on his desk for a week. He had ruled the first page in pencil, then rubbed the pencil out, then ruled it again.
+He had bought it from a stationer in Tanzaku Town on his last trip south, because this would be a book people opened for a long time. He had sat with it closed on his desk for a week.
 
 Five columns. *Name. Element. Form. Where. What it cost.*
 
@@ -50,35 +50,11 @@ So he left it room.
 
 ---
 
-The Council sat on the eighth to rule on the schools.
+The Council sat on the eighth to rule on the schools, and it took a morning. A form school only where there was a sage ground. A medic at every lesson, and a watcher for stone, trained by Jūgo. Written consent, and nobody under twelve.
 
-Okabe sat at the side table with Natsu beside him and the register open, as he sat at every Council, and wrote it down.
+Kurotsuchi wanted a school in Stone. She was told that Stone had no sage ground. She said that Stone had Ironfall, half a world of mountain, and every one of her people over there said the rock hummed.
 
-Shikamaru read the rules. They were Okabe's rules, mostly, worked out over the summer with Sakura and Jūgo at the long table in the infirmary, and Okabe listened to them in Shikamaru's dry voice and found them sound.
-
-A form school only where there is a sage ground: the white roots on the land, the root ground at Greenreach, the salt flats at Saltglass where Suzu had found the sea came up into her.
-
-A medic at every lesson. A watcher for stone at every lesson, trained by Jūgo. Kindling law over all of it: written consent, nobody under twelve, White rank first. Every nation to send its people. Cloud's twelve for lightning had gone to Greenreach in August and nine of them were still standing.
-
-"And Stone?" said Kurotsuchi.
-
-She was leaning forward with her elbows on the table, which was a bad sign. Okabe had watched her for fourteen years too.
-
-"Stone sends its people to the land," said Shikamaru. "Earth forms are taught on the white roots. Jūgo's there."
-
-"Stone wants a school in Stone."
-
-"Stone has no sage ground."
-
-"Stone has Ironfall." Kurotsuchi tapped the table. "Half a world of mountain, and every one of my people over there says the rock hums. Send Jūgo's watchers. Let them find me a sage ground. If there's one there, Stone gets a school on its own world, the same as Mist got Saltglass."
-
-Shikamaru looked down the table. Naruto shrugged with one shoulder. Chōjūrō nodded. The Raikage, who had his twelve, said nothing.
-
-"If Jūgo's watchers find one," said Shikamaru.
-
-"They'll find one."
-
-Okabe wrote it down, and Natsu, beside him, underlined it twice because Kurotsuchi was watching. *Ironfall: to be walked for a sage ground. Stone's school if found.* He wrote it in the minutes, in the ordinary book, and not in the gray one.
+*Ironfall: to be walked for a sage ground,* Okabe wrote, and Natsu, beside him, underlined it twice, because Kurotsuchi was watching.
 
 ---
 

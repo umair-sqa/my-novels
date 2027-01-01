@@ -92,8 +92,6 @@ Shiren lifted the rod half an inch.
 
 The blue sphere went into the shaft without a flash and was gone.
 
-*One,* Naruto counted.
-
 The rod hummed low and dipped a finger's width.
 
 Two blue spirals came off its tip, each twice as wide as his, screaming back at his chest.
@@ -117,8 +115,6 @@ He dropped low and went right in a tight bright arc across the stubble with chaf
 He peeled away the moment it left his hand.
 
 Shiren barely turned. The rod swung behind his hip in one short clipped arc, and the big blue sphere went into it like water into sand.
-
-*One.*
 
 Naruto threw himself flat between two rows.
 
@@ -147,8 +143,6 @@ The air cracked so hard his teeth rang. A clean lane of stalks lay flat under it
 Shiren brought both palms together along the rod.
 
 The black ball hit dead center and held there against the pale wood for one hard heartbeat. The rod sagged half a hand. Shiren's thin pale brows drew together by a hair, and his bare heels sank an inch toward the stubble.
-
-*One.*
 
 Naruto braced to jump left.
 
@@ -188,7 +182,7 @@ Dust drifted low over the flattened barley. The gold on him had gone patchy, ste
 
 He spat black into the furrow.
 
-Everything he threw fed that stick. Everything he threw nearly went through the wall behind him. He knew Kakashi's rule; everybody did, from the Kindling years. Whatever left your hand, the clan could eat. Whatever stayed on your bones was yours.
+Everything he threw fed that stick. Everything he threw nearly went through the wall behind him. Whatever stayed on your bones was yours.
 
 He rolled his right shoulder until it cracked and closed his right hand into a fist. The gray left arm hung heavy against his leg in its split glove.
 

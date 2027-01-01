@@ -32,23 +32,13 @@ The sergeant was a young man named Heisuke with a fresh scar across his chin fro
 
 The scouts came in an hour later on tired horses, three of them, mud to the thigh.
 
-They had ridden all night from the edge of the Rain marshes, sixty miles south, where the long column had been moving west for two days along the old salt road. Kurogane had known about that column since the twenty-sixth. Everybody had.
+They had ridden all night from the edge of the Rain marshes, sixty miles south, where the long column had been moving west for two days along the old salt road. A million Shells, down through the hole that Station Two had left. They had walked past Rain's walls without turning their heads, and the land's planners had watched them as sailors watch a storm out at sea.
 
-When Station Two fell, it left a second hole in the shield beside the first, and for one night before Konan's paper closed it, a whole battalion of Shells had come down through it. A million of them.
-
-They had walked past Rain's walls without turning their heads and gone west through the marsh toward nothing in particular, and the land's planners had watched them as sailors watch a storm out at sea. They were far away. They were going somewhere else.
-
-"It turned in the night, my lord," the senior scout said. She was a gray-haired woman from the Rain border posts named Chiyoko, and her voice was flat with exhaustion. "At the crossroads at Ame-no-Tsuji. The whole column. It turned north and it's walking straight up the marsh road toward this bridge."
-
-"How fast?"
-
-"Fast. They don't stop to sleep." She wiped her face with a muddy hand. "The front of it will reach Lower Hatsuse by late afternoon. The back of it is still in the marsh. It's forty miles long, my lord. I counted the hours it took to pass one hill and stopped counting."
+"It turned in the night, my lord," the senior scout said. She was a gray-haired woman from the Rain border posts named Chiyoko, and her voice was flat with exhaustion. "The whole column. It's walking straight up the marsh road toward this bridge. They don't stop to sleep. The front of it will reach Lower Hatsuse by late afternoon. It's forty miles long."
 
 Kurogane stood very still.
 
-He had a map of this country in his head and he went over it now, quickly, counting roads he already knew were too few. West of Hatsuse the gorge ran eighty miles to the falls at Shiraito, sheer the whole way.
-
-East of Hatsuse it ran a hundred and twenty miles to the sea, sheer the whole way, with the river in spate at the bottom of it. A Shell could wade a slow river. Akane's people had learned that at Greenreach. But nothing could wade this one in March. The water would take a Shell's legs out from under it and roll it to the sea.
+For two hundred miles the gorge ran sheer on both sides, with the river in spate at the bottom of it. A Shell could wade a slow river. Nothing could wade this one in March.
 
 So the bridge.
 
@@ -68,11 +58,9 @@ Chiyoko said nothing. Her horse shook its head and blew.
 
 He had three thousand men.
 
-Two thousand were Iron's samurai, down from the northern pass four days ago when the column was first seen, because Mifune had said the pass could hold itself and the river could not. The other thousand were his own spears, the ones who had come back from Ironfall with him, and some who had not been at Ironfall and wished they had.
+Two thousand were Iron's samurai, down from the northern pass. The other thousand were his own spears, the ones who had come back from Ironfall with him, and some who had not been at Ironfall and wished they had.
 
 Three thousand, against a column forty miles long.
-
-Kurogane set them out by the plan he had made on the walk across the bridge, because there was only one plan, and any child with a stick in the dirt could have drawn it.
 
 The bridge was nine arches long and twelve feet wide between its parapets. Four men could stand abreast on it. Four. A million Shells could come up the marsh road, and when they reached the bridge they would still have to walk onto it four at a time.
 
@@ -183,8 +171,6 @@ They came for an hour, and the wedge killed them for an hour, and the bridge fil
 At the second hour, a man in the third rank fell. He had not learned Bedrock; he had been bringing water forward. A blade took him through the gap under the front rank's shields. His friends dragged him back by his belt.
 
 At the third hour, the sun went down, and the Shells were still coming, and the light went orange and then red over the river and the gorge and the endless gray road south.
-
-Kurogane's arms ached. His stone skin held, but under it he was a sixty-two-year-old man who had been lifting Shells over a parapet for three hours, and his shoulders were telling him so.
 
 He heard a voice behind him.
 

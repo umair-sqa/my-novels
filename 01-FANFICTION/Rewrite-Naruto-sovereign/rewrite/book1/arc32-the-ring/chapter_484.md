@@ -34,8 +34,6 @@ Out loud. Steps. Breaths. The number of heartbeats between a sound and its echo.
 
 *The blind count,* Akane called it. Her mother had made it, in the Well. Akane had learned it first, and then every Red in the land, and when Haruka died it was Tsugumi who kept teaching it.
 
-Tsugumi was small and gray and very thin, with a scarred face and a soft dry voice, and she floated in the corner of Nine's bunk room most of the time with her eyes half shut, listening. The younger Purples were frightened of her. Daisuke had decided he wasn't. He wasn't sure yet if that was a good decision.
-
 On the third night he had asked her about it.
 
 The question surprised him as much as her. He had been on the late watch at the bunk room hatch, and she had been in her corner, awake, the way she always seemed to be awake. The question had come out of him before he thought.
@@ -49,8 +47,6 @@ She had turned her scarred face toward him. Her right eye found him, more or les
 "And them? Things that don't walk?"
 
 "Everything that moves makes a sound. Even in the dark. Even here." She tilted her head. "The air moves. The iron ticks. Listen long enough and the dark has a shape."
-
-He had listened, after that, on his watches. He hadn't heard any shapes. He had heard the hull tick, and Chōji snoring, and Lee talking in his sleep about somebody named Gai.
 
 ---
 
@@ -100,10 +96,6 @@ She did not raise her voice. She just said the words, one after another, in the 
 
 "Two."
 
-"Two."
-
-Daisuke found his spear by feel and counted.
-
 They moved on six. Tsugumi said *six* and he felt the air shift as forty people let go of their loops and moved, all together, in the dark, toward the hatches. He went too. Nanami was a warmth at his left shoulder. Somewhere ahead, a Red was counting softly, *seven, eight*, and he followed the voice.
 
 ---
@@ -135,8 +127,6 @@ The spear went into something. Something soft that went hard as it bit, and whit
 It went on.
 
 He lost the sense of time. There was only the count, Tsugumi's soft voice going on and on, and the bare feet in the dark, and the cold air pulling toward the open hatches, and his spear going in on the number she gave him.
-
-Left. Low. Right. High. Each time it went into something. Each time white fluid ran down over his hands.
 
 Twice something touched him.
 

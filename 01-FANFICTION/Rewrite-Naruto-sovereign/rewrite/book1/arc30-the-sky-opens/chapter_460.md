@@ -66,8 +66,6 @@ Minato watched it go. Thin pale roots crept out from under Yamato's palms and al
 
 ---
 
-They went on through the morning. Every station a tree to wake, a crack to fill, a frightened crew to talk to. Yamato did not say much. He touched the trees and the walls and moved on. Minato carried him and kept count.
-
 On Twenty a young Enjin was waiting at the anchor cradle with her arms wrapped around her knees. Her name was Rika. She had a cut over one eyebrow, held shut with a strip of cloth, and she did not move when they came through the hatch.
 
 The station chief, a broad Cloud woman called Ayane, put a hand on Minato's good arm and drew him aside.
@@ -95,8 +93,6 @@ Yamato waited beside her until they stopped. Then he patted her knee once, awkwa
 Yamato rubbed his face with both hands. "The manuals were written by people who never lost a station."
 
 ---
-
-Twenty-one was quiet. Its tree woke easily, and its crew fed them rice and pickles in the galley, and nobody talked about the east.
 
 At Twenty-two they stopped.
 
@@ -172,17 +168,9 @@ Kanta's ringed eye followed the white mass. "There's fewer," he said. "A few hun
 
 ---
 
-Yamato slept that afternoon in Nine's bunk room, strapped into a sleeping bag, for four hours, without moving.
+Yamato slept that afternoon in Nine's bunk room for four hours without moving.
 
-Minato did not sleep. He sat by the log table with Isshin and Tokuma and wrote his report for the Council in a slow scrawl, the slate pinned against the drift under his numb gray forearm.
-
-Forty stations at the start. Three lost: Seventeen, Twenty-two, Thirty-one. Thirty-seven holding. Crew dead: fourteen. Purples dead: six. Enjin dead: eight, including two from Mineko's crew on Nineteen. The shield over the world unbroken.
-
-He read it over twice. Then he wrote one more line at the bottom.
-
-*The nine did not touch the ring. They watched.*
-
-At dusk Yamato woke and they went on. West this time, to the stations that had felt the pull of the bridge without being touched themselves. Every tree tired. Every tree woke under Yamato's hands. Every crew watched him go with a look on their faces Minato had seen before, on the land in its first winter, when the first barley came up green out of the frozen ground.
+At dusk he woke, and they went on, west this time, to the stations that had felt the pull of the bridge without being touched themselves. Every crew watched him go with a look on their faces Minato had seen before, on the land in its first winter, when the first barley came up green out of the frozen ground.
 
 They finished at Station Forty a little before midnight.
 

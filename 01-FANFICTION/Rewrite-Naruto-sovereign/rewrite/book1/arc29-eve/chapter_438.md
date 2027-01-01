@@ -24,13 +24,7 @@ Eleven days at the forge at Tōgeshita, this ring had taken her. Eleven days of 
 
 "Three points," said Ōta.
 
-"Two."
-
-"The gauge says three."
-
-"The gauge is bolted to a cracked plate."
-
-Ōta squinted at the gauge, then at the plate it was bolted to. A slow crease came into his cheek. "Then I'll have it moved."
+Ōta squinted at the gauge, then at the cracked plate it was bolted to. A slow crease came into his cheek. "Then I'll have it moved."
 
 "Good."
 
@@ -50,35 +44,7 @@ Two of the crew were wiping needles off the ice window. One of them had a little
 
 ---
 
-Station Six was still under its canvas when she jumped across at midday.
-
-The long scar the Judge had left down its crown had been patched in sections. A new brace ran along the outer rail. The ring held, but the seal-steel along its western quarter had gone a dull brown, a burn color, and when Masu put her hand on it she could feel the difference in her teeth.
-
-A woman from the Enjin crews was floating by the housing with two fingers on the steel and a measuring rod in her other hand.
-
-"The fourth channel runs hot," the woman said before Masu could ask. "Seven above the other three."
-
-Masu laid the backs of her fingers along the channel and followed it round the bend. A faint buzz. Then, under the surface, a ridge, very slight, where there should have been none.
-
-"Who cut this?"
-
-"First crew. Before the new plate came."
-
-"Did they check it after the weld?"
-
-The woman shook her head.
-
-Masu took the rod and pressed it into the groove. It caught at the ridge.
-
-"Open the cover. That channel comes out, gets cut again, and goes back in. Keep Six on half load till it's done. Tell Minato before you change anything. The other stones will take up the difference."
-
-"Can they?"
-
-"Yes," said Masu, who had built most of their anchors, and pushed off for the hatch.
-
----
-
-At noon, every station on the ring began the blind count.
+At noon every station on the ring began the blind count.
 
 It had been Haruka's once, Akane's mother, who had counted her way through the dark when nothing else would serve. Akane had written it down for the guard after Haruka died, and the guard had taught it to the Reds. Now Minato had ordered it taught on all forty stones.
 
@@ -125,16 +91,6 @@ There was a pause.
 "And if the next hand's gone as well?" someone said.
 
 "Then you've found where the trouble is, and you go there."
-
-Ōta's voice came quietly from beside her. "And the hand after that checks the check."
-
-"You can teach it to the night crew," said Masu.
-
-"I have a station to run."
-
-"You have a station to teach."
-
-A short silence. "Fine," said Ōta.
 
 ---
 
@@ -223,18 +179,6 @@ He let her unwind it. She looked at the cut, pressed the skin round it with two 
 "He's got a station to learn," said Masu, to nobody, and turned away to the bench.
 
 "He always did," said Yoshie.
-
-"Your west brace is crooked," she said a moment later.
-
-Kōsuke's head came round. "Where?"
-
-"Second bracket."
-
-They worked it together without a word between them. He loosened the bolts. She held the brace. Their hands moved round each other in the cramped space without ever once colliding. When it was done, Ōta drifted over with a gauge and held it to the steel and grunted.
-
-"That'll do."
-
-"It will," said Yoshie.
 
 ---
 

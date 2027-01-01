@@ -20,7 +20,7 @@ This morning the scouts had come back at a run.
 
 Hayato had two hundred and forty Reds and Whites.
 
-He had trained most of them himself, in the land's yards, over six winters. He knew their names and their bad knees and which of them were afraid of the dark.
+He had trained most of them himself. He knew their names and their bad knees and which of them were afraid of the dark.
 
 They stood in the frost now in a long line across the barley, two deep, spears and blades and the short heavy mauls the smiths had made for Shells, and none of them said anything.
 
@@ -29,8 +29,6 @@ Behind them, in a second line, stood two thousand farmers.
 They had come from every farm and village between the river and the hills. Men and women with hands like old leather and pitchforks and flails and their grandfathers' wood axes. Every one of them had been kindled in the last two years.
 
 Every one of them had sat a night on sage soil with a stranger's warm hand on their shoulder and woken in the morning able to feel the earth under their feet as surely as their own pulse.
-
-Some of them could raise a wall of packed dirt the height of a man. Some could crack a stone by putting their palm flat on it. One old woman from Hollow Oak could turn the ground under an enemy's feet to porridge.
 
 Every one of them was new to battle.
 
@@ -150,10 +148,6 @@ The gap was getting wider.
 
 ---
 
-Somewhere to his left he saw the ground open. A whole patch of barley went soft and brown and sucking, and five Shells sank into it to their waists and stuck there, thrashing, while Reds went among them with mauls.
-
-Behind them, small and bent with her bare hands flat out in front of her, Tsune stood in the frost with her mouth set and her shawl fallen off her white head.
-
 He was on one knee in the frozen mud with his spear broken in half and a Shell's fist cracked against his left shoulder when the farmers behind him stopped screaming.
 
 It happened all at once. One moment there were voices everywhere, shrill, terrified. Then they went quiet, all at once, a door swung shut.
@@ -172,8 +166,12 @@ An old man was walking out of the crowd of farmers toward the broken wall. Small
 
 His skin was cracked all over, faint and gray.
 
-He had a short wooden pipe clamped in his teeth. It wasn't lit. He took it out as he came, and tucked it into his belt, and stopped beside Hayato in the mud, and looked out over the barley at the gray stone army coming through the gap.
+He had a short wooden pipe clamped in his teeth. It wasn't lit. He took it out as he came and stopped beside Hayato in the mud, and looked out over the barley at the gray stone army coming through the gap.
 
 "Good morning," said the Third Hokage mildly. "Forgive me for being late. I had to borrow a hat."
 
-Then he walked past Hayato, alone, to the front.
+He walked on, and as he passed the Shell with its fist half raised, he tapped it on the chest with the stem of the pipe, as a man taps a gatepost.
+
+The frozen mud opened under it. The Shell went straight down, all the way to the chin, and the mud shut round its neck like a lid.
+
+The old man had not broken step. He went past Hayato, past the broken wall, alone, to the front.

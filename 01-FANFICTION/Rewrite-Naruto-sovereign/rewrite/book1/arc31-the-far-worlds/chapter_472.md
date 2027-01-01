@@ -70,11 +70,7 @@ Then she put the glove back on, carefully, over her ruined hand. The scratched l
 
 ---
 
-It took the Hive ten days.
-
-It was slower than she had expected. She had thought, standing on the tower that first morning, that it would all be over by dark. It was not. The stone insects worked through the rings of Shells one at a time, from the inside out, and four or five rings were a day's work.
-
-The trenches crept outward from the camp across the plain, ring after ring, deep raw furrows in the red dirt that steamed faintly in the morning cold.
+It took the Hive ten days. The stone insects worked through the rings of Shells one at a time, from the inside out, and four or five rings were a day's work.
 
 The Shells stayed put. Kurotsuchi had wondered whether they would run. They seemed unable to. On the third day, she watched a whole ring of them try to dig themselves free, the gray heads bursting up out of the dust all along the line, blade-arms flailing.
 
@@ -152,11 +148,9 @@ That evening she counted the dead.
 
 She did it in the quarry office, alone, with the plate dark on the wall behind her and a lamp on the desk. She had the garrison's list and Kurogane's and Akemi's slate.
 
-She went through them name by name and wrote each one in a column on a clean sheet of paper, as Natsu did it in the land. Name. Where. Who should be told.
+She went through them name by name and wrote each one in a column on a clean sheet of paper, as Natsu did it in the land. Kurogane's two in the western gallery. The nine in the mess hall.
 
-Two of Kurogane's in the first week, in the western gallery. Nine in the mess hall. Four of Gonpachi's deep gang, on the night the long gallery was caved, when the roof came down early.
-
-Six of the garrison on the pit heads. Three in the storehouse tunnel on the thirtieth. And seventeen old people, who had stopped eating so the young ones could have more, and whom Akemi had found in their beds, one or two a morning, since the new year.
+And seventeen old people, who had stopped eating so the young ones could have more, and whom Akemi had found in their beds, one or two a morning, since the new year.
 
 She wrote them all down. Some of the names she knew. Most she had to copy letter by letter from Akemi's careful hand, and say quietly to herself once, so that she would have said them.
 

@@ -40,13 +40,7 @@ Mifune came first. The old general always did. He had walked through the gate fr
 
 He laid it on the table. It was a single scroll bound in black cord, and it was thick as a man's arm.
 
-Shikamaru left the cord tied. He had seen the drafts. Every samurai of the Land of Iron who could still stand a watch, by name and by rank, offered to the hundred battalions as officers. They'd been training at the Anvil since the winter, beside Kakashi's career shinobi, learning which way the kindled fell when a stone came down.
-
-"There has been talk," said Mifune. He sat down. He set both palms on his knees, which with Mifune meant a hard thing was coming. "In the shinobi tents. That a samurai cannot command a man who throws fire."
-
-"There's been talk in your tents too."
-
-"Yes." Mifune didn't smile. "That a shinobi cannot hold a line."
+Shikamaru left the cord tied. Every samurai of the Land of Iron who could still stand a watch, by name and by rank, offered to the hundred battalions as officers.
 
 Darui came in behind him, and Temari, and Chōjūrō with his clerk. Kurotsuchi was last, still pulling her gloves off, with mud on her boots from the Stone gate.
 
@@ -54,15 +48,7 @@ Darui came in behind him, and Temari, and Chōjūrō with his clerk. Kurotsuchi 
 
 ---
 
-The officers took the morning.
-
-It came down to one question in the end, and Kurotsuchi asked it, leaning on the table on her fists.
-
-"Who's in charge," she said, "when the sky's coming down and there's no time to ask?"
-
-A million people to a battalion. A hundred companies of ten thousand, each of those a hundred squads.
-
-A career shinobi at the top of every company, Kakashi's proposal said, and a samurai beside him as his second, and under them the kindled, and one trained shinobi at the heart of every ten squads. One hundred and ten thousand shinobi across the hundred battalions. Twelve thousand samurai. It had taken Shikamaru eight nights to make the arithmetic close, and it still only just did.
+The officers took the morning. A shinobi would stand at the top of every company, and a samurai beside him as his second. It came down to one question in the end, and Kurotsuchi asked it: who was in charge when the sky was coming down and there was no time to ask?
 
 "The shinobi," said Darui. "They can feel what's coming. A samurai can't sense chakra."
 
@@ -74,9 +60,7 @@ A career shinobi at the top of every company, Kakashi's proposal said, and a sam
 
 Darui's jaw worked. Then, slowly, he nodded.
 
-They wrote it down so. The shinobi captain had the battalion's eyes and gave the orders while there was time to give them. When there wasn't, the samurai beside him held the ground, and everyone held it with him. Chōjūrō's clerk read it back twice. Kurotsuchi made him read it a third time and then put her hand up.
-
-It passed six to none. The land's seat voted last. Kenzō voted with his left hand, because he always did, and wrote his mark with it.
+They wrote it down so. The shinobi captain had the battalion's eyes and gave the orders while there was time to give them. When there wasn't, the samurai beside him held the ground, and everyone held it with him. It passed six to none.
 
 ---
 
