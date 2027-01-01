@@ -183,7 +183,7 @@ Asked "Should I write the prologue and the rest of Arc 1 from this plan?", with 
 Small things that the plan left open. Tell Claude to change any of these.
 
 - **Rusk was Ketta's nickname for him** when they were children, so "Rusk" in Umair's last line is right. He is Ansel only on the village roll.
-- **Iron doesn't fold.** Wool and leather do. It is why a collar works.
+- **Iron doesn't fold.** It is why a collar works. *(This entry also said that wool and leather do. That is out since the rewrite below.)*
 - **The law has to ask "Whose are you?"** before a collar can close. Ketta's choice is her answer to that question.
 - **Cut people lose the feeling and keep the facts.** So Ketta's husband knows who she is and feels nothing.
 - **The jaw loses one tooth** when it snaps on Rusk and Ketta. Teck keeps it. The jaw itself goes into the river.
@@ -197,5 +197,22 @@ Umair sent "New Wolf World: The Packless Wolf, Arc 1 brutal review", with no mes
 
 - **Fixed in the new chapters:** why eight years of searching found nobody (a failed try at the King's freight office, in Chapter 5), a few lines that looked into other people's heads, and some "he could see" filters.
 - **Already different in the new book:** the cut happens in the middle of a shift, the first rise is in Chapter 15, and the reader hears about the 204 on the first page.
-- **Open:** the review quotes an Ashmara story book in Google Drive, with rules CAN-ASH-01 to 07. Claude has never seen it, and it isn't in this repository. It seems to change how much stronger an Orange is (about 2 times a Red, where [02-STORY-BOOK.md](02-STORY-BOOK.md) says about 3), and to add Ember-Beasts, mercenaries, crowns for money and a three-note signal. Until it is read, the new chapters follow the story book here. Chapter 9 no longer gives a number for an Orange's strength.
+- **Answered later the same day, see the next entry.** As it stood then: the review quotes an Ashmara story book in Google Drive, with rules CAN-ASH-01 to 07. Claude has never seen it, and it isn't in this repository. It seems to change how much stronger an Orange is (about 2 times a Red, where [02-STORY-BOOK.md](02-STORY-BOOK.md) says about 3), and to add Ember-Beasts, mercenaries, crowns for money and a three-note signal. Until it is read, the new chapters follow the story book here. Chapter 9 no longer gives a number for an Orange's strength.
 
+
+### 2027-01-02: Umair's writing brief is the rulebook
+
+Claude asked "Should I rewrite Arc 1 to follow your writing brief?" Umair answered **"Yes, and keep Chapter 6"** and **"Rewrite, keep Ch 6"**.
+
+- The brief decides wherever it clashes with older notes in this folder. Its rules are in [01-STYLE-GUIDE.md](01-STYLE-GUIDE.md), section "The writing brief".
+- Chapter 6, the day Oldroot was taken, stays a full flashback chapter. It is the one exception to the brief's rule on backstory. Chapter 1 stays as Umair wrote it.
+- The prologue and Chapters 2 to 25 were rewritten to the brief the same day.
+- Umair has also shared the Ashmara story book. Claude has read it. It isn't copied here, because this repository is public and Umair hasn't said whether it may be.
+
+Small things Claude decided in the rewrite. Tell Claude to change any of these.
+
+- **Running wraps.** The brief says clothes don't vanish. So travelers wear one long piece of hide on slipknots, which hangs off them at full size.
+- **Where Ember-Beasts come from.** In the prologue, some of the strength that the black wolf gives his people drifts into the trees.
+- **Farm animals, hawks, small birds and fish are ordinary.** Ketta chases a hawk in Chapter 1, so they have to be.
+- **Arc 1 ends on a shortcut.** Tolbridge is ten days by road, or six through the Deep-Wilds.
+- **Gold:** five pieces came to Berrand with the King's letter, and the pit offers fifty for the Anvil.

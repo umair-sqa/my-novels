@@ -1,141 +1,183 @@
 # Chapter 6: The Night of the Long Howl
 
-Rusk slept, because his body didn’t ask him about it. And because his ribs hurt, and the lime kiln was right there on the other side of the wall, he dreamed about the day he turned thirteen.
+The day the King’s men came for Oldroot, Rusk was happy from breakfast until midnight. He had never forgiven it for that.
 
-It always started the same way. It started with being happy.
+He dreamed about it most weeks. Tonight he had two cracked ribs, and the same lime kiln on the other side of the wall, and a town up the hill with its eyes put out. He shut his own, and there it was, right on time.
+
+He was thirteen, his name was Ansel, and his knees had just given way in the middle of the street.
 
 ***
 
-Oldroot, in the morning, under new snow.
+“He’s going!” yelled Ketta. “Somebody get his ma! Ansel’s going!”
 
-Forty roofs and a granary. One street. Above the last house stood the tree that the village was named for. It was so old and so wide that it had a whole weather of its own, and the snow never lay on the ground beneath it. Grandmothers told you that something was asleep under there. They told you that so you’d keep the noise down.
+You waited for it all year, the year you were thirteen. Nobody would tell you what it was like. They all got the same smug look, and said that you’d know.
 
-Ansel was halfway up the street with a crust in his pocket when his knees went.
+He knew. He was on his hands in the snow, and his back was too long for his coat. There was so *much* of him. It was like being a letter, and someone tearing you open.
 
-“Oh!” said Ketta. “Oh, he’s going! Somebody get his ma! Ansel’s going!”
+Then he stood up, and the roofs were level with his chin.
 
-You waited for it all year, when you were thirteen. Nobody could tell you what it was like. They all said the same useless thing, which was “You’ll know.” He was on his hands in the snow. His back was too long for his coat. There was so much of him, all of a sudden. It was like being a letter, and somebody opening you.
+It was a small place. Forty roofs, one granary, one street. At the top of it stood the tree that they’d named the village for, so old and so wide that the snow never lay on the ground beneath.
 
-Then he was standing up, and the roofs were at the level of his chin.
+Grandmothers told you there was something asleep under there. They told you that to keep the noise down.
 
-Everybody had come out. They were laughing and banging on pots. His father was there with flour on his arms, shouting, “Look at the feet on him!” and his little brother Ivo, who was six, was running in circles and screaming with joy. And in the doorway of their own house stood his mother.
+Everyone had come out of doors, banging on pots. His father had flour up to the elbows. “Look at the *feet* on him!” he was shouting, to anyone who’d listen. His little brother was running in circles. Ivo was six, and didn’t know how to be pleased about something quietly.
 
-Hessa was the Alpha of Oldroot. She wasn’t tall. Her eyes were yellow, like sun through a jar of honey, and when she was pleased with you, you could feel it between your shoulders from the other end of the valley. She leaned on the doorpost with her arms crossed. She looked at her great clumsy son, and she whistled. Three notes, up and up and down.
+And in the doorway of their own house stood his mother.
 
-*Well, go on, then,* it meant. *Run.*
+Hessa was the Alpha of Oldroot. She wasn’t tall. Her eyes were yellow, like the sun through a jar of honey, and when she was proud of you, you could feel it between your shoulder blades from the far end of the valley.
+
+She looked her great clumsy son up and down. She whistled, three notes, up and up and down.
+
+*Well, go on, then.*
 
 So he ran.
 
-People made way for him. Somebody’s washing came along on his ear. At the smithy Ketta’s father was holding up an anvil with one hand, for no reason except that it was that sort of a day, and he roared something rude about the size of Ansel’s backside, and the whole street fell about.
+Somebody’s washing came along on his ear. At the smithy Ketta’s father was holding an anvil over his head with one hand, for the fun of it, and he roared something about the size of Ansel’s backside that made the whole street fall about.
 
-He ran down the valley with his new legs going in four directions. He fell over a wall. He ate some snow. He ran until the village was a smudge of smoke behind him, and the King’s road lay in front, black and straight between its banks, and there he stopped, with steam coming off him, so full of everything that he thought he’d burst.
+He ran down the valley with his legs going in four directions. He fell over a wall. He ate some snow.
 
-There’s only one thing to do with that. Everyone does it on their first day. He put back his head and howled.
+He ran until the village was a smudge of smoke, and the King’s road lay in front of him, black and straight between its banks. There he stopped, with the steam coming off him.
 
-It wasn’t a good howl. It broke in the middle. But it went out across the snow, and for a moment there was nothing.
+Everyone does it on their first day. You can’t help it. It has to go somewhere.
+
+He put back his head and howled.
+
+It cracked in the middle. It was a terrible howl. It went out over the snow, and for a moment there was nothing.
 
 Then Oldroot answered.
 
-His father came first, because he’d been waiting for it. Then old Marrit, like a rusty gate. Then the goat boy, Tolly, whose voice could carry for five miles, and Ketta’s father with that huge bell of a chest, and the twins, and the weavers, one on top of the other, two hundred and more of them.
+His father came first, because he’d been waiting for it. Old Marrit, like a rusty gate. Tolly the goat boy, whose voice carried for five miles. Ketta’s father with that great bell of a chest.
 
-He knew every one. He could have drawn their faces. And under all of them, holding them up, was his mother.
+The weavers, the twins, one on top of the other, two hundred and more. He could have drawn every face. And underneath them all, holding them up, was his mother.
 
-It went on for a long time. They called it the long howl, in that valley. You only got it once.
+They had a name for it in that valley. They called it the long howl. You only got one.
 
-He stood on the King’s road with tears freezing on his nose. He didn’t look behind him. He never thought about how far a sound like that would go, or who else might be on that road to hear it.
+He stood there on the King’s road with the tears freezing on his nose. He was thirteen and he was an idiot. It never crossed his mind to wonder how far a sound like that would carry.
 
-He thought about it afterward. He thought about it every night for eight years.
+Or who else was on the road.
 
 ***
 
 They came a little after midnight.
 
-There was a party. It had reached the point where the small ones were asleep under the tables in the granary and the old ones were singing. Ansel had eaten until it hurt. He was folded again, more or less, except that his ears wouldn’t quite go down, and Ketta had laughed at them until she got hiccups.
+There was a party in the granary. It had gotten to the stage where the small ones were asleep under the tables and the old ones were singing. Ansel had folded again, all but the ears. They wouldn’t go down, and Ketta had laughed until she got hiccups.
 
-His mother stopped with a cup halfway to her mouth.
+His mother’s cup stopped halfway to her mouth.
 
-She set it down. She looked at the door. Everyone in the room turned to look at it too, all in the same moment, because she had.
+She put it down and looked at the door. And everybody in the room looked at the door, in the same instant, because she had. That’s what a pack is.
 
 “Osmund,” she said to his father. “The gate.”
 
-They never had a chance. He’d like to have a better story about it. There were two hundred and fourteen people in Oldroot, and three hundred of the King’s soldiers on the road, and every soldier was an Orange. Nine people got to the gate in time to try to hold it. They held it for about as long as it takes to put on a pair of boots.
+Rusk had met people who liked that sort of story, and they always wanted to know about the fight. There wasn’t one. There were two hundred and fourteen people in Oldroot, and there were three hundred soldiers, and every soldier was an Orange.
 
-His father was one of the nine. Ansel was behind the granary with his arms around Ivo, and he didn’t see it. He felt it. One moment there was a big, warm, slightly silly place in his chest where his father was. The next moment there was a hole there, with the wind blowing through it.
+Nine people reached the gate in time to hold it. They held it for about as long as it takes to lace a pair of boots.
 
-All over the village people cried out at the same time. That’s what an oath is. You don’t have to be told.
+His father was one of the nine.
 
-Then it got very bright. They had brought torches, hundreds of them. And into the light in the middle of the street, in her good blue dress, walked his mother.
+Ansel was behind the granary with his arms around Ivo, and he didn’t see it. He felt it. There was a place in his chest that was big, and warm, and slightly silly, and smelled of flour. Then there was a hole with the wind blowing through.
 
-She could have fought. He never understood that part. She was a Yellow. She could have gone up like a storm and torn through a whole line of them before they brought her down, and the soldiers knew it, and they backed off from her with their pikes shaking.
+All over the village people cried out at once.
 
-Hessa looked along the street. She looked at the nine by the gate. She looked at the doors, and the people in them, and at how many of the people were small.
+Then it got very bright. They had torches, hundreds of them. And out into the middle of all that light, in her good blue dress, walked his mother.
+
+She could have fought. That was the part he’d never been able to do anything with. She was a Yellow. She could have gone up like a storm, and taken a whole rank of them with her before they got her down, and they knew it.
+
+They were backing away from one woman in a dress. The points of their pikes were shaking.
+
+Hessa looked along the street. She looked at the nine by the gate. She looked at the doorways, and at how many of the people in them were small.
 
 She knelt down in the snow.
 
-He heard it from where he was. It was such a little sound, two knees in the snow. He waited for her to look around. She’d have a plan. She’d turn her head, and find him, and there would be something in her face to tell him what to do.
+It wasn’t much of a noise. Two knees. He’d heard it from behind the granary, and he could hear it still.
 
-She never looked at him. She kept her eyes on the ground. Nobody else in Oldroot fought after that.
+She’d have a plan, he thought. She’d turn her head, and find him, and there would be something in her face that told him what to do.
+
+She didn’t turn her head. She kept her eyes on the ground.
+
+Nobody else in Oldroot fought after that.
 
 ***
 
-It took the cutters until morning.
+It took the cutters until dawn.
 
-There were eight of them, in long leather aprons. They had white knives, no longer than your hand. They worked down the street from both ends. It was very orderly. You were brought to the front of the line, and someone held your head, and the cutter laid the blade against the side of your neck. There was hardly any blood. They weren’t cutting skin.
+There were eight of them, in long leather aprons, with white knives no bigger than your hand. They worked in from both ends of the street. It was all very orderly.
 
-Ansel watched old Marrit go up with her chin stuck out. He saw the knife move. He had her there, in his chest, crabby and dry and smelling of cloves. He’d had her there since before he could walk.
+Somebody held your head. The blade went against the side of your neck. There was hardly any blood, because it wasn’t skin they’d come for.
 
-Then he didn’t. She came away from the block and passed right by him, and looked at him, and there was nobody he knew in her face.
+He watched old Marrit go up with her chin stuck out. He had her in his chest, crabby and dry and smelling of cloves. He’d had her there since before he could walk.
 
-One after another. The weavers, the twins. Each time something went out, and it got colder in there. People who’d been holding hands all night let go and stood a little apart. Behind him, the iron collars were going on, *clack*, and somebody was calling out numbers in a bored voice.
+The knife moved. Then he didn’t have her.
+
+She came away from the block and walked right past him. She looked him in the face, and there was no one there that he knew.
+
+One after another. People who had been holding hands all night let go, and stood a little apart. Behind him the collars were going on.
+
+*Clack.* Someone was calling out numbers, in a bored voice, and somebody else was writing them down.
 
 “Thirty. Thirty-one. Stand still, girl.”
 
-*Ketta*, he thought, and reached for her, and there was still just enough of her to catch hold of. She was terrified. Then she was nothing.
+Ketta. He grabbed for her, in there, and there was still enough of her to get hold of. She was so scared that it rang.
 
-He tried to hold them. He shut his eyes and hung on to them with everything he had, as you’d hang on to somebody’s hand in a river. It made no difference. They went through his fingers, one and then the next one.
+Then she was nothing.
 
-They took Ivo. He was so small that they had to stand him on a box.
+He tried to hang on to them. He shut his eyes and held on with everything he had, as you’d hold somebody’s hand in a river. They went through his fingers, one, and then the next one, and then the next.
 
-“Ansel,” he said. He wasn’t crying. He only sounded as if he wanted to ask something. Then the knife moved, and he didn’t say it.
+They brought Ivo. He was so small that they had to stand him on a box.
+
+“Ansel?” he said. He wasn’t even crying. He just sounded as if he had a question.
+
+The knife moved, and he didn’t ask it.
 
 That was when Ansel stopped being any good at standing in line.
 
-He came up off his knees and went to full size in the middle of it, with two soldiers hanging on to his arms. He didn’t have a plan. He was going to get to Ivo, and then he was going to get to his mother.
+He came up off his knees with a soldier hanging on each arm, and let go of his shape. He had no plan. He was going to get to Ivo, and then he was going to get to his mother.
 
-He got as far as his shoulders. Half of him was still a boy. He saw a hand come around from behind him with something white in it, and felt cold on the side of his neck.
+He got as far as his shoulders. Half of him was still a boy when a hand came around from behind, with something white in it.
 
-And then he felt it go in.
+Cold, against the side of his neck.
 
-It was like being unpicked. He could feel himself coming loose from everything, stitch by stitch, his mother and his street and the tree and the singing. He was screaming, and it was half a howl. It didn’t come out of anybody else’s mouth. There was nobody left to answer it.
+It went in.
+
+It was like being unpicked. He felt himself coming away from everything, stitch by stitch, his street and the tree and the singing and the smell of flour. He was screaming, and it was half a howl. There wasn’t anybody left to answer.
 
 Then it stopped.
 
-It didn’t finish. The blade was in him, halfway through whatever it was going through, and it stopped there, and it was trembling.
+It hadn’t finished. The blade was still in him, halfway through whatever it was going through, and there it had stuck. It was trembling.
 
-He rolled his eyes up. He could see the cutter’s face, upside down against the torches. He had expected a monster. It was a boy. He couldn’t have been more than seventeen. He had spots on his chin.
+He rolled his eyes up. He’d been expecting a monster.
 
-His leather apron was too long for him, and somebody had turned up the hem. There were tears running down his face and dripping off the end of his nose. He was looking at Ansel, and he was looking at the knife, and his hand was shaking so hard that it hummed.
+It was a boy. He was seventeen at the most. He had spots on his chin, and an apron that was too long for him, and somebody had turned up the hem.
 
-*Go on*, Ansel thought. He only wanted it to be over. *Go on, if you’re going to.*
+Tears were running down his face and dripping off the end of his nose. He was looking at Ansel, and he was looking at the knife, and his hand shook so hard that the blade hummed.
+
+Go on, thought Ansel. He only wanted it to be over. Go on, if you’re going to.
 
 The boy’s lips moved.
 
 “I can’t,” he whispered.
 
-“What’s the delay there?” somebody shouted, farther down the line.
+“What’s the holdup there?” shouted somebody, farther down the line.
 
 ***
 
-Rusk sat up on the shelf with his hand clapped to his neck.
+Rusk sat up with his hand clapped to his neck.
 
-It was pitch dark. The stove had burned down to a red crack. He could hear the others breathing, and the wind, and his own heart going like a mill. It took him some time to remember which snow this was.
+Dark. Turnip. Somebody snoring. The stove had burned down to a red crack, and it took him a while to remember which snow this was.
 
-The scar was hot. It had never been hot before. It ached in the cold, and it ached before a storm, and for eight years that was all it had done. Now the skin was burning under his palm as though the knife had only just been taken out.
+He waited for his heart to slow down. He knew how this went. You sat there and breathed, and after a time you thought about boot leather.
 
-He got up, holding his ribs, and went to the little window.
+Then he noticed his palm.
 
-Up the hill, one lamp was lit in the mining yard of Grayle. It hung in front of a soldier’s tent. That was where the captain had pitched it, by the weighing shed. And that was where she would have put the box.
+The scar was hot.
 
-He took three steps to the left, along the wall of the shed, and felt the heat in his neck turn with him, like the needle in a compass.
+It ached when it was cold. It ached before a storm. In eight years, it had never done anything else. Now the skin burned under his hand as if they’d only just pulled the knife out.
+
+He got up, holding his ribs, and went to the one small window.
+
+Up the hill a single lamp was lit in the mining yard of Grayle. It hung outside a tent. That was where the captain had pitched it, beside the weighing shed, and that was where she’d have put the box.
+
+He took three steps to the left along the wall. He took three steps back.
+
+The heat in his neck turned with him, like the needle in a compass.
 
 It was pointing at the tent.

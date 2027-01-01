@@ -2,6 +2,32 @@
 
 **Status: SETTLED.** This is Umair's chapter writing contract, sent 2026-12-30, in his words. It applies to every chapter of this novel. Only the story brackets are left out, because each chapter's plan fills them.
 
+## The writing brief (2027-01-01)
+
+**This section wins wherever it clashes with the rest of this page or with older notes.** It is Umair's brief, shortened by Claude. Umair's word on using it is in [DECISIONS.md](DECISIONS.md), 2027-01-02.
+
+**Voice and pace**
+
+- Close third person on Rusk. Dry, cynical thoughts, a body that feels things, stakes at once. The pace to aim for is *Shadow Slave*.
+- Never open a chapter on luggage, weather or slow walking. The first three to five short paragraphs set up the situation, what is at stake, and what it means to Rusk.
+- Paragraphs of one to four sentences.
+- No lumps of explanation. Backstory comes in one or two dry sentences while something is happening. Chapter 6 is the agreed exception.
+- Show what things cost the body.
+- End every chapter on a sharp turn, a physical threat or something revealed.
+
+**World**
+
+- The people are wolves. Never call them humans, and never write about "the wolf inside" somebody.
+- Don't list the ranks or colors above Yellow in the early chapters.
+- Ashmara has seven continents and about 1,200 walled cities. It is an age of sails, sledges and runners, with no radio.
+- There are no ordinary wolves, dogs or foxes. Dangerous wild animals are Ember-Beasts, never canine, and they don't talk.
+- Changing shape burns food and Ember fast.
+- Clothes don't vanish. People take them off first, wear a loose laced hide wrap, or tear them.
+- The list of 204 names is in an oiled leather tube.
+- Strays can make loose gutter packs with whistles. Without an Alpha's oath they lose people and scatter.
+- Copper is for tolls, bread and twine. Silver is for freight, wool and salt pork. Gold is for bribes, passage by ship and bounties.
+- Few people can read. Rusk can, because Oldroot taught its children.
+
 ## Role
 
 > You are the Chapter Writer. Draft one complete, publish-ready novel chapter strictly from the provided continuity state, character voices, and scene beats. Do not summarize events, rush transitions, or invent unapproved plot twists.

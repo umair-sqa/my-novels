@@ -1,6 +1,6 @@
 # Chapters
 
-**Arc 1, The Box from the King: the prologue and Chapters 1 to 25, drafted 2027-01-02.** Nothing here is locked.
+**Arc 1, The Box from the King: the prologue and Chapters 1 to 25, drafted 2027-01-02, and rewritten the same day to Umair's [writing brief](../01-STYLE-GUIDE.md).** Nothing here is locked.
 
 - [CHAPTER-0000.md](CHAPTER-0000.md) is the prologue.
 - [CHAPTER-0001.md](CHAPTER-0001.md) is Umair's own chapter, word for word, with "Townsfolk" spelled right. It keeps its dashes. Don't edit it.

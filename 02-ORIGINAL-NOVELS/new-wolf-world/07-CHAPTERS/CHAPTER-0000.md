@@ -18,11 +18,15 @@ He rolled, came up under the jump, and bit down on the black wolf’s shoulder. 
 
 The black wolf hit a wall of rock and went through it. He hit another one. When he finally stopped, he was hanging over the edge of everything, with his back legs kicking at nothing at all.
 
-Something hurt in his shoulder, worse than the rest. He turned his head to look. A fang was standing in the wound. It had broken off at the root. It was as long as a river, and it shone.
+Something hurt in his shoulder, worse than the rest. He turned his head to look.
+
+A fang was standing in the wound. It had broken off at the root. It was as long as a river, and it shone.
 
 He looked up.
 
-The white wolf stood at the edge of the field. Blood ran from his mouth, and there was a gap in his teeth. He could have come closer and finished it. He didn’t. He looked down at the black wolf for a long while, breathing hard, and then he gave the sentence.
+The white wolf stood at the edge of the field. Blood ran from his mouth, and there was a gap in his teeth. He could have come closer and finished it. He didn’t.
+
+He looked down at the black wolf for a long while, breathing hard, and then he gave the sentence.
 
 It was one word. In the language of their kind it means *go*. It also means *you were never here*.
 
@@ -54,7 +58,9 @@ He was alone. He had never been alone before, not for one breath. All his life t
 
 That was when the black wolf found out what he was really afraid of. It wasn’t the white wolf.
 
-He opened his eyes. He was drifting through a cloud of stones. There were stones the size of houses and stones the size of countries, gray and cold, left over from something that had never been finished. Nobody wanted them. He knew how they felt.
+He opened his eyes. He was drifting through a cloud of stones. There were stones the size of houses and stones the size of countries, gray and cold, left over from something that had never been finished.
+
+Nobody wanted them. He knew how they felt.
 
 He put out a paw and pulled two of them together.
 
@@ -74,7 +80,9 @@ It looked dead. So he went looking for what it needed.
 
 He carried water home in his mouth, a sea at a time. He dug up forests by the roots from places that had more than they could use, and set them down in rows, and then mixed up the rows because they looked wrong.
 
-He brought seeds stuck in his fur. He brought fish, and hawks, and deer, and the small brown birds that wake up first. He brought everything except wolves. He didn’t want to hear any voice like his own until it was the right one.
+He brought seeds stuck in his fur. He brought fish, and hawks, and the small brown birds that wake up first. He brought things with tusks and things with antlers.
+
+He brought nothing that howled. He didn’t want to hear any voice like his own until it was the right one.
 
 He worked with the fang still in his shoulder. He couldn’t bring himself to touch it. He told himself that he was too busy.
 
@@ -84,7 +92,9 @@ It was the best thing he had ever done. There was nobody to show it to.
 
 The last thing he brought was the people.
 
-He found them on a small green world a long way off. They were tiny. They lived about as long as a spark does. But on the night he found them, one of them was lost in the dark, a child, and the rest had gone out with torches. They were calling her name, over and over. They had been calling for hours. None of them had gone home.
+He found them on a small green world a long way off. They were tiny. They lived about as long as a spark does.
+
+But on the night he found them, one of them was lost in the dark, a child, and the rest had gone out with torches. They were calling her name, over and over. They had been calling for hours. None of them had gone home.
 
 The black wolf lay on the far side of their moon and listened to that until the sun came up.
 
@@ -100,13 +110,19 @@ So he gave them what he had.
 
 He opened his own chest and took out some of his strength. He breathed it over them like smoke, over the men and the women and the babies, and it sank into their skin. It went in too deep to ever come out.
 
-It put claws inside them, and teeth, and a shape so big that they’d have to fold it up small just to sit at a table. They would have it from now on, and so would their children, and so would their children’s children.
+It made them wolves. It gave them claws, and teeth, and a true shape so big that they’d have to fold it up small just to sit at a table. They would have it from now on, and so would their children, and so would their children’s children.
 
-It hurt him more than the fang had.
+He was tired by then, and he wasn’t careful. Some of the smoke drifted. It got in among the trees, where the things with tusks were watching. One of them raised its head, and there was a red coal burning in its eye.
+
+He didn’t notice. He was looking at his people.
+
+Giving it away hurt him more than the fang had.
 
 He gave more. He kept giving until the seven stars in his eyes burned low and his legs shook. Somewhere in the middle of it he forgot to keep anything back for himself.
 
-Then he took away their memory. He did it kindly, or he thought so. They would only be homesick, he told himself. He took the green world from them, and the moon, and the long night of calling, and every name of every person they had left behind. They blinked and looked at the trees as if the trees had always been there.
+Then he took away their memory. He did it kindly, or he thought so. They would only be homesick, he told himself.
+
+He took the green world from them, and the moon, and the long night of calling, and every name of every person they had left behind. They blinked and looked at the trees as if the trees had always been there.
 
 One small girl went on staring up at him a moment longer than the others. Then she forgot what she was looking at, and wandered off to find her mother.
 
@@ -118,7 +134,9 @@ He sat down on his mountain, and the mountain groaned. He was still too big for 
 
 First, he finally pulled out the fang.
 
-It came free with a noise like a glacier moving. He held it in his teeth and hated it. Even broken, it was still sharp with the other one’s anger. It had gone through him, and he was the thing this whole world was made with. It would go through anything he had made.
+It came free with a noise like a glacier moving. He held it in his teeth and hated it. Even broken, it was still sharp with the other one’s anger.
+
+It had gone through him, and he was the thing this whole world was made with. It would go through anything he had made.
 
 He should have thought about that. He was too tired to think. He turned his head and threw it as hard as he could, out over the forests and the gray sea, and he didn’t look to see where it came down.
 

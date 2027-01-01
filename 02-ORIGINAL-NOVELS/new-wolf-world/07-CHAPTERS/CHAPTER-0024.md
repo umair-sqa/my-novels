@@ -1,66 +1,62 @@
 # Chapter 24: Not Sold
 
-They read it in the byre at Birkrigg, with a cow looking over their shoulders.
-
-It was the only place left in the village where you could be by yourself. There was clean straw, and the cow was as good as a stove. Ketta had hung a lamp on a nail. They’d sat down on either side of it with the book on an upturned bucket between them, and for a while neither of them touched it.
-
-Snow was hissing on the roof. Someone was playing a fiddle a few doors away. It sounded as if they only knew one tune.
-
-“You do it,” said Ketta. “I keep thinking there’s going to be a smell.”
-
-Rusk wiped his hands on his pants. He opened it.
-
-*The King’s sale,* it said on the first page, in a beautiful clear hand. *Lot of Oldroot. 204 head.*
+*The King’s sale*, said the first page, in a beautiful clear hand. *Lot of Oldroot. 204 head.*
 
 “Head,” said Ketta.
 
-“Don’t.”
+“Don’t,” said Rusk.
 
 *A true copy. Given to each buyer, that none may say he was not dealt with fairly.*
 
-He looked at that line for a while. So that was how Berrand came to have it. He’d bought something. And they had given him a receipt.
+So that was how Berrand came to have it. He’d bought something. They had given him a receipt.
 
-It had sat in his house for eight years, a hundred yards from the kitchen where she scrubbed his floors. He’d known what it was, and he had told her every year that there was no such thing. Then he’d wrapped it in his good vest.
+Rusk had walked through eleven hundred towns looking for what was in this book. It had been in a drawer in Grayle the whole time, a hundred yards from the kitchen where Ketta scrubbed the man’s floors. She’d asked him for it eight times. Then he’d wrapped it in his good vest, and gone up and died holding a gate for her.
 
 *Don’t tell her anything. She’ll see what it is.*
 
 “He was ashamed,” said Rusk.
 
-“I know he was. He used to give Wen sugar.” Her jaw was tight. “I stood there this evening and I knocked on his box. I don’t take it back. I’m just going to be very angry with him for a year or two. Turn over.”
+“I know he was. He used to give Wen sugar.” Her jaw was tight. “I knocked on his box tonight. I don’t take it back. I’m just going to be very angry with him for a year or two. Turn over.”
+
+They were in the byre at Birkrigg, because it was the only place left in the village where you could be by yourself. There was clean straw, and a lamp on a nail, and a cow, which was as good as a stove. Snow hissed on the roof. The book lay between them on an upturned bucket.
+
+His hands weren’t very clean. He wiped them on the straw, and turned the page.
 
 ***
 
 It went in order. It was the order that they’d stood in the line.
 
-There was a number. There was a name, an age, a trade. Then there was where they’d gone, and what for, and on the right, in a narrow column, the price.
+A number. A name, an age, a trade. Where they’d gone, and what for. And down the right-hand side, in a narrow column, the price.
 
 *1. Wendel. 41. Smith. Tolbridge, to the House of Vane. 90 silver.*
 
 Ketta’s breath stopped.
 
-She put her finger on it. She went over it from left to right and back again. She was a strong woman. She had been through a lot that week, and he’d never felt her do what she was doing now. It was as though she had been leaning on a door for eight years and somebody had opened it from the other side.
+She put her finger on the line, and went over it from left to right, and back again. He’d felt a good deal from her in the last two days. He had never felt this. It was as if she’d been leaning on a door for eight years, and somebody had opened it from the other side.
 
 “That’s my dad,” she said.
 
 “Yes.”
 
-“He’s got a *place*. He’s in a place. Rusk, that’s only ten days from here! I’ve been ten days from...” She jumped up. She walked as far as the cow, and back. She’d pressed her knuckles against her mouth. “He can’t cook. He used to burn water. Who’s been cooking for him?”
+“He’s in a *place*. He’s ten days from here. I’ve been ten days from...” She jumped up. She went as far as the cow and came back, with her knuckles pressed against her mouth. “He can’t cook. He used to burn *water*. Who’s been cooking for him?”
 
-Rusk took out his own paper. He flattened it on his knee. He found the stub of pencil. His hand wasn’t very steady.
+Rusk pushed the wax out of the tube, and slid his paper onto his knee. He found the stub of pencil.
 
-He had written that name when he was thirteen years old, at the top of the sheet, because Wendel had been at the front of the line. He had walked out there ahead of everybody else, with his arms folded, so that they could all see he wasn’t scared.
+That name was the first on the sheet. He’d put it down when he was thirteen. Wendel had been at the front of the line because he’d walked up there ahead of everyone else, with his arms folded, so that they could all see he wasn’t scared.
 
-*Tolbridge*, he wrote.
+*Tolbridge*, wrote Rusk.
 
-It looked so odd there. It made two.
+It looked very odd. It made two.
 
-“Go on,” said Ketta. She had sat down again, right up close, with her shoulder against his. “Go on. Who’s next?”
+“Go on,” said Ketta. She’d sat down again, right up close, with her shoulder against his. “Who’s next? *What?*”
 
-He felt her looking at him. “What?” he said.
+“You’re looking at me.”
 
-“You’ve got your tongue sticking out,” said Ketta. “You always did that. Old Marrit used to say that you’d bite it off one day.”
+“You’ve got your tongue sticking out. You always did that. Old Marrit used to say that you’d bite it off.”
 
-They did it together. She read and he wrote. It took them a long time, because they kept stopping. *Marrit. 70. No trade.* “No trade!” said Ketta. “She delivered half the village!” She’d been sold at auction to a hill farm, for two silver. Tolly, the goat boy. *Goats.* The weavers. Old Corry. They hadn’t said some of those names aloud in eight years. They kept looking at each other. It was like calling people in, one after another, out of the dark.
+So she read and he wrote, and it took a long time, because they kept stopping. *Marrit. 70. No trade.* “*No trade!*” said Ketta. “She delivered half the village!” They’d sold her to a hill farm for two silver.
+
+Tolly, the goat boy. *Goats.* The weavers. Old Corry. Neither of them had said some of those names aloud in eight years. It was like standing at a door and calling people in for the night.
 
 *31. Ketta. 13. None. Grayle, to Alpha Berrand. 6 silver.*
 
@@ -70,15 +66,17 @@ They did it together. She read and he wrote. It took them a long time, because t
 
 It surprised a snort out of her. She wiped her nose on her wrist. “You never had seven silver in your life.”
 
-Six had gone to Tolbridge. Five were up in the hill farms. And after that it was the same thing over and over again, all the way down the page. *Highmark, the King’s yard. Highmark, the King’s yard.* There were thirty-three of those. Rusk wrote it out in full every time.
+Six had gone to Tolbridge. Five were on the hill farms. After that it was the same words, over and over, all the way down.
 
-*45*, said the last line on the page. *45 head, sold within the kingdom.*
+*Highmark, the King’s yard. Highmark, the King’s yard.* There were thirty-three of those. He wrote it out in full every time.
 
-He laid down the pencil. His fingers had cramp. He looked at the sheet. For eight years it had been just a list of names, with nothing after them. Now there was a whole block of writing on it, black and new, from the top to nearly a quarter of the way down.
+*45 head*, said the last line on the page, *sold within the kingdom.*
 
-He hadn’t found them. He knew that. But they’d stopped being gone. They had only been moved.
+Rusk put down the pencil. He had a cramp in his hand, and he wouldn’t have sold it for ninety silver. For eight years that sheet had been a list of names with nothing after them. Now there was a solid black block of writing, from the top to nearly a quarter of the way down.
 
-“We haven’t come to my brother,” said Ketta. “We haven’t come to Jem. And there’s Ivo, and your ma.”
+He hadn’t found them. He knew that. But nobody had lost them, either. They’d only been *moved*.
+
+“We haven’t come to Jem,” said Ketta. Jem was her brother. “We haven’t come to Ivo, or your ma.”
 
 “No,” said Rusk. “It’s the next page.”
 
@@ -86,83 +84,93 @@ He hadn’t found them. He knew that. But they’d stopped being gone. They had 
 
 There weren’t any places on the next page.
 
-There were the names. They went on down the left-hand side, exactly as before, forty-six, forty-seven, forty-eight, in the same beautiful hand. But in the column where it should have said where, somebody had drawn a single line straight down with a ruler, from the top to the bottom. It went over the page. It went on down the next one, and the next.
+The names were there, in the same beautiful hand, forty-six, forty-seven, forty-eight. But in the column where it should have said where, somebody had taken a ruler and drawn a single line, from the top to the bottom. It went on down the next page. It went on down the one after that.
 
-*Hessa. 38. Alpha.* There was the line.
+*Hessa. 38. Alpha.* Line.
 
-*Jem. 11. None.* There was the line.
+*Jem. 11. None.* Line.
 
 *Ivo. 6. None.*
 
-Ketta had put her hand over her brother’s name as though it might be cold.
+Ketta had put her palm flat over her brother’s name, as though it might be cold.
 
-“He had a collection of snails,” she said. “He had them in a bucket. He knew all of them. He was so worried, that night, about who was going to feed them.” She pressed down on the page. “He’d be nineteen. I can’t make him nineteen. I’ve tried. I can only ever do the back of his head.”
+“He had snails,” she said. “In a bucket. He knew all of them. That night, he was so worried about who was going to feed them.” She pressed down. “He’d be nineteen. I can’t make him nineteen. I’ve tried. I can only ever do the back of his head.”
 
-Ivo would be fourteen. Rusk did that sum every year on the same day.
+Ivo would be fourteen. Rusk did that sum every year, on the same day.
 
-He touched the line. It was only a name in a book, with a ruled line next to it. He’d had a crust in his own pocket for that boy, the whole of that day. He had been going to give it to him after supper.
+He’d had a crust in his pocket for that boy. He had been going to give it to him after supper.
 
-There were a hundred and fifty-nine of them. They counted it twice.
+They counted them. A hundred and fifty-nine. They counted them again.
 
 “That isn’t right,” said Ketta. “They must have gone *somewhere*. You don’t rule a line because you don’t know.”
 
 “Look at the end.”
 
-On the last page, at the foot of the line, there was a seal. It wasn’t the King’s. They had both seen that one often enough. This was pressed into black wax.
+At the foot of the last page, where the line stopped, there was a seal. They both knew the King’s. This one was pressed in black wax.
 
-It was about as big as a plum, and it was so sharp and so finely cut that it must have been done by somebody very good. It showed a ship with three masts. Over the ship there was a crown, with seven points.
+It was the size of a plum, and so finely cut that somebody very good must have taken a very long time over it. It showed a ship with three masts.
 
-Underneath there were three words. They’d been written by somebody else, in small square letters without any loops.
+Above the ship was a crown, with seven points. Underneath there were three words, in small square letters without any loops. The King’s clerk hadn’t written those.
 
 *Received in full.*
 
-“What’s that mean?” Ketta whispered. “Whose is that?”
+“Whose is that?” whispered Ketta.
 
 “I don’t know.”
 
-He had been in eleven hundred towns. He’d seen the marks of six kings and a couple of hundred Lords. He knew every seal that had ever been put on a parcel between here and the sea. He had never seen this.
+He’d carried parcels for eight years. He had seen the marks of six kings, and a couple of hundred Lords. He knew every seal that had ever been stuck on a box between here and the coast, and he’d never laid eyes on this.
 
-It had come from the other side of the water, then. That was the only thing it could be.
+So it came from the other side. It came from over the water.
 
-He’d always thought of it as a matter of looking. He had thought that if he could only walk far enough, and look in enough faces, he would come to the end of it. He had been looking on the wrong side of an ocean.
+Rusk sat back in the straw.
 
-The fiddle had stopped. The cow shifted her feet, and sighed.
+He had always thought that it was a matter of walking. If he only went far enough, and looked in enough faces, he’d come to the end of it.
+
+Eleven hundred towns. He’d been so thorough. He had been looking on the wrong side of an *ocean*.
+
+The cow shifted her feet, and sighed. He knew how she felt.
 
 “Rusk,” said Ketta. She’d turned back a page. “You’re in here.”
 
 ***
 
-He hadn’t thought that he would be. He’d never been put in a collar. Nobody had ever called out a number for him.
+He shouldn’t have been. Nobody had put a collar on him. Nobody had ever called out a number.
 
-But there he was. He was at the very bottom, under the last of the others. There wasn’t any number. There was a dash.
+But there he was, at the very bottom, under the last of the others. Where the number should have been, there was a dash.
 
 *Ansel, son of Hessa. 13.*
 
-It gave him an unpleasant feeling, like hearing somebody walking about in an empty house. There was nobody left who used that name. He bent down closer to the lamp. There was no line in the column next to it. There were two words.
+It gave him a nasty feeling, like hearing someone walk around upstairs in an empty house. He bent closer to the lamp. There wasn’t any ruled line in the column next to it. There were two words.
 
 *Not sold.*
 
 “Well, we knew that,” said Ketta. “They let you go. You always said so.”
 
-“I said that I didn’t know why.”
+“I said I didn’t know *why*.”
 
-He’d thought about it a great deal. He used to lie awake in barns and turn it over. They’d had him. He had been lying at their feet with a knife in his neck. They had taken a girl of thirteen, and a boy of six, and an old woman of seventy for two silver. They weren’t people who left things lying about.
+He had lain awake in a lot of barns with that one. They’d had him. He’d been lying at their feet with a knife in his neck.
 
-And somebody had come, and there had been talk, over his head, that he was too far gone to follow. Then they’d hauled him out to the road and dropped him there. He had decided in the end that he must have been spoiled. The cutter had made a mess of it, and nobody wanted him.
+These were people who’d take an old woman of seventy for the sake of two silver, and a boy of six who had to stand on a box. They didn’t leave things lying around.
 
-*Not sold.* You’d have thought that that would be all there was to say.
+And somebody had come. There had been talk, over his head. By then he was too far gone to follow it. Then they’d hauled him out to the road, and dropped him.
 
-But there was one more column on the page. It was the narrow one, on the right.
+In the end he had decided that he must have been spoiled. The cutter had botched it, and there was no market for half a job. It wasn’t flattering, but it made sense.
 
-He’d been writing down places all evening. He hadn’t been looking at the prices. He looked now. Wendel had been ninety silver. Ketta had been six. Beside the hundred and fifty-nine there was nothing. Somebody had drawn a ruled line there, too.
+*Not sold.* You’d have thought that that would be the end of it.
 
-Next to his own name there was a word.
+But there was one more column on the page, the narrow one, on the right.
 
-Ketta had seen it at the same moment. He felt the hair stand up on her arms. She reached out and pulled the lamp nearer, until the flame lit up the whole of the bottom of the page.
+He hadn’t been looking at the prices. Wendel was ninety silver. Ketta was six. Next to the hundred and fifty-nine, somebody had ruled a line there, too.
 
-“How can that be?” she said. “You can’t put that. If nobody bought you, who’d...”
+Next to his own name, there was a word.
 
-She didn’t finish. They sat there in the straw, side by side, and looked at it. It was the same beautiful hand as all the rest. Whoever he was, he’d taken trouble over it. He had been somebody who liked to get things right.
+Ketta had seen it at the same moment. He felt the hair stand up on her arms. She reached out, and pulled the lamp closer, until the flame lit up the whole of the bottom of the page.
+
+“That can’t be right,” she said. “You can’t put *that*. If nobody bought you, then who...”
+
+She didn’t finish it.
+
+It was in the same hand as all the others. Whoever he was, he’d taken the same trouble over it. He had been a man who liked to get things right.
 
 *Ansel, son of Hessa. 13. Not sold.*
 

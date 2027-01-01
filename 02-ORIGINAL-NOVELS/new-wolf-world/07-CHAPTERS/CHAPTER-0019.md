@@ -1,181 +1,209 @@
 # Chapter 19: The Water Door
 
-The water was up to Rusk’s waist, and then it was up to his chest, and then the line stopped moving.
+“It’s shut,” said Dunn.
 
-They were in the sough. It was the last half mile, the old drain that ran out through the north side of the mountain. It was so low that the tall ones had to bend their necks. There were two lamps going again.
+The water was up to Rusk’s chest. There were two hundred and thirty people behind him with children on their shoulders, and behind those was a string of yellow lights, getting bigger. In front of him, from wall to wall, stood a door made of black oak planks.
 
-Dunn had gotten them to light by holding the wicks under his arm. People stood pressed together with children on their shoulders, and their breath smoked. Nobody was talking. Every now and then there were three knocks, and then two.
+Jets of water squirted through the cracks. On the other side was the last of the drain, and then the river, and the sky.
 
-Rusk pushed his way through to the front.
+“It can’t be,” he said.
 
-“What is it?”
+“The old men built it. You let the level rise behind it, and then you pull the wedge, and it flushes out the stones.”
 
-“It’s the water door,” said Dunn.
+Dunn’s teeth were knocking together. He had gotten two lamps to light again, by drying the wicks in his armpit.
 
-It went right across the tunnel. It was made of old black planks, and it was shut. It fitted so well that only a few thin jets were squirting through.
+“I propped it open this morning, for the children. The prop’s floated off. Once the water gets to a certain height, it swings to.”
 
-“The old men put that in,” Dunn said. His teeth were knocking together. “It’s for flushing out the stones. You let the level rise up behind it, and then you pull the wedge, and it all goes out with a rush. It was propped open this morning. I propped it myself. It’ll have floated off. When the water gets to a certain height, it swings to.” He put his shoulder against the planks and pushed. It was like pushing at the mountain. “There’s a lake leaning on it. Twenty men couldn’t.”
+He set his shoulder against the planks and heaved. He might as well have pushed the mountain.
+
+“There’s a lake leaning on it. Twenty men couldn’t do it.”
 
 “Where’s the wedge?”
 
 “On the other side.”
 
-Rusk looked up. Above the top of the door, there was a gap beneath the roof. It was as wide as the tunnel, and about as high as a loaf of bread. He put his arm through it, up to the shoulder. He felt cold air moving on his fingers. He could smell snow.
+Of course it was.
 
-Nobody in that tunnel could get through there. You might have been able to post a cat.
+Rusk looked up. Above the top of the door, under the roof, there was a gap. It ran the width of the tunnel, and it was as high as a loaf of bread.
 
-“It’s gone up two inches since we’ve been standing here,” said Ketta. She had Wen on her shoulders, and he was holding on to her hair. She said it calmly. Rusk could feel what was underneath it. “How long is it going to take to get to the roof?”
+He put his arm through, up to the shoulder, and felt cold air moving between his fingers. He could smell snow.
+
+You might have gotten a cat through there.
+
+“It’s come up two inches since we’ve been standing here,” said Ketta. Wen was sitting on her neck, holding on to her hair. She said it very calmly. Rusk could feel what was underneath. “How long till it gets to the roof?”
 
 Dunn didn’t answer.
 
-From the back of the line there came a burst of knocking. It wasn’t threes or twos. It was just somebody hammering. *They’re here. They’re here.*
+From the back of the line came a burst of knocking. It wasn’t threes, and it wasn’t twos.
 
-“I’ll hold them off,” said Rusk. “Break it down. Use the picks.”
+It was just somebody hammering. *They’re here. They’re here.*
 
-“It’s four inches of oak, and we can’t swing in the water!”
+“Break it down,” said Rusk. “Use the picks. I’ll hold them off.”
 
-“I could do it,” said someone.
+“It’s four inches of oak, and you can’t swing in this!”
 
-He said it so quietly that they nearly missed it. Teck was standing in the corner next to the door, where the lamp was. He was up to his neck. He hadn’t moved from that lamp since it was lit. He was looking at the gap, and his face was the same color as the wall.
+“I could do it,” somebody said.
+
+He’d said it so quietly that they almost missed it. Teck was in the corner, by the lamp. He hadn’t budged from that lamp since it was lit.
+
+He was up to his neck. He was looking at the gap, and his face was the same color as the wall.
 
 “I’m thin,” he said. “Everyone always says so.”
 
 ***
 
-There were all sorts of things that Rusk might have said. He thought of them later. He could have said that Teck was very brave, or that he didn’t have to.
+Rusk could have told him that he was brave. He could have told him that he didn’t have to. He thought of all that later. It was a bit late for it then, too.
 
 “How far is it to the wedge?” he asked Dunn.
 
-“It’s at the bottom, on the left. He’ll have to slide down the other side. It’s only knee-deep over there. There’ll be an iron pin, on a chain, with a mallet hanging next to it. Knock it out *upward*.”
+“It’s at the bottom, on the left. It’ll only be knee-deep over there. There’s an iron pin, on a chain, with a mallet hanging by it. Knock it out *upward*.”
 
 “Is there any light?” said Teck.
 
 “No, lad. Not till you’re around the bend.”
 
-“Right.”
+“Right,” said Teck.
 
-He gave Rusk his coat. Underneath he had on two shirts and about fifteen buttons sewn to a string. He was all ribs. They lifted him up between them, until his face was in the gap. The roof touched the back of his head, and the planks were under his chin. He got one arm through, and then his head, turned sideways. There he stopped.
+He unlaced his wrap and handed it to Rusk. Under it he had on two shirts, and a string with about fifteen buttons sewn to it, and then just ribs.
 
-They could hear him breathing. It was very fast.
+They lifted him between them until his face was in the gap, with the roof against the back of his head and the planks under his chin. He worked one arm through. He turned his head sideways, and got that in, too.
 
-“I can’t see anything,” said Teck’s voice. It echoed. “There isn’t anything. There isn’t any *end* to it.”
+There he stopped. They could hear him breathing. It was very fast.
+
+“I can’t see anything,” said Teck’s voice. It echoed. “There isn’t any *end* to it.”
 
 “What comes after the duck?” said Rusk.
 
-“What?”
+“*What?*”
 
-“In the song. It’s gone to the market, and it’s bought a hat. You never told me what happened.”
+“In the song. He went to market, and he bought a hat. You never told me what happened.”
 
-For a moment there was only the water.
+Water ran. A long way back along the tunnel, a voice shouted an order.
 
 “It’s too big,” said Teck faintly. “The hat is.”
 
-“So what does it do?”
+“So what does he do?”
 
-There was a scrabble and a grunt. His hips went through. “*It comes down over his eyes*,” sang Teck, in a cracked little whisper. His legs were kicking in the lamplight, and then there were only his boots, with the holes in them. “*And he can’t see where he’s going, oh...*”
+There was a scrabble, and a grunt. His hips went through. “*It comes down over his eyes*,” sang Teck, in a cracked little whisper. His legs kicked in the lamplight, and then there were just his boots, with the holes in them. “*And he can’t see where he’s going, oh...*”
 
-The boots went in. They heard him fall down on the other side.
+The boots went in. They heard him land on the other side.
 
-“*Oh, he can’t see where he’s going*,” the voice said, from behind the door. It was crying. It didn’t stop. “*So he walks into a wall...*”
+“*Oh, he can’t see where he’s going*,” said the voice behind the door. It was crying. It didn’t stop. “*So he walks into a wall...*”
 
-Rusk turned around and went back to meet the lights.
+Rusk handed the lamp and the wrap to Ketta, and went back along the line to meet the lights.
 
 ***
 
-You couldn’t go to full size in there. There was no room for it. So it would have to be done small, and by hand.
+You couldn’t go full size in there. You couldn’t even stand up straight. So it would have to be done small, and by hand.
 
-Hobb was there, and the big hewer, and the clerk with a coal hammer. They had put themselves across the tunnel at the end of the line, and they looked terrible. The first of the lanterns was forty yards away. It was coming on fast, throwing long yellow ripples in front of it.
+Hobb was there, and the big hewer, and the clerk with a coal hammer. They’d put themselves across the tunnel at the end of the line, shoulder to shoulder, and they looked terrible. The first of the lanterns was forty yards off and coming fast.
 
-“How many?” said Rusk.
+“How many?”
 
-“A dozen, I think,” Hobb said. “The rest can’t get past each other.”
+“A dozen or so,” said Hobb. “The rest can’t get past each other.”
 
-They were only soldiers doing what they’d been told. They were up to their chests, and freezing. They had swords, and no room to swing them. And they’d put their iron back on. After what had happened in the yard, he couldn’t blame them.
+They were up to their armpits, and freezing. They had swords, and no room to swing them. And after what had happened up in that yard, every one of them had put his iron back on and buckled it tight. Rusk couldn’t blame them.
 
-Neck plate, chest plate, thigh plates. It must come to sixty pounds.
+Neck plate, chest plate, thigh plates. That had to come to sixty pounds.
 
-Rusk thought about that.
+He thought about that.
 
-He’d had a gift from somebody today. He had been using it all wrong down here. He’d been thinking that it was for running. But it was in his hands, too, and in his eyes, and all down his back. It was only quickness. You didn’t need any room for that.
+He’d been given something today, and he had been using it all wrong. He had been thinking it was for running. But it was in his hands as well, and his eyes, and all down his back.
 
-“Put the lamp out,” he told Hobb.
+It was only quickness. You didn’t need a lot of room to be quick.
+
+“Put out the lamp,” he told Hobb.
 
 “*Out?*”
 
 “They don’t know where anything is. I do.”
 
-It went dark at their end. He slid down into the water until it closed over his mouth, and then over his nose, and he pushed off.
+It went dark at their end. He let himself sink until the water closed over his mouth, and his nose, and then he pushed off.
 
-It was so cold that it was like being hit. He swam along the bottom with his fingers trailing on the planks. Ahead of him the lanterns made a shaking yellow ceiling. He saw legs. They were like a row of posts. He picked out the nearest pair, and took hold of both ankles, and pulled.
+It was like being hit. He swam along the bottom with his fingertips trailing on the planks. Up ahead, the lanterns made a shaking yellow ceiling, and below that there were legs.
 
-The man went over backward with a sort of bark. He had sixty pounds of iron on. He didn’t come up. His lantern hissed and went out.
+They stood in a row like fence posts. He picked the nearest pair, took hold of both ankles, and pulled.
 
-That’s one. Rusk found his collar in the dark, heaved him up against the wall, and hooked his arm over the pump pipe. “*Hold on to that*,” he said in his ear, “*and take your iron off.*” He was gone again before the soldier had finished coughing.
+The man went over with a sort of bark. He had sixty pounds of iron on. He didn’t come up. His lantern hissed and went out.
+
+Rusk found his collar, heaved him against the wall, and hooked his arm over the pump pipe. “*Hold that*,” he said in the man’s ear. “*And take your iron off, you idiot.*” He was gone again before the soldier had finished coughing.
+
+One.
 
 “What was that? Where’s Pell?”
 
 “There’s something in the *water!*”
 
-He took the next lantern from below. He just reached up out of the black and closed his hand on it. He heard a sword go *clang* against the roof. By that time he was behind them. He pulled, he shoved, he unbuckled things. He was everywhere.
+He took the next lantern from below. He just reached up out of the black and closed his hand on it. Somebody’s sword went *clang* against the roof. By then he was behind them.
 
-It wasn’t even fighting. It was more like being the worst thing that lived in a pond. They were hitting each other. Every time one of them went under he put him on the pipe, and he counted them. Three. Four. Six.
+He pulled, he shoved, he undid buckles. They were hitting each other. He’d never been the worst thing in a pond before, and he had to admit that it had its points.
 
-Then a hand shot out of the dark and got him by the throat.
+Each time one of them went under, he hung him on the pipe. He wasn’t sure why he was bothering. Three. Four. Six.
 
-“Got you,” someone said between her teeth.
+A hand shot out of the dark, and got him by the throat.
 
-She’d taken her iron off. She was the only one who’d had the sense. It was the thin girl with the cropped hair. She was quick. She was almost as quick as he was, and she had her legs around his waist, and was bending his head back.
+“Got you,” said someone, between her teeth.
 
-He hit her. She wouldn’t let go. They went down together, and turned over and over along the bottom with the breath going out of them in big silver bubbles.
+She’d taken her iron off. She was the only one who’d had the sense. It was the thin girl with the cropped hair, and she was nearly as quick as he was, and a great deal better fed. She wrapped her legs around his waist and bent his head back.
 
-His chest was bursting. Lights were going off behind his eyes. And he thought, where’s the boy? He’s stopped singing. I can’t hear him.
+He hit her. She didn’t let go. They went down together, and rolled over and over along the bottom with the breath going out of them in big silver bubbles.
 
-*Hold on*, he felt Ketta say, or not say. She had both hands on the pipe. She had felt him go under. *Rusk. Hold on to something. Hold on to something* now.
+His chest was bursting. Lights popped behind his eyes. And he thought, where’s the boy? I can’t hear him singing.
 
-He let go of the girl. He threw out his arm, and his fingers hit the iron.
+*Hold on*, said Ketta. She didn’t say it in words. She had both hands on that pipe, and she’d felt him go under.
 
-Somewhere a long way off, somebody knocked a wedge out, upward.
+*Rusk. Hold on to something. Hold on to something* now.
+
+He threw out an arm. His fingers hit iron.
+
+Somewhere a long way off, somebody knocked a wedge out. Upward.
 
 ***
 
-There was a sound like a giant taking a breath.
+It sounded like a giant taking a breath.
 
 Then the whole mountain emptied.
 
-The water went. It tore at him like a team of horses. It dragged his legs out straight, and his arms cracked. Lanterns went by him, hats, a barrel, a sword turning over and over. The cropped girl went by. He caught her by the belt as she passed, without thinking, and she grabbed hold of his shirt.
+The water went. It dragged his legs out straight, and his shoulder cracked. Lanterns went past him, and hats, and a barrel, and a sword turning over and over. The cropped girl went past.
 
-He saw her face in front of him with its mouth wide open. All along the tunnel people were strung out on that pipe like washing on a line in a gale. They were screaming, and none of them let go.
+He caught her by the belt without thinking about it, and she got two fistfuls of his wrap. He saw her face in front of him, with its mouth wide open.
 
-It roared, and roared. It fell to his waist, and then to his knees. And then it was only a stream, running along the floor, chattering to itself.
+All the way down the tunnel, people were strung out along that pipe like washing on a line in a gale. They were screaming their heads off. None of them let go.
 
-It was quiet. Someone coughed.
+It roared, and roared. It fell to his waist. It fell to his knees. And then it was only a stream, running along the floor and chattering to itself.
 
-*Tock, tock, tock*, went somebody’s shoe.
+Somebody coughed.
+
+*Tock, tock, tock*, went a shoe.
 
 *Tock, tock.* *Tock, tock.* *Tock, tock.*
 
-“Two hundred and thirty-one,” said Garrick Stiles, at last. He’d lost his hammer. His glasses were hanging from one ear. He had counted the knocks.
+“Two hundred and thirty-one,” said Garrick Stiles, at last. He’d lost his hammer. His glasses hung from one ear. He had counted the knocks.
 
-Rusk unhooked the girl’s fingers from his shirt, one by one. She was blue with cold, and staring at him. All around her, in the dark, soldiers were sitting in the mud with no iron on and no swords, and not one of them seemed to want to get up.
+Rusk pried the girl’s fingers out of his wrap, one by one. She was blue, and staring at him. All around her in the dark, soldiers were sitting in the mud with no swords and no iron, and not one of them seemed keen to get up.
 
 “The King’s going to hear about you,” she croaked.
 
-“Tell him that it’s Rusk with a K,” he said.
+“That’s Rusk with a K,” he said.
 
-He waded out to the front. His legs would hardly hold him. The water door was standing wide open. Beyond it was the bend, and around the bend there was a patch of light, so bright that it made his eyes run. It was pink and gold. It was the end of the day.
+He waded to the front. His legs weren’t speaking to him. The water door stood wide open, and beyond it was the bend, and around the bend there was a light so bright that it made his eyes run.
 
-Teck was sitting on a rock in the middle of it. He had the mallet in his lap. He was soaked, and he was as white as a candle, and he looked like somebody who’s been hit on the head with good news.
+It was pink and gold. It was the end of the day.
+
+Teck sat on a rock in the middle of it. He had the mallet in his lap. He was soaked, and as white as a candle, and he looked like somebody who’s been hit on the head with good news.
 
 “He gets home,” he said. “That’s what happens. He goes the wrong way for so long that he comes out at his own pond.”
 
-Rusk sat down next to him. He put the coat around his shoulders. He didn’t trust himself to say anything.
+Rusk sat down next to him. Somebody passed along the boy’s wrap, and he put it around his shoulders. He didn’t trust himself with anything longer.
 
-They could see out from here. There was a ledge of trampled snow, and a slope, and at the bottom of it was the river. It was frozen from one bank to the other.
+They’d done it. He tried the thought out, carefully, like a tooth. There was a ledge of snow, and a slope, and at the bottom of it was the river, frozen from bank to bank.
 
-On the far side were black woods, and a path going up through them to the hill, where somebody had a fire lit. That was Birkrigg. They were nearly there. People had begun to come out of the tunnel behind them, holding on to each other, and blinking, and somebody was laughing and couldn’t stop.
+On the far side were black woods, with a path going up, and a fire burning on top of the hill. That was Birkrigg. People had begun to stumble out of the tunnel behind them. Someone was laughing, and couldn’t stop.
 
-It was a moment before he understood what he was looking at.
+It was a moment before he saw it.
 
-The snow on the ledge was trampled. Sim had been waiting here with the blankets, and the blankets were in a neat pile. Sim wasn’t with them. There were boot prints all around. They had nails in them, in the pattern that the army uses. They went down the slope, side by side, in step.
+The snow on the ledge was trampled. Sim had been waiting for them here, with the blankets. The blankets were sitting in a neat pile.
+
+There were boot prints all around them. They had nails in the soles, in the pattern that the army uses. They went off down the slope, side by side, in step, with something big being dragged along in the middle.
 
 They were fresh. And none of them came back.

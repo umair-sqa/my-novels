@@ -1,147 +1,189 @@
 # Chapter 22: Under the Lights
 
-It closed over his head without any noise at all.
+It closed over his head, and it didn’t make a sound.
 
-It was black, and the cold was so big that there wasn’t room for anything else. Rusk’s whole chest clenched like a fist. He didn’t know which way was up. He was still at full size. Something was kicking next to him, and a great slab of ice came down edgewise and hit him across the shoulders.
+Black. Cold. The cold was so big that there wasn’t room for anything else. Rusk’s chest clenched like a fist.
 
-Fold, he thought. You’re too heavy. *Fold!*
+He didn’t know which way was up. Something kicked him in the face, and a slab of ice came down edgewise across his back.
 
-He folded. He shot up through the slush like a cork, and hit his head, and got his face into the air.
+You’re too heavy, he thought. *Fold!*
 
-He’d come up in the hole. It was about as wide as a barn, full of broken plates of ice that ground against each other and turned over. The current had hold of his legs. It was warm water, compared to the rest. It had come out of the mine, and it was going somewhere in a hurry.
+He folded, and shot up through the slush like a cork, and hit his head, and then his mouth was in the air.
 
-He got an elbow onto the edge. It broke. He got it onto the next bit, and that broke too. Don’t climb, Marl used to say. Kick. Lie flat, and kick, like a frog. He lay flat and kicked.
+The hole was as wide as a barn. Broken plates of ice ground against each other, and turned over. The current had him by the legs.
 
-The ice came up under his chest, and his belly, and his knees. He slid out onto it on his face. He didn’t stand up. He rolled over, and over, and over, until what was under him was as hard as a floor.
+He got an elbow onto the edge, and the edge broke. He got it onto the next bit. That broke, too.
 
-Then he lay there on his back in the moonlight, and breathed. He was alive.
+Don’t climb, Marl used to say. Kick, like a frog.
 
-There wasn’t a sound.
+He kicked. The ice came up under his chest, his belly, his knees. He slid out on his face, and didn’t stand up. He rolled, over and over, until what was under him felt like a floor again.
+
+Then he lay there on his back in the moonlight. He was alive. He was quite surprised about it.
+
+It was very quiet.
 
 ***
 
-Rusk lifted his head.
+He lifted his head.
 
-There was the hole, with the steam rising off it. The ice plates rocked, and knocked together, and began to settle down. There was her sword, lying where she’d dropped it. There was no satchel. That had gone in.
+There was the hole, with steam coming off it. The plates rocked and knocked together, and began to settle. There was her sword, and her coat, and her silver pin, in a neat little pile on the good ice. There was no satchel.
 
 There was nobody else.
 
-He waited for her to come up. He counted, because he always did. Five. Ten.
+He waited for her to come up. He counted, because he always did.
 
-It was very simple. He didn’t have to do anything. He’d brought her here for this. He had thought about it for half a mile, and he’d decided on it, and had not been able to do it after all. And now it had been done for him. He could just go on lying here. He hadn’t even pushed her.
+Five. Ten.
+
+It had worked. That was the thing to keep in mind. It was exactly what he’d brought her out here for. He had thought about it for half a mile, and gotten it all ready, and then at the last minute he hadn’t had the stomach for it.
+
+And the river had gone ahead and done it for him. He didn’t have to do anything. He could just go on lying here. He hadn’t even pushed her.
 
 Fifteen.
 
-Nobody had seen. Nobody knew. The King would never know that there was such a thing in the world as Rusk. There would be no comb. Ketta could have a kitchen again, somewhere. Nobody would ever have to ask about it.
+The King would never know that there was such a thing in the world as Rusk. There’d be no comb.
 
-He thought, I’d know.
+Ketta could have a kitchen. And nobody had seen. Nobody would ever know.
 
-And he was so annoyed that he actually swore out loud. Those were *her* words. That was what she had said in Berrand’s kitchen, with her face to the window and a cup of cold tea in her hand.
+I would, he thought.
+
+He swore out loud. He was so annoyed that he sat up. Those were *her* words. She’d said them in Berrand’s kitchen, with her nose in a cup of cold tea.
 
 Twenty.
 
-He got to his knees. He couldn’t see her in the hole. He looked along the river, and there was nothing there but smooth blue ice with the moon on it. And there, ten yards downstream, was something else. It was very dim. It was underneath.
+He couldn’t see her in the hole. He looked down the river, and there was nothing there but smooth blue ice, with the moon on it.
+
+And there, ten yards along, was something else. It was very dim. It was underneath.
 
 It was two small orange lights.
 
-They were moving. They slid along slowly, close together, under the ice. The current was carrying her away. As he watched, something pale came up beside the lights and spread itself out flat. It was a hand. She was feeling along the underside, trying to find the edge. She was going the wrong way.
+They were moving. They slid along slowly, close together, under the ice. The current was taking her away. As he watched, something pale came up beside them, and spread itself out flat.
+
+It was a hand. She was feeling along the underside for the edge.
+
+She was going the wrong way.
 
 One of the lights flickered.
 
-“*Oh, for pity’s sake!*” said Rusk, and he ran.
+“Oh, for pity’s *sake!*” said Rusk, and he ran.
 
 ***
 
-He was Red at heart, he always would be, and he had nothing left. He ran on that. He ran along on top of the ice, bent double, looking down between his feet, and she went along below him.
+He ran along on top of the river, bent double, looking down between his own feet. She went along below him, like somebody going past on the other side of a window.
 
-It was like following somebody through a window. Her hair streamed out behind her. Her face was turned up. She had seen him, too. Her mouth opened, and a silver bubble came out, and broke against the ice, and ran off in beads.
+Her braid had come undone, and streamed out behind her. Her face was turned up. She’d seen him. Her mouth opened, and a silver bubble came out of it, flattened against the ice, and ran off in beads.
 
-He got ahead of her. He dropped to his knees and hit it with his fists.
+He got ahead of her, dropped to his knees, and hit it with both fists.
 
-It was eight inches thick here. It was *good* ice. It was the best on the whole river.
+It was eight inches thick here. It was *good* ice. It was the best on the whole river, and he’d have been proud to recommend it.
 
-He hit it again. It was like hitting a street. He looked around for a stone, for anything, and there was nothing, for a hundred yards in every direction. The sword was back there by the hole. He’d never get to it in time.
+He hit it again. It was like punching a street. He looked around for a stone, and there wasn’t one.
 
-She slid by under his hands. Her palm was pressed against the ice, and he put his own on top of it. There were eight inches in between. She wasn’t feeling about anymore. She was only looking at him.
+The sword was fifty yards back. He’d never get there and home again in time.
+
+She slid by under his hands. She’d flattened her palm against the ice, and he put his own on top of it.
+
+There were eight inches in between. She had stopped feeling around. She was just looking at him.
 
 The lights were going down.
 
-He needed to be big. He needed to be heavier than he had ever been, and there was nothing to do it with. He was scraped out. He had sent it all back.
+He needed to be big. He needed to be heavier than he’d ever been in his life, and there was nothing to do it with. He was scraped out. He had sent it all back.
 
 *Ketta*, he thought.
 
-He didn’t want to. He’d promised himself. She was three miles off, in the dark, on a hill, with her boy on her hip, and she had so little left.
+He didn’t want to. He’d promised himself. She was halfway up a hill in the dark with a boy on her hip, and she had so little left. He wasn’t going to be one more person who took things.
 
-But it wasn’t up to him, was it? That was the thing. He’d opened the door. He didn’t get to decide for her what she gave. He could only ask.
+But it wasn’t up to him, was it? He’d opened the door. He didn’t get to stand in it and decide for her what she gave.
+
+He could ask. That was all he could do.
+
+It was a lot harder than stealing.
 
 *Three knocks*, he thought. *I’m here. I’m here. I’m here. I need...*
 
-It didn’t even take as long as a breath.
+It didn’t even take a breath.
 
 *Tock, tock.*
 
-It went through him like a shout. It wasn’t very much. It was a tired woman stopping on a path and putting down her child, and setting her feet, and giving it everything she had.
+It went through him like a shout. It wasn’t very much. It was a tired woman stopping on a path, and putting down her child, and setting her feet, and giving it everything she had.
 
-Rusk stood up on the ice at full size. He reared up on his hind legs, as high as he could get, twelve feet, thirteen, with the moon in his eyes. He put his two front feet together.
+Rusk went up. He went up on his hind legs, as high as he could reach, twelve feet, thirteen, with the moon in his eyes. He put his two front feet together.
 
-Then he came down.
+He came down.
 
-The river went off like a cannon. He felt it in his teeth. He went up and came down again, in the same place.
+The river went off like a cannon. He felt it in the roots of his teeth. He reared up, and came down again in the same place.
 
-On the third time his feet went through, and his forelegs after them, up to the shoulder, and the water boiled up black around them. He shoved his head under. He opened his mouth. He couldn’t see a thing. He felt wool go past, and he bit.
+The third time, his feet went through, and his forelegs went in after them, up to the shoulder. Black water boiled up around them. He shoved in his head, and opened his mouth.
 
-He had her by the coat.
+He couldn’t see a thing. Something went past his tongue, hide, and laces, and he bit.
 
-He backed up. He pulled. It was like pulling up a tree. And out she came, in a rush of slush and broken ice. She was so small. She was only a wet bundle with an arm hanging out of it. He dragged her twenty yards, thirty, all the way to the bank, and dropped her in the snow.
+He had her by the wrap.
 
-She didn’t move. Her eyes were open. There was no light in them.
+He backed up. It was like pulling up a tree. And then out she came, in a rush of slush and broken ice, and there was hardly anything to her.
+
+She was a small wet bundle with one arm hanging out. He dragged her twenty yards, thirty, all the way to the bank, and dropped her in the snow.
+
+She didn’t move. Her eyes were open.
+
+There wasn’t any light in them.
 
 ***
 
-He’d seen Marl do it once, with a boy out of a millpond. You turned them over. You hit them between the shoulders, as if you had lost your temper.
+He’d seen Marl do it once, with a boy out of a millpond. You turned them over. You hit them between the shoulders, as though you’d lost your temper.
 
-He folded, and he hit her.
+He folded, and hit her.
 
-“Come on,” he said. His teeth were rattling so hard that he bit his tongue. “You’re not... You don’t get to do this. Come *on!* You’ve got to write to your aunt!”
+“Come on,” he said. His teeth rattled so hard that he bit his tongue. “You don’t get to do this. I had it all *settled*. Come on!” He hit her again. “You’ve got to write to your *aunt!*”
 
-He hit her again. Nothing happened. He hit her a third time, and about a pint of the river Tol came out of Captain Sorrel’s mouth. She drew in a breath that sounded like a rusty door, and then she started to cough. She coughed until he thought that she would come apart.
+Nothing.
 
-He sat down. All of a sudden his legs had gone.
+He hit her a third time, and about a pint of the river Tol came out of Captain Sorrel’s mouth. She drew in a breath like a rusty door, and then she coughed. She coughed until he thought that bits would come off.
 
-It wasn’t over, of course. They would both be dead in a quarter of an hour. They were soaking wet, and it was cold enough to split trees. There was a hollow under the bank, out of the wind, with dry leaves in the back of it.
+Rusk’s legs went, and he sat down.
 
-He got her in there by the collar. Then he crawled in after her, and he unfolded, as far as the roof would let him. He curled himself around the two of them, with his back to the opening and his tail over his feet. He shook so much that earth came down.
+It wasn’t over. They were soaked, and it was cold enough to split trees. They’d both be dead in a quarter of an hour. But there was a hollow under the bank, out of the wind, with dry leaves at the back.
 
-It was what he’d done every night of his first winter. It was the only way he had ever known to keep warm. He’d never had anyone else in there.
+It stank of ridge cat. It was an old stink, from last winter, or so he told himself. He wasn’t in a position to be fussy.
 
-For a long time there was only the shaking.
+He got her in there by the scruff. Then he crawled in after her, and went up as far as the roof would let him, and curled himself around the two of them with his back to the opening and his tail over his feet. He shook so hard that earth came down.
 
-“I can’t feel my hands,” she said at last. Her voice was a thread.
+It was what he’d done every night of his first winter. It was the only way he knew to keep warm. There had never been anybody else in there.
+
+For a long time, there was only the shaking.
+
+“I can’t feel my hands,” said a thread of a voice.
 
 “Put them in the fur.”
 
-She put them in the fur. She didn’t say anything about it. An hour ago she’d been standing on his throat. They had each been doing their best to take a leg off the other, and here she was with her hands in his armpit like a child. It struck him that neither of them was going to mention it.
+She put them in the fur. She didn’t comment on it. An hour ago she’d been standing on his throat. They had each been doing their best to take a leg off the other, and here she was with her hands in his armpit, like a child.
 
-They were like two pieces of ice. He could see the top of her wet head, and one ear, where he’d bitten it. It was bleeding a bit. He could feel her heart going, very quick and light. Outside, the moon shone down on the broken river. It had already begun to skin over.
+He got the feeling that neither of them was going to bring it up.
 
-“The box went in,” said Sorrel. “I had it on the strap. I felt it go.”
+He could see the top of a wet head, and one ear, with a bite out of it. Her heart was going very light and quick. Outside, the moon shone down on the broken river. It had already begun to skin over.
 
-“How deep is it there?”
+“The satchel went in,” said Sorrel. “I grabbed for it. I was going under, and I actually grabbed for it.” Her teeth clicked together. “I let go in the end.”
 
-“I don’t know. I didn’t touch the bottom.” She was quiet. “That’s a court martial, I should think. That’s the King’s own property. That’s worse than losing a town.”
+“How deep is it?”
 
-“Say that I stole it.”
+“I didn’t touch the bottom.” She was quiet. “That was the King’s own property. That’s worse than losing a town.”
+
+“Say I stole it.”
 
 “You *did* steal it.”
 
 “There you are, then,” said Rusk.
 
-She made a noise. It took him a moment to realize that it was a laugh, or the beginning of one. It turned into more coughing. When she had finished, she lay there with her face against his ribs. She was getting warmer. He could tell, because she’d started to shiver.
+She made a noise. It took him a moment to realize that it was a laugh, or the front end of one. The back end was mostly coughing.
 
-“You were on the bank,” she said. “I could see you. I was under there, and I saw you through the ice, lying on your back. I thought, well, he’s out. That’s that. I’d have...” She swallowed. “You had what you wanted. You’d *won*. You walked me out there on purpose. You were only ever going to let me drown.”
+When she’d finished, she lay there with her face against his ribs, and started to shiver. That was good. It’s when you stop that you’re in trouble.
+
+“I could see you,” she said. “I was under there, and I saw you through the ice. You were on your back. I thought, well, he’s out. That’s that.” She swallowed. “You’d *won*. You walked me out there on purpose. You were always going to let me drown.”
 
 “Yes,” said Rusk.
 
-“I’m going to tell him, you know. I’ll have to. I won’t make things up. Everything I saw. I’ll tell him about you, and that woman, and how it broke a tooth.” She lifted her head. In the dark of the hollow there were two faint sparks, and they were fixed on his. She sounded angry. She sounded close to tears. She sounded as if it mattered more than anything else had for a very long time.
+“I’m going to tell him, you know. I’ll have to. I won’t make anything up. I’ll tell him about you, and that woman, and how it broke a tooth.”
 
-“So *why?*” said Captain Sorrel.
+“I know.”
+
+She lifted her head. In the dark of the hollow there were two faint orange sparks, and they were fixed on his. She sounded angry. She sounded as though it mattered more to her than anything had for a very long time.
+
+“Then *why?*” said Captain Sorrel.

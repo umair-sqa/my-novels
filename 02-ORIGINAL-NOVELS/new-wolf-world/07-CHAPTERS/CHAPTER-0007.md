@@ -1,40 +1,44 @@
 # Chapter 7: The Third Line
 
-“I’m going back in,” said Rusk.
+“You’re not going back in there,” said Marl.
 
-It was still dark in the carriers’ shed. He had his boots on. He’d been hoping to say it to the door and then leave, but Marl was sitting up against the wall with a blanket around her shoulders, and by the look of her she’d been there for hours.
+Rusk had one foot in a dead man’s boot. He’d hoped to manage the other one, get to the door, and be gone before anybody was awake to talk sense to him. She was sitting against the wall in the dark with a blanket around her shoulders. By the look of her, she’d been there for hours.
 
-“No, you’re not,” she said.
+“I wasn’t going to ask,” he said.
 
-“Marl.”
+“You’ve got two cracked ribs and one good eye. That sergeant threw you over a wall, and he was being *kindly*.” She kept her voice down. Sim was snoring. Up on the top shelf, Teck was pretending to. “Come sunup, they’ll start wondering who carried what. So at first light we go over the top to Birkrigg. All of us. I’ve got it worked out.”
 
-“You’ve got two cracked ribs and one good eye. There’s a sergeant up there who threw you over a wall, and that was him being *kindly*.” She kept her voice down. Sim was snoring, and somewhere up in the dark Teck was pretending to. “We go at first light. All of us, over the top to Birkrigg, before they start wondering who carried what. I’ve got it all worked out.”
-
-“All right,” said Rusk. “You take them. That’s a good plan.”
+“That’s a good plan. You take them.”
 
 “Sit down.”
 
-He sat down. He had been sitting down for her when she used that voice since he was thirteen.
+He sat down. His legs had been doing what that voice told them since he was thirteen.
 
-She got up, with her knees cracking like kindling, and put a log in the stove. When the door was open the light came out red across the floor and showed him the four silver bits. They were still lying where they’d fallen. Nobody had wanted to pick them up.
+Marl’s knees cracked like kindling as she got up. She put a log in the stove. Red light spread across the floor, and found the four silver bits. They lay where they’d fallen.
 
-“Say it, then,” said Marl. “Get it said, and I’ll tell you why it’s stupid.”
+Nobody had wanted to pick them up, and in a shed full of Strays, that was the nearest thing to a miracle he’d ever seen.
+
+“Say it, then,” she said. “Get it said, and I’ll tell you why it’s stupid.”
 
 “I carried it in.”
 
 “You were paid to.”
 
-“I wrapped my scarf around it.” He had to stop for a moment. “It was getting wet, and I took off my own scarf and wrapped it up. So it’d be nice and dry when it got here.”
+“I wrapped my scarf around it, Marl. So it’d be nice and dry.”
 
-Marl said nothing.
+She didn’t say anything to that.
 
-“He’s got a wife and kid in there, that clerk, I expect. He was humming. I had my hand out, Marl. I had it on the *box*.”
+“I had my hand on the box,” he said. “The clerk was humming.”
 
 “And if you hadn’t brought it, who would have?”
 
 “Somebody.”
 
-“The next one in line. Dosha, if she’d gotten up earlier. That’s how they do it. They’ve fixed it so that it’s always somebody, and it doesn’t matter who.” She lowered herself onto the log box across from him and leaned her elbows on her knees. “That’s not you doing it. That’s you being rained on. I’ve told you from the first day. We carry it, we don’t ask, and we don’t look back. That’s how you get to be as old as I am. It’s the only way there is.”
+“The next one in line. Dosha, if she’d gotten up earlier. That’s how they fix it. It’s always somebody, and it never matters who.”
+
+She lowered herself onto the log box and leaned her elbows on her knees.
+
+“That’s not you doing it. That’s you getting rained on. We carry it, we don’t ask, and we don’t look back. That’s how you get to be my age. I don’t know any other way.”
 
 “I know.”
 
@@ -44,120 +48,162 @@ Marl said nothing.
 
 “So?”
 
-He tried to find it. He looked at the stove. It was the noise he kept coming back to, out of everything, and not the big one. It was the two soft thumps, in Oldroot, in the snow.
+He looked at the stove. He’d been lying awake with it for three hours, and he still hadn’t found a way to put it that didn’t sound like something off a gravestone.
 
-“When they came to our village,” he said, “there were carriers on that road. There must have been. It was a good road. Somebody must have gone by in the morning with a pack on and seen the gate lying there, and the tracks, and the fires still burning. All those little footprints. And nobody ever said anything. I used to listen for it. I’ve been in eleven hundred towns, and every time I sat down in an inn I’d think, this time somebody will say, I came past Oldroot that day, and I saw. They never did. They just carried it, whatever they had, and they didn’t look back.”
+“When they came to our village,” he said, “there were carriers on that road. There must have been, it was a good road. Somebody went by in the morning with a pack on. They saw the gate lying there, and the fires, and all those little footprints.”
 
-The log caught. Marl’s face was all lines.
+The log caught.
 
-“I used to hate them so much,” he said. “I thought, if just one of them had run to the next town. And I was lying on that shelf just now, and I thought, well, here you are, then. It’s your turn. You’re the one on the road.”
+“I’ve sat in eleven hundred inns. Every time, I thought, this time I’ll hear it. Somebody’s going to put down their cup and say, I came past Oldroot that day, and I saw. Nobody ever did. They carried whatever it was they had, and they didn’t look back.”
 
-It was a while before she answered.
+He rubbed his good eye.
 
-“That’s not why it’s stupid,” Marl said roughly. “I had a whole lot of other reasons.”
+“I’ve hated that person for eight years. I used to plan what I’d say to them. And I was lying on that shelf, and I thought, well, here you are, then. Your turn.”
+
+It was a while before Marl answered.
+
+“That’s not why it’s stupid,” she said roughly. “I had a whole lot of other reasons.”
 
 ***
 
-He took out the list, because it helped him to think.
+He got out the list, because it helped him think.
 
-He flattened it on his knee in the firelight. There were two hundred and four lines. Two hundred and three of them had nothing after the name. And there was number thirty-one, in an eight-year-old pencil that had nearly rubbed away, and then, fresh and black, *Grayle*.
+Two hundred and four lines. One of them had a word after it.
 
-If he left now, he could be at the bottom of the valley by noon. He’d have the whole rest of the list. He was good for another forty years, if he was careful. There might be somebody in Tolbridge, or in Saltgate. He might even find his mother.
+If he left now he could be at the bottom of the valley by noon, with the rest of the names around his neck. He was good for another forty years, if he was careful. He might find somebody in Tolbridge, or Saltgate. He might find his mother.
 
-And one day, in some other town, he’d meet her eyes across a yard. She’d ask him, Did you ever see any of the others? And he would have to say, Yes, I saw one. She had a little boy. I left her there.
+And some day, across some other yard, she’d ask him. Did you ever see any of the others?
 
-He folded it up again along the old creases.
+And he’d say, Yes, I saw one. She had a little boy. I left her there.
 
-It surprised him, a little. He’d always thought that when you made up your mind to do something like this, you’d feel braver than before. He felt just the same. His ribs hurt, and he wanted some breakfast.
+He rolled it up, slid it back into the tube, and pushed the wax home with his thumb.
 
-“They won’t put her in a collar,” he said. “Not while I can stand up. That’s all. I haven’t got any more of a plan than that.”
+He’d always assumed that when you decided to do something like this, you’d feel different. Braver. He felt the same as before. His ribs hurt, and he wanted breakfast.
 
-“That’s not a plan. That’s a headstone,” said Marl.
+“They won’t put her in a collar,” he said. “Not while I can stand up. That’s as far as I’ve got.”
 
-“You could help me make it into one.”
+“That isn’t a plan. It’s a headstone.”
+
+“You could help me turn it into one. A plan.”
 
 “I’m sixty-eight!”
 
-It was the first time he’d ever got a number out of her. They looked at each other, and she scowled.
+They looked at each other. She’d never let that number out before. She scowled.
 
-“That was between you and me,” she said.
+“That was between you and me,” said Marl.
+
+“You could get a few others in,” he said. “Dosha and Sim. We’ve got whistles. People have done it.”
+
+“Gutter packs.” She said it as you’d say the name of a disease. “I’ve been in three. It’s fine while you’re chasing your dinner. Then somebody big shows up, and there’s no Alpha, and no oath, and nobody can feel where anyone else is. And everybody remembers something they’ve got to do somewhere else. I dug the graves for the last one.”
+
+She held up a knuckle.
+
+“Five Strays with whistles against twenty-four Oranges who breathe together. You wouldn’t last as long as your soup.”
+
+“So we don’t fight them.”
+
+“What, then?”
+
+“I don’t know. What are we good at?”
+
+Marl opened her mouth, and shut it again. She didn’t look pleased.
 
 ***
 
-“You can’t get in by the gate,” said a voice from above. “They’ve shut it. I went and looked, when I was getting snow for the kettle.”
+“You can’t get in by the gate,” said a voice from the ceiling. “I went and looked, when I was getting snow for the kettle.”
 
-“You’re asleep,” Marl told the ceiling.
+“You’re asleep,” Marl told it.
 
-“Yes, all right, but you can’t. And you can’t go over at the front, because there’s two of them walking up and down. But there’s the back.” Teck’s head came over the edge. His eyes were swollen, and he’d put his hat back on. “Behind the lamp house the wall comes up against the cliff, and there’s a bit where the stakes have rotted. You can get a foot in. I know because I went in that way last winter to see if they had any pie.”
+“Yes, all right. But you can’t, and there’s two walking up and down in front. There’s the back, though.”
 
-“Had they?” said Rusk.
+Teck’s head came over the edge. His eyes were swollen, and the hat was on again.
 
-“It was cabbage.” He slid down the post, landed in a crouch, and straightened up. He was all wrists. “I’m coming, too.”
+“Behind the lamp house the wall goes up against the cliff, and there’s a bit where the stakes have rotted. You can get a foot in. I did it last winter, to see if they had any pie.”
 
-“No,” said Rusk and Marl together.
+“Did they?” said Rusk.
+
+“It was cabbage.” He slid down the post and straightened up. He was all wrists. “I’m coming, too.”
+
+“No,” said Rusk and Marl.
 
 “I did one as well,” said Teck.
 
-He said it to his boots, and then he looked up and said it again to Rusk. It wasn’t an argument. He was only telling him the size of it.
+He said it to his feet. Then he looked up, and said it again, to Rusk. He wasn’t arguing. He was just telling him the size of it.
 
-Rusk knew that look. He’d been wearing it himself since yesterday. He thought about a duck pond, and a lady with a pie.
+Rusk knew that look. He’d been wearing it since yesterday. He thought about a duck pond, and a lady with a pie.
 
-“There’s something I need,” he said slowly. “I need somebody to go to Coldwell.”
+“I need something,” he said. “I need somebody to go to Coldwell.”
 
-Teck’s face closed up.
+The boy’s face closed up.
 
-“Not inside. Just along the top, where you can see down. I want to know if it’s happened, and if there are soldiers, and how long ago they got there. If the headman wasn’t back yet, there may be time to tell them. It’s a day each way for anybody else. How fast are you?”
+“You don’t go in. You get up on the ridge, where you can see down. I want to know if it’s happened. And if it hasn’t, if that headman isn’t home yet, you go down there and yell. You yell till somebody listens.” He could see Teck starting to breathe again. “It’s a day each way for most people. How fast are you?”
 
-“Fast,” said Teck.
+“Fast.”
+
+“There’s ridge cats out.”
+
+“I’m stringy,” said Teck. “I’d be a waste of their time.”
 
 “Can you do it in the dark?”
 
-Something went across the boy’s face very quickly, and was gone. “It’s nearly morning,” he said.
+Something crossed the boy’s face, very quickly. “It’s nearly morning,” he said.
 
-“Then go now. If that box is still shut, you go straight down there and yell. You yell till somebody listens. Say a Stray told you.”
+He was already stuffing bread down his wrap. He got to the door and came back. He squatted, and picked up the four silver bits, one after another.
 
-Teck was already stuffing bread into his coat. He got as far as the door, and came back. He squatted and picked up his four silver bits from the floor, one after another. He didn’t put them in his pocket. He lined them up on the edge of the shelf, where everybody would be able to see them.
+He didn’t put them away. He lined them up along the edge of the shelf, where everyone could see them.
 
-“I’m giving them back,” he said. “When I find out who to.”
+“I’m giving those back,” he said. “When I find out who to.”
 
-Cold came in, and the door banged. They listened to his feet going away up the hill, very fast and light.
+Cold came in, and the door banged. They listened to his feet going away up the hill, very light and quick.
 
-“That was well done,” said Marl, after a while. “He’d have followed you in and got himself killed.”
+“That was well done,” said Marl, after a while. “He’d have followed you over that wall and gotten himself killed.”
 
 “I do want to know.”
 
-“I know you do. It was still well done.” She rubbed her eyes with the heels of her hands. “Eight years. I taught you everything I had. Keep your head down, keep moving, don’t get fond of anybody. I thought you were listening.”
+“I know you do. It was still well done.” She pushed the heels of her hands into her eyes. “Eight years. Keep your head down, keep moving, don’t get fond of anybody. I honestly thought you were listening.”
 
-“I was,” said Rusk. “You came and got me with the handcart.”
+“I was,” said Rusk. “You came and got me with a handcart.”
 
-She made a sound like a kettle. Then she reached behind the log box and dragged out something black, and threw it at him. It was an old coal-heaver’s smock, stiff with dirt, with a hood. After it came a bucket.
+She made a noise like a kettle. She reached behind the log box and dragged something out, and threw it at his head.
 
-“They’ve got soldiers in there from the city,” said Marl. “City people like a fire, and they don’t like to fetch for it. There’ll be somebody going in and out with coal all day long, and I’ll bet you my teeth there’s not one of them could tell you afterward what he looked like.” She jabbed a knuckle at him. “You’ve been nobody your whole life. You may as well get some use out of it.”
+It was black and stiff and smelled like a chimney. It was an old coal-heaver’s smock with a hood. A bucket came after it.
+
+“They’ve got city people in there,” she said. “City people like a fire, and they don’t like fetching for it. There’ll be somebody in and out of those tents all day with coal. And I’d bet my teeth not one of them could tell you afterward what he looked like.”
+
+She jabbed a knuckle at him.
+
+“You asked what we’re good at. You’ve been nobody your whole life. You might as well get some use out of it.”
 
 ***
 
-The wall behind the lamp house was just as Teck had said. It was black with wet, and it leaned in against the cliff as if it was tired. The snow had stopped. There was a gray line in the east, and nobody on the wall walk.
+The snow had stopped. Behind the lamp house the wall leaned in against the cliff, black with wet. There was one gray line in the east.
 
-Rusk stood in the dark angle between the timber and the rock. He had the bucket on his back, tied with cord. His breath smoked. He had never in his life broken into a town that he’d just been thrown out of.
+Rusk stood in the angle, with a bucket tied to his back, and looked at twelve feet of timber. Yesterday he had gone over this wall without even trying.
 
-Snow creaked behind him. He turned with his fists up.
+He’d broken out of a few towns. He had never heard of anybody breaking *in*.
 
-It was Sim. He’d come all the way around the hill without a word or a lantern. He had a crowbar in one of his ruined hands. Behind him came Dosha with her skirts tucked up, out of breath.
+Snow creaked behind him. He spun around with his fists up.
 
-“We had a vote,” she whispered. “After you went. Marl says to tell you she voted against it.”
+It was Sim. He’d walked all the way around the hill without a word or a lantern, and he had a crowbar in one of his ruined hands. Behind him came Dosha, with her skirts tucked up, puffing.
+
+“We had a vote,” she whispered. “After you left. Marl says to tell you she voted against.”
 
 “Where is she?”
 
-“Down there. She’s finding the handcart a better hiding place. She says you’ll only need it again.” Dosha looked up at the wall, and at the sky, and at him. She was a stout woman of fifty with chapped cheeks. In the shed she’d been funny all evening, and he saw now that she was frightened half to death. “I sold salt to these people for twenty years. They never asked me in once. I just want it understood that I think this is very silly.”
+“Finding the handcart a better hiding place. She says you’ll only need it again.” Dosha looked at the wall. Her cheeks were chapped, and her chin wasn’t quite steady. “Twenty years I’ve sold salt to these people. They never once asked me in. I want it understood that I think this is very silly.”
 
-“So do I,” said Rusk.
+“So do I.”
 
-Sim set his back against the timbers and made a step with his hands, eight fingers and... no, six. He nodded.
+Sim set his back to the timbers and made a step out of his hands. All six fingers. He nodded.
 
-Rusk put his foot in it. The wall slid down past his face. His ribs screamed at him. He got an arm over the top, between two stakes as soft as cheese, and hung there, and looked down into Grayle.
+Rusk put his foot in it. The wall slid down past his face. His ribs had a great deal to say. He got one arm over the top, between two stakes as soft as cheese, and hung there, and looked down into Grayle.
 
-There were eighty roofs and hardly a thread of smoke. It had snowed in there all night, and the snow lay smooth and perfect in the streets. There wasn’t a footprint in it. Nobody had come out to sweep a step or fetch water. In front of almost every house, the door was standing open.
+Eighty roofs. Hardly a thread of smoke.
 
-He’d seen a town like that once before, over his shoulder, when he was thirteen.
+It had snowed in there all night, and it lay in the streets as smooth as a sheet. There wasn’t a footprint in it. Nobody had come out to sweep a step, or fetch water, or look for a child. In front of nearly every house the door was standing open.
+
+He’d seen a town look like that once, over his shoulder, when he was thirteen.
+
+Keep moving, said eight years of good advice. Don’t look back.
 
 Rusk swung his leg over the wall.

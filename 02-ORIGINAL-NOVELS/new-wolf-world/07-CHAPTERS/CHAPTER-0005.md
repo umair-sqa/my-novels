@@ -1,52 +1,54 @@
 # Chapter 5: Four Silver Bits
 
-Snow in the ditch had saved his neck. It took him a while to feel grateful.
-
-Rusk lay on his back under the wall of Grayle and looked at the sky. The sleet had turned to real snow, big slow flakes of it, coming straight down. Somewhere on the other side of the timber a child was still crying. Then a door shut, and he couldn’t hear it anymore.
-
-He tried his left arm. He tried his legs. Something on his right side ground together whenever he breathed in, so he took smaller breaths.
-
-Get up, he thought. You’ll freeze.
-
-That was a good rule, and he had nothing against it. He just didn’t seem to be doing it.
-
-“Is he dead?” somebody said.
+“Is he dead?”
 
 “He’s blinking.”
 
 “They do that sometimes, after.”
 
-A face came into the sky, upside down. It was narrow and very dirty, about fourteen years old, with a knitted hat pulled down to the eyebrows and a front tooth missing. It examined him with interest.
+Rusk lay in the ditch under the wall of Grayle and took stock. He could move his arms. He could move his legs. On the right side, when he breathed in, two bits of rib that used to be one bit said hello to each other.
 
-“You went right over,” it said. “I never saw anything like it. You did a sort of turn. Can you move? Marl says if you can’t move, I’ve got to sit on you to keep you warm till she gets here, and I’d rather not, because you’ve got blood all over you. I’m Teck.”
+On the other side of twelve feet of timber, a child was still crying. Then a door shut, and he couldn’t hear it anymore.
 
-“Marl’s here?” said Rusk.
+He’d had that boy inside his coat. He’d had him for a hundred yards.
 
-“She’s coming with the handcart. She says you’re an idiot. Do you want your hood?”
+A face slid into view, upside down. It was narrow and filthy, fourteen or so, with a knitted hat pulled down to the eyebrows and a front tooth missing.
+
+“You went right *over*,” it said, with deep respect. “You did a sort of turn. Can you move? Marl says if you can’t move I’ve got to sit on you to keep you warm, and I’d sooner not, there’s blood all over you. I’m Teck. Your boots burst. I found most of one.”
+
+“Marl’s here?”
+
+“She’s fetching the handcart. She says you’re an idiot.”
+
+Rusk put a hand to his neck. The thong was still there. So was the tube that hung on it, oiled leather, as long as his hand, stoppered with wax. It had been around his neck for eight years and through a good many shapes.
+
+The coat was gone, and the pouch, and the four silver bits he’d sold this town for. Voll could buy himself some more jam.
+
+The names were dry. That was something.
+
+“Tell her I’m coming,” he said, and tried to sit up, and didn’t.
 
 ***
 
-The carriers’ shed stood half a mile outside Grayle’s wall, in a fold of the hill next to a dead lime kiln. Packs put a shed like that outside every town. It kept Strays from sleeping in the barns. This one had a stove, a dirt floor, six shelves that were supposed to be beds, and a door that had been an actual door once, for some other building.
+Packs put a shed outside every town, so that Strays won’t sleep in the barns. Grayle’s stood half a mile out, next to a dead lime kiln. It had a stove, a dirt floor and six shelves that were supposed to be beds.
 
-The pin brothers hadn’t even stopped there. They’d gone straight by, Teck said, and they were still going.
+It also had a good thick door. There were claw marks on the outside of it, four in a row, as deep as a finger, higher up than Rusk could reach. Ridge cat. They came down off the tops when the snow did.
 
-It was the best place Rusk had ever been in. He’d had that thought about a good many sheds.
+That was the joke about being packless. People always asked why you didn’t just go and live in the woods. You could tell who’d never tried it.
 
-They got him onto a shelf near the stove. There were five of them in there tonight, with him. Sim sat by the door because he took up the most room. He had two fingers gone from each hand, from the cold, and he spoke about once a week.
+They got him onto the shelf nearest the stove. There were five of them in there tonight, counting him. Sim sat by the door, because he was the biggest. He had two fingers gone off each hand from the cold, and he spoke about once a week.
 
-Dosha was hanging up wet socks. She carried salt, and she made up for Sim. Teck had climbed straight up onto the top shelf and was hanging his head over the side so that he wouldn’t miss anything.
+Dosha made up for him. She carried salt, she was fifty and stout, and she was hanging up socks as if she had a grudge against them.
 
-And Marl was strapping up Rusk’s ribs. She wasn’t being gentle about it.
+Teck had gone straight to the top shelf, and hung his head over the edge so that he wouldn’t miss anything.
 
-She was somewhere past sixty. Nobody had ever got a number out of her. She had a flat brown face with a nose that had been broken and set by someone in a hurry, and her hands were all knuckle.
+And Marl was strapping Rusk’s ribs. She put her knee into it.
 
-She had pulled him out of that same lime kiln eight years ago, half frozen and still at full size, because he’d been too scared to fold. She’d fed him, hit him, taught him to read a toll board and told him to stop crying. In that order, mostly.
+She was past sixty. That was as close as anybody had gotten to a number. She had a flat brown face, a nose that someone had once broken and someone else had set in a hurry, and hands that were all knuckle.
 
-“Cracked,” she said. “Two. Arm up.”
+Eight years ago she had dragged him out of that same lime kiln, half frozen, thirteen, and stuck at full size because he was too scared to fold. She’d fed him, hit him, and told him to stop crying. Roughly in that order.
 
-“Ow.”
-
-“You dropped your shoulder when you went for him. I could see it in the bruise. What have I told you?”
+“Cracked,” she said. “Two. What have I told you?”
 
 “Never fight.”
 
@@ -54,132 +56,148 @@ She had pulled him out of that same lime kiln eight years ago, half frozen and s
 
 “If I’ve got to, don’t lead with my face.”
 
-“And he went and led with his face,” said Marl to the stove. She tied off the strap with a jerk. Then, for just a second, she laid her palm flat between his shoulder blades and left it there. “All right. What did you go and do?”
+“And he led with his face,” Marl told the stove. She tied off the strap with a jerk. Then for about a second her palm rested flat between his shoulder blades. “All right. What did you do?”
 
-He told them.
+He told it in order, because that was how you told things to Marl. The pickup at the south road post. Six days of walking. The teeth.
 
-He left out the part about the boot. He told the rest in order, because that was how you told things to Marl. The pickup at the south road post. Six days of walking. The teeth.
-
-When he got to the part where the lights went out, Dosha stopped hanging socks. When he got to Dunn holding out the boy at arm’s length, Sim got up, went outside, and came back in again after a minute with snow on his shoulders.
+When he got to the lights going out, Dosha stopped hanging socks. When he got to Dunn, holding out his own son at arm’s length, Sim got up and went outside. He came back in with snow on his shoulders, and sat down again.
 
 “And you never felt it?” said Marl.
 
-“It stung a bit, here. That’s all.”
+“It stung a bit.”
 
-“We heard it from here,” Teck said from the ceiling. “I thought it was blasting. It went right through me and nothing happened. Did anything happen to you, Dosha?”
+“We heard it from here,” said Teck. “I thought they were blasting. It went right through me and nothing happened.”
 
-“I spilled my tea.”
+“It only cuts an oath,” said Rusk. “We haven’t got one.”
 
-“It didn’t do anything to any of us,” Rusk said. “It only cuts an oath. We haven’t got one.”
+It took them a while to do anything with that. Strays don’t get much good news. They turned it over, looking for the catch.
 
-Nobody spoke for a moment. Strays don’t get good news very often, and they weren’t sure this was some.
+“Well, now,” Dosha said at last. “Four hundred fine folk in there, with a wall around them. And the only people still standing up straight are the ones they wouldn’t have in the house.”
 
-“Well, now,” said Dosha. “Fancy that. Four hundred fine folk in there with a wall around them, and the only ones still standing up straight tonight are us in the shed.”
-
-“Don’t,” said Rusk.
+“Don’t.”
 
 “I’m only saying.”
 
-“I know people in there.” He had never been able to say that about any town before. It came out strangely. “I know one. From home.”
+“I know someone in there,” said Rusk. It was an odd thing to hear in his own voice. “From home.”
 
 Marl’s head came up.
 
-She knew about the list. She had bought him the pencil for it. Eight years she’d watched him unfold that sheet of paper by every fire from here to the sea and go through it with his finger, two hundred and four names, moving his lips. She had told him once a year or so that it would be kinder to burn it.
+She knew all about the list. She’d watched him unroll it by every fire from here to the sea. About once a year she told him it would be kinder to burn it.
 
-He hadn’t only looked. At first he’d asked. He’d been fifteen, and he had saved up for a clean shirt, and he went to the King’s freight office in Saltgate and asked the clerk where they kept the papers on people. The clerk had been very helpful. He’d said that sales were sealed, and would he mind waiting while somebody fetched the key?
+He hadn’t only looked at faces. Early on, he’d tried asking. He was fifteen, he’d saved up for a clean shirt, and he had walked into the King’s freight office in Saltgate and inquired where they kept the papers on people.
 
-Marl had pulled him out through a coal hole, with two soldiers on the stairs. They’d lost the whole of that winter’s work, and she’d had to sell her good boots. After that he didn’t ask anymore. He only looked at faces.
+The clerk couldn’t have been nicer. He’d asked Rusk to take a seat while somebody found the key.
+
+Marl had gotten him out through the coal hole, with two soldiers on the stairs. It had cost them a winter’s pay and her good boots. After that he stuck to faces.
 
 “Which one?” she said.
 
-“Number thirty-one. Ketta. The smith’s girl.”
+“Number thirty-one. The smith’s girl.”
 
-He got the paper out. It had been folded so often that it was coming apart in squares, and he had backed it with a piece of flour sack. He found the name. His hands weren’t working very well. Everybody else’s line had nothing after it.
+He thumbed the wax out of the tube and slid the paper onto his knee. It was as soft as cloth by now, and coming apart at the folds. Two hundred and four lines, in the worst handwriting on Ashmara. He’d written it in this shed when he was thirteen, in the order they’d stood in, because that was how he saw them when he shut his eyes.
 
-*Hessa. Osmund’s Ivo. Marrit. Tolly Goat.* He’d written it when he was thirteen, in this same shed, in the worst handwriting in the world, so that he wouldn’t lose anybody. He had put them down in the order they’d stood in the line, because that was how he saw them when he shut his eyes.
+*Hessa. Osmund’s Ivo. Marrit. Tolly Goat.* Not one of them had anything written next to it.
 
-He didn’t know what to put. He’d never had to think about it. In the end he wrote, very small, *Grayle*.
+He found *Ketta*. He had the pencil ready. He’d had it ready for eight years, and he had no idea what you were supposed to put.
 
-Teck had slid halfway down the post to see. “So that’s one,” he said. “You’ve found one! How many’s left?”
+In the end he wrote *Grayle*, very small.
+
+It was half a mile up the hill. Marl had pulled him out of that kiln, and the two of them had headed for the coast, because the pay was better. Ketta must have been carted in through Grayle’s gate about a month later. He’d looked for her in eleven hundred towns. He had started by walking away from the right one.
+
+Teck had slid halfway down the post to see. He couldn’t read it, but he could tell that there was a word where there hadn’t been one. “So that’s one! How many’s left?”
 
 “Two hundred and three.”
 
-“Well, it’s a start,” said Teck.
+“Well,” said Teck. “It’s a start.”
 
-Rusk found that he was laughing. It hurt so much that he had to stop and hold on to the shelf. Then he was doing something that wasn’t laughing, and Marl moved to stand in front of him, with her back to him and her arms crossed, so that nobody could see.
+Rusk laughed. It hurt like a kick. He had to stop, and hang on to the shelf, and then for a bit it wasn’t laughing. Marl moved over to stand in front of him, with her back to him and her arms crossed, so that nobody else could see.
 
-“Is there soup or isn’t there?” she asked the room at large.
+“Is there soup in this place,” she asked the room, “or isn’t there?”
 
 ***
 
-There was soup. It was mostly turnip. They drank it with the wind leaning on the door, and for a while nobody said anything. It was full dark outside. From the one small window you could see the lights of Grayle up the hill. There weren’t as many as there should have been. Nobody in there was remembering to light them.
+There was soup. It was mostly turnip.
 
-“What I don’t see,” said Dosha, “is how the soldiers got there so quick.”
+“What I don’t see,” said Dosha, “is how those soldiers got there so quick.”
 
-“They were waiting,” said Rusk. “They must have been down the road the whole time. They followed the box in.”
-
-“You didn’t see them?”
-
-“No.”
+“They were down the road. They followed the box.”
 
 “Six days, and you never looked back?”
 
-“I looked back,” Rusk said. “I was looking for thieves.”
+“I looked back,” said Rusk. “I was looking for thieves.”
 
-That had been the whole of the danger, as far as he knew. He’d slept with one eye open for six nights to keep that thing safe. He had delivered it a day early.
+He’d slept with one eye open for six nights to keep that thing safe. He had delivered it a day early. He’d been hoping for a tip.
 
-The stove ticked. He had both hands around the bowl. He couldn’t get them warm.
+The bowl was hot. His hands were wrapped around it, and it didn’t seem to be doing them any good.
 
-“They picked a Stray,” he said, working it out as he went. “They could have sent it with an officer. But if an officer brings your town a box, you wonder why. You shut the gate. If a Stray brings it, you don’t even see him come in. You tell him to wait outside for the receipt.” He could hear the clerk’s voice saying it. “And when it’s over, and somebody asks who brought that thing in here...”
+“They could have sent an officer,” he said. He was working it out as he went. “But say an officer walks up with a box. You wonder why. You shut the gate. When a Stray brings it, you don’t even see him. You tell him to wait outside for his sheet.” He could hear the clerk saying it. “And afterward, when somebody asks who brought that thing in here...”
 
 “It was nobody,” said Marl.
 
 “Yes.”
 
-She had taken out her pipe. She didn’t light it. She turned it over and over in those big knuckles, and she was frowning at it.
+She’d taken out her pipe. She didn’t light it. She turned it over and over in those big knuckles.
 
 “Where’d they give it to you?”
 
-“South road post. There’s a counter, at the back. A man with a lump on his eyelid.”
+“South road post. There’s a counter at the back. A man with a lump on his eyelid.”
 
-“Was it just the one?”
+“Just the one box?”
 
-“Just the...” He stopped. He thought back. It had been raining, and the man had been in a hurry. He’d said, sign here. He had pushed a book across.
+“Just the...”
 
-Rusk had signed on the third line. There had been two names above his. They weren’t clerks’ names. One of them had been a cross and a thumbprint. And under his own line, the page had been ruled and ready.
+He stopped.
 
-“There was a shelf behind him,” he said slowly. “It had a curtain.”
+It had been raining. The man was in a hurry. Sign here, he’d said, and pushed a book across, and Rusk had signed on the third line.
 
-“Oak boxes,” said Dosha. Her voice had changed. “About so big? I was there on the Tuesday. I wanted one of those. It was good money. He said they were all spoken for, he had his seven. I called him a name.”
+There were two names above his. One of them was a cross and a thumbprint.
+
+That wasn’t a clerk, then. Clerks can write. It’s carriers who use their thumbs.
+
+And under his line the page had been ruled and ready.
+
+“There was a shelf behind him,” he said. “With a curtain.”
+
+“Oak boxes,” said Dosha. Her voice had changed. “About so big. I was there on the Tuesday. I *wanted* one. It was good money! He told me they were all spoken for. He had his seven. I called him a name.”
 
 “Seven,” said Marl.
 
-“That’s what he said. Seven boxes, seven carriers.”
+“Seven boxes, seven carriers. That’s what he said.”
 
-Seven towns. Nobody said that part aloud. Rusk saw it go around the shed from face to face. Sim had shut his eyes. He was a big man, and he had a habit when he was upset of trying to take up less room. He was doing it now.
+Seven towns.
+
+Nobody said that part aloud. Rusk saw it go around the shed, from one face to the next. Sim’s eyes were shut.
+
+He was a big man, and when he was upset he tried to take up less room. He was doing it now.
 
 “Who else took one?” said Marl. “Think. Who did you see on the road?”
 
-“Old Corrie Pike went north with something on her back,” said Dosha. “And the brothers, the ones with the ears. And I don’t know. I don’t know who else. It could be anyone. It’d be anyone who was hungry.”
+“Corrie Pike was going north with something on her back,” said Dosha. “And those brothers, with the ears. It could be anyone. It’d be anyone who was hungry.”
 
-It was very quiet then. It took Rusk a moment to notice what was missing. Nothing was coming from the top shelf. Teck hadn’t said one word for about five minutes, and in the whole time Rusk had known him, which was nearly two hours, that hadn’t happened yet.
+The stove ticked. Wind leaned on the door. Somewhere up the slope, something big coughed twice in the dark, and was quiet.
+
+It took Rusk a moment to work out what was missing.
+
+There was no noise from the top shelf. He’d known Teck for two hours, and in all that time there had been noise.
 
 He looked up.
 
-The boy had pulled his knees to his chin. He’d taken his hat off and was holding it in both hands. His hair stuck up. Without the hat he looked about ten.
+The boy had pulled his knees to his chin. He had taken his hat off, and he was holding it in both hands and staring into it. His hair stuck up. Without the hat he looked about ten.
 
-“Teck?” said Rusk.
-
-“It was so heavy,” Teck said.
+“It was so heavy,” said Teck.
 
 Nobody moved.
 
-“I did it in four days. To Coldwell. They’ve got a duck pond, and there was a lady there who gave me a bit of pie.” He was staring at the inside of the hat. “I was pleased because it was the most I ever got. I was going to buy boots. I came over the hill to tell Marl.”
+“I did it in four days. To Coldwell. They’ve got a duck pond. There was a lady who gave me pie.” He talked to the inside of the hat. “I was so *pleased*. It was the most I ever got. I was going to buy boots.”
 
-“When?” said Marl. She said it more gently than Rusk had ever heard her say anything.
+“When?” said Marl. Rusk had never heard her say anything that softly.
 
-“I left there the day before yesterday. They said the headman was away, and they’d open it when he got back.” He swallowed. “How long do you think he was away for?”
+“I left there the day before yesterday. They said their headman was away, and they’d open it when he got home.” He swallowed. “How long do you think he was away for?”
 
-He felt around inside his coat. He brought something out and looked at it, and then he held it over the edge of the shelf, away from himself, and opened his fingers. They fell one at a time onto the dirt floor in the light from the stove. They were hardly tarnished at all.
+He felt around under his wrap and brought something out. He held his fist over the edge of the shelf, at arm’s length, as if it might go off.
+
+Then he opened his fingers.
+
+They dropped one at a time onto the dirt floor, in the red light from the stove. They were hardly even tarnished.
 
 Four silver bits.

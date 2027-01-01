@@ -1,163 +1,177 @@
 # Chapter 3: Nobody Home
 
-The light came back. That was nearly worse.
+“Do I know you?” said a miner with a broken nose to the man he’d been walking with.
 
-It came up slowly, all over Grayle’s yard, a pinprick of red here and another there. It was thin and it wandered, like a candle in a draft. People blinked. They took their hands down from their chests. The man on the scaffold put his other foot on the ladder, looked at it, and began to climb down, because he’d been climbing down before.
+The other man gave it some thought. “We share a wall.”
 
-Nobody screamed. Rusk kept waiting for it.
+“Right,” said the first one. Neither of them seemed to know what came after that.
 
-A woman sat down in the mud. She did it carefully, and tucked her skirt under her. A miner with a broken nose turned to the man he’d been walking with and said, “Do I know you?” and the other man thought about it and said, “We share a wall.”
+Nobody in Grayle was screaming. Rusk kept waiting for it. Four hundred and six people had just had their pack torn out of them, and they stood around the yard in the sleet and blinked.
 
-“Right,” said the first one. Neither of them seemed to know what came next.
+Their Embers were coming back, a pinprick here, a pinprick there, thin and wandering. It was worse than the dark had been.
 
-Berrand went from one person to another. He touched a sleeve, a shoulder, a cheek.
-
-“Tom,” he said. “Tom Askew. It’s me.” Then, to the next one, “Lise. Lise, look at me, love. I was at your wedding.”
-
-They looked. They were polite about it. One of them said, “Yes, sir,” and waited for him to finish.
-
-He had four hundred and six people. An Alpha carries every one of his pack in his chest, like a second set of ribs. Rusk had heard his mother say that, a long time ago. Berrand’s hand kept going up to the place and coming away again.
-
-Move, Rusk told himself. He couldn’t look away from the man.
+He’d done that. All right, the King had done it. Rusk had only provided the legs.
 
 Something grabbed his wrist.
 
-“Lamp house,” said Ketta. Her eyes had come back, no more than a spark in each. Her teeth were chattering, and it wasn’t from the cold. “Now. While I still remember how badly I want to.”
+“Lamp house,” said Ketta. There was a spark in each of her eyes, no bigger than the head of a pin. Her teeth chattered. “Now. While I still remember how badly I want to.”
 
 ***
 
-She talked as they went. She talked fast and looked straight ahead. She was holding on to his sleeve hard enough to pull the stitches.
+She talked while they walked, fast, staring straight ahead.
 
-“It’s like having your leg go to sleep, only it’s everything. The first time it took me about a year. You know people’s names. You know all of it. It’s just that none of it’s got any weight.” She stepped over a spilled tub without seeming to see it. “You can stand there and watch your own hand burn and think, oh, that’s going to blister. So you have to do things quickly, and you have to do them out of habit. Keep talking to me.”
+“It’s like when your leg goes to sleep, only it’s all of you. You know people’s names. You know everything about them. None of it weighs anything.”
 
-“You’ve been cut before,” Rusk said. “So you know how.”
+A tub had spilled across the track, and she stepped over the coal as if it weren’t there.
+
+“You could watch your own hand burn and think, oh, that’s going to blister. So you do things quickly, and you do them out of habit. Keep talking to me.”
+
+“You’ve had it before.”
 
 “So I know how to walk. Yes.”
 
-“Ketta. Is anyone else here? From home?”
+Behind them Berrand was going from one person to the next, touching a sleeve, a shoulder, a cheek. “Tom,” he was saying. “Tom Askew, it’s me. Lise, look at me, love. I was at your wedding.”
 
-“Only me.”
+They looked. They were very polite about it.
 
-He had known it already. He’d have smelled them. It still went in under his ribs.
+“Is anyone else here?” said Rusk. “From home?”
 
-“My mother?” he said. “Ivo?”
+“Just me.”
 
-“Different wagons. I never saw where they went.” She glanced at him, then away. “I used to think you were dead. I was sure of it. I saw the knife go in.”
+He’d known. He’d have smelled them. It still went in under his ribs.
+
+“My mother? Ivo?”
+
+“Different wagons. I never saw.” She glanced at him, then away. “I thought you were dead. I saw the knife go in.”
 
 “They let me go.”
 
 “Why?”
 
-“I don’t know.”
+“I’ve been meaning to ask.”
 
-They had eight years to get through, and it was forty yards to the lamp house. She had a wedding in there somewhere, and a child being born. He had a lime kiln and an old woman and eleven hundred towns. He tried to think of the one thing that should go first.
+It was forty yards to the lamp house, and they had eight years to get through. She had a marriage in there somewhere. He had a lime kiln, eleven hundred towns and a list. He couldn’t think which should go first, so he said the stupidest thing in his head.
 
-“I kept the name,” he said. “Rusk. On the road.”
+“I kept the name. Rusk. On the road.”
 
-That got something, a twitch at the side of her mouth. She’d given it to him when they were six. He’d gone everywhere with a dry crust in his pocket, in case of emergencies, and there had never been one. On the village roll he was Ansel. His mother hadn’t called him either of those. She had whistled, three notes, up and up and down, and he’d come running.
+The side of her mouth twitched. She’d given it to him when they were six, because he carried a dry crust in his pocket in case of emergencies. On the village roll he was Ansel.
 
-Nobody had whistled for him since. Rusk was the last name that anyone who loved him had used. So he had kept it.
+His mother hadn’t bothered with either. She’d just whistled, three notes, up and up and down, and he’d come running.
 
-“Of course you did,” said Ketta, and she pushed open the lamp house door.
+Nobody had whistled for him in eight years. He’d kept the name because it was the last thing anyone who loved him had called him, and it didn’t weigh much.
+
+“Of course you did,” said Ketta, and shouldered the door open.
 
 ***
 
-It was warm inside and smelled of oil. Rows of brass miners’ lamps hung from hooks, all lit, swinging slightly from the noise. At the far end was a bench, where the off-shift men sat to fill and trim them.
+Warm air, lamp oil, rows of brass miners’ lamps swinging on their hooks.
 
-There was one man on it now. He was big and dark-bearded, with a burn scar on the back of one hand and an iron key on a cord around his neck. He sat very straight, with his hands on his knees.
-
-On the floor at his feet, a small boy was building a tower out of lamp wicks.
+There was a bench at the far end. A big man with a dark beard sat on it, bolt upright, with his hands on his knees and an iron key hanging from his neck. On the floor by his boots a small boy was building a tower out of lamp wicks.
 
 “Dunn,” said Ketta.
 
-The man lifted his head. He studied her face with real effort. You could see him going through it, feature by feature, like somebody checking a delivery against a list.
+The man studied her face, one feature at a time, like somebody checking a delivery against the paperwork.
 
-“You’re Ketta,” he said at last. He sounded relieved to have got there. “You’re my wife.”
+“You’re Ketta,” he said at last. He sounded relieved to have gotten there. “You’re my wife.”
 
 “That’s right.”
 
-“I know you are.” His forehead creased. “I know it. I know the date. It rained.” He held out both hands, palms up, and looked from one to the other. “There’s nothing on it. Why isn’t there anything on it?”
+“I know it. I know the date. It rained.” He held out both hands and looked from one palm to the other. “There’s nothing on it. Why isn’t there anything on it?”
 
-Ketta didn’t answer that. She had gone down on her knees on the boards and was feeling the boy all over, arms, legs, the back of his head. He put up with it. He had her chin, and hair like a dandelion.
+She didn’t answer that. She was already on her knees, running her hands over the boy’s arms, his legs, the back of his skull. He put up with it. He had her chin, and hair like a dandelion.
 
 “Loud,” he told her.
 
-“It was loud. Did it hurt you, Wen? Anywhere?”
+“It was. Did it hurt you, Wen? Anywhere?”
 
-“No. It made my tower fall over.” He leaned around her and pointed at Dunn with a wick. He lowered his voice. “Da’s gone funny.”
+“It made my tower fall over.” He leaned in and pointed at Dunn with a wick. He dropped his voice. “Da’s gone funny.”
 
-Wen, Rusk thought. Her father was called Wendel. He had been the smith. He could lift an anvil with Ketta sitting on it, and he used to do it at midsummer if enough people asked.
+Wen. Short for Wendel, then. Her father had been the smith in Oldroot. He could lift an anvil with Ketta sitting on it, and at midsummer he used to do it for bread.
 
-“Children don’t get sworn until they’re thirteen,” Ketta said over her shoulder. “It had nothing to cut.” Her hands hadn’t stopped moving. “He’s all right. He’s the only one in this whole town who’s all right, him and the rest of the little ones. And you.”
+“They don’t swear until they’re thirteen,” said Ketta over her shoulder. “It had nothing to cut. He’s all right. He’s the only one in this town who’s all right, him and the little ones.” Her eyes came up. “And you.”
 
-Dunn had been following this with a slight frown.
+Dunn had been following this with a slight frown. “He’s hungry, I think,” he said.
 
-“He’s hungry, I think,” he said. He bent down, picked the boy up under the arms, and held him out to her at full stretch, the way you’d hand back a coat that somebody had left behind. “Here. Is this yours?”
+He picked the boy up under the arms and held him out to her at full stretch. It was how you’d hand back a coat that someone had left on your chair.
 
-Wen’s legs dangled. He looked at his father’s face, a foot away from his own. His chin started to go.
+“Here,” he said. “Is this yours?”
 
-Ketta took him. She tucked his head under her jaw and stood up, and for a moment she just breathed into his hair with her eyes shut. Rusk saw the spark in them steady a little.
+Wen’s legs dangled. He looked into his father’s face, a foot away. His chin began to go.
 
-“Yes,” she said to her husband. “He’s mine. He’s yours, too. It’ll come back, Dunn. You have to keep doing it until it comes back.”
+Ketta took him. She tucked his head under her jaw and stood there and breathed into his hair. The spark in her eyes steadied a little.
+
+“He’s mine,” she told her husband. “He’s yours, too. It comes back, Dunn. You have to keep doing it until it comes back.”
 
 “Doing what?”
 
 “Everything. Trim the lamps. Ask him about his tower.”
 
-Dunn considered that. He sat down again and looked at the heap of wicks on the floor. He didn’t say anything. But after a time he moved one of them, with the toe of his boot, a little nearer to the others.
+Dunn considered the heap of wicks on the floor. He said nothing. But after a while he put out the toe of one boot, and nudged a wick an inch nearer to the others.
+
+Rusk looked out of the window. It wasn’t any easier out there.
 
 ***
 
-“The King’s yard,” said Ketta. “In Highmark. That’s where I heard it.”
+“The King’s yard in Highmark,” said Ketta. “That’s where I heard it.”
 
-She had pulled Rusk into the corner behind the oil barrels. Wen was on her hip, with a bun in both fists. Through the thick window glass, the people outside were brown smears that hardly moved.
+She’d backed him into the corner behind the oil barrels, with Wen on her hip and a bun in Wen’s fists. Through the thick glass the people outside were brown smears that hardly moved.
 
-“They kept us there six weeks, after Oldroot. There was this wall, and on the other side was another yard, and there was a crack you could see through if you lay down. One morning they brought in some people. Thirty or so. They were from a fishing village. They were all still sworn, and they were holding on to each other.” She shifted the boy’s weight. “An old man came in with an oak box and put it on a stool. He wore a leather apron. He stopped his own ears with wax. I remember thinking that was strange.”
+“They kept us there six weeks. There was another yard on the other side of the wall, and a crack you could see through if you lay down.” She shifted Wen higher.
+
+“One morning they brought in some people from a fishing village. Thirty or so, still sworn, all hanging on to each other. And an old man in a leather apron came in with an oak box, and stopped his own ears with wax.”
 
 “And it clicked.”
 
-“It clicks when it gets warm. He had it under his arm to wake it up. Then he tied a string to the lid, and he went and stood behind a door, and he pulled.” She looked down at the top of Wen’s head. “They were calling each other’s names, right up to then. Then they weren’t. He came out and wrote in a book. Then he went along the line with a pin, sticking it in their arms, to see who’d say ouch.”
+“It clicks when it gets warm. He’d had it under his arm, to wake it up.” Her voice was flat. “They were calling each other’s names, and then they weren’t. He went along the line with a pin, sticking it in their arms, to see who’d say ouch. Then he wrote it all down.”
 
-Rusk’s mouth had dried out. Six days, he thought. Under my coat, against my ribs. I kept it nice and warm.
+Warm, thought Rusk.
 
-“Is that what it’s for?” he said. “So they don’t need the cutters anymore?”
+Six days under his coat. On the fourth night, in the worst of the sleet, he’d wrapped his own scarf around it, so it would arrive dry. You got asked back if it arrived dry.
 
-“There are only about forty cutters in the whole kingdom. It takes each of them a night to do a street. How many towns is that, in a year?” She jerked her head at the window. “And how many is it like this?”
+He’d kept it so nice and warm.
 
-Somewhere outside, Berrand was shouting. They both looked.
+“So they don’t need the cutters anymore,” he said.
 
-He had climbed onto an ore tub. He’d cut his palm, and he was holding it up in the sleet with the blood running down into his sleeve. That was the old way, the way it was done in every pack in Carrow. Tom Askew stood below him, with his own palm cut. The Alpha reached down and gripped it.
+“There are forty cutters in the kingdom. It takes one of them a night to do a street.” She jerked her chin at the window. “How long did this take?”
 
-“Swear,” he said. “Come on, lad. You know the words.”
+Out in the yard, someone was shouting. Berrand had climbed on top of an ore tub. He’d slit his palm, and the blood was running into his sleeve.
 
-Tom said them. He said them all, correctly and loudly enough to hear.
+Tom Askew stood below him with his own palm cut. It was the old way. It was how every pack in Carrow was made.
 
-Everyone watched the two hands. Rusk was holding his breath. Even from in here you should have felt something when an oath took. It was like a rope going tight.
+“Swear,” said Berrand. “You know the words, lad.”
 
-It slid off. There was no other way to put it. It was like watching somebody try to tie a knot in water. Berrand’s shoulders jerked. He grabbed the hand tighter.
+Tom said the words. He got every one of them right.
 
-“Again,” he said.
+You can feel it when an oath takes. Even a Stray can, even through a window. It’s like a rope going tight. Rusk caught himself holding his breath for it.
 
-They did it again. Tom was very patient. At the end he said, “I don’t think there’s anything there for it to catch on, sir,” and gave him back his hand.
+Nothing went tight. It slid off, like a knot tied in water.
 
-Berrand stayed up on the tub with his arm hanging. The sleet had plastered his hair down flat. In the last quarter of an hour he had turned into an old man.
+“Again,” said Berrand.
 
-“Rusk,” said Ketta. “Listen to me. You know the law on packless people.”
+They did it again. Tom was very patient. “I don’t think there’s anything there for it to catch on, sir,” he said at the end, and gave the Alpha back his hand.
 
-He did. Every Stray did. They read it to you at the gate of any town that had a wall. “One night inside. Two if it snows. If you’re still there on the third...”
+Berrand stood on his tub with his arm hanging and the sleet flattening his hair. A quarter of an hour ago he’d been able to bend Rusk’s knees from ten yards away. Now he was an old man who was going to catch a cold.
+
+“Rusk. Listen.” Ketta’s grip closed on his sleeve. “You know the law on packless people.”
+
+Every Stray knew it. They read it to you at the gate of any town with a wall. “One night inside. Two if it snows. And on the third...”
 
 He stopped.
 
-“On the third, you’re the King’s,” said Ketta. “Anyone without a pack. Anyone who sleeps three nights inside a wall and can’t say whose they are. That’s what it was written for, isn’t it? To keep Strays moving.”
+“On the third, you’re the King’s,” said Ketta. “Anyone without a pack. Anyone who sleeps three nights inside a wall, and can’t say whose they are.”
 
-Through the brown glass he could see the steps, the sheds, the long row of roofs going down the hill. There were four hundred and six people in Grayle. Every one of them lived inside the wall. Not one of them could say whose they were.
+He’d always taken that one personally. It was there to keep Strays moving. Everyone knew that.
 
-“They don’t even need to lie about it,” Rusk said slowly. “They just have to come and count.”
+He looked through the brown glass at the steps, and the sheds, and the long row of roofs going down the hill. Four hundred and six people. Every one of them lived inside the wall. Not one of them could say whose they were.
 
-“So go. Go now. You’ve got time, if you...”
+“They don’t even have to lie,” he said slowly. “They just have to come here and count.”
 
-She didn’t finish. Wen had taken the bun out of his mouth and turned his head.
+“So go. Now, while there’s still...”
 
-It came from down the valley, where the south road was. It was a long way off still, and very clear in the cold. It was a horn, bright and friendly, the kind they blow to tell you that help is on the way.
+She broke off. Wen had taken the bun out of his mouth and turned his head.
 
-It had been a quarter of an hour since the box was opened. From the barracks at Highmark to the gates of Grayle it was six days’ march.
+It came from down the valley, from the south road. It was a long way off, and very clear in the cold. It was a horn. It was a bright, friendly sort of horn, the kind they blow to tell you that help is coming.
+
+The box had been open for a quarter of an hour.
+
+From the barracks at Highmark to the gates of Grayle was six days’ march.

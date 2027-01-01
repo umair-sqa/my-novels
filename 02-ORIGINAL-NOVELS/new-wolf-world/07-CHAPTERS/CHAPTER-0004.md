@@ -1,32 +1,38 @@
 # Chapter 4: Help Is Coming
 
-They came up the main walk of Grayle at a steady trot, and they were beautiful.
+Twenty-four wolves came up the main walk of Grayle two by two, and the ground shook.
 
-There were twenty-four wolves, all at full size, two by two. In his own true shape Rusk could look over a hayrick. These could have looked over the barn. They ran on four legs with their heads level, gray and brown and black, in perfect step, and the ground shook under them. Bright orange eyes burned all the way down the line.
+They were soldiers. Orange eyes burned all the way down the line. At full size Rusk could look over a hayrick. Any one of these could have looked over the barn.
 
-People had come out of their doors to look. Nobody cheered. Nobody ran, either. They stood with their thin little lights and watched the soldiers go by, as you’d watch weather.
+They’d been waiting down the road. There was no other way to do the sum. They’d followed the box for six days, at a nice safe distance, and he had led them here like a man bringing friends home for supper.
 
-Rusk watched from the lamp house door. Ketta was behind him with Wen.
+He stood in the lamp house door and counted them. Behind him, Ketta had gotten hold of Wen and wasn’t letting go.
 
-At the top of the slate steps the column stopped. All together, they folded.
+People had come out to look. Nobody cheered. Nobody ran, either. They watched the King’s soldiers go by with about as much interest as you’d give the weather.
 
-You never got used to seeing it done well. Most folk took a minute over it, with a lot of grunting. These went down like tents with the poles pulled out, and where there had been twenty-four giants there were twenty-four soldiers in gray wool, steaming a little.
+At the top of the slate steps the column halted, and all together, it folded.
 
-Behind them a cart came up with their iron. You couldn’t wear iron at full size. Wool would fold with you, and so would leather. Iron stayed the shape it was, and if you were inside it when you got bigger, that was the end of you.
+It was nicely done. Most people need a minute and a lot of swearing. These went down like tents with the poles pulled out, and then there were twenty-four men and women standing in the slush, steaming, hauling on their laces.
 
-They armed themselves without hurrying, neck plate, chest plate, sword.
+They wore running wraps, the same as anyone who travels. It’s a long piece of soft hide, laced loose with slipknots. At full size it hangs off your shoulders like a horse blanket, and when you fold you’ve got about three seconds to pull it tight before the wind finds you.
+
+Coats and boots came up behind them on a cart. So did the iron.
+
+Iron was the one thing that nobody wore at full size. Cloth tears when you get bigger. Hide gives. Iron stays exactly the shape it is, and if your neck’s inside it, that’s the end of your neck.
+
+They buckled it on without hurrying. Neck plate, chest plate, sword.
 
 “Good evening,” said the one in front. “Who’s in charge here?”
 
-She was young. That was the first surprise. She couldn’t have been more than twenty-four or twenty-five, with a brown braid and a captain’s silver pin, and a narrow face that was red from the wind. She had taken her gloves off to speak to them. She looked tired, and sorry, and like somebody who meant to do a job properly.
+She was young. That was the first surprise. Twenty-four or so, with a brown braid, a captain’s silver pin, and a narrow face burned red by the wind. She’d taken her gloves off to talk to them.
 
-Berrand climbed down from his tub. His hand was still bleeding. “I am,” he said. “Berrand. Alpha of Grayle.”
+Berrand climbed down from his tub. His hand was still bleeding. “I am. Berrand, Alpha of Grayle.”
 
-The captain looked at his eyes. She took her time about it.
+The captain looked at his eyes, and took her time over it.
 
-“I’m Captain Sorrel,” she said gently. “I’m sorry for your trouble, sir. We’ve seen this before. There’s a sickness going about in the hill towns. It takes the oath right out of people.” She raised her voice so that it would reach the steps and the scaffold. “Nobody’s in danger! It doesn’t hurt, and it doesn’t spread if you keep indoors. The King knows. Help is coming.”
+“Captain Sorrel,” she said gently. “I’m sorry for your trouble, sir. There’s a sickness in the hill towns. It takes the oath right out of people. We’ve seen it before.” She raised her voice, so that it carried to the scaffold. “Nobody’s in danger! It doesn’t hurt, and it doesn’t spread if you stay indoors! The King knows! Help is coming!”
 
-A kind of sigh went through the yard. Somebody actually said thank you.
+A sort of sigh went around the yard. Somebody said thank you.
 
 “She believes it,” Ketta whispered.
 
@@ -34,89 +40,103 @@ A kind of sigh went through the yard. Somebody actually said thank you.
 
 “Look at her.”
 
-Rusk looked. Captain Sorrel had turned toward the weighing shed. The oak box stood open on the planks with its lid in the mud. She went over, looked inside, and went very still for about as long as it takes to read a short letter. Then she picked up the lid, wiped it on her own sleeve, and shut the box. She put it under her arm.
+Rusk looked. Captain Sorrel had crossed to the weighing shed, where the oak box stood open with its lid in the mud. She looked inside. She went still, for about as long as it takes to read a short letter.
 
-When she turned around again, her face was just the same. Only the sorry part had gone out of it.
+Then she picked up the lid, wiped it on her own sleeve, closed the box and put it under her arm. When she turned around, her face hadn’t changed. The sorry part had gone out of it, that was all.
 
-No, Rusk thought. She doesn’t believe it. She’s just decided to.
+No, he thought. She doesn’t believe it. She’s just made up her mind to.
 
 ***
 
-It was done very politely, and it took no time at all.
+It was a very polite robbery.
 
-A table was brought out of the shed. Two soldiers went to close the town gate, “so that nobody wanders off in the cold.” Two more walked Berrand up to his own house and down to his own cellar, with a blanket, and asked him to mind his head on the beam. Notices were nailed up. They must have been printed weeks ago. There was a gap left for the name of the town, and a corporal filled it in with a pen.
+Two soldiers went to shut the town gate, so that nobody would wander off in the cold. Two more walked Berrand to his own house, and down to his own cellar, and told him to mind his head on the beam. Somebody carried out a table. Notices went up on the shed doors.
 
-Rusk read one over a miner’s shoulder.
+They were printed. They must have been printed weeks ago. There was a gap for the name of the town, and a corporal was filling it in with a pen.
+
+“What’s it say?” a miner asked. Most of them couldn’t read. Most people can’t. Oldroot had taught its children their letters in the granary every winter, and a lot of good it had done them.
+
+Rusk read it to him.
 
 *BY THE KING’S LAW. Any person without a pack who sleeps three nights within a wall shall be taken into the King’s care.*
 
 *This night is the first.*
 
-“The King’s care,” said the miner. He tried it over again. “Well. That’s good of him.”
+“The King’s care,” said the miner. He tried it out again. “Well. That’s good of him.”
 
-Rusk felt sick. He looked at the yard, the steps, the ring of iron and orange eyes, and did what he always did in a new town. He counted the ways out. There was the town gate, shut. There was the wall, twelve feet of timber. There was the mine, and that only went down.
+Rusk did what he did in every new town, and counted the ways out.
 
-“Children under thirteen in the schoolhouse, please,” a voice was calling. It was a big, cheerful voice. “Nice and warm in there! There’s soup! Come on, my ducks, hold hands!”
+One gate, shut. One wall, twelve feet of timber with the tops sharpened. One mine, which only went down. He made it none.
 
-It belonged to a sergeant. He was the largest man Rusk had ever seen folded. He had a neck like a gatepost, a pink face and very small teeth. He was going along the rows of people with his arms spread, as if he were herding geese, and lifting children off their feet when they were slow. The mothers watched them go. A few of them had started to frown.
+“Children in the schoolhouse, please!” somebody was calling, in a big jolly voice. “Under thirteens! Nice and warm in there! There’s soup! Come on, my ducks, hold hands!”
 
-A boy of five or so hung on to a man’s leg. “Da,” he kept saying. “Da.”
+It belonged to a sergeant. He was the largest person Rusk had ever seen folded, with a neck like a gatepost, a pink face, and very small teeth. He went along the rows with his arms spread wide, and when the children were slow he picked them up.
 
-“There’s a good lad,” said the man vaguely, and he bent down and undid the small fingers one by one. “You go with the gentleman.”
+The mothers watched them go. A few had begun to frown.
 
-Behind Rusk, Ketta made a noise in her throat.
+“Da,” a boy of five kept saying. He had his arms locked around a man’s leg. “Da. Da.”
 
-“They want them apart,” she said. “They did it with us. If there’s nobody crying for you, you don’t remember what you’ve lost.” She was wrapping Wen in her shawl, around and around, and her hands were steady. “Rusk. They’ll be putting the Strays out. They always do, they won’t want you seen in the count. Take him.”
+“There’s a good lad,” said the man vaguely. He bent down and undid the small fingers, one by one. “You go with the gentleman.”
+
+Ketta made a noise in her throat.
+
+“They did it with us,” she said. “If nobody’s crying for you, you don’t remember what you’ve lost.” She was winding Wen into her shawl, around and around. Her hands were quick. “They’ll be putting the Strays out. They won’t want you in the count. Take him.”
 
 “What?”
 
-“You’ve got that great ugly coat on. He’s small.” She pushed the bundle against his chest. Two gray eyes looked up at him out of the wool. “Get him out through the gate. I’ll come after, when I can. There’s a shed for carriers, by the lime kiln...”
+“You’ve got that great ugly coat, and he’s small.” The bundle landed against his chest. Two gray eyes looked up at him out of the wool. “There’s a shed for carriers, by the lime kiln...”
 
 “I know it.”
 
-“Then go. He’ll be quiet. He’s good at it. Wen, we’re playing mice.”
+“I’ll come when I can. He’s good at being quiet. Wen, we’re playing mice.”
 
-Wen put a finger on his lips.
+Wen laid a finger on his lips.
 
-Rusk had carried a good many things through a good many gates. He’d carried love letters, a pair of silver candlesticks and, once, a live eel. He had never in his life had anything in his arms that looked at him.
+Rusk had carried a lot of things through a lot of gates. Love letters. Silver candlesticks. Once, a live eel.
+
+It was a matter of professional pride that he’d never cared what happened to any of it.
 
 He buttoned the coat.
 
-“What do I tell him,” he said, “if you don’t...”
+“What do I tell him?” he said. “If you don’t...”
 
 “I don’t know,” said Ketta. “I never thought of anything to tell you, either.”
 
 ***
 
-It nearly worked.
+It nearly worked. That was what made him angry, afterward.
 
-There were three other Strays being put out, brothers who carried pins and needles. They shuffled along the main walk in the half dark with their hoods up, and a soldier with a lantern walked beside them and yawned. Nobody looked at their faces.
+Three other Strays were being put out, brothers who sold pins. They shuffled down the main walk in the half dark with their hoods up. A soldier with a lantern walked alongside, yawning. Rusk kept to the middle, with his shoulders hunched and one arm hanging, like a man with a bad back.
 
-Nobody ever did. Rusk kept to the middle. He hunched his shoulders and let his left arm hang, as if he had a bad back, and under his coat a small warm weight breathed in and out against his ribs, just where the box had been.
+Under his coat something small and warm breathed in and out against his ribs, in just the place where the box had been.
 
-“Mice,” it said, very quietly.
+“Mice,” it said.
 
-“Mice,” Rusk agreed, without moving his mouth.
+“Mice,” said Rusk, without moving his mouth.
 
-There was the town gate. The tall sentry was there, the one who’d taken his two coppers. He was still leaning on his pike. He hadn’t been relieved, because nobody remembered to, and he was looking at the coins in his palm as though they had writing on them.
+Thirty steps to the gate. The tall sentry was still there, the one who’d taken his two coppers. Nobody had remembered to relieve him. He was staring at the coins in his palm as though there were writing on them.
 
-Thirty steps. Twenty.
+Twenty steps.
 
-“Hang on,” said the big cheerful voice. “What’s your hurry, granddad?”
+“Hang on,” said the jolly voice. “What’s your hurry, granddad?”
 
-Rusk stopped. The pin brothers flowed around him and went on, a bit faster.
+The pin brothers flowed around Rusk and kept walking, slightly faster. He didn’t blame them. He’d have done it himself.
 
 “Back’s bad, sir,” he mumbled.
 
-“Is it? Shame.” Boots came up behind him, squelching. The sergeant walked around to the front and bent down with his hands on his knees, and smiled into Rusk’s hood. He had jam on his chin. “You want to watch that. Only, I’ve got a list, see. Sergeant Voll, he’s thorough, they say. I’ve got ninety-one little ones on my list, and I’ve got ninety in my schoolhouse.” He looked down at the coat. “And your back’s breathing.”
+“Is it? Shame.” Boots squelched up behind him and came around to the front. The sergeant bent down with his hands on his knees, and smiled into the hood. There was jam on his chin.
 
-There were a lot of things Rusk could have said. He had talked his way past toll-keepers in six kingdoms.
+“Only I’ve got a list, see. Very thorough, they say, is Sergeant Voll. I’ve got ninety-one little ones on my list, and ninety in my schoolhouse.” The small eyes moved down to the coat. “And your back’s breathing.”
+
+Rusk had talked his way past toll-keepers in six kingdoms. He had a dozen good lies for a moment like this.
 
 He ran.
 
-He got four steps. A hand closed on his hood and stopped him so hard that his feet went on without him, and he came down on his back with both arms wrapped around the coat. He kept them there. So there was nothing to stop the boot with.
+He got four steps. A hand closed on his hood. His feet went on without him, and he came down flat on his spine with both arms wrapped around the coat, and he kept them there. So there was nothing left to stop the boot with.
 
-It went into his side like a mallet. He heard something in there click. That’s funny, he thought, very clearly. Everything’s clicking today.
+It went into his side like a mallet. Something in there clicked.
+
+Everything’s clicking today, he thought.
 
 “Let’s have him, then,” said Voll.
 
@@ -124,54 +144,64 @@ It went into his side like a mallet. He heard something in there click. That’s
 
 “Lovely age.”
 
-The second kick turned him over. Wen had started to cry by now, high and thin, and that did something to Rusk that the boot hadn’t managed. He stopped thinking. He shoved the boy behind him, into the angle of a doorstep, and unfolded.
+The second kick rolled him over. Wen had started to cry, high and thin.
 
-It’s a crime inside a town wall. He’d never done it in one before. The bones went long, the weight came down into his shoulders, and his hood and coat went wherever it is that they go. The street got small.
+Nobody was paying Rusk for this one. He wanted that noted. He shoved the boy into the angle of a doorstep, put his own back in the way, and let go.
 
-His back cracked a shutter on one side and his hip took the lamp off its bracket on the other. He had his feet under him and his teeth bare. For the length of one breath he looked down on top of Sergeant Voll’s head.
+It’s a crime to go full size inside a town wall. He’d never done it before. His bones went long. The coat burst down the back like a sausage, buttons pinging off the walls, and there went the only one he owned.
 
-Voll beamed up at him. He was unbuckling his neck plate. He handed it to the soldier with the lantern, and then his chest plate, and then his sword, one thing at a time, like a man getting ready for a bath.
+The wrap under it dropped loose around his shoulders, and the whole street got small.
+
+His hip took a lamp off its bracket. He had four feet under him and his teeth bared, and for the length of one breath he was looking down on the top of Sergeant Voll’s head.
+
+Voll beamed up at him.
+
+He was unbuckling his neck plate. He handed it to the man with the lantern. Then his chest plate. Then his sword and his nice wool coat, one thing at a time, like somebody getting ready for a bath.
 
 “Oh, good,” he said.
 
-He went up like a house being built. He went on going up. He was the color of rust, and his shoulders touched the walls on both sides of Grayle’s main walk. When he was done, his chin was level with the top of Rusk’s ears.
+He went up like a house being built, and he kept going. He was the color of rust. By the time he’d finished, Rusk was looking at his chest.
 
-Rusk went for his throat. It was all he could reach.
+The eyes that shone down from up there were as orange as a forge.
 
-He never got there. A paw like a cartwheel hit him on the side of the head, and the street turned over. He saw slates, sky, a row of white faces at a window.
+Red against Orange. People sold tickets to that sort of thing in Tolbridge. They took bets on how many seconds.
 
-He hit a wall, and it gave. He got up. He didn’t decide to do it. He got up again, and this time he did get his teeth into something. It was like biting a tree, and the tree laughed.
+Rusk went for the throat anyway, on the theory that Voll wouldn’t expect it from somebody with any sense. He left the ground. Something the size of a cartwheel met him halfway.
 
-Then there was a weight on the back of his neck. His face was in the mud, and he was folding up. He couldn’t stop it. All the heat was running out of him, and he shrank and shrank until he was only a thin man in a wet coat, lying on his face, with a foot on him the size of a door.
+He went through a fence. He got up, and he noticed that he was up, and it surprised him. He went in low this time, and got his teeth into a foreleg like a tree trunk.
 
-“Stay down, granddad,” said the enormous voice above him. It was hardly out of breath.
+It was like biting a boot. Voll shook him off, set one paw on his back, and leaned.
 
-He turned his head. That was all that would turn.
+It wasn’t even quick. He just got heavier and heavier, until Rusk couldn’t hold the shape, and the cold came in, and he was lying on his face in the slush in a hide wrap and half a boot.
 
-Ketta stood at the corner of the walk, in the lantern light. She’d followed them. A soldier had hold of her by the elbow, and she wasn’t even pulling. She was watching Voll’s men lift Wen out of the doorway. Her face was white, and very attentive. Her lips were moving. It took him a moment to make out what she was saying.
+Four seconds, he thought. Maybe five. Somebody in Tolbridge would have made money.
 
-*Keep looking,* she was telling herself. *Keep looking. Keep looking.*
+“Stay down, granddad,” said the voice above him. It wasn’t even breathing hard.
 
-“What do I do with this one, ma’am?” said Voll.
+Rusk turned his head. It was the only part that would turn.
 
-Another pair of boots had stopped by Rusk’s nose. They were small, and well greased.
+Ketta stood at the corner with a soldier gripping her elbow. She wasn’t pulling. She was watching Voll’s men lift Wen off the doorstep, with great attention, and her lips were moving.
+
+*Keep looking*, she was telling herself. *Keep looking. Keep looking.*
+
+“What do I do with this one, ma’am?”
+
+A pair of boots had stopped by Rusk’s nose. They were small, and well greased.
 
 “Is he on the list?” said Captain Sorrel.
 
 “He’s a Stray.”
 
-“Then he isn’t anyone,” she said. She sounded worn out. “Put him outside with the others. And, Sergeant, that was a public street.”
+“Then he isn’t anyone.” She sounded worn out. “Put him outside with the others. And, Sergeant. That was a public street. Put him out *kindly*.”
 
-“Yes, ma’am.”
+“Ma’am.”
 
-“Put him outside *kindly*.”
-
-She walked on. Voll waited until she had turned the corner.
+Voll waited until she’d gone around the corner.
 
 “Kindly,” he said.
 
-Teeth closed on the back of Rusk’s coat. The ground dropped away. He saw the lantern going round, and the tall sentry with his mouth open, and then the twelve-foot wall of Grayle passing by, underneath him, with its row of sharpened stakes.
+Teeth closed on the back of the wrap, and the street dropped away. Rusk saw the lantern, turning. He saw the tall sentry with his mouth open. He saw a row of sharpened stakes go by, twelve feet up, underneath him.
 
-For a moment he was so high up that he could see right over the roofs to the schoolhouse, where every window was lit, and it looked warm.
+Oh, he thought. Over.
 
 Then he came down on the other side.

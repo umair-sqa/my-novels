@@ -1,171 +1,177 @@
 # Chapter 20: A Fair Deal
 
-They were waiting on the ice.
+Twelve soldiers stood in a line across the frozen river, from one bank to the other, at full size. They weren’t even breathing hard.
 
-The river Tol ran along the bottom of the valley, on the north side of the mountain. It had been frozen for a month. It was sixty yards across here, and swept clean by the wind, and the sunset was lying all over it in long red streaks.
-
-Twelve soldiers stood in a line from one bank to the other. They were at full size. Steam was coming off them. They must have run the whole way around the mountain without stopping.
-
-Captain Sorrel stood out in front, by herself. She was folded. She had her gray coat on, and a satchel over her shoulder. One of her eyes was swollen nearly shut, where somebody had hit her with a broom.
-
-Sim was kneeling at her feet, with his hands on his head.
-
-“I thought it would be about now,” she called up to them. “There’s an old map of the mine in Berrand’s office. It’s got the drain on it. Is everybody all right? We heard the blast.”
-
-It was such an odd thing to ask that no one answered her.
-
-They were still coming out behind Rusk, one after another, into the light. They saw the river, and they stopped. They were soaked to the skin. Already the water was freezing in their hair and on their sleeves, and it crackled when they moved.
-
-They’d been walking under a mountain for three hours. There were babies. There was an old woman who was trying to see where her geranium had gone.
+Behind Rusk, two hundred and thirty people were climbing out of a hole in a mountain, soaked to the skin, straight into that.
 
 Nobody screamed. A few of them sat down in the snow.
 
-That’s worse, thought Rusk. They’ve got nothing left to scream with.
+That was worse, he thought. They didn’t have a scream left.
 
-There were twelve Oranges, rested and fed. He had Hobb. He had a few hewers who could still stand, and every one of them was a Red. And behind him in the tunnel, there were a dozen more soldiers who would get their breath back sooner or later.
+“I thought it would be about now!” somebody called up to them.
+
+Captain Sorrel was standing out in front of her line, folded, in her gray coat, with a satchel on her shoulder. One of her eyes had swollen shut, where the broom got her. Sim knelt on the ice at her feet with his hands on top of his head.
+
+“There was a map in Berrand’s office. It’s got the drain on it. Is everybody all right? We heard the blast.”
+
+It was such an odd thing to ask that no one answered.
+
+Rusk did the sum. He was getting tired of sums. Twelve Oranges, rested and fed. On his side were Hobb, a few hewers who could still stand, and himself, with about a cupful of somebody else’s strength left.
+
+And there were more soldiers in the tunnel, who’d get their breath back sooner or later.
+
+Already the water was freezing in people’s hair. It crackled when they moved.
 
 “Stay here,” he told Ketta.
 
 “I will not.”
 
-“Ketta. Stay with Wen.”
+“Stay with Wen.”
 
-She looked at him hard. He knew that she was feeling about in there, trying to find out what he was going to do. He tried to think about nothing but the ice. After a moment she took hold of Dunn’s arm. She didn’t say anything more.
+She gave him a hard look. He could feel her rummaging around in there, trying to find out what he was up to. He thought about ice.
+
+He thought about nothing but ice. After a moment she took hold of Dunn’s arm, and didn’t say anything else.
 
 He went down the slope by himself.
 
 ***
 
-Close to, the captain looked awful. Her lips were cracked. She hadn’t slept for two nights, and it showed in the way she stood, with her knees locked.
+Close up, the captain looked awful. Her lips were cracked. She was standing with her knees locked, like somebody who knows what’ll happen if she unlocks them.
 
-“Let him up,” said Rusk. “He hasn’t done anything. He had some blankets.”
+“Let him up,” said Rusk. “All he did was bring blankets.”
 
-Sorrel glanced down. She seemed to have forgotten about Sim. “Get up, then,” she said, and he got to his feet, and went to stand a little behind Rusk. He was breathing through his nose like a bull.
+She glanced down. She seemed to have forgotten that Sim was there. “Get up, then,” she said, and he got up, and went to stand behind Rusk, breathing through his nose like a bull.
 
-They looked at one another, the two of them. It was very cold and very still. Under their feet the ice ticked.
+It was very cold, and very still. Under their feet, the river ticked.
 
-“I came here with an order,” said Sorrel. “I was to bring in Grayle. It was four hundred and six people. I’ve got a hundred and thirty on the road to Highmark, and I’ve got a sergeant with a broken shoulder, and I’ve got sixteen men with their heads stuck in a snowdrift, being sick. That was all you. You did that with a coal bucket.” She rubbed her good eye. “It’s very bad. But he’d get over it. He has four hundred towns, and there’s always next week. Do you know what he won’t get over?”
+“I came here with an order,” said Sorrel. “Bring in Grayle. Four hundred and six people. I’ve got a hundred and thirty on the road to Highmark. I’ve got a sergeant with a broken shoulder, and one man who was up a tree until noon with a boar underneath him. That was all you. You did it with a coal bucket.”
+
+She rubbed her good eye.
+
+“He’d get over that. He has four hundred towns. Do you know what he won’t get over?”
 
 “No, ma’am.”
 
-“You. That you can *do* that.” She’d dropped her voice. The soldiers behind her couldn’t have heard it. “I’ve been thinking about it all the way around the mountain. That thing cuts any oath there is. It’d cut a Lord’s. It would cut the King’s own, if you got near enough with it. There’s only one thing in the world that it’s ever missed. He’d give ten towns to have a look at you. He would give twenty.”
+“You.” She’d dropped her voice, so that the twelve behind her couldn’t hear. “That thing cuts any oath there is. It’d cut a Lord’s. It would cut the King’s own, if you got close enough. And it *missed* you. He’d put gold on your head, just for a look. He would trade ten towns for you. Twenty.”
 
-So that’s it, thought Rusk. He felt calm. He had known since he saw the boot prints that it was going to be something like this.
+There it was, then. Rusk felt quite calm. He’d been worthless for eight years, and it had been a lot less trouble.
 
-“So here’s what I can do,” said Captain Sorrel. “It’s a fair deal. I’ve tried to make it fair. You come with me to Highmark. You, by yourself. And I’ll take my twelve, and I’ll turn them around. I never got here in time. I found an empty tunnel. There’ll be nobody on this river until tomorrow morning. They can walk over to that fire up there, and get dry.”
+“So this is what I can do,” said Captain Sorrel. “It’s a fair deal. I’ve tried to make it fair. You come with me to Highmark. You, by yourself. I turn my twelve around. I never got here in time, and all I found was an empty tunnel. They can walk over to that fire, and get dry.”
 
 “And if I don’t?”
 
-“Then I’ve only got to stand here.” She said it without any kind of threat. She looked up past him, at the ledge, where the light was going. “I don’t even have to touch them. They’re wet through. How long do you think the little ones have got, in this? An hour?”
+“Then I only have to stand here.” She didn’t say it like a threat. She was looking past him, up at the ledge, where the light was going. “I wouldn’t need to touch them. They’re wet through. How long have the little ones got, in this? An hour?”
 
 ***
 
-He didn’t look around. He didn’t need to. He could feel Ketta’s wet skirt freezing against her legs, and Wen against her side, and how his shivering had begun to come in long slow waves with gaps in between. She’d noticed the gaps.
+He didn’t turn around. He didn’t need to. He could feel Ketta’s skirt freezing stiff against her legs. He could feel Wen, pressed up against her side, and how the boy’s shivering had started to come in long slow waves, with gaps in between.
 
-There wasn’t anything to decide. It was almost a relief. He’d spent two days thinking of things. He’d never been so tired of thinking.
+She had noticed the gaps, too.
 
-“All of them,” said Rusk. “They all go over. Him, too, and the boy. And the ones in the tunnel, when they come out, they don’t touch anybody.”
+There wasn’t anything to decide. It was nearly a relief. He’d been thinking of things for two days, and he was sick to death of it.
 
-“Yes.”
+“All of them,” said Rusk. “Him too, and the boy. The ones in the tunnel don’t touch anybody when they come out. You don’t follow. You don’t send someone else to follow.”
 
-“You don’t follow them. You don’t send somebody else to follow them.”
+“Not tonight. I can’t promise you what he’ll do next week.” She hesitated. “If I were them, I’d go a long way from here.”
 
-“Not tonight. I can’t promise what he’ll do next week.” She hesitated. “I’d go a long way from here, if I were them.”
+“All right, then.”
 
-“All right, then,” he said.
+Something flinched in her face. He had the feeling that she’d been hoping for more of an argument.
 
-Something flinched in her face. He thought that she’d been hoping for more of an argument.
-
-She undid the satchel. He saw white in there, and the scar on his neck twitched, but it wasn’t that she was after. She took out a collar. It was one of the large ones.
+She undid the satchel. There was something white in there, and his scar twitched, but it wasn’t that she was after. She took out a collar. It was one of the large ones.
 
 “No,” said Rusk.
 
-“I’ve got to. You know I’ve got to. You can outrun every one of my...”
+“I’ve got to. You *know* I’ve got to, you can outrun every one of my...”
 
-“I’m not wearing that. I said that I’d come.” He heard his own voice shake. He let it. “I’ve seen two hundred and four people put into those. I’ll walk to Highmark for you. I’ll carry your bag. But if you come at me with that thing, I’ll fight you, right here, and you can explain to him why you had to bring me in dead.”
+“I said I’d come. I didn’t say I’d wear that.” His voice shook. He let it. “I’ve watched two hundred and four people get put into those. I’ll walk to Highmark for you. I’ll carry your bag. But if you come at me with that thing, I’ll fight you, right here, and you can bring your King a dead one. I don’t think he’ll give you ten towns for that.”
 
-Her hands were shaking a bit as well. It was only the cold, perhaps. She turned the iron over, and looked at it.
+Her hands weren’t quite steady, either. Perhaps it was the cold. She turned the iron over and looked at it.
 
 “You’d have to give me your word,” she said.
 
-“I’m a Stray. What’s my word worth?”
+He almost felt sorry for her. “I’m a Stray. What’s my word worth?”
 
-“I don’t know,” said Sorrel. “I’d like to find out. I have had a really terrible couple of days.”
+“I don’t know,” said Sorrel. “I’d like to find out. I’ve had a really terrible couple of days.”
 
-It was the same look she’d had in the tent, when she asked him if it bothered him. He’d have bet his four silver bits that she wanted him to say yes. She looked like somebody who badly needed one thing, in the whole of this rotten business, to be done decently.
+It was the same look she’d had in the tent, when she asked him if it bothered him. She needed one thing to be done decently, somewhere in the middle of this whole rotten business. She needed it very badly. She’d picked him.
 
-He met her eyes. He kept his own wide and steady. He thought very hard about ice.
+He met her eyes. He kept his own wide, and steady, and honest. He’d practiced that one on toll-keepers in six kingdoms.
 
-“I give you my word,” said Rusk. “I’ll go with you to Highmark, and I won’t run, and I won’t make any trouble.”
+“I give you my word,” said Rusk. “I’ll go with you to Highmark. I won’t run, and I won’t make any trouble.”
 
-It was the biggest lie that he had ever told.
+It was the biggest lie he had ever told, and he’d once sold a man his own hat.
 
 ***
 
-They came over the river in the last of the light.
+They came across in the last of the light.
 
-Sorrel had moved her twelve to one side. They stood in a row on the ice like cattle, with their breath smoking, and the people of Grayle went past them two by two, holding hands. Hardly anybody looked up.
+Sorrel’s twelve stood to one side in a row, smoking like horses, and the people of Grayle went past them two by two, holding hands and minding their feet. Hardly anyone looked up.
 
-The ice was slippery, and they were minding their feet. Sim had a child under each arm and one around his neck. Hobb went by with Nan Lowe on his back. She had her geranium back.
+Sim had a child under each arm and one around his neck. Hobb went by with Nan Lowe on his back. She had her geranium back.
 
-The clerk stopped when he came to Rusk. He had a great deal of trouble getting it out. The iron collar had rubbed his neck raw.
+The clerk stopped in front of Rusk. The collar had rubbed his neck raw.
 
-“I shall write it down,” said Garrick Stiles. “When I’ve got some paper. All the numbers. I think that somebody ought to.” And he held out his thin, inky, frozen hand.
+“I shall write it all down,” said Garrick Stiles, with some difficulty. “When I’ve got some paper. All the numbers. I think that somebody ought to.” And he put out a thin, inky, frozen hand.
 
-It was some time since anyone had wanted to shake hands with Rusk. He did it wrong. He used the left.
+It was a while since anyone had wanted to shake hands with Rusk. He used the wrong one.
 
-Then it was Teck, in a blanket. He didn’t say goodbye. He looked from Rusk to the captain and back again, and his eyes were like saucers. His whole face was asking a question. Rusk very slowly shut one eye.
+Then it was Teck. He didn’t say goodbye. He looked from Rusk to the captain, and back again, and his whole face was a question. Rusk shut one eye.
 
-Teck’s face went blank. He had a good face for it, once he remembered. He pulled the blanket up over his head, and trotted after the others.
+Teck’s face went perfectly blank. He had a good face for it, once he remembered. He pulled his blanket up over his head, and trotted off after the others.
 
-Ketta came last. Dunn had the boy. She walked up to Rusk, and stood in front of him with her arms wrapped around herself, and ice in her eyebrows.
+Ketta came last. She stood in front of him with her arms wrapped around herself, and ice in her eyebrows.
 
 “You’re not really,” she said.
 
 “It’s a fair deal.”
 
-“Don’t you tell me that. I can *feel* you. You’re...” She stopped.
+“Don’t you tell me that. I can *feel* you. You’re...”
 
-He looked at her as hard as he could. He didn’t know if it would work. He’d had this for half a day, and nobody had ever shown him how you used it.
+She stopped.
 
-It wasn’t any good for words. So he thought of a dark slot behind the ore-bins. He thought of his old coat, buttoned up over something warm, and a small finger laid against a small pair of lips.
+He was looking at her as hard as he could. He’d had this thing for half a day, and nobody had given him any instructions. It was no good for words.
+
+So he thought of an ugly old coat, buttoned up over something warm. He thought of a small finger laid against a small pair of lips.
 
 *Mice.*
 
 He saw it get there. She didn’t move. But the corner of her eye creased.
 
-She hit him in the chest with her fist. She did it properly, and it hurt. “You always do this!” she shouted, so that everyone could hear. “You did it when we were ten! You never *ask* anybody!” There were real tears in it. She wasn’t much of an actress, and she didn’t have to be. Then she put both arms around his neck. Her mouth was right next to his ear.
+She hit him in the chest with her fist. She did it properly, and it hurt. “You always *do* this!” she yelled, so that everybody could hear it. “You did it when we were ten! You never *ask* anybody!”
+
+There were real tears in it. She wasn’t much of an actress. She didn’t have to be.
+
+Then she threw both arms around his neck, and her mouth was right up against his ear.
 
 “*If you get killed*,” breathed Ketta, “*I’ll feel it. So don’t you dare.*”
 
-She let him go and walked off over the ice, and she didn’t look back. He felt her wanting to, at every step, all the way to the other side.
+She walked away over the ice, and she didn’t look back. He felt her wanting to, at every step, all the way to the other side.
 
 ***
 
-The stars were coming out. The line of little lights had gone up through the woods and over the top, one after another. The fire on the hill got bigger. Somebody up there had thrown on some more wood.
+The stars were out. One by one, the little lights went up through the trees and over the top.
 
 “They’re over,” said Rusk.
 
-“Yes.” Sorrel had been watching, too. She let out a long breath. She turned to the twelve. “That’s all. Collect the ones in the tunnel and get yourselves back to the wagons. I want you on the south road by midnight.”
+“Yes.” Sorrel let out a long breath. She turned to the twelve. “That’s all. Collect the ones in the tunnel, and get back to the wagons. I want you on the south road by midnight. I’ll bring him in myself.”
 
-One of them rumbled something. He was a big gray, and he was looking at Rusk.
+One of them rumbled something. It was a big gray, and he was looking at Rusk.
 
-“I’ll bring him in myself,” she said. “I don’t want it talked about. As far as anybody knows, we got here too late. Is that understood?” And when they still didn’t move, she told them tiredly, “He’s one Stray, Corporal. He’s been up for two days, and he’s been hit by a wall. I think that I can manage.”
+“I don’t want it talked about,” she said. “As far as anybody knows, we got here too late. Is that understood?” They still didn’t move. “He’s *one Stray*, Corporal. He’s been up for two days, and he’s been hit by a building. I think I can manage.”
 
-They went. The ice boomed under them, and then the snow crunched. And then it was quiet.
+They went. The ice boomed under them, and then the snow crunched, and then it was quiet.
 
-There were just the two of them left, on the empty river, in the starlight. It was so cold that the hairs froze in your nose.
+“It’s nine miles down to the bridge,” said Captain Sorrel. She still had hold of the collar. She looked at it, and dropped it in the satchel, with the other thing. “We could go up by the road.”
 
-“It’s nine miles down to the bridge,” Captain Sorrel said. She settled the satchel on her shoulder. She still had hold of the collar, and she looked at it, and dropped it in with the other thing. “We could go up by the road.”
-
-“It’s all drifted up there,” said Rusk. “It’s easier on the ice. I’ve done it before. I know where it’s good.”
+“That’s all drifted,” said Rusk. “And there’s a boar on it. It’s easier on the ice. I’ve done it before. I know where it’s good.”
 
 “After you, then,” she said.
 
-He put his hands in his sleeves and began to walk. He kept to the middle. He went at a steady, easy pace, as you do with a long way to go.
+He put his hands up his sleeves and started walking. He kept to the middle of the river. He went at a steady, easy pace, like a man with a long way to go.
 
-He did know where it was good. It was one of the first things Marl had ever taught him. And there’s something else that any carrier can tell you about a river. Where there is warmer water running into it from the side, out of a spring, say, or out of a drain that has just let go a whole mountainful of it, you don’t walk there for a week.
+He did know where it was good. It was one of the first things Marl had taught him. It’s good where it’s black, and it’s good where it’s slow. And if there’s warmer water coming in from the side, out of a spring, say, or out of some old drain that has just let go a whole mountainful of it, then you don’t walk there for a week.
 
-It might look just the same on top. But underneath, it would be getting thinner all the time.
+It’ll look just the same on top. Underneath, it’ll be getting thinner all the time.
 
 It was about half a mile.
