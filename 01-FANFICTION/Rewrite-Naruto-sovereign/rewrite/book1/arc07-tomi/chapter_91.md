@@ -44,11 +44,11 @@ He stood there with the rope dripping down his front. He had split a mountain on
 
 He went on his knees, mostly.
 
-It was forty paces. He counted them with his palm flat on the planks, feeling for the tar seams, which ran straight across from one side to the other. If he kept a seam under each hand he was going straight. The rope dragged behind him and soaked up half the harbor.
+It was forty paces. He counted them with his palm flat on the planks, feeling for the tar seams, which ran straight across from one side to the other. If he kept a seam under each hand he was going straight. Behind him Saeko made the other end fast to the crane. The rope dragged and soaked up half the harbor.
 
 A foot came out of the white, bare and blue with cold. He flattened himself and it stepped over him. A second foot, and a third. A child's heel came down on his fingers. The child was humming.
 
-He let her go by. She couldn't have been six. He could have reached up and had her by the skirt, and then he'd have had one child, and thirty-nine others would have gone on past him while he sat there holding her.
+He let her go by. A flash of gold under the boards told him Naruto had the gap covered. She couldn't have been six. He could have reached up and had her by the skirt, and then he'd have had one child, and thirty-nine others would have gone on past him while he sat there holding her.
 
 He crawled faster. He took the skin off both knees.
 
@@ -76,7 +76,7 @@ He licked salt off his teeth. He could feel his pulse in the bitten thumb.
 
 The first sleeper walked into the rope.
 
-He felt it in his hands, a soft heavy bump. It didn't stop walking. It leaned there with its feet going. Then came another, and another, until the hemp groaned and he had to brace a sandal against the wall. All down the quay they were coming up against it, side by side, forty people treading in place at the edge of the sea.
+He felt it in his hands, a soft heavy bump. It didn't stop walking. It leaned there with its feet going. Then came another, and another, until the hemp groaned and he had to brace a sandal against the wall. All down the quay they were coming up against it, side by side, close to forty people treading in place at the edge of the sea.
 
 And out of the fog, behind the line, came fishwives.
 
@@ -86,7 +86,7 @@ He heard them before he saw them. They had blankets, and hooks, and they were ta
 
 "Where the hell are you?"
 
-"Under the pier. The boards have a hole you could drive a cart through, and they've been going down it. I'm growing a floor." He grunted. Wood creaked, green and wet, and the whole dock shivered. "Kurama says it's the ugliest floor he's ever seen. Boats are coming in under me. How are you doing?"
+"Under the pier. The boards have a hole you could drive a cart through, and they've been going down it. I'm growing a floor. Got the little one in the skirt back up already." He grunted. Wood creaked, green and wet, and the whole dock shivered. "Kurama says it's the ugliest floor he's ever seen. Boats are coming in under me. How are you doing?"
 
 "I'm holding a rope."
 
@@ -118,11 +118,11 @@ There was one way to stop seven men he couldn't see. He'd known it from the star
 
 "*Eyes shut!*" Naruto bawled, straight up through the floor, and the women passed it along.
 
-Sasuke opened the left eye as far as it went.
+He let the sword fall against the wall and shut his right eye. Through the left he picked out the threads, then struck a spark of lightning in his free hand and fed it until the fog lit up.
 
 It was one breath long. In that breath, every waking man on the quay who had his eyes open saw the fog go white, whiter, white as the middle of a lamp, and it went in. He heard them scream. He heard knives hit the boards. The sleepers never noticed. They had nobody home to blind.
 
-Then somebody drove a hot nail through the side of his head, and he was sitting against the salt-house wall, and he couldn't see fog. He couldn't see anything.
+A bolt of pain sat him down against the salt-house wall. He'd caught his own flash. Even through the closed lid, the world was one white sheet.
 
 The rope still pulled at his arm. Good. He leaned on it.
 
@@ -132,7 +132,7 @@ The rope still pulled at his arm. Good. He leaned on it.
 
 There were hands on his face. They smelled of sap and harbor mud.
 
-"It'll come back," he said. His tongue was thick. "It always comes back. Did they cut it?"
+"It'll come back," he said. His tongue was thick. "Just the glare. Did they cut it?"
 
 "They're crawling round looking for their own feet, and one's crying for his mother, and the women have got round him with a blanket. I don't think they can help it. Saeko's sitting on two." Naruto's thumb wiped something off his cheek and then wiped it again. "You tied yourself on, you maniac."
 

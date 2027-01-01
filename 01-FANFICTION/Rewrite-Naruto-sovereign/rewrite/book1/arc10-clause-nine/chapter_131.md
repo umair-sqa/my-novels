@@ -12,7 +12,7 @@ He checked the clinic step first. Feet. Hands. Doorframes.
 
 Nobody dead. Everyone still breathing. The sealed well still barred. That was the whole report Minato would want, and Kakashi meant to give it without embroidery.
 
-Kenzō held the stone with the spear grounded and Black held under the skin in a thin plate. His right fist stayed closed. Hayato walked the Whites in a loose ring and barked soft corrections at ankles that drifted.
+Out at the border, Kenzō was finishing night watch on the stone with the spear grounded and Black held under the skin in a thin plate. His right fist stayed closed. Hayato walked the Whites in a loose ring and barked soft corrections at ankles that drifted.
 
 "You're early for a man who worked all night," Kenzō said.
 
@@ -22,9 +22,9 @@ Kenzō's mouth twitched once and went flat. Kakashi tipped his head, watched the
 
 ---
 
-By midmorning a hawk came in from Fire country with a short strip of Leaf paper and Minato's clean hand.
+By midmorning a hawk came in from the last post on the Fire road with a short strip of Leaf paper and Minato's clean hand.
 
-*Two days. Quiet. Bring no parade.*
+*Kushina and I arrive at noon. Two days. Quiet. Bring no parade.*
 
 Kakashi folded it small and put it under his vest. He found Karin in the clinic doorway with her glasses low and ink on her thumb.
 
@@ -34,13 +34,13 @@ Karin's jaw set. "If they touch a marked palm without asking, I throw them out."
 
 "I'll hold the door while you throw," Kakashi said. "Ask first is still the sign."
 
-Inside, Shun sat the clinic table with a blank sheet and a dish of ink, counting rings. Asa's mother waited on a stool with the child's fist closed in her lap. The fisherman flexed his branded hand and stared at the wall as if the plaster owed him an apology.
+Inside, Shun sat at the clinic table with the first names on a sheet and a dish of ink, counting rings. Asa's mother waited on a stool with the child's fist closed in her lap. The fisherman, already counted, flexed his branded hand by the door.
 
 Kakashi watched their feet. Nobody pointed at the stone road. That would do for morning.
 
-Akane met him by the granary trough with the nine in a knot behind her, Ren already counting heads, Natsu with bottle caps lined on the rail. Akane's fork sat at her belt. Her stare stayed flat.
+Akane met him by the granary trough with a knot of children behind her, Ren already counting heads, Natsu with bottle caps lined on the rail. Akane's fork sat at her belt. Her stare stayed flat.
 
-"Why them," she said.
+"Why them?" she said.
 
 "Because the council hears paper," Kakashi said. "They need faces that bleed when you press."
 
@@ -48,7 +48,7 @@ Akane met him by the granary trough with the nine in a knot behind her, Ren alre
 
 "I know." He kept his hands loose. "They come to see it. Then they go home and argue with Homura in a hall that smells of polish."
 
-Akane's chin tipped a fraction. She did not unlock the fork. She turned and took the nine toward the long-house shade, and Kakashi watched their sandals until the dust settled.
+Akane's chin tipped a fraction. She did not unlock the fork. She turned and took the children toward the long-house shade, and Kakashi watched their sandals until the dust settled.
 
 ---
 
@@ -62,7 +62,7 @@ Minato wore travel gray and no hat. Kushina's hair was tied back hard. Dust rode
 
 "I can see that." Minato's gaze ran the lane, the clinic crates, the chalk lines washed pale by dew. "Thank you for the night."
 
-Kushina's eyes found the closed fist at Kenzō's side and then moved on, sharp and quick. "Where are the marked."
+Kushina's eyes found the closed fist at Kenzō's side and then moved on, sharp and quick. "Where are the marked?"
 
 "Clinic and mats," Kakashi said. "Karin runs the list. Akane runs the children."
 
@@ -74,9 +74,9 @@ Kenzō's free hand tightened on the spear shaft until the grain bit. He kept the
 
 ---
 
-Later that day Kushina sat on the long-house step with her back to the open door and her palms resting empty on her thighs.
+During a break in the count that afternoon, Kushina sat on the long-house step with her back to the open door and her palms resting empty on her thighs.
 
-Akane stood opposite with the nine behind her in a ragged line. Suzu's knuckles still held a frost ghost. Shun's eyes stayed half shut. Asa clung to her mother's sleeve at the edge of the group, small palm turned in against her skirt.
+Akane stood opposite with the other eight behind her in a ragged line. Suzu's knuckles still held a frost ghost. Shun's eyes stayed half shut. Asa clung to her mother's sleeve at the edge of the group, small palm turned in against her skirt.
 
 "I'm Kushina," she said. Plain.
 
@@ -136,7 +136,7 @@ The willow root took him clean once in ten tries, and Minato's eyes narrowed the
 
 Kushina found them at full dark with a kettle and three cups. She sat on the ditch bank and drank without asking how many times Kakashi had eaten mud.
 
-"The nine like her," she told Minato, chin toward the long house. "Akane does not. That is also useful."
+"Most of them like me," she told Minato, chin toward the long house. "Akane does not. That is also useful."
 
 "Akane keeps doors," Kakashi said. "Doors that stay shut save lives."
 
@@ -158,7 +158,7 @@ Kakashi drilled between clinic runs and stone checks. Minato moved the marked ku
 
 Between jumps Kakashi watched the strip.
 
-Karin wrote names. Shun sat the clinic table with palms under his hands. Kenzō drilled Black on and off until sweat made the sheen dull. Kushina carried water with Genta and argued with a nanny over a bean row as if she had always lived here.
+Karin wrote names. Shun sat at the clinic table with palms under his hands. Kenzō drilled Black on and off until sweat made the sheen dull. Kushina carried water with Genta and argued with a nanny over a bean row as if she had always lived here.
 
 Ukai stopped Kakashi once by the common store with a tally sheet and a thumb stained black.
 
@@ -196,7 +196,7 @@ On the sixteenth the teaching turned sharp.
 
 Minato threw a marked kunai into a moving cart bed and made Kakashi chase it between spokes of ordinary traffic. Kakashi landed in the bed once, beside a sack of millet, and the carter swore without heat. He missed nine times and collected fence splinters, ditch water, and one chicken that never forgave him.
 
-Kushina spent the morning with Akane and the nine under the alder. Kakashi passed once and caught the end of a sentence about seals and mothers and what a village owed a child who hummed in her sleep. Akane's shoulders had dropped a finger's width. Kushina kept her palms resting open on her thighs.
+Kushina spent the morning with Akane and the children who were free under the alder. Kakashi passed once and caught the end of a sentence about seals and mothers and what a village owed a child who hummed in her sleep. Akane's shoulders had dropped a finger's width. Kushina kept her palms resting open on her thighs.
 
 "You're softer than the reports," Akane said.
 
@@ -212,7 +212,7 @@ Kushina packed a small bag at the long-house rail while Natsu lined bottle caps 
 
 Kakashi ran the set.
 
-One clean land in ten. His chakra felt scraped thin. His sandals had given up dignity. He stood in the willow shade and kept watching Minato's hands.
+One clean landing in ten. His chakra felt scraped thin. His sandals had given up dignity. He stood in the willow shade and kept watching Minato's hands.
 
 Minato cleaned three kunai and set fresh seals into the steel, each mark small enough to miss if you wanted to miss it. He pressed them into Kakashi's palm on top of the fourth, hard enough to leave a print in the skin under the metal.
 

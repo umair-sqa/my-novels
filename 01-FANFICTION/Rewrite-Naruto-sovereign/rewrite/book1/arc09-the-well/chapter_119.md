@@ -6,21 +6,21 @@
 
 Madara kept his seat on the Well's rim in red armor and watched the shaft breathe cold.
 
-Black rock under his sandals. White sky over the ring. Wind came off the ice and found every seam in the plates. Below him the terraces climbed down in shelves of houses and lamp poles, and at the center the shaft went straight into dark water that reeked of damp rock and ledger glue.
+Black rock under his sandals. Moonlit cloud over the ring. Wind came off the ice and found every seam in the plates. Below him the terraces climbed down in shelves of houses and lamp poles, and at the center the shaft went straight into dark water that reeked of damp rock and ledger glue.
 
 He had been there long enough for the cold to settle into the metal at his wrists.
 
-The husk inside him had woken him three nights running. It dreamed when the Count sang. Lately the dream came loud enough to shake his teeth in the dark. He had stood up from whatever empty place he had been walking and come north because the dream pointed north, and because he preferred a problem that had a direction.
+The husk inside him had woken him three nights running. It dreamed when the Count sang. Lately the dream came loud enough to shake his teeth in the dark. He had left his camp and come north because the dream pointed north, and because he preferred a problem that had a direction.
 
 He kept that from the husk. The husk asked for nothing.
 
 A bell had rung in the cells below while he sat. One stroke at a time. Then the fight had started, a tight scrape of metal and breath in a space too low for proper war. He had watched the mouth of the stair without moving.
 
-The boy came up first with a woman's arm dragged across his shoulders and purple light cracking off his ribs.
+Two boys came up the last stretch of the covered ramp carrying a woman between them.
 
 Madara's open eyes narrowed a hair.
 
-The Susanoo had been worn close: ribs, one arm, a blade in a living hand. Six breaths. Then it tore and left the boy gray around the mouth, still climbing, still carrying. The blond one came behind with gold banked low, shoving a collapsed passage clear with living wood that froze as it rose.
+For six breaths down there he had felt the boy's Susanoo strain against the rock. Too little room to stand a giant upright. The boy had worn it close. Now he climbed the last few feet gray around the mouth, the blond one beside him with gold banked low.
 
 Madara kept his silence on the Susanoo.
 
@@ -30,7 +30,7 @@ He had worn a fuller one once. He knew what six breaths cost. Praise would have 
 
 They spilled onto the rim terrace in a rush of blood and frost.
 
-The Uchiha boy set the half-blind woman down against a lamp post and straightened. Both his eyes were open and ringed wrong. Dried blood streaked from the right eye down to his jaw. His mouth found Madara and stayed there.
+The Uchiha boy set the half-blind woman down against a lamp post and straightened. Both his eyes were open and ringed wrong. Dried blood streaked from the left eye down to his jaw. He saw Madara and stopped short.
 
 The blond one sucked air through his teeth. "Okay. Okay. That is either a statue or the worst guest list in history."
 
@@ -72,7 +72,7 @@ Madara set his hands on his knees again.
 
 "Then stand. Waste your breath. The shaft is still singing."
 
-Sasuke's grip creaked on the hilt. He held the fourth step back. His chest heaved. Frost smoked off the Chidori as it died in his palm.
+Sasuke's grip creaked on the hilt. He checked himself before a fourth rush. His chest heaved. Frost smoked off the Chidori as it died in his palm.
 
 Naruto put himself half between them with both hands open, gold flickering at his fingers and then banked again. His grin tried to arrive and failed halfway. "Hey. Old man. We just dragged a woman out of a hole. Maybe we skip the rematch for ten seconds."
 
@@ -84,7 +84,7 @@ Madara considered the woman against the post. Uchiha bone under thin skin. Eyes 
 
 "No," Madara said.
 
-Sasuke's mouth twisted. "Why are you here."
+Sasuke's mouth twisted. "Why are you here?"
 
 Madara watched the shaft. The dark water far below caught a thin scrap of sky and threw it back wrong. Inside his chest the husk turned once, slow and heavy, answering a name spoken in no language.
 
@@ -120,7 +120,7 @@ Naruto barked a short laugh that had no humor in it. "See, this is why people wr
 
 "Histories lie," Madara said.
 
-"Then tell one true thing," Naruto shot back. "Are you here for her. For the Count. For us."
+"Then tell one true thing," Naruto shot back. "Are you here for her? For the Count? For us?"
 
 Madara's eyes went to Sasuke and held. The boy who had stood on a broken plain under a red moon. The boy who had lived. The boy who now wore rings in both eyes and still came up a stair with someone else's weight on his back.
 
@@ -134,7 +134,7 @@ Sasuke's throat worked. "You left. After the war. You walked away and left the m
 
 Madara held his silence long enough for the wind to fill it. Then: "I had already done the one useful thing I was going to do that night. Talking after that would have been theater."
 
-Naruto's brows drew together. "You ended it. You know that, right. You sat there and let the world wake up and then you vanished."
+Naruto's brows drew together. "You ended it. You know that, right? You stood there and let the world wake up and then you vanished."
 
 "I am aware of what I did."
 
@@ -146,11 +146,11 @@ Madara's mouth flattened. "Do not recruit me, boy."
 
 Sasuke hissed through his teeth. "Naruto."
 
-"What. He is sitting on our Well. He already said he will not stop Haruka. I am taking the win and asking for the next one before he changes his mind."
+"What? He is sitting on our Well. He already said he will not stop Haruka. I am taking the win and asking for the next one before he changes his mind."
 
 Madara rested his palms on the cold rim. The armor at his shoulders creaked. Inside him the husk hummed a low note that matched the ice under the ring, the same tune the sleepwalkers had carried on distant quays. He had heard it in empty rooms for weeks. Here it had a throat.
 
-Haruka spoke without turning her face toward them. "The ledger is still below. I will not leave until I know where they keep the great book."
+Haruka spoke without turning her face toward them. "The ledger is still below. I will not leave without the great book."
 
 "We heard you the first time," Sasuke said. His eyes never left Madara. "We are not done."
 
@@ -174,7 +174,7 @@ Sasuke finally lowered the blade a hand's width. The tip still pointed at Madara
 
 Madara inclined his head once. Agreement without warmth. The boy had always spoken in threats when he meant care. Madara remembered another Uchiha boy who had done the same on riverbanks and battlefields, and he put the memory away before it could grow a name.
 
-Naruto exhaled hard. "Great. We are all friends who want to stab each other. Perfect meeting. Now can someone tell me why the air tastes like ink."
+Naruto exhaled hard. "Great. We are all friends who want to stab each other. Perfect meeting. Now can someone tell me why the air tastes like ink?"
 
 Madara tasted it too. Metal. Wet paper. The dream-pressure behind his eyes climbed a step.
 
@@ -186,7 +186,7 @@ Below, on the lower terraces, a woman in a dark coat with an ink-stained thumb s
 
 "Honored guests," she called, voice kind and carrying. "You have made a mess of my stairs. Come down. Eat. We can discuss the woman and the boys and the price of leaving alive."
 
-"We already ate your supper once," Naruto called back. "It came with strings."
+"We already ate your supper twice," Naruto called back. "It came with strings."
 
 "Everything comes with strings here," the Matron said. "That is what a Well is for."
 
@@ -198,9 +198,9 @@ Madara watched the arrangement without rising. He had seen this shape of trap in
 
 Haruka's head turned toward the Matron's voice. "She never told me my daughter's name," she said, almost to herself. "She counted winters on my door and left the name blank."
 
-"We will fill it," Naruto said. "Later. Stay put."
+"Akane. You can tell her yourself," Naruto said. "For now, stay put."
 
-Sasuke took one step closer to Madara, close enough that the cold off the armor touched his sleeve. "Last chance. Why this place."
+Sasuke took one step closer to Madara, close enough that the cold off the armor touched his sleeve. "Last chance. Why this place?"
 
 Madara met his eyes. Both of them. The rings. The heat. The boy who refused to be finished.
 

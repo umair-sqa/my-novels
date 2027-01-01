@@ -4,7 +4,7 @@
 
 ---
 
-Supper smelled of seal fat and boiled root, and the Matron poured it with guest manners learned for returned children.
+Supper smelled of seal fat and boiled root, and the Matron of the Well ladled it out. One of the sisters the Tallyman had spoken of. She held her ladle exactly the way the woman back in Tōmi held her pointer.
 
 Toma sat where she pointed, on a bench scrubbed pale by salt and knees. Kirie sat to his right with her branded palm face up on the table, circle showing, because the house still required that. Naruto took the far end and pretended the bench was a chair in a Leaf kitchen. Sasuke stayed on his feet until the Matron's ink-stained thumb tapped the wood twice.
 
@@ -36,7 +36,7 @@ They ate.
 
 Children with lamp poles passed the open door twice, brands small on their wrists, faces scrubbed. One girl paused and stared at Kirie's braid, then at the empty peg on the wall where a coat had hung years ago. The Matron shooed her on with two fingers, gentle as a brush.
 
-"She kept your bed," the Matron told Kirie. "I told the lamps you would come north. Numbers tend to finish themselves when the ice opens."
+"I kept your bed," the Matron told Kirie. "I told the lamps you would come north. Numbers tend to finish themselves when the ice opens."
 
 Kirie's spoon stopped. "You told them."
 
@@ -62,7 +62,7 @@ Toma pushed his bowl away. "You priced him at supper."
 
 "I named what was already written." Her thumb left a gray print on the teapot lid. "Naming is courtesy. The Count already owns the ink. I only read aloud so guests do not trip."
 
-Sasuke spoke for the first time since sitting. "Where is the woman."
+Sasuke spoke for the first time since sitting. "Where is the woman?"
 
 The Matron's eyes flicked to him, then past him to the shaft stair that dropped from the ring's heart. "Later. First the offers. Guests who skip offers waste fat."
 
@@ -104,7 +104,7 @@ Kirie's mouth opened. Closed. The brand in her palm pulsed once, north and down,
 
 Naruto's mouth tipped sideways. "There's your finish."
 
-Sasuke stood as well. "Beds. Separate. Near the shaft. We leave at first light if she is not produced."
+Sasuke stood as well. "Beds. Separate. Near the shaft. At first light we start looking for her ourselves."
 
 The Matron gathered the slate with clean, cold fingers. Ink under the nails caught the lamp. "Beds I can give. First light is a guest's word. The Well keeps its own clock." She glanced at Kirie. "You raised him stubborn as chalk. Or he raised himself against every desk that tried him. Either way, the house notes the refusal."
 
@@ -154,7 +154,7 @@ They walked the terraces under escort of two lamp children who never spoke. Blac
 
 Toma kept Kirie on his left and the boat hook loose in his right. Naruto tried a joke on a boy with a lamp pole and got a blank stare for pay. Sasuke's eye leaked when he glanced at the shaft mouth too long.
 
-The Matron met them at noon with tea and a lesson slate for a class of seven. She taught addition while they stood in the doorway. Kind voice. Cold pointer. A gray nail correcting a child's seven into a cleaner seven.
+The Matron met them at noon with tea and a lesson slate for a class of seven. She taught addition while they stood in the doorway. Kind voice. Cold pointer. A gray nail correcting a child's seven into a cleaner seven. Beside Toma, Sasuke scratched a third blind turn into the frost on the sill. They had spent the morning mapping the approaches to the shaft.
 
 "Guests may watch," she said. "Watching is free. Belonging costs."
 
@@ -180,9 +180,9 @@ Toma put his palms flat on the table. "Produce the woman."
 
 Naruto stabbed his spoon into the empty bowl. "You've fed us twice and priced me once. Produce her, or we go find the stair ourselves."
 
-"You would get lost," the Matron said, still kind. "The counting rooms turn visitors. The lowest cells turn visitors into marks on a wall. Eat the last tea. Then I clear."
+"You would get lost," the Matron said, still kind. "The counting rooms turn visitors. The lowest cells turn visitors into marks on a wall. Finish your tea. Then I clear."
 
-Sasuke's chair legs scraped. "We're done eating."
+Sasuke shoved back from the bench. "We're done eating."
 
 "Then I clear now."
 

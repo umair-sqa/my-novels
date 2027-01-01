@@ -12,7 +12,7 @@ Mori had never seen one on this land. Neither had anyone else. Black lacquer, ca
 
 Walking beside it, snow to his shins and a pack over one shoulder, came Naruto.
 
-He had gone to the Leaf eleven days ago, the morning word came that the council meant to file. Now he trudged alongside the lacquer box with his pack bumping his back, and when the bearers set it down by the inn door he stepped forward and pulled the curtain aside.
+Naruto had left for the Leaf the morning after Yuzu came home. Four days to reach his father, eleven to bring Koharu back through the snow. Now he trudged alongside the lacquer box with his pack bumping his back, and when the bearers set it down by the inn door he stepped forward and pulled the curtain aside.
 
 The woman inside was small and old and very straight. Lady Koharu took the hand he offered, stepped down onto the snow, and turned her head slowly across the stable, the wells, the toll board, and the frozen ground. Last of all she looked north, past the roofs, toward the falls. It was a very quick look. She didn't turn her face that way again.
 
@@ -42,7 +42,7 @@ Kiri's line filled two days later. Mizuchi came up the south road with his clerk
 
 Mori wrote: *With: four guards.* He held the brush over the page.
 
-Upstairs, behind the inn's end window, the tall man had kept his room for nine days. He came down for meals, paid for them in exact coins, and spoke to nobody. The canvas bundle went up and down the stairs with him every time.
+Upstairs, behind the inn's end window, the tall man had kept his room for twenty-two days. He came down for meals, paid for them in exact coins, and spoke to nobody. The canvas bundle went up and down the stairs with him every time.
 
 Mori wrote it in. *One man, one bundle, upstairs.*
 
@@ -98,7 +98,7 @@ Snow kept tapping the shutters. Outside in the lane, boots crunched once toward 
 
 Naruto picked his bowl back up, still standing, and scraped the last barley out with his chopsticks. He put the bowl down hard on the wood.
 
-"Eleven days," Naruto said. "I walked beside that box from the south gate. Four ANBU at the corners. Half the road she kept asking how deep the snow sits here, and how many men work the fences."
+"Eleven days," Naruto said. "I walked beside that box from the south gate, round the village and west through the hills. Four ANBU at the corners. Half the road she kept asking how deep the snow sits here, and how many men work the fences."
 
 He scrubbed a hand over his neck, eyes fixed on a crack running across the table. "Dad wrote his line right into the village record. Said the Leaf keeps what it signed. I watched him stamp it with his own hand, Sasuke. Thought that settled it."
 
@@ -180,7 +180,7 @@ Akane listened to every word. Her teeth clamped together because it sounded good
 
 Koharu sat. Naruto got up.
 
-The stable shifted without a sound, pressure dropping the way air drops before thunder. Against the wall, four masked ANBU froze entirely. Kiri's guards drifted their hands a finger's width toward their belts and stopped. Koharu folded her own hands without moving a finger.
+The stable shifted without a sound, pressure dropping the way air drops before thunder. Against the wall, four masked ANBU froze entirely. Kiri's guards drifted their hands a finger's width toward their belts and stopped. Koharu kept her hands folded.
 
 "I'm Lord Fourth's envoy," Naruto said. "He's against this. It's on your board. So am I."
 
@@ -238,7 +238,7 @@ Suigetsu took the exit. He poured down the stairs, slid under the front door acr
 
 "Nuibari," Suigetsu said, teeth chattering. "The Longsword. It sews. Threads a wire through a line of men and pulls tight."
 
-He swallowed. "Kiri lost one of the Seven from its vault, and it's been upstairs eating rice under the bench's nose for nine days."
+He swallowed. "Kiri lost one of the Seven from its vault, and it's been upstairs eating rice under the bench's nose for three weeks."
 
 "He came after you?"
 

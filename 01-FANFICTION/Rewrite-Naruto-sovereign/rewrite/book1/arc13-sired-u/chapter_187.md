@@ -16,7 +16,7 @@ She climbed back to the timber shed behind the house. The plank door hung crooke
 
 Inside, the shed smelled of dried kelp, pine resin and old brine. On two cedar sawhorses rested a plain pine box, the lid not yet nailed, the grain smooth where a plane had shaved the splinters off.
 
-Tsurara lay inside, wrapped tight in unbleached sailcloth. Hisame laid her scarred palms flat on the boards. Frost still clung fine along the lower seam, stubborn three days after they had brought her up out of that shaft.
+The ice had gone soft on the way back. Hisame had washed the salt out of her sister's hair herself. Tsurara lay inside, wrapped tight in unbleached sailcloth. Hisame laid her scarred palms flat on the boards. Frost still clung fine along the lower seam, stubborn three days after they had brought her up out of that shaft.
 
 Her thumb joints ached in the damp. She flexed them twice, the stiff bones catching under pale skin, then took an iron hammer and six square nails from her apron.
 
@@ -34,7 +34,7 @@ Shinjirō stopped in the doorway, his breath smoking white. An ash stick braced 
 
 "Your side opened twice on the cart."
 
-Shinjirō planted his stick in a crack in the stone. "The stitches hold. I walked up the coast trail yesterday."
+Shinjirō planted his stick in a crack in the stone. "They stitched me again. I walked up the coast trail yesterday."
 
 Hisame raised her eyes to his clipped gray beard and dark jaw. Deep shadows sat under his cheekbones. She laid the hammer on the corner plank.
 
@@ -48,7 +48,7 @@ Water ticked off the eaves into an empty rain barrel. Hisame pushed the door wid
 
 Shinjirō eased the weight off his left heel. "Good place to keep them."
 
-"The north wind kept the timber free of rot." She wiped white grit off the rim of the box with a rag. "Wait inside if your leg stiffens."
+"The north wind kept the timber free of rot." She wiped white grit off the rim of the box with a rag. "Wait inside if your side pulls."
 
 "I'm staying." He lowered himself onto the firewood stool beside the post and kept his stick straight by his knee.
 
@@ -56,7 +56,7 @@ Shinjirō eased the weight off his left heel. "Good place to keep them."
 
 Midmorning brought flat cloud low above the fishing house, and a winter drizzle speckled the slate roof. Gull cries drifted thin across the breakwater stones.
 
-The house latch clicked open. Suzu crossed the porch in two wool coats, her scarf pulled past her chin. Her cheeks were pale against the dark cloth.
+The boatmen had hung the split door straight and stretched sailcloth over the bare rafters. The house latch clicked open. Suzu crossed the porch in two wool coats, her scarf pulled past her chin. Her cheeks were pale against the dark cloth.
 
 Warm stones tapped softly in her mitten pockets as she crossed the frozen yard to the shed. Frost trailed white on the sill behind her heels.
 
@@ -66,19 +66,19 @@ She stopped two paces from the pine box. Her breath curled white toward the raft
 
 "Fresh peat in the tin," Hisame said, and held out a rag bundle from her belt. "Hold these when the wind bites."
 
-Suzu pulled one mitten off with her teeth and brushed two bare fingers along the seam of the lid.
+Hisame set the lid in place and started one nail with a light tap. Suzu pulled one mitten off with her teeth and brushed two bare fingers along the seam.
 
 Rime raced white across the planed pine within a breath. Ice locked around the foot of a square nail.
 
 Suzu's shoulders hunched tight. Blue crept along her flat lips, and her knuckles lost all their pink.
 
-"Enough," Hisame said. She caught Suzu's wrist in her scarred grip and pushed both bare hands deep under her own coat.
+"Enough," Hisame said. She caught Suzu's wrist in her scarred grip and pushed the bare hand deep under her own coat.
 
 The cold bit into Hisame's stiff palms. She held on over the thin bones until her own skin burned dull against the pull, waiting for Suzu's jaw to stop clicking.
 
 "Spend your heat before noon and you'll drop on the shingle," Hisame said. "Keep your gloves tied."
 
-"I can touch cedar," Suzu muttered, her fingers curling hard inside Hisame's palm.
+"I can touch pine," Suzu muttered, her fingers curling hard inside Hisame's palm.
 
 "Touch the stones first." Hisame slid the mitten back over her niece's knuckles and tucked two warm peat pebbles deep inside the cuff.
 
@@ -102,7 +102,7 @@ A small column climbed the narrow shingle path from the harbor bend. Chōjūrō 
 
 His two Mist guards in wet gray cloaks stopped twenty paces back behind the thorn scrub. Chōjūrō climbed the last slope alone.
 
-His round glasses fogged solid the moment he cleared the rocks. He scrubbed both lenses on the dry inside of his sleeve before he stepped onto the yard stones.
+His spare glasses fogged solid the moment he cleared the rocks. He scrubbed both lenses on the dry inside of his sleeve before he stepped onto the yard stones.
 
 "Good afternoon," he said, and bowed low enough that the wrapped hilts brushed his ear. "I brought ink."
 
@@ -116,7 +116,7 @@ Suzu stepped outside beside Shinjirō and watched the oiled hide pouch strapped 
 
 He drew a heavy book wrapped in calfskin out of the pouch and laid it flat on the barrel. Crimson cloth bound the spine, stiff and new, its corners pinned square in brass.
 
-"They burned her page," Akane said from the corner rail, coming down two paces. "What about copies?"
+"They burned her page," Akane said from the corner rail, coming down two paces. "Hisame has the stamped strip. What about the full entry?"
 
 "There was meant to be one by morning," Chōjūrō said. He drew a travel inkstone and a tin water flask from his sleeve, his cold fingers clumsy on the cork. "The fire came first. So a new book opens today, and the man who carries the seal writes it."
 
@@ -186,7 +186,7 @@ He dipped his head once and slipped down the track into the mist.
 
 Chōjūrō strapped the crimson register back inside its oiled hide. He bowed from the waist to Hisame, Suzu and Shinjirō, straightening the cuffs of his soaked sleeves.
 
-"The council hears of this sheet tonight," he said. "From me."
+"The council hears of this sheet by hawk tonight," he said. "From me."
 
 He turned and climbed down past the thorn scrub to meet his guards.
 

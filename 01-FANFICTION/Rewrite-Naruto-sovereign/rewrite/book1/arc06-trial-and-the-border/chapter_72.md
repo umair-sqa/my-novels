@@ -1,6 +1,6 @@
 # Chapter 72: Rain
 
-*The Rain border, Fuyu's bridge. 30 April to 2 May.*
+*The Rain border, Fuyu's bridge. 30 April to 1 May.*
 
 ---
 
@@ -22,7 +22,7 @@ The hut door was open. Lamplight came out in a yellow wedge across the boards, a
 
 Ishi was the guard. He lay on the hut's only bed under two coats, young, Rain gray, with a face the color of tallow. Someone had stitched him with fishing line from the collarbone to the bottom of the ribs, a long diagonal cut, and the skin round the stitches had gone a flat, dead gray.
 
-He crouched by the bed to study it. The ripples turned in his left eye, slow through the red haze, and he saw the wound for what it was: a cut with a hole in it where the chakra should have been, as if someone had scooped the life out of the flesh with a spoon.
+Sasuke crouched by the bed to study it. The ripples turned in his left eye, slow through the red haze, and he saw the wound for what it was: a cut with a hole in it where the chakra should have been, as if someone had scooped the life out of the flesh with a spoon.
 
 "He'll live," Fuyu said behind him. "The healer from the low village says so. He says it like he's surprised."
 
@@ -80,7 +80,7 @@ The big man frowned at him. Then he cleared his throat, embarrassed, and hummed 
 
 Sasuke went very still.
 
-He'd heard those four notes all winter. Through the clinic wall, from the end of the stubble at the trial, from under a blanket by Karin's fire. A girl of eleven who frosted the windows when she hummed and had never been able to say where she'd learned the tune.
+He'd heard those four notes in the yard since he came home in April. Through the clinic wall, from under a blanket by Karin's fire. A girl of eleven who frosted the windows when she hummed and had never been able to say where she'd learned the tune.
 
 "Again," he said.
 
@@ -106,7 +106,7 @@ Sasuke wiped it. "It does that."
 
 "How many days have you got left? Your clause."
 
-Sasuke had been counting since the south gate. Five on the road so far, out of a season. He didn't know how many more the road south would eat.
+Sasuke had been counting since the west gate. Five on the road so far, out of a season. He didn't know how many more the road south would eat.
 
 "Enough," he said.
 
@@ -132,7 +132,7 @@ They were letting him follow. Keeping a day ahead and no more. A rope paid out b
 
 He started to run.
 
-The road was all downhill from there, and he took it at his old war pace, the one that ate a day's walk before noon. He didn't stop to eat. He drank from the stream with his hands without breaking stride and kept the boot prints on his left, a day old, then less than a day.
+The road was all downhill from there, and he took it at his old war pace, the one that ate a day's walk before noon. He didn't stop to eat. He stopped once to drink from the stream and kept the boot prints on his left, a day old, then less than a day.
 
 ---
 
@@ -160,7 +160,7 @@ The bowman put the bow down on the gravel, very slowly, and sat on it.
 
 The spearman talked once he'd coughed up enough of the ford.
 
-They'd been paid at this ford yesterday at dawn, by a hooded man with a canvas bundle and a woman beside him with her hands tied in front. Paid in gold coins with nothing stamped on either face. One coin each to wait at the ford one day and slow down whoever came after. A second coin each if they kept him till dark.
+They'd been paid at this ford yesterday at dusk, by a hooded man with a canvas bundle and a woman beside him with her hands tied in front. Paid in gold coins with nothing stamped on either face. One coin each to wait at the ford one day and slow down whoever came after. A second coin each if they kept him till dark.
 
 "The cloth was his," the spearman said, shivering. "He said it'd stop your tricks. He said you'd be tired."
 

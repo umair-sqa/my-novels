@@ -6,11 +6,11 @@
 
 Late October put a dry bite in the morning air and left the drill yard pale under a hard sky.
 
-Akane stood at the chalk line with her fork at her belt and nine pairs of eyes on her shoulders, even the ones that pretended to watch their own feet. Hayato's Whites formed the far rank. Land guard mixed with strip hands who still held spears stiff enough to argue with their own grip.
+Akane stood at the chalk line with her fork at her belt and the other eight scattered along the line and rail, half of them pretending to watch their own feet. Hayato's Whites formed the far rank. Land guard mixed with strip hands who still held spears stiff enough to argue with their own grip.
 
 "Again," Akane said. "Left foot owns the ground before the blade moves. If your heel floats, you are already cut."
 
-Ren counted the miss steps under his breath. Natsu dropped a bottle cap, picked it up, dropped it again. Hotaru sat on the rail with her lids shut and a melon seed turning between finger and thumb, listening harder than most people looked.
+Ren counted the missteps under his breath. Natsu dropped a bottle cap, picked it up, dropped it again. Hotaru sat on the rail with her lids shut and a melon seed turning between finger and thumb, listening harder than most people looked.
 
 Haruka sat on a stool by the yard fence where the sun hit first. Empty cup at her knee. Face tipped toward the scrape of sandals. Hands folded in the same latch-wait angle Akane used on doors.
 
@@ -112,7 +112,7 @@ Haruka nodded once. "Ugly keeps you standing. Pretty gets you buried."
 
 "That is a Root saying."
 
-"It is a mother saying I never got to use," Haruka said. "Today I use it."
+"It is something a mother says. I never got to say it," Haruka said. "Today I use it."
 
 Akane's throat worked. She stepped back into the chalk and ran the turn until the ugly version lived in the muscle. Then she put the strip boy back across from her and made him learn it too.
 
@@ -136,7 +136,7 @@ Ren kept score of falls. Natsu kept score of nothing useful and still somehow bo
 
 Between sets Akane brought Haruka water and left their matched fingers on the ladle uncommented. Haruka drank, tipped her face toward the annex for a breath, and came back to the yard sounds on purpose.
 
-"Sasuke walked the wall this morning," Ren reported, unasked. "He named three faces before the wrap went back on. Progress by his count. Still short by his mouth."
+"Sasuke walked the wall this morning," Ren reported, unasked. "He lasted three minutes in the sun before the wrap went back on. Progress by his count. Still short by his mouth."
 
 "Ren," Akane said.
 
@@ -150,7 +150,7 @@ When the light went long and copper, she dismissed the yard. Spears stacked. Dus
 
 The nine drifted: Ren with his slate, Natsu with caps, Hotaru already gone from the rail, weight lifted from wood without a goodbye.
 
-Akane offered her arm. Haruka took it for the walk back, then let go at the long-house steps the same clean break she had used on the road weeks ago.
+Akane offered her arm. Haruka took it for the walk back, then let go at the long-house steps with the same clean break she had used on the road weeks ago.
 
 On the porch rail a single melon seed waited in a crack, missed by Hotaru's sweep. Akane flicked it into her palm, then into the dirt, and wiped her fingers on her trousers until only dust remained.
 

@@ -51,7 +51,8 @@ Chapter numbers are the NEW rewrite count unless marked "old".
 - D-40. Six arcs, about 80 chapters: Arc 1 ch 1 to 7, Arc 2 ch 8 to 19, Arc 3 ch 20 to 43, Arc 4 ch 44 to 55, Arc 5 ch 56 to 67, Arc 6 ch 68 to 80 (Arc 6 is a proposal until the author gives its flow).
 - D-41. Book 1 ends at Road Out. Sasuke leaves Konoha, though he told Naruto he'd become Hokage, changed by defeat, by nearly dying, and by watching Madara win and choose not to rule. Plant one doubt about the Hokage seat in each arc before it.
 - D-42. The strangers are survivors hunting the same buyer. The buyer is a hidden order outside the moon.
-- D-43. Ages and calendar: 17 at the war, 18 by Founding Day. The war falls in early summer. Each chapter shows its month under the title.
+- D-43. Ages and calendar: 17 at the war, 18 by Founding Day. In this AU Sasuke's birthday falls in April, on the first Founding Day (ch 42). Naruto brings him rice and a pickled plum just after midnight. The war falls in early summer. Each chapter shows its month under the title.
+- D-43a. Winter stores (ch 27). Of 70 sacks at harvest, 56 remain on 3 December. Kōgetsu keeps 46 for spring planting. The other 10 are the wild millet the Grass families cut in October, the only grain left to feed 231 people until the Leaf wagons arrive on the eighteenth.
 
 ## Chapter rules
 

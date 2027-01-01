@@ -58,7 +58,7 @@ That was enough.
 
 Sasuke put his bleeding hand flat into the water.
 
-He used almost nothing. A thread of lightning no thicker than a hair, the least he'd ever made. It ran out through the meltwater from his palm in every direction at once, along the whole wet floor. It found twelve ankles in the dark.
+He used almost nothing. A thread of lightning no thicker than a hair, the least he'd ever made. The smith let go of the handle to reach for him. Sasuke split the thread six ways through the meltwater, steering it clear of his companions. Six pairs of ankles in the dark.
 
 Six people sat down hard in the water, all together, with their teeth clenched and their hair standing up. Nobody screamed. There wasn't time.
 
@@ -82,7 +82,7 @@ Sasuke tied the six keepers with their own belts and sat them in a row on the dr
 
 "Ah," he said. "Well. That's the boats gone."
 
-"You'll get a hearing," Sasuke said. "In the land. If you want one."
+"You'll get a hearing," Sasuke said. "In Rain. If you want one."
 
 "Do I get rice?"
 
@@ -128,7 +128,7 @@ At the very back, on a table under the last lamp, were the children.
 
 It was a stack of loose pages, tied with string. Each page had a name or a number at the top and a short account underneath. Where the child had been taken from. Which eyes. Where they'd gone. Some had a word at the bottom, in a different ink, that he guessed was what had become of the child afterward. Some had nothing at the bottom at all.
 
-He didn't read them. He laid his palm on the top page and kept it there until his breathing came back to where he wanted it. Then he untied his coat, laid the whole stack inside against his chest, and tied it again.
+He read no further. He laid his palm on the top page and kept it there until his breathing came back to where he wanted it. Then he untied his coat, laid the whole stack inside against his chest, and tied it again.
 
 The court would read them first. He'd said so.
 
@@ -142,7 +142,7 @@ It was a single sheet of good white paper, folded once, and his name was on the 
 
 *You took longer than I thought. I'm not offended.*
 
-*By the time you read this, my books are closed. I've decided to sell what's in them to the only buyers left who will pay a fair price: the people written in them. Every village. Every family that can afford a seat. Their own pages, at a fair price, and then I'm out of the trade for good.*
+*By the time you read this, my books are closed. I've decided to sell what's in them to the only buyers left who will pay a fair price: the people written in them. Every village. Every family that can afford a seat. One buyer takes the lot, and then I'm out of the trade for good.*
 
 *The sale is on the salt barge, off the Water coast, the night of the March new moon. Out past anyone's water. Bring money, or bring your court. I'd prefer money.*
 

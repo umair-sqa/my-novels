@@ -84,7 +84,7 @@ Chōjūrō nodded.
 
 "Why?"
 
-"Because her daughter has come home to claim her name. And because someone cut a ring in that cellar floor last week. She walked back here to tell me the salt in it was still wet."
+"Because her daughter has come home to claim her name. And because she found a fresh ring cut in that cellar floor last week. She walked back here to tell me the salt in it was still wet."
 
 "Ah." The old woman rubbed the rim of her cup with one thumb. "Then the girl has reached the age when people start asking for things that belonged to their mothers."
 
@@ -130,7 +130,7 @@ He looked down at the floor. Rainwater came in through a crack near his sandal, 
 
 "Two men who worked the boats. One came back with a purse. The other came back without the little finger of his left hand. I never asked which of them got the better bargain."
 
-Chōjūrō put his glasses back on. "Did you see the shaft?"
+Chōjūrō pushed his glasses up. "Did you see the shaft?"
 
 "I heard two men complain about it. A sealed door, and stairs, and a key somebody kept above the tide line."
 
@@ -190,7 +190,7 @@ Behind his chair stood the registry clerk, the same young man from the hall. His
 
 "My lord."
 
-Chōjūrō returned the greeting. He wiped a sleeve across his forehead, bowed once, and sat. Hiramekarei stayed strapped across his back.
+Chōjūrō returned the greeting. He took his glasses off to dry them, bowed once, and sat. Hiramekarei stayed strapped across his back.
 
 "Thank you for finding time for us," Gōda said.
 
@@ -240,7 +240,7 @@ He slid a single sheet across the table. The request was written in a neat cleri
 
 Chōjūrō read it once.
 
-The clerk stayed behind Gōda's chair. His left sleeve had ridden a little higher than the right, and a narrow white edge showed beneath the linen.
+The clerk stayed behind Gōda's chair. His right sleeve had ridden a little higher than the left, and a narrow white edge showed beneath the linen.
 
 Chōjūrō looked at it.
 

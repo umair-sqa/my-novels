@@ -42,7 +42,7 @@ She sat on the bench by the near trough. Hisame took the stool across from her. 
 
 ---
 
-Hisame told it as she told everything, in short pieces with no softening in them.
+Shinjirō had come before Suzu to tell her aunt what Okabe had found. Now Hisame told it as she told everything, in short pieces with no softening in them.
 
 Okabe had opened the Shiohama packet for the Mist trip. He had laid it beside a chart Sasuke brought back from under the hill when the land was new, a chart with one letter at the top. One month on that chart named the Shiohama cellar. It was nine months before Suzu was born.
 
@@ -92,7 +92,7 @@ Shinjirō's thumb stopped on the rim.
 
 She couldn't finish it. The word was too big for the room. She had shared bread with those two a hundred times at that table. She had shoved Daichi off the bench for taking her side and pulled Yuzu out of the river by her collar in their first summer here.
 
-"Your brother and sister," Hisame said. "Half. Four of them."
+"Your brothers and sisters," Hisame said. "Half. Four of them."
 
 Suzu's mouth opened and closed and nothing came out.
 
@@ -132,7 +132,7 @@ She had hummed it since before she could talk. She had hummed it over the trough
 
 In the clinic loft, on the night Hisame finally told her about the cellar, she had learned whose song it was. Even then she had kept on humming it. It was the one thing of her mother's she had carried out of that cellar.
 
-She had never heard anyone else say the notes out loud.
+Only Hisame had ever hummed it back to her.
 
 "She sang it to me," Suzu said. "So I'd keep my face turned in. So the men with the lamps would see less."
 
@@ -252,7 +252,7 @@ Red came up through the dark of them. A single black comma turned in each.
 
 Suzu stared.
 
-Then the door at the front of the store opened, and morning air came in, and a shadow fell across the frosted floor.
+Then a shadow fell across the frosted floor from the open door.
 
 Akane stood in the doorway in her guard coat with frost already creeping onto the frame by her shoulder. She took in the white walls, the solid troughs, Hisame on the bench with her arms around Suzu's hands, Shinjirō crouched in the middle of the ice with his eyes red.
 

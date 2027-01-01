@@ -1,0 +1,162 @@
+{
+ "reader": "Reader 40",
+ "session_id": null,
+ "chapters": [
+  {
+   "chapter": 3,
+   "sha256": "2767893b91caa5f4cf43e93c89d5de9207cceb7ed635bdc408a624a4376c80c3",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 4,
+   "sha256": "69d663917ed6d2d31af7fea662a3b91add8620749746454d22fcf81162af94f8",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 18,
+   "sha256": "4f78a016786101453a77e820289c8792016502adcffc9b2590c8eff8631dc7a0",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The new lines about scent only cover the end of the night. Wolves had been searching both banks for hours before the pits were emptied, and the plain past tense followed by 'by then' muddles the order.",
+     "quote": "The tanners emptied their pits before it was light, just above, and by then there was nothing under the bridge to smell but hides."
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "sha256": "4044a5200ae099e4cd425fe76cf7a2329b9636a94f745f39b0a67ff5c862707b",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "The burnt foot is now remembered, but it is wedged into the list, so 'because he had been told to' seems to govern the limp too.",
+     "quote": "on two legs, coming down on the outside edge of one foot, with his mouth shut, because he had been told to"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "sha256": "4db95b3e66f92bdfda519bad7986b5005a66a401d71cc823ffd3a53f7bd30a3d",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 30,
+   "sha256": "a97733e6dd4e2e1a22a3a56bd6f2184038af0cb523ec2ce223ae70c348749953",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "The plan was firmer than this: Rusk told Teck to take Marl as far as the hut and leave her there.",
+     "quote": "If she couldn't get any farther, he was to leave her in the hut there."
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "sha256": "af510c36577c2ccc03bdbc5626531f3c1840affd93114e86d38045491a531f1c",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 38,
+   "sha256": "3f6b84f34cb6ca9cf2fe2d7ae14dd3cdf4858d775f8e1561e653920123505ab8",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 57,
+   "sha256": "304277f39e6bd02fdf66c01c80a2fdf6d6bdf0d35ae6bdb1e246b5ad6ea80e85",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "The 'he' is clear now, but the many invented faces sit beside a man Rusk had met at his own table and describes two lines later as tall with a beard.",
+     "quote": "He'd given him a good many different faces."
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "sha256": "d9c37cd43adf86a1e0f99d03f8efe99e7d70a3cdfc7ebe876358976d2e9e27ff",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Legs folding like a sack is a mixed picture, and 'It was coming back' in the next paragraph no longer has anything to refer to.",
+     "quote": "after the last one his legs had folded up under him, like a sack with nothing in it"
+    }
+   ]
+  },
+  {
+   "chapter": 68,
+   "sha256": "85e0821d676746fe4405be49d189da6862fbf26159471f2ed6fd142ef5d41c11",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Names a mood in narration, though only a hen's.",
+     "quote": "and in a very poor temper"
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "sha256": "e3e6ddfe5176a92b79d287f0d1455823dfc810641d1d2e45d5bd523d7d16a387",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The swallow used to belong to her voice. Placed after the card players it reads as fear of the guards.",
+     "quote": "There were four men playing cards within a hundred yards. He had to swallow."
+    },
+    {
+     "severity": "opportunity",
+     "what": "Names a feeling, as Rusk's guess about other people.",
+     "quote": "He thought that he must have frightened them."
+    }
+   ]
+  },
+  {
+   "chapter": 76,
+   "sha256": "3b9ef760b146e87920b83cbf0e64375fa773b765344e84d70225b2e257879b0d",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 82,
+   "sha256": "acae47262805daa67e33705c8633c67509bf24b01d53a490a6f236fb0b96f697",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Rusk reads a touch on the back of her neck off her face, and she never told him about it.",
+     "quote": "that light touch on the back of her neck, while she ran, like somebody thinking about her"
+    }
+   ]
+  },
+  {
+   "chapter": 94,
+   "sha256": "8bd581efa3ce967b4c86b64bff2cd9cf8e0ab3cb078d1991c86ec08583ec2fa5",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "'still' twice in two sentences with two meanings, and then 'He was still on his feet' two paragraphs later is Rusk, so the same opening now means two different men.",
+     "quote": "He was still crying. You'd have said that he only wanted them to be still."
+    }
+   ]
+  },
+  {
+   "chapter": 99,
+   "sha256": "f773dbf0beaf79a1f1969a1637631816ec4b61dcd15770ada9e3b53d11836845",
+   "verdict": "pass",
+   "open": []
+  }
+ ],
+ "rulings": []
+}

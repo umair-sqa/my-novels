@@ -26,7 +26,7 @@ Karin was on her feet. Every thread in the room had just gone tight, all togethe
 
 ---
 
-His name was Sōta. He was a yard hand, twenty or so, with big raw wrists and a slow way of talking, and his ring was nine days old. His brother Eiji had got hold of the back of his shirt.
+His name was Sōta. He was a yard hand, twenty or so, with big raw wrists and a slow way of talking, and his ring was nine days old. He was one of the new ones. Since the first four, Karin had filled a page with names and started another. His brother Eiji had got hold of the back of his shirt.
 
 "It's my hand," he said again. He'd gone red; he wasn't used to an audience. "I say we hold the stone. I've said it all week. But it's easy to say, isn't it? I want to see what I'm asking *her* to turn down." He nodded at Asa's mother. "I'd feel a fool, else."
 
@@ -174,11 +174,11 @@ Mori turned his head.
 
 "Heir," he said.
 
-Kenzō came down the room. The families pulled in their feet to let him by. He stopped by the two brothers. They hadn't got up. The big one had his arm locked round the small one's neck, and he was muttering something, the same few notes again and again, out of tune.
+Kenzō turned from the door to the nearest mat. The families pulled in their feet to let him by. He stopped by the two brothers. They hadn't got up. The big one had his arm locked round the small one's neck, and he was muttering something, the same few notes again and again, out of tune.
 
 Kenzō listened to it. He was a man who liked to know what the work was before he picked it up. Karin saw his eyes go to Sōta's palm, and to the little girl's, and then along the whole row, one hand after another, to the end.
 
-He lifted the spear away from the door.
+He turned back and lifted the spear away from the door.
 
 "I won't say it in here," he told the soft woman. "They've had enough of you in the place where they eat. You'll get it on the twelfth, in the morning, out of doors, with everybody looking."
 

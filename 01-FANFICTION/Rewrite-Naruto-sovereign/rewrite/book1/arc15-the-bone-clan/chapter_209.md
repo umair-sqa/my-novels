@@ -1,16 +1,34 @@
 # Chapter 209: The Body
 
-*14 April, year twelve. A gray mild morning turning to rain by evening; the woodshed, the forge yard behind the cold store, the bench-house roof.*
+*8 and 14 April, year twelve. The drill yard, the woodshed, the forge yard behind the cold store, the bench-house roof.*
 
 ---
 
-Kaito had heard the whole of it by the eighth.
+By the eighth Kaito had heard what the monk called him.
 
-Nobody told him. Nobody had to. Kōgetsu was a small place with thin walls, and the Reds talked on the drill yard, and Yori talked to Goro at the gate, and Karin talked to Sakura in the clinic with the window open.
+Nobody had meant to tell him. Kōgetsu was a small place with thin walls, and the Reds talked on the drill yard, and Yori talked to Goro at the gate, and Karin talked to Sakura in the clinic with the window open.
 
-By the end of the second day after the monk came, Kaito had heard the word *body* in four different mouths, and each time the mouth had stopped when it saw him.
+By breakfast that day, Kaito had heard the word *body* in four different mouths, and each time the mouth had stopped when it saw him.
 
-On the third day Naruto came to the woodshed and sat on the chopping block and told him straight. Kaguya. The moon. A will that had worn a man's shadow in the war. A lock that turned for her blood.
+That afternoon Sasuke called the land together in the drill yard. Kaito stood behind the last row with his arms folded tight against his ribs.
+
+"I saw her," Sasuke said. "Under the seal on the moon. Eight years ago."
+
+Sakura stood beside him. When the yard began to shout, Kaito saw her catch Sasuke by the sleeve.
+
+"Every time you came in with blood on your face," she said, just loud enough for the last row. "You let me keep treating an old wound."
+
+"Yes."
+
+"How long have I known?"
+
+He looked at her. "Since this morning."
+
+"Tell them that too."
+
+He did. Kaito waited for somebody to turn around and look at his arms. Nobody did. He slipped away before the questions started.
+
+Naruto found him in the woodshed that evening, sat on the chopping block and told him straight. Kaguya. The moon. A will that had worn a man's shadow in the war. A lock that turned for her blood.
 
 The bones in Kaito's arms were her bones, Naruto said, because the clan he came from had come from her, a long time ago. The old Count had known it. That was why he had kept the list.
 
@@ -32,7 +50,7 @@ It had been very quiet down there. He had stayed leaning until Akane came out of
 
 Now he split wood in the mornings, because Masu had told him that a man with bone in his arms should use it on something, and he walked the land in the afternoons, and at night he lay on his blanket and counted.
 
-He counted the paces from the woodshed door to the well. Fourteen. He counted from the well to the long-house porch. Twenty, the same as everyone. He counted the steps of the porch, eleven, and the boards of the porch, thirty-two, and the nails in the porch rail he could see from his blanket through the gap in the shed wall.
+He counted the paces from the woodshed door to the well. Twenty. He counted from the well to the long-house porch. Twenty, the same as everyone. He counted the steps of the porch, eleven, and the boards of the porch, thirty-two, and the nails in the porch rail he could see from his blanket through the gap in the shed wall.
 
 He thought about Haruka with her cane, saying *count the steps*. He thought about her counting now, somewhere under him, in the dark. Or not counting. That was the part that kept him awake.
 
@@ -62,7 +80,7 @@ Sasuke waited.
 
 "I heard you. No."
 
-"Why not?" Kaito's hands had closed into fists. The bone came out a little at the knuckles; he felt it push against the skin and pushed it back. "She's old. She can't see. She's down there in the dark on her own and it's been eleven days and nobody can hear her any more. I'm..." He stopped. "I'm the thing it wants. If I go, she comes back."
+"Why not?" Kaito's hands had closed into fists. The bone came out a little at the knuckles; he felt it push against the skin and pushed it back. "She's old. She can't see. She's down there in the dark on her own and it's been eleven days since anybody heard her. I'm..." He stopped. "I'm the thing it wants. If I go, she comes back."
 
 ---
 
@@ -76,7 +94,7 @@ Kaito sat. Sasuke sat beside him, a little apart.
 
 For a while Sasuke said nothing. Down below, the yard went on: a cart coming in from the drying sheds, two of the Whites changing watch at the long-house gate, Masu's hammer going behind the cold store, slow and even.
 
-"Eight years ago," Sasuke said, "I went up to the moon and found a woman asleep in a room, and I came back down, and I told no one. The Hokage never heard it. The Kage never heard it. This land never heard it. I told Naruto, and Madara already knew."
+"Eight years ago," Sasuke said, "I saw a woman asleep under the seal on the moon. I told Naruto. I told Madara. I kept it from the Kage. I kept it from this land. All those years you lived under my roof, Kaito, and I let you look up at that thing every night without telling you what was in it."
 
 He kept his eyes on the yard. "I decided that. Me. I thought, if they know, they'll lose their heads, and people who lose their heads do stupid things. So I kept it. And I watched the sky. And I thought that was enough."
 
@@ -100,7 +118,7 @@ Sasuke let the silence sit. Then he said, quieter:
 
 "If you go down there, it gets the body. It already has the key. Then all it needs is the right night, and the woman in that room walks out, and every one of us is a field she planted. You don't buy Haruka back. You buy the end of the world."
 
-He looked at Kaito's arms, at the ridges of bone under the sleeves. "Haruka knew that. That's why she swallowed the ring. That's why she went and you stayed. She didn't go so you could follow her."
+He looked at Kaito's arms, at the ridges of bone under the sleeves. "Haruka knew enough to take that ring with her. That's why she went and you stayed. She didn't go so you could follow her."
 
 Kaito's eyes stung. He turned his face away from Sasuke and pressed the heel of one hand hard into each eye in turn and held it there.
 
@@ -114,7 +132,7 @@ Masu wanted Daichi, as it turned out, and she wanted Kaito there to see it.
 
 The forge yard behind the cold store was a square of packed cinders with the forge shed on one side and the long stone trough on the other. The trough was full of rainwater going green at the edges. Daichi stood beside it in his undershirt with his left arm held out straight in front of him, and his face was the color of the ash under the grate.
 
-He was a little younger than Kaito, and a head shorter. He had worn the test cuff Masu made him since January, and he had never once let anyone see what was under it. Kaito knew. Kaito was the only one he had shown, in the clinic annex the morning after the hands first came, when he had rolled up his sleeve beside Kaito's and not said a word.
+He was a little younger than Kaito, and a head shorter. He had worn the test cuff Masu made him since February, and he kept his wrist covered even at the wash trough. Kaito knew. Kaito was the only one he had shown, in the clinic annex the morning after the hands first came, when he had rolled up his sleeve beside Kaito's and not said a word.
 
 "Watch," said Masu, to Kaito.
 
@@ -148,7 +166,7 @@ Daichi's breath was slowing. He lifted his arm and turned it, and the gray light
 
 "It doesn't hurt," he said. His eyebrows went up.
 
-"It never does after the first time," said Kaito. "It's going back in that hurts."
+"Mine stopped hurting after the first time," said Kaito. "It's going back in that hurts."
 
 Daichi looked at him. Then he laughed, short and shaky, and Kaito felt his own mouth pull wide, and grinned back.
 
@@ -160,7 +178,7 @@ Kaito lay on his blanket in the woodshed with the door open and listened to it o
 
 Masu's hammer had gone on until dark. Up on the bench-house roof, if he leaned to the gap in the wall, he could see two shapes in the rain, sitting.
 
-On the long-house porch, under the eave, a small shape sat wrapped in a blanket with a lamp beside her: Hotaru, still watching the air over the well. She had not gone in for eleven nights. Ren brought her food. Akane brought her another blanket. Nobody asked her to stop.
+On the long-house porch, under the eave, a small shape sat wrapped in a blanket with a lamp beside her: Hotaru, still watching the air over the well. She had slept out there since the morning after the attack. Ren brought her food. Akane brought her another blanket. Nobody asked her to stop.
 
 He thought about what Sasuke had said. *You don't get handed over.*
 

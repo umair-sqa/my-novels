@@ -1,6 +1,6 @@
 # Chapter 100: White Eyes
 
-*Kōgetsu. 16 July, year three.*
+*Kōgetsu. 16 to 17 July, year three.*
 
 ---
 
@@ -18,7 +18,7 @@ There were four strokes, neat as a tally on a flour sack. Three had been crossed
 
 "I've asked. Nobody likes to tell me." He turned a page.
 
-"There were three when I woke up here, on the thirteenth. One was crossed. Next morning it was four and two. I've slept against the door, I've slept on the roof, and last night I didn't sleep. I heard an owl." He sounded mildly interested. "This morning it was three. So I'd say tomorrow is when they finish the sum."
+"There were three when I woke up here, on the thirteenth. One was crossed. Next morning it was four and two. I've slept against the door, I've slept on the roof, and last night I didn't sleep. I heard an owl." He sounded mildly interested. "This morning three were crossed. So I'd say tomorrow is when they finish the sum."
 
 Hinata's hands had gone cold inside her sleeves.
 
@@ -58,7 +58,7 @@ There was a silence. A pale girl with frost on her knuckles went off into a sudd
 
 ---
 
-Karin had four people with a burn in the palm, and nothing left on the shelf to try.
+The four night pallets had been moved from the long house to the clinic. Karin had four people with a burn in the palm, and nothing left on the shelf to try.
 
 She said so before the door was shut. She said it fast, with her glasses in her hand, rubbing the bridge of her nose. The ring came in the night. It didn't fester and it didn't fade. Each had a thread on it that ran away north. She could feel them, and she couldn't cut them, and at night they pulled.
 
@@ -152,7 +152,7 @@ Kakashi was standing in front of his own door in his socks. The tea had been dru
 
 He was unhurt. He was scratching his head.
 
-"It came out even," he said. "And here I am. So it can't have been *me* they were counting down to." His eye went to her face, and he stopped. "What is it?"
+"It came out even," he said. "And here I am. So it can't have been *me* they were counting down to." His gaze went to her face, and he stopped. "What is it?"
 
 She couldn't speak. She followed the thread back with her finger, down out of the sky, over the clinic roof and across the lane. She lost it in the mist. It was there, and it was humming, and it wouldn't hold still for her. Whoever it belonged to seemed to be standing half a step to one side of himself.
 

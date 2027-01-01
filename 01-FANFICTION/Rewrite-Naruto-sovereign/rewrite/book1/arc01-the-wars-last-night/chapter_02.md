@@ -22,7 +22,7 @@ Somewhere in that dream, he supposed, a boy named Izuna was still alive. Thousan
 
 Something shifted at his back.
 
-The black thing had been with him so long he felt it as he felt his own shadow. It had ridden across his shoulders since the statue, wrapped into his robe, whispering. Now it slid. Fingers settled on his spine between the shoulder blades, light as cloth.
+The black thing had been with him so long he felt it as he felt his own shadow. After handing him the eye it had crept up his back and settled across his shoulders, whispering. Now it slid. Fingers settled on his spine between the shoulder blades, light as cloth.
 
 Then the fingers drew together. They pressed and went hard, all of them, into a single point against the skin over his heart.
 
@@ -52,7 +52,7 @@ Below the slab, a shape of violet armor still stood among the sleepers, small an
 
 So. The Uchiha boy's armor had held.
 
-He hadn't spared the boy a thought since the casting. He thought about him now, and the corner of his mouth moved.
+He'd expected to find it empty by now. The corner of his mouth moved.
 
 ---
 
@@ -202,7 +202,13 @@ Kakashi tipped his head back against the armor. "Sakura. Breathe."
 
 She dragged air in through her nose and let it out between her teeth. Her hands steadied over Obito's ribs. Kakashi gave one small nod, as if she'd passed a test he hadn't set.
 
-Sasuke let the Susanoo fall.
+The red stripes across Sakura's hands went dull. Naruto felt the pressure lift out of his teeth.
+
+"Is it over?" he asked.
+
+"The light that caught them is gone." Sasuke kept his eyes on the field. "They're still asleep."
+
+Only then did he let the Susanoo fall.
 
 It came apart from the outside in, plate by plate, and the red moonlight dropped onto them all at once. The cold hit next. Naruto stepped out onto the open rock and felt it under his sandals, gritty, still faintly warm from the fight before.
 

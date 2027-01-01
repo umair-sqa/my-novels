@@ -50,13 +50,13 @@ Naruto's hand closed on Sasuke's sleeve. "They're going to try to buy the whole 
 
 He forced his eye farther down the stone.
 
-A partial line, cut shallow, unfinished, carver interrupted mid-stroke:
+In the column for those still held, a partial line, cut shallow, the last stroke unfinished:
 
 *Uchiha, H.*
 
 Sasuke's breath stopped.
 
-Haruka. Akane's mother. Written once in the Cold House books as recovered and held. Here again, on stone, unfinished price, unfinished claim. Alive enough to be written. Held enough that the Count had begun her line and not closed it.
+Haruka. Akane's mother. Recovered. Held. The words from the Leaf file, before the red entry that said she'd died. Here again, on stone, unfinished price, unfinished claim. Alive enough to be written. Held enough that the Count had begun her line and not closed it.
 
 "Sasuke." Naruto had seen his face. "What."
 
@@ -68,7 +68,7 @@ Naruto swore, soft and vicious. "We copy it. Then we get Kirie. Then we burn thi
 
 "Then we break it."
 
-Sasuke almost said yes. Clause nine tapped the back of his skull: September, border stone, land. He had to bring this knowledge home. Breaking the slab might wake every leash in Tōmi at once. He dug a charcoal stub from his pouch and began copying the land block onto the back of the Tallyman's priced page, hard and fast, while Naruto watched the stairs.
+Sasuke almost said yes. Clause nine tapped the back of his skull: September, border stone, land. He had to bring this knowledge home. Breaking the slab might wake every leash in Tōmi at once. He dug a charcoal stub from his pouch and began copying a handful of lines from each block onto the back of the Tallyman's priced page, hard and fast, while Naruto watched the stairs.
 
 "Hurry," Naruto said.
 
@@ -76,15 +76,15 @@ Sasuke almost said yes. Clause nine tapped the back of his skull: September, bor
 
 "Hurry more."
 
-The charcoal snagged on Naruto's printed name. Sasuke wrote over it, land over threat, people over price. His hand shook. He made it stop. Suzu's name. Mina's. The midwife. He wrote until the page filled and his eye streamed.
+He turned the page. The charcoal snagged on Naruto's name. Sasuke wrote over it, land over threat, people over price. His hand shook. He made it stop. Suzu's name. Mina's. The midwife. He wrote until the page filled and his eye streamed.
 
 Naruto shifted. "You getting all of it."
 
-"The land block. Haruka's line. The margin words." Sasuke's charcoal stub wore short. "Enough to prove it to Okabe. Enough to make Akane believe me when I say her mother is still held."
+"A few from the land. Mika. Saeko. Haruka's line. The margin words." Sasuke's charcoal stub wore short. "Enough to prove it to Okabe. Enough to make Akane believe me when I say her mother is still held."
 
 "She'll believe you. She's harder than both of us."
 
-Sasuke did not argue. He flipped the page and kept writing on the clear-wax letter's blank back until even that filled. Two papers. One threat. One proof.
+Sasuke did not argue. He took out the clear-wax letter and copied the last names onto its blank back.
 
 He paused on Haruka's unfinished cut and traced the H with a fingertip that did not quite touch. Akane's face rose in his mind, level, sharp, waiting for proof. He would bring her stone words. He would bring her mother if the ice allowed.
 
@@ -114,7 +114,7 @@ Naruto moved to the stair side of the arch, fists ready. Sasuke put his back to 
 
 Naruto snarled. "Come down and say that closer."
 
-"I prefer the stairs." The Tallyman lifted a hand. The branded men started down. "Keeper. The Count adds your land tonight for the trouble. Kirie's finish moves to dawn. Your fox has a column now whether you accept the ink or not."
+"I prefer the stairs." The Tallyman lifted a hand. The branded men started down. "Keeper. The Count has your land in his book. For this trouble, Kirie's finish moves to first light, bell or no bell. Your fox has a column now whether you accept the ink or not."
 
 Sasuke's fire came up into his palms without a seal. The cellar air snapped hot. "Touch him and I burn your shelves."
 
@@ -124,7 +124,7 @@ Naruto spat on the cellar floor. "You argued us into a price list. We're done li
 
 "Then listen to the stairs," the Tallyman said, almost sad. "They always tell the truth."
 
-The first branded man reached the floor. Naruto hit him hard enough to put him into a jar rack. Glass broke. Salt and chalk spilled. The second man swung a club; Sasuke took the blow on his forearm and put a palm of fire into the man's chest that threw him back without lighting his clothes. Control. Cost. His eye bled freely now.
+The first branded man reached the floor. Naruto ducked his club and turned him into a jar rack without lifting his feet. Glass broke. Salt and chalk spilled. The second man swung a club; Sasuke took the blow on his forearm and pressed a hot palm to the man's knuckles until he dropped the club. His eye bled freely now.
 
 The third hung back on the stairs, humming. A sleeper on a leash, club limp in his hands, eyes empty.
 

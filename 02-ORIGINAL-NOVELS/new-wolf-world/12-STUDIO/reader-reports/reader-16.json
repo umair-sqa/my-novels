@@ -1,0 +1,145 @@
+{
+ "reader": "reader-16",
+ "chapters": [
+  {
+   "chapter": 7,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Rusk still fears a question that Berrand has just asked aloud",
+     "quote": "They'd ask whose names."
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 9,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 11,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The country is Carrow in chapters 1, 2 and 15; one Stennet is left",
+     "quote": "between the north of Stennet and the south"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New ink on the chin sits beside ink on the nose a page later",
+     "quote": "He had ink on his chin."
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "After Pym claps his own hand to Rusk's mouth, 'the hand' is unclear",
+     "quote": "He gave the hand a small quick shake, and put it away from him."
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 19,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 20,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Teck's burnt foot is never felt while he stands as a wolf in front of a captain who watches legs",
+     "quote": "He stood there on the cobbles, yellow and shaking, with his ears flat, and pushed it down."
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Teck's burnt foot isn't mentioned again after chapter 19, though he walks six miles",
+     "quote": "They'd come six miles out of Tolbridge, very slowly"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Unclear who she is talking to, and Rusk reads on as if it were him",
+     "quote": "She wasn't talking to him."
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Dunn asks if anything is wrong; Rusk hides that soldiers have just wrecked the forge and Ketta is going back to it with Benno",
+     "quote": "She's all right. She brought us down. She's burnt a hole in your boots."
+    },
+    {
+     "severity": "minor",
+     "what": "After a report from the forge of the gateman's wife, Sorrel puts nobody on the lower gate",
+     "quote": "There's a pair of bloody boots!"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 29,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "'it' has no reference now, and the narrator sums up",
+     "quote": "Nobody was ever going to know what time it had been."
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The price of the rise is still told in summary (old B12, not touched)",
+     "quote": "It had come to collect on the second night."
+    }
+   ]
+  }
+ ]
+}

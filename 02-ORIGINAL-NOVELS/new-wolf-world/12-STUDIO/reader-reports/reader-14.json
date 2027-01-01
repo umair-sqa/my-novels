@@ -1,0 +1,312 @@
+{
+ "reader": "reader-14",
+ "chapters": [
+  {
+   "chapter": 31,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 32,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 33,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 34,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 35,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 36,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 37,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 38,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 39,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Banned 'It wasn't X. It was Y' turn.",
+     "quote": "It wasn't strength. It was that there wasn't an edge on it anywhere."
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 41,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 42,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 43,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 44,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 45,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 46,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 47,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Reads as forty-nine days since the sledges; it was nineteen.",
+     "quote": "It was forty-nine days, and he still counted eight whenever he heard that."
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 49,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "'Great long' scolding shared by Una, Ketta and Hild.",
+     "quote": "Bend your knees, you great long drip."
+    },
+    {
+     "severity": "minor",
+     "what": "Theme stated outright, then again in 51.",
+     "quote": "They were holding on to *me*."
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 51,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "He was away the week he is said to have spent finding out her name.",
+     "quote": "It had taken him the whole week to find that out."
+    },
+    {
+     "severity": "minor",
+     "what": "Nobody says why survivors are living at the sheilings again.",
+     "quote": "A man called Dan Marsden had come down from the sheilings for his chisel"
+    },
+    {
+     "severity": "minor",
+     "what": "Theme stated outright.",
+     "quote": "*They're holding on to each other,* he thought."
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 53,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 54,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 55,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 56,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Shares Una's 'great long' scold.",
+     "quote": "that great long daft boy"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Same number as Berrand's pack in Chapter 54; reads as a false clue.",
+     "quote": "It was four hundred and six."
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 59,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Shares the scolding voice; compare 'You're making a draught' in 51.",
+     "quote": "You're letting the cold in."
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "No reason given why his soldiers don't walk through the gap when he can't.",
+     "quote": "There was a hole in the wall as big as a barn"
+    },
+    {
+     "severity": "minor",
+     "what": "Outside Rusk's knowledge.",
+     "quote": "He had sixty thousand people in the hollow of his hand."
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Nobody says why Alder's clay is at the battlefield.",
+     "quote": "They had four sledges full of wet clay."
+    },
+    {
+     "severity": "minor",
+     "what": "Una's estimate is beaten overnight by 150 people and nobody remarks on it.",
+     "quote": "It'd want two hundred men, and a week."
+    },
+    {
+     "severity": "minor",
+     "what": "Dunn's illness is planted and he is never mentioned again after this chapter.",
+     "quote": "He looked at what was in his hand, and put it in his pocket."
+    },
+    {
+     "severity": "minor",
+     "what": "The boy who breaks the dam has no name.",
+     "quote": "the boy who'd left the gate open"
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "With Three Barns behind the wall since first light there would be twelve joins.",
+     "quote": "He had all thirteen."
+    },
+    {
+     "severity": "minor",
+     "what": "Banned 'It wasn't X. It was Y' turn.",
+     "quote": "It wasn't like a fight at all. It was more like weeding."
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 64,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "He hasn't bowed before.",
+     "quote": "He bowed again, right down"
+    },
+    {
+     "severity": "minor",
+     "what": "'He' is Harrow but reads as Rusk.",
+     "quote": "He changed as he went, and left a rag of his shirt lying on the wall."
+    },
+    {
+     "severity": "minor",
+     "what": "It was day 99, late winter, and it is now early April.",
+     "quote": "He'd felt it, back in the spring, that there was an edge."
+    },
+    {
+     "severity": "minor",
+     "what": "Nine means nine hundred; hard to parse.",
+     "quote": "There were nine, this morning."
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "verdict": "hold",
+   "open": [
+    {
+     "severity": "major",
+     "what": "Coll's promise in 53 to go for the 61 once Harrow was stopped is forgotten: three weeks on nobody mentions Highmark, and Rusk's plan to leave is private.",
+     "quote": "He'd leave on Monday. He hadn't told them yet."
+    },
+    {
+     "severity": "minor",
+     "what": "Midsummer is seven weeks off, so 'months' contradicts the deadline.",
+     "quote": "I'll be gone for months."
+    }
+   ]
+  }
+ ]
+}

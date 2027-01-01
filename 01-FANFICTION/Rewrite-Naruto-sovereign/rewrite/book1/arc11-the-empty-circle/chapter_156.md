@@ -1,12 +1,12 @@
 # Chapter 156: Three People
 
-*The Kōgetsu road and the stone. The next day.*
+*The Kōgetsu road and the stone. November, year three. The next day.*
 
 ---
 
 Frost left the ruts by noon and came back early in the shade of the granary wall.
 
-Sasuke walked Naruto past the last White post into the south road's quiet, linen wrap hanging from his fist, left eye still raw under a clean pad Karin had tied too tight on purpose. The right eye held faces again: Naruto's mouth already open, Kakashi a speck at the chalk far behind, Kenzō a fixed shape on the rock.
+Sasuke walked Naruto past the last White post into the south road's quiet, linen wrap hanging from his fist, left eye still raw under a clean pad Karin had tied too tight on purpose. He took in the road with his right eye: Naruto's mouth already open, Kakashi a speck at the chalk far behind, Kenzō a fixed shape on the rock.
 
 "Talk," Naruto said. "You promised road. This is road. My patience died at breakfast."
 
@@ -26,7 +26,7 @@ Naruto's hands opened. Closed. Opened again. Gold flickered once under the skin 
 
 Naruto dragged both palms down his face and left them there a breath. When they dropped, his jaw locked hard, the same lock he had worn on the ice facing Madara.
 
-"Who else knows."
+"Who else knows?"
 
 "You," Sasuke said. "Me. That is already two too many for a yard full of ears."
 
@@ -56,7 +56,7 @@ They stood in the road's cold quiet until Naruto's shoulders eased. Then they wa
 
 Afternoon made the strip ordinary on purpose.
 
-Sasuke let Hinata change the pad. He named three faces at twenty paces and pretended the left smear was a weather problem. He watched Akane drill Whites along the fence and watched Haruka correct a stance by the sound of a heel. He kept his eyes off the moon's pale daytime ghost.
+Sasuke let Hinata change the pad. He made it halfway across the yard before he had to turn his back to the sun. He watched Akane drill Whites along the fence and watched Haruka correct a stance by the sound of a heel. He kept his eyes off the sky.
 
 Okabe crossed the lane with a packet from Konoha and a mouth set for inventory. "Founder. Sweep tallies still arriving. Homura asks whether the land intends to publish a cutter schedule for foreign branded."
 
@@ -78,7 +78,7 @@ Kakashi stopped at the annex rail. He studied the pad on Sasuke's eye. "You brou
 
 Kakashi's mouth tipped. "I can arrange quieter. I cannot arrange wiser."
 
-He moved on. Sasuke watched the well bar a moment longer. Five houses falling somewhere beyond the land. Threads waiting on his sight. A moon sentence waiting on mouths that had not yet become three.
+He moved on. Sasuke watched the well bar a moment longer. Five houses falling somewhere beyond the land. Threads waiting on his hands. A moon sentence waiting on mouths that had not yet become three.
 
 Naruto found him at the wall again near late light. "You keep staring at dirt. Dirt stayed on the ground."
 
@@ -90,7 +90,7 @@ Naruto followed his gaze toward the trough, the messengers, the Sand cloak alrea
 
 Ren crossed the chalk with a slate and reported headcount to Akane without looking at Sasuke. Hotaru cracked a seed on the porch rail and left the shell in a neat line. Haruka's empty cup turned once in her fingers. Ordinary strip engine. Expensive ordinary.
 
-Sasuke named two more faces for Hinata when she passed with rinse water: Toma by the holding shed, Kirie on the porch with paper under her good hand. Sight held. The left pad stayed warm with old blood.
+Sasuke named two faces for Hinata when she passed with rinse water: Toma by the holding shed, Kirie on the porch with paper under her good hand. The daylight still stung. The left pad stayed warm with old blood.
 
 "Tomorrow you read pathways again," Hinata said.
 
@@ -140,7 +140,7 @@ Naruto was already moving. "Hey! You left us a floe and a speech and months of s
 
 Madara's gaze passed over Naruto and settled on Sasuke's bandaged left eye. One eyebrow rose a hair.
 
-"The husk woke at moonrise," Madara said. "It pulled. I came south. You climbed."
+"The husk woke at moonrise," Madara said. "It pulled. I followed the pull. You climbed."
 
 Sasuke's teeth showed. "You felt it."
 
@@ -168,11 +168,11 @@ Madara ignored the logistics. He stopped at the border rock where Kenzō stood d
 
 ---
 
-The three of them faced each other in the last light with the sealed well behind and the road empty ahead.
+They walked down the empty road until Kenzō was out of earshot. Kakashi held the chalk line behind them. The three of them faced each other in the last light.
 
 Sasuke spoke first because waiting would make Naruto invent a louder version.
 
-"Seal on the moon. Brand script. Country wide. The sleeper is held there. Alive. Kenzō's thread is part of the hold. I told Naruto. That is the list."
+"Seal on the moon. Brand script. Country wide. I saw a woman through the seal for one breath. White hair. Horns. Asleep. Held there alive. Kenzō's thread is part of the hold. I told Naruto. That is the list."
 
 Madara's mouth tipped. "Small list. Good."
 
@@ -186,13 +186,13 @@ Madara left the trough unexamined. "Villages panic. Advisors invent law. Count c
 
 "I agree with silence," Madara said. "Noise wakes hunters. Hunters wake her faster than any soft heart intends."
 
-Naruto's fists clenched. "She. You talk like you already own her face."
+Naruto's fists clenched. "You know who she is?"
 
 "I know the weight," Madara said. "Face is a later problem."
 
 Wind moved dust across the stone's base. Kenzō's spear tip held true. Kakashi stayed at the chalk with his body between the lane and the talk, a dry wall with two ordinary eyes.
 
-A goat complained near the granary and went quiet. Somewhere Okabe's pen scratched behind a shutter. The strip kept making small noises while three people held a country-sized secret in the open air.
+A goat complained near the granary and went quiet. A shutter closed on the light in Okabe's window. The strip kept making small noises while three people held a country-sized secret in the open air.
 
 Sasuke kept his own eyes on Madara's open pair. Rinnegan calm. Husk quiet again under armor. A man who had walked off ice because a dream pulled and who still refused to hurry for anyone's nerves.
 
@@ -202,7 +202,7 @@ Sasuke kept his own eyes on Madara's open pair. Rinnegan calm. Husk quiet again 
 
 Naruto made a rude noise. "Welcome speech needs work."
 
-Madara ignored him and looked at the darkening sky where the moon would rise again, thinner tonight, still overhead, still lying.
+Madara ignored him and looked at the darkening sky where the moon would rise again, a shade thinner tonight, still lying.
 
 Frost brightened in the ruts behind Madara's heels. Night settled on the chalk. Kenzō's closed fist stayed closed.
 

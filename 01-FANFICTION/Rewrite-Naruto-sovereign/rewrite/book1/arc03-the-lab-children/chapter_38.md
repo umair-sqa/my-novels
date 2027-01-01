@@ -62,7 +62,7 @@ The light bled off Kurogane's skin slowly. His chest rose and fell hard.
 
 The stars over the second well were sharp and cold. Since midnight Sasuke had kept his seat on its stone rim, boots hanging over the edge.
 
-He had felt the three leave the fires. He had felt Shun wake, and Akane, and he had gripped the well's lip with both hands and left it to her, because she could take it. Under his right palm, the old stone cracked straight across.
+He had felt the three leave the fires. He had felt Shun move and Akane wake, and he had gripped the well's lip with both hands and left it to her, because she could take it. Under his right palm, the old stone cracked straight across.
 
 He dropped off the rim and crossed the yard in four strides.
 
@@ -74,7 +74,7 @@ The boy's eyes went wide. Inn lamplight caught the ringed eyes above him. Behind
 
 The boy's mouth worked. No sound came out.
 
-Sasuke's fist stayed cocked at his hip. He held it there while sweat pricked the back of his neck in the cold. Behind him in the dark stable, nine children and a girl gripping a fork stared at his back.
+Sasuke's fist stayed cocked at his hip. He held it there while sweat pricked the back of his neck in the cold. Behind him in the dark stable, eight children and a girl gripping a fork stared at his back.
 
 He opened his hand. The scarf slipped free, and the boy hit the planks hard and stayed down.
 
@@ -88,7 +88,7 @@ He looked down at his three young men, and his mouth tightened at one corner. "I
 
 He bowed to Akane, short and stiff. Then to Sasuke. He dragged the three out by their collars and marched them back across the snow toward the Grass fires.
 
-Sasuke stood in the doorway until their shapes faded into the dark. Then he walked back to the well, sat on the cracked lip, and tore the green tendril out of the frozen mud with his heel.
+Sasuke stood in the doorway until their shapes faded into the dark. He tore the green tendril out of the frozen mud with his heel, walked back to the well and sat on the cracked lip.
 
 After a while Shinjirō came across the yard in his borrowed coat, and stood by the well.
 
@@ -122,7 +122,23 @@ Okabe stayed on his feet. He lifted one sheet to the gray light of the door and 
 
 Mori caught Koharu's fingers closing tight in her lap.
 
-"Akane, the eldest, stands as guardian of the nine," Okabe read on. "Shinjirō stands beside her for his own four. At sixteen, each child chooses a clan name, or none, and whether to stay counted here. No office of this land sorts any child by bloodline, and brothers and sisters stay together."
+Okabe lowered the sheet. "Akane. We need someone who can speak for the nine here. Will you take that on?"
+
+"Can they still come up here and tell you I got it wrong?"
+
+"Any one of them."
+
+"And when Yuzu wakes up choking, who gets up?"
+
+"I do," Shinjirō said.
+
+Sasuke spoke from the back wall. "Wake me too."
+
+Akane looked down the row. "All right. I'll speak."
+
+Mori wrote down her words. The ink ran a little where the sheet rested on his knee.
+
+"Akane stands as guardian of the nine," Okabe read on. "Shinjirō stands beside her for his own four. At sixteen, each child chooses a clan name, or none, and whether to stay counted here. No office of this land sorts any child by bloodline, and brothers and sisters stay together."
 
 By the wall, Karin clapped both hands over her mouth. Her shoulders hitched once, and she kept them pressed there.
 
@@ -184,7 +200,7 @@ Koharu went nowhere near the toll board. She walked from the stable door straigh
 
 "It did." Koharu stepped onto the mounting block. Her eyes swung past Okabe to the stable doorway, where Naruto sat cross-legged beside the nine children with a stub of red chalk tucked behind his ear.
 
-Naruto met her stare without moving. The tight line at the corner of her mouth deepened and stayed put. The curtain dropped, the bearers lifted the poles, and the lacquer box swayed south down the winter road until the pines took it.
+Naruto met her stare without moving. The tight line at the corner of her mouth deepened and stayed put. The curtain dropped, the bearers lifted the poles, and the lacquer box swayed down the east road until the pines took it.
 
 Naruto reached up, pulled the stub of chalk out from behind his ear, and turned it over between his thumb and finger. Beside him, Natsu leaned back against his knee without looking up from the plank he was drawing on.
 
@@ -212,7 +228,7 @@ Minato held the brush still for a breath, staring down at the wet characters. Hi
 
 *The Leaf accepts what the treaty land's bench has ruled on the nine children, as the Recovery Mandate's fourth clause binds it to.*
 
-He kept picturing the road north. When he sent Naruto out through the south gate beside Koharu's lacquer box, snow lay deep on the cobbles and a canvas pack bounced against his son's back. Naruto raised no argument, only that tight line along his jaw when Koharu pulled the council's vote out of her sleeve.
+He kept picturing the road west. When he sent Naruto out through the south gate beside Koharu's lacquer box, snow lay deep on the cobbles and a canvas pack bounced against his son's back. Naruto raised no argument, only that tight line along his jaw when Koharu pulled the council's vote out of her sleeve.
 
 Now Minato pictured his son sitting cross-legged on a stable floor in February, a stub of chalk behind his ear, keeping watch over nine kids Konoha's own stamps had wronged.
 
@@ -220,7 +236,7 @@ Minato rubbed the ridge between his brows with two fingers. His son was growing 
 
 A small crease dug itself beside Minato's mouth. He pressed the blotter flat over his signature, lifted it clean, and let out a long breath through his nose.
 
-"We promised to abide by it, at that table," Minato said, passing the sheet to the waiting clerk. "All of us did. And my boy walked back north through slush beside that box to make sure we kept our word."
+"We promised to abide by it, at that table," Minato said, passing the sheet to the waiting clerk. "All of us did. And my boy walked west through slush beside that box to make sure we kept our word."
 
 Koharu made no answer. She had already turned her back on the desk to stand before the tall glass.
 
@@ -228,7 +244,7 @@ Out across the gray roofs rose the stone faces carved along the cliff. Only one 
 
 ---
 
-That evening a fresh sheet went up beside the ruling. Okabe nailed it to the toll board himself while the land gathered in the dusk. Tane, Ukai, and Kenzō stood close beside him, and Mori held the lamp high.
+Back on Kōgetsu, on the evening of the ruling, a fresh sheet went up beside the ruling. Okabe nailed it to the toll board himself while the land gathered in the dusk. Tane, Ukai, and Kenzō stood close beside him, and Mori held the lamp high.
 
 It hung next to the Ordinance, the bench's nine old notes, and the trust note gone soft at the edges from snow and rain.
 
@@ -236,7 +252,7 @@ It hung next to the Ordinance, the bench's nine old notes, and the trust note go
 
 *This land is bound by the ruling only because it agreed to be. Iron lent us a year. We have started a law in it. We are a long way from done.*
 
-*A letter from Gaara of the Sand: come spring, some four hundred of his market families plan to make the walk to us. Many mean to sign the roll.*
+*A letter from Gaara of the Sand: four hundred people are wintering in his outer market. When the passes open, many mean to walk to us. Some will ask to sign the roll.*
 
 *This land needs a written law.*
 
@@ -248,7 +264,7 @@ Naruto propped his chin on Sasuke's shoulder to read the bottom lines, heavy wei
 
 "No."
 
-"Does anybody here?"
+"Has anybody here?"
 
 Sasuke's eyes moved down the planks. Trust note, Ordinance, ruling. Inside the stable sat a roll of names in red, green, and blue chalk, with one black line at its foot.
 
@@ -258,7 +274,7 @@ Mifune's year, three months gone. Spring coming down the passes whether they wer
 
 Beside him, Naruto's grin stopped halfway. His eyes went past the ruling to the blank pine board waiting next to it, wide enough for a year of fresh sheets. He blinked once, straightened off Sasuke's shoulder, and shoved both hands back into his jacket pockets.
 
-Akane had stopped beside Sasuke with the clinic chest locked under her arm. She had carried it everywhere for two weeks. Her eyes stayed fixed on Okabe's sheet.
+Akane had stopped beside Sasuke with the clinic chest locked under her arm. She had carried it for nearly a month. The brass corner had worn a pale patch on her sleeve. Her eyes stayed fixed on Okabe's sheet.
 
 "We?" she said.
 
@@ -270,11 +286,11 @@ Naruto forced his crooked grin back on, clapped Sasuke's shoulder once, and walk
 
 When the yard emptied down to the crackle of distant fires, Akane set the wooden chest down in the snow between their boots.
 
-"The Leaf man who teaches reading," she said. "The one who never turns a page. Two weeks back he picked this lock while Karin was out delivering a Grass baby. I caught him with the lid up."
+"The Leaf man who teaches reading," she said. "The one who never turns a page. Nearly a month back he picked this lock while Karin was out delivering a Grass baby. I caught him with the lid up."
 
 Sasuke turned his head slowly.
 
-"Two weeks," he said.
+"A month," he said.
 
 "You were busy being a judge." Her eyes met his, red into ringed.
 

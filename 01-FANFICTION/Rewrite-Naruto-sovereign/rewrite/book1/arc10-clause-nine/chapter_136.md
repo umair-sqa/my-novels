@@ -4,7 +4,7 @@
 
 ---
 
-Kushina set a kettle on the long-house stove before the morning heat thickened and listened for the boil over the yard noise.
+On the thirty-first Kushina set a kettle on the long-house stove before the morning heat thickened and listened for the boil over the yard noise.
 
 Onion skins. Wet cloth from the clinic line. Dust already lifting off the north road in a pale ribbon. Somewhere a White called a soft correction and a goat answered with an opinion.
 
@@ -54,33 +54,9 @@ Kushina checked the long-house latch because Akane's knot was a language, and la
 
 ---
 
-Akane walked the north road every evening and pretended the walk belonged to fence posts.
+The evening before, Kushina had followed Akane up the north road. The girl had taken a coil of cord for the fence and stood with her back to the posts until the last light went. Kushina had let her keep the excuse.
 
-Kushina learned the pattern on the first dusk back and confirmed it on the second. Akane left the long house with a coil of cord and a face that suggested repairs. She stopped where the packed dirt met the scrub. She stood with her weight forward and her fork hand loose. She watched the haze until the light went copper, then gray, then useless.
-
-On the thirtieth Kushina had followed at a distance and said nothing.
-
-On the thirty-first she followed again and stopped three paces behind.
-
-"You are checking the road," Kushina said.
-
-Akane's shoulders locked. "I am checking the fence."
-
-"The fence is to your left. The road is in front of your feet."
-
-Akane did not turn. "Someone has to know if dust means carts or worse."
-
-"Or sons," Kushina said.
-
-Akane's jaw flexed. Her fingers brushed the fork and left it. "I keep doors. Doors face lanes. Lanes face roads. That is inventory."
-
-"That is a mother standing in dust," Kushina said. "I have stood in worse dust for the same reason. Come eat before the kettle cools."
-
-Akane stayed one more breath with her eyes on the empty pale strip. Then she turned. Her mouth stayed flat. She walked back with Kushina and did not pretend the fence had needed her.
-
-In the long house Kushina set bowls for the nine first and for Akane second and for herself last, because that order kept rooms quiet. Akane noticed and said nothing. Saying nothing was how Akane said she had been seen.
-
-After the bowls Kushina walked the clinic porch once more. Marked palms lay quiet in daylight. Threads still hummed if you stood close. She did not touch them. Touch belonged to healers and to the boy whose eyes paid for cuts. She left a cup of water on the rail and a look that meant she would be back.
+At breakfast Kushina set bowls for the other eight first and for Akane second and for herself last, because that order kept rooms quiet. Akane noticed and said nothing. Saying nothing was how Akane said she had been seen.
 
 Shikamaru's clause copy stayed folded against her ribs. Stand at the stone. Body present. She could recite it in her sleep. She preferred to recite it over rice, where clocks had to share a table with living mouths.
 
@@ -154,11 +130,25 @@ She washed the ladle, set it to dry, and caught Akane reaching for the cord coil
 
 They stopped at the same place. Scrub on the left. Packed dirt ahead. The sky going copper over Fire country haze.
 
+"You are checking the road," Kushina said.
+
+Akane's shoulders locked. "I am checking the fence."
+
+"The fence is to your left. The road is in front of your feet."
+
+Akane did not turn. "Someone has to know if dust means carts or worse."
+
+"Or the boys," Kushina said.
+
+Akane's jaw flexed. Her fingers brushed the fork and left it. "I keep doors. Doors face lanes. Lanes face roads. That is inventory."
+
+"That is family waiting in the dust," Kushina said. "I have stood in worse dust for the same reason."
+
 A hawk turned high and drifted west. Ordinary sky traffic. Akane tracked it once and then put her eyes back on the road, where the real answers came on foot or hoof or not at all. Kushina let the hawk go without comment and kept her own quiet watch on the pale strip.
 
 Akane's weight went forward. Kushina planted her feet and let the wind push her hair against her cheek.
 
-"Any dust yet," Kushina asked.
+"Any dust yet?" Kushina asked.
 
 "Clear so far," Akane said.
 

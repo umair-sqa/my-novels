@@ -12,9 +12,13 @@ my-novels/
 ├── 01-FANFICTION/
 │   ├── naruto-the-world-madara-could-not-control/
 │   ├── naruto-madara-wins-but-gives-up/
+│   ├── Rewrite-Naruto-sovereign/
 │   ├── ember-of-konoha/
-│   └── naruto-the-empty-graves/
+│   ├── naruto-the-empty-graves/
+│   ├── naruto-the-infinite-dream/
+│   └── uchiha-werewolf/
 ├── 02-ORIGINAL-NOVELS/
+│   ├── new-wolf-world/
 │   ├── the-last-winter-of-wyrm/
 │   ├── the-shadow-that-cultivates/
 │   ├── wolf-sovereign/
@@ -40,7 +44,9 @@ my-novels/
 
 Each manifest retains the prior folder slug as a legacy alias and release-state key. The Release Manager supports both legacy root paths and the new organized paths during the compatibility period. Internal project-relative paths are preserved.
 
-Ember of Konoha (formerly Ember of the Fallen Leaf) retains its existing project ID and legacy release-state key. The current storage path is `01-FANFICTION/ember-of-konoha/`. Historical migration records and commit-pinned references retain the former path.
+## Portfolio status
+
+For the branch-aware chapter inventory and current project names, see [NOVEL-INDEX.md](NOVEL-INDEX.md). The former World Madara Could Not Control project is archived after the Sovereign rewrite; Madara Wins but Gives Up is an author-designated archived duplicate. Their folders, manuscript bytes, IDs and approval records remain in place for historical reference. Do not schedule new drafting or publication from those projects. The six PRs #63, #69, #70, #73, #74 and #75 integrate manuscripts and registry changes into main; merge is not prose approval or publication authorization. Sovereign and Werewolf remain listed in the human index pending main project manifests.
 
 ## Indexes
 

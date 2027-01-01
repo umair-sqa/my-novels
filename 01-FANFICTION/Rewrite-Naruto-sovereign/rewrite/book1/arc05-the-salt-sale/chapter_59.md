@@ -1,8 +1,8 @@
 # Chapter 59: Three Seals
 
-*Late December. The high country of Rain.*
+*Late December into January. The high country of Rain.*
 
-Rain's answer reached the old border fort midmorning on the twenty-fourth day, in a paper hat.
+Rain's answer reached the old border fort midmorning on the twenty-fourth of December, in a paper hat.
 
 The courier was a girl of maybe fifteen with a wide oiled-paper brim tied under her chin and a satchel she held against her stomach with both arms. She stood in the fort's doorway dripping and refused to come any closer to the fire until Sasuke had read what she'd brought.
 
@@ -24,7 +24,7 @@ He went over it a second time and tucked it against Obito's page, under his coat
 
 She shook her head, then remembered something and fished in her satchel. "There's this. It came to the border post from the land. The woman who sent it said you'd be rude about it."
 
-It was a letter inside a letter. The outside one was Karin's, six words in her fast slanting hand: *He told me to be there. Sorry.*
+It was a letter inside a letter. The outside one was Karin's, seven words in her fast slanting hand: *He told me to be there. Sorry.*
 
 The inside one was Naruto's.
 
@@ -52,9 +52,9 @@ Then he went and stood in the yard too, in the rain, for a long while. The man s
 
 ---
 
-They left the fort at first light the next day and walked south for twelve days.
+They left the fort at first light the next day and headed south.
 
-Rain's high country was all ridges and wet black slate. The rain never stopped. It changed. Some days it came straight down, heavy and warm as bathwater. Some days it turned to sleet and needled sideways off the peaks. On the ninth day it snowed for an hour and then rained on the snow, and the whole world went gray slush to the knee.
+Rain's high country was all ridges and wet black slate. The rain never stopped. It changed. Some days it came straight down, heavy and warm as bathwater. Some days it turned to sleet and needled sideways off the peaks.
 
 The woman's knee got worse. She kept that to herself. Sasuke started taking the lead on the steep descents and stopping at the bottom of each one to retie a boot that didn't need retying.
 
@@ -68,7 +68,7 @@ She took that in. "Mine's in one too. Somewhere. It's the reason this knee is wa
 
 It was the most she'd told him. He gave her the last of the rice without asking, and she ate it.
 
-On the eleventh day they came over a ridge and saw the dam.
+On the ninth day it snowed for an hour and then rained on the snow. They spent the next two weeks picking their way through knee-deep slush. On the twenty-seventh of January they came over a ridge and saw the dam.
 
 It filled the valley from wall to wall, a curved gray face of stone that must have taken a generation to build. Behind it lay a long flat reservoir the color of pewter. Sasuke took a moment to understand what he was seeing at the near end, where the water was shallow. Roof ridges.
 
@@ -98,7 +98,7 @@ He counted them. Then he counted again.
 
 Late in the afternoon, with sleet ticking on the black iron above the drowned village, Sasuke started on the first seal. It was Root's.
 
-Sasuke knew it the moment he got close. A knot of chakra folded nine times on itself, sunk into the iron at chest height. He'd seen its cousins in the granary cellar and at the Sixth Well and in the Leaf's own archive. Root built them all the same way, because Root had been taught by one man who never changed his mind about anything.
+Sasuke knew it the moment he got close. A knot of chakra folded nine times on itself, sunk into the iron at chest height. He'd seen its cousins in the granary cellar and at the Sixth Well and in Kakashi's copies of the Leaf records. Root built them all the same way, because Root had been taught by one man who never changed his mind about anything.
 
 He crouched in front of it, sword laid on the wet stone beside him, and began to unpick it.
 
@@ -110,7 +110,7 @@ When the last fold opened he sat back on his heels and wiped his face with a wet
 
 The second seal was in the ground.
 
-He almost didn't see it. Three steps from the door, a line ran across the path in front of the threshold. It was white. In the rain it could pass for a scuff of old frost, or a seam of quartz in the stone. He was already rising to step over it.
+He almost didn't see it. A narrow line crossed the threshold between his boots and the iron. It was white. In the rain it could pass for a scuff of old frost, or a seam of quartz in the stone. He was already rising to step over it.
 
 The woman's voice cracked across the yard. "Don't."
 

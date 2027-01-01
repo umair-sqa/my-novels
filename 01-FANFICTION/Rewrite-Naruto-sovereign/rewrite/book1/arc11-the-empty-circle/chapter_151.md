@@ -42,7 +42,7 @@ The clean man sat in the corner with unmarked hands and a face that had practice
 
 "Courier," the man said. Voice thin. "I carry tubes. I do not open them."
 
-"Today you sit," Yamato said. "Today the tubes wait."
+"Today you sit," Yamato said. "Today the tubes wait." A loop of wood closed around the courier's waist and fixed him to the chair.
 
 Sai sent one ink bird back through the lintel crack with a short tube for the tower: house open inside Fire borders, marked heads climbing, shaft next. He kept his smile on. Smiles were tools Root had issued early and never recalled.
 
@@ -58,7 +58,7 @@ Air rose, mineral and old, smelling of lamp soot and wax and the sour edge of pa
 
 "Down prints," Yamato said. "Grain remembers descent. Grain remembers no climb back."
 
-Sai's birds went first, black wings cutting the dark without sound. One returned with a sketch of a low chamber and a cabinet. One returned with a sketch of four living bodies and five brands. One stayed below and watched.
+Sai drew a third bird to replace the messenger. The three went first, black wings cutting the dark without sound. One returned with a sketch of a low chamber and a cabinet. One returned with a sketch of four living bodies and four brands. One stayed below and watched.
 
 "Four below," Sai said. "Cabinet. Circle chalked on the floor, half wiped. Empty of children in bird range."
 
@@ -68,7 +68,7 @@ Pitch stained the grips. Fresh. Climb marks missing.
 
 The chamber opened on four clerks at a long table with ledgers and a waxed cabinet against the far wall. Brands on all four. A chalk circle half erased from the floor. An empty ring carved into the ceiling stone within weeks, edges still bright.
 
-The clerks reached for seals and knives. Sai's birds became binding nets in the same breath. Ink took wrists and mouths and left air enough. Yamato's wood rose from the floorboards in clean bars and pinned the table legs so nobody kicked a ledger into the dark.
+The clerks reached for seals and knives. Sai's birds became binding nets in the same breath. Ink took wrists and mouths and left air enough. Yamato's wood rose from the floorboards in clean bars and pinned the table legs and caged the clerks so nobody kicked a ledger into the dark.
 
 "Read," Yamato said.
 
@@ -82,9 +82,9 @@ One clerk's eyes flicked to the cabinet and away. Sai smiled wider.
 
 "Thank you," he said. "I would have checked it anyway."
 
-Yamato checked the chalk and the carved ceiling ring and the tar prints again. Empty of living past the chamber. The north braid still loud in the walls, pointing away from Fire's ordinary roads.
+Yamato checked the chalk and the carved ceiling ring and the tar prints again. Empty of living past the chamber. Beyond the table a low grate covered a crawl cut through the rock. Three sets of tar prints led to it. A strip of gray wool clung to a bolt.
 
-"Same guest as the other wells," Yamato said. "Gray coat. Two men. Down only."
+"Same guest as the other wells," Yamato said. "Three people. Gray cloth. Tracks go one way."
 
 Sai nodded. He left the empty shaft for later land work and the cutter still under cloth. He left the clerks for tower irons. He kept his attention on the cabinet.
 
@@ -120,11 +120,11 @@ One of the bound clerks made a sound behind the ink. Sai tipped his head toward 
 
 "You will answer tower questions," Sai said. "You will keep breathing. You will not invent a fire in this room. Ink remembers better than smoke."
 
-He sent a second bird up the shaft with a tube that named the post, the well, the marked count, and one line sure to lock Shikamaru's jaw before he passed it on: *Haruka sale order found, Root stamped.*
+He drew a fresh bird and sent it up the shaft with a tube that named the post, the well, the marked count, and one line sure to lock Shikamaru's jaw before he passed it on: *Haruka sale order found, Root stamped.*
 
-Before they climbed, Sai had Yamato mark the floor square with Leaf chalk and land charcoal both. Later teams would find Leaf chalk already claiming the floor square. Charcoal stuck to Yamato's palm. He wiped it on his trousers and left a dark streak without cleaning it.
+Sai had Yamato mark the foot of the ladder with Leaf chalk and land charcoal both. Charcoal stuck to Yamato's palm. He wiped it on his trousers and left a dark streak without cleaning it.
 
-The ink birds settled on the cabinet edge and the table lip, waiting. Sai wiped the brush once on a cloth and did not smile at the cloth.
+Sai drew two fresh birds. They settled on the cabinet edge and the table lip, waiting. Sai wiped the brush once on a cloth and did not smile at the cloth.
 
 Above them, through the open floor square, ordinary Fire Country noon moved in the cedars. Training scrub. Birds that were not ink. A village that had walked past this post for years with maps that called it nothing.
 
@@ -140,7 +140,7 @@ He counted the bound clerks once more against the bird sketches and found every 
 
 One clerk tried to speak through the ink over his mouth. Sai lifted a corner of the seal long enough for air and a short answer.
 
-"Who kept the Haruka file," Sai asked.
+"Who kept the Haruka file?" Sai asked.
 
 "Handler shelf," the clerk said, thin. "Always locked. Always. We only dusted."
 
@@ -158,7 +158,7 @@ Blank and stamped now shared a pocket. Sai found that almost funny and kept the 
 
 Sai tapped the waxed sleeve once, soft, as if paper could answer. It stayed paper. Yamato watched the tap and said nothing.
 
-Sai walked the chamber once more with birds on either shoulder. Ledgers on the table listed ferry windows and child tallies in Root's square hand. One margin note named a buyer mark that matched the desert sheet Kakashi had copied. Sai folded that page into the waxed sleeve with the Haruka order.
+Sai walked the chamber once more with birds on either shoulder. Ledgers on the table listed ferry windows and child tallies in Root's square hand. One margin note named a buyer mark that matched the desert sheet Kakashi had copied. Sai copied the mark onto a slip and tucked it into the waxed sleeve with the Haruka order. Thirty-eight more names had addresses on the neighboring farms. He sent the list up to the tower by bird.
 
 Yamato tested the crawl beyond the grate with a thin spear of wood. It returned with grit and cold and nothing living. He sealed the grate with a living bar that would open for Leaf and refuse strangers.
 
@@ -166,7 +166,7 @@ Yamato tested the crawl beyond the grate with a thin spear of wood. It returned 
 
 "It never was blank," Sai said. "It was only quiet. Quiet is Root's favorite ink."
 
-He checked the courier upstairs through a bird's eyes. The man still sat. The teapot still steamed. Ordinary Surface Leaf noises drifted through the cedar scrub: a distant training shout, a hawk, wind in dry needles. All of it ignored the stamp under Sai's vest.
+When they climbed back to the upper room, the courier still sat where Yamato had left him. The teapot was cold. Ordinary Leaf noises drifted through the cedar scrub: a distant training shout, a hawk, wind in dry needles. All of it ignored the stamp under Sai's vest.
 
 Under his vest the Haruka order sat against his ribs. He did not need to open it again. He could still see the line at the top, square Root hand, eleven years dry.
 

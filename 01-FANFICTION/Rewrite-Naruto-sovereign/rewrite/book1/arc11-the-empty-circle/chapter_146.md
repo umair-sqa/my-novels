@@ -8,7 +8,7 @@ Early on a clear September morning in Konoha's council room, Shikamaru set Kanoe
 
 Ink. Dust. Polish. The five house names sat in Okabe's small hand. Fire still a blank square. Wind and Water and Lightning and Earth written hard enough to score the fiber.
 
-He had ridden the strip packet in overnight on the sixteenth. Salt miles. Tide marks. Mine trail. Quarry dust. Four roads and one shrug. It was all in better handwriting than Homura liked.
+A relay of ink birds had brought the packet east overnight. Sai had handed it over at dawn on the sixteenth. Salt miles. Tide marks. Mine trail. Quarry dust. Four roads and one shrug. It was all in better handwriting than Homura liked.
 
 A tower clerk drifted close with wet ink. Shikamaru flicked two fingers flat and kept his spine soft in the chair.
 
@@ -42,7 +42,7 @@ Homura turned his cup a quarter round. "Then what is the land asking for?"
 
 He turned the page so the second column showed.
 
-"Cutting waits on the Uchiha's sight. Freed people wait for him. Houses fall now. Threads wait."
+"Cutting waits on Sakura's say-so. Freed people wait for him. Houses fall now. Threads wait."
 
 Koharu's finger resumed its tap. "And the Fire blank."
 
@@ -74,7 +74,7 @@ He turned a second sheet. Assignments in dry ink. Hinata for Wind with Gaara's c
 
 Debate ate the seventeenth under low gray clouds and spilled into the eighteenth.
 
-Homura handed in three objections before noon of the seventeenth and two more after tea. He called foreign readers a leak. He called waiting for Sasuke's sight a delay dressed as mercy. He called five simultaneous sweeps a circus that would wake every Count clerk still breathing.
+Homura handed in three objections before noon of the seventeenth and two more after tea. He called foreign readers a leak. He called waiting for Sasuke to heal a delay dressed as mercy. He called five simultaneous sweeps a circus that would wake every Count clerk still breathing.
 
 Shikamaru answered each with the same four nails.
 
@@ -82,7 +82,7 @@ Own ground. Own strike. Land reader. Cutter later.
 
 He kept his voice lazy and his facts sharp. He let Homura climb and then cut the ladder with Okabe's lines. Soft yeses shifted. Lean nos found spine. Gift-men discovered that warehouses preferred quiet doors closed by their own Kage over Leaf theater on foreign sand.
 
-Between filings he paced the tower hall once and tallied return slots on the hawk board. Empty still. The plan lived only in Konoha ink. That suited him. Ink could move before bodies did, and bodies could move before Homura invented a fifth objection.
+Between filings he paced the tower hall once and tallied return slots on the hawk board. Empty still. The plan lived only in Konoha ink. That suited him. Ink could move before bodies did, and bodies could move before Homura invented a sixth objection.
 
 On the morning of the eighteenth Koharu asked whether Mist would accept Kanoe in chains as a guide. Shikamaru nodded once.
 
@@ -120,11 +120,11 @@ The nineteenth dawned cool and dry and went to riders and ink.
 
 Shikamaru wrote five packets in the same dry hand Okabe favored. Wind: caravanserai on the salt road, wrist brands, dry well under courtyard stone. Water: sea caves, tide marks, children waiting for sail. Lightning: mine, sleepwalkers' hum, deepest shaft. Earth: quarry, new well, new circle. Fire: blank square, hunt deferred to Leaf tools after the first four moved.
 
-He pinned a land reader name to each of the four live doors. He wrote *cutter follows when sight returns* under every seal. He wrote *do not invent shared command* twice on Homura's copy and once on Minato's.
+He pinned a land reader name to each of the four live doors. He wrote *cutter follows when cleared* under every seal. He wrote *do not invent shared command* twice on Homura's copy and once on Minato's.
 
 Ino dropped by the clerk desk with a rice ball and a look that measured his sleep. He took the rice ball. He left the look alone. She told him Chouji had already bet on Sand moving first. Shikamaru said Chouji should bet on food instead and kept writing.
 
-Kakashi drifted through the tower corridor at dusk with dust still on his sandals and took the Wind and Water tubes without theater.
+Kakashi drifted through the tower corridor at dusk with dust still on his sandals and read the Wind and Water drafts and handed them back.
 
 "Gaara will move," Kakashi said. "Mei will smile first."
 
@@ -154,9 +154,9 @@ The twenty-second opened gray and ordinary.
 
 Tower smoke rose clean. The yard rods started early. Shikamaru kept Okabe's sheet under his palm and watched the hawk sill the way he had watched Homura's clock on the first of September. He was no better at waiting than he had been then.
 
-A Mist runner came at midmorning with a sealed nod and no body yet. Mei would sail when the tide and the chains agreed. Lightning's tube stayed empty. Earth's stayed empty. Fire's blank stayed blank.
+At midmorning a runner from the Mist delegation brought a sealed reply by hawk from the coast. Mei would sail when the tide and the chains agreed. Lightning's tube stayed empty. Earth's stayed empty. Fire's blank stayed blank.
 
-Shikamaru poured cold tea, found only dust in it, and set the cup aside full. He checked the sleeve cards by touch. Own ground. Land reader. Cutter later. Four nails still true.
+Shikamaru poured cold tea, found only dust in it, and set the cup aside full. He checked the sleeve cards by touch. Own ground. Own strike. Land reader. Cutter later. Four nails still true.
 
 An advisor asked whether Homura meant to reopen the objection before lunch. Shikamaru shook his head once.
 
@@ -178,7 +178,7 @@ Homura's soft yes drifted past the door, glanced at the empty row, and kept walk
 
 Before noon he walked the hawk board once more and found the same empty slots. A chunin asked whether to open Homura's objection folder for afternoon reading. Shikamaru told him to leave the folder shut and dusted. Paper that had already lost a vote deserved a quiet shelf.
 
-Near noon a Sand messenger came through the gate with dust to the knees and no sealed tube in his hands.
+Near noon the Sand liaison came through the tower gate with dust to the knees. A relay bird from Suna had reached his quarters at breakfast.
 
 The man skipped the hall. He asked for Nara. The aide brought him straight to the clerk seat. Salt clung to the messenger's veil. His sandals had worn thin on the last miles. He stood with his feet planted and his report already shaped before Shikamaru finished straightening in the chair.
 

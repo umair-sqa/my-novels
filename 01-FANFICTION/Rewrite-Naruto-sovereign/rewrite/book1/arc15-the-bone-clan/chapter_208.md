@@ -6,7 +6,7 @@
 
 Yori found them on the bench-house roof.
 
-Sasuke heard him before he saw him: boots on the lane at a dead run, the ladder rattling, a hand slapping the edge of the eaves. Naruto lay flat on the warm shingles with his arm over his eyes. He had not slept since the rain either. He was not sleeping now.
+Sasuke heard him before he saw him: boots on the lane at a dead run, the ladder rattling, a hand slapping the edge of the eaves. Naruto lay flat on the warm shingles with his arm over his eyes. He had barely slept since the rain. He was not sleeping now.
 
 Yori's head came up over the edge of the roof. His face was red and his breath was gone.
 
@@ -22,7 +22,7 @@ Then Naruto was sitting up, and Sasuke was already on his feet, and the wind tha
 
 ---
 
-They did not run. Sasuke would not let himself run. They walked down the lane together at an ordinary pace, past the doors with people in them and the porches with people on them, and Sasuke watched the road ahead and his hands loose at his sides.
+They did not run. Sasuke would not let himself run. They walked down the lane together at an ordinary pace, past the doors with people in them and the porches with people on them, and Sasuke kept his eyes on the road ahead, his hands loose at his sides.
 
 "Eight years," said Naruto, low.
 
@@ -68,7 +68,7 @@ The monk opened his eyes.
 
 The voice was the same voice. Low, slow, with the coast burr in it. But a second weight sat beneath the words now, two voices pressed into a single throat.
 
-"Who are you," Sasuke said.
+"Who are you?" Sasuke said.
 
 "This man is Jigen. He is a monk of the southern coast, and a kind one. He has carried me through two winters." The monk smiled at that. "I have had a great many names. The one I prefer is Ishiki."
 
@@ -104,7 +104,7 @@ Ishiki looked past him, at the people on the road. At Akane with her fork. At th
 
 Sasuke's jaw set.
 
-He thought about the summit at Iron where he had told the five Kage that the Count's well worked on chakra nobody could name. He thought about Haruka's face in the clinic annex the night she asked him not to cut the thread. He thought about the bench-house roof, eight years of nights, Naruto beside him looking up and saying nothing because there was nothing to say that would help.
+He thought about Iron, the men who wanted to know what had brought the blood to his eye, and the answer he had kept to himself. He thought about Haruka's face in the clinic annex the night she asked him not to cut the thread. He thought about the bench-house roof, eight years of nights, Naruto beside him looking up and saying nothing because there was nothing to say that would help.
 
 "The hollow," he said. "Behind the stone."
 
@@ -124,11 +124,11 @@ The hollow behind the border stone was a scoop in the bank where the Whites kept
 
 Ishiki sat with his back against the bank. Naruto crouched at the mouth of the hollow. Sasuke sat on the cold brazier stand and leaned forward with his forearms on his knees and kept the rings up.
 
-"Eight years ago," Ishiki said, "you opened a door into the sky, and went up through it, and stood on the moon."
+"Eight years ago," Ishiki said, "you followed a thread from a man's hand all the way to the moon."
 
 Sasuke said nothing.
 
-"You walked across it. It is not a dead place, whatever your stories say. There are halls up there. There are roots. And under all of it, deep, there is a room that someone sealed a very long time ago. You found the room. You looked into it." Ishiki's ordinary brown eyes held his. "You saw her sleeping."
+"You hung above the hollow. Deep under it there's a room that someone sealed a very long time ago. For a moment you could see straight down into it." Ishiki's ordinary brown eyes held his. "You saw her sleeping."
 
 The wind had dropped completely. Somewhere up the bank a bird was singing.
 
@@ -194,7 +194,7 @@ Naruto's fists were closed on his knees. The sage chakra had gone out of him; he
 
 "Then we go and get her."
 
-"From where?" Ishiki spread his hands, the beads swinging. "You have tried the well. You found stone. It has a road under your land that you cannot see and cannot feel, a road the old Count built for it, and it moves along that road at its pleasure. I cannot see it either. I am only telling you what it wants."
+"From where?" Ishiki spread his hands, the beads swinging. "You have tried the well. You found stone. It has a road under your land that you cannot see and cannot feel, a road the old Count built for it, and it moves along that road at its pleasure. That road leads to the lock. You can reach it from the ground. I cannot see it either. I am only telling you what it wants."
 
 Sasuke let the rings fade. The world came back to its colors: green bank, gray stone, the monk's brown face.
 
@@ -202,13 +202,13 @@ Sasuke let the rings fade. The world came back to its colors: green bank, gray s
 
 Ishiki looked at him.
 
-"You came eight years and a long way south to sit at my gate and tell me this. You didn't come for Haruka. You didn't come for the boy. Why do you care if she gets out?"
+"You came all this way from the south to sit at my gate and tell me this. You didn't come for Haruka. You didn't come for the boy. Why do you care if she gets out?"
 
 The monk's face changed.
 
 It was a small thing. The skin tightened beneath the eyes. A line deepened at the corner of the mouth. Jigen's gentle face held something cold and old for one moment, and the beads stopped turning between his fingers.
 
-"We came here together, Kaguya and I," Ishiki said. "Two of the Ōtsutsuki, sent by the rest. To this world, to plant a tree and wait for the fruit. That was our task. That was the whole of what we were for." The beads went still in his fingers.
+"We came here together, Kaguya and I," Ishiki said. "Two of the Ōtsutsuki, sent by the rest. I planted the tree on this world. She was sent to tend it. We waited for the fruit. That was our task. That was the whole of what we were for." One bead slipped loose and tapped the next.
 
 "When the fruit came, she did not share it. She cut me down and left me to die in the dirt and took it all for herself. Everything you are, every chakra in every one of you, came out of that theft."
 

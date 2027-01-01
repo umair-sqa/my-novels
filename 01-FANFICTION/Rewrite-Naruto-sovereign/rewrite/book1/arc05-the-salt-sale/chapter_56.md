@@ -40,7 +40,7 @@ He wrote it twice. The first try came out as a list. He crossed it through, turn
 
 *I'm not closing the gap yet. When I do, it'll be on ground I picked.*
 
-He read it over. He counted. It came to well over five words. He thought about the red crayon on Naruto's hand at the border stone, and added one more line before he could argue himself out of it.
+He read it over. He counted. It came to well over five words. He remembered Naruto asking for a real letter and added one more line before he could argue himself out of it.
 
 *Tell Akane the hawk is eating.*
 
@@ -62,7 +62,7 @@ It happened in a village of stone huts on a saddle, twenty houses and a well, wh
 
 There were eight or nine villagers in doorways, and every one of them kept still. In Rain nobody stepped out for men in old jackets; Sasuke had seen that already in four days. The country had been everybody's battlefield for fifty years, and people here knew to the copper what an argument cost.
 
-He should have walked round. He had a road to keep and two people to follow who were watching him from somewhere on the slope above. He knew that. He told himself so, standing at the end of the street with water running down the back of his neck.
+He should have walked round. He had a road to keep and two people to follow who might already be watching him from somewhere on the slope above. He knew that. He told himself so, standing at the end of the street with water running down the back of his neck.
 
 The boy wiped his mouth and set his feet, small and stubborn, with the goat's rope wound twice round his fist.
 
@@ -120,7 +120,7 @@ The hood never moved.
 
 ---
 
-The sky was going gray with evening when Sasuke climbed over the fort's broken wall, and rain hissed on the stones of the empty yard.
+The sky was going gray with dawn when Sasuke climbed over the fort's broken wall, and rain hissed on the stones of the empty yard.
 
 He took the top room of the gate tower. Its roof had held through the wars, and only one corner of the floor was wet. He swept it out with a cedar branch. He dragged two fallen roof beams up the stairs, broke them into lengths over his knee, and built a fire in the old soldiers' hearth, small enough to last till dark. He set water on to heat.
 
@@ -134,7 +134,7 @@ The soldiers who'd held this tower had left their names on the plaster by the he
 
 Every name on the wall came from somewhere else. Rain had only owned the hill.
 
-He sat with that for a while. He thought about a man in a ruined field at the end of a war, holding a world in his hand and deciding to put it down. He thought about six hundred fires on a plain to the north, getting on with their morning without him. He found he didn't want to scratch his own name on anything.
+He sat with that for a while. He thought about a man in a ruined field at the end of a war, holding a world in his hand and deciding to put it down. He thought about the cookfires on the plain to the north, and everyone there getting on with the day without him. He found he didn't want to scratch his own name on anything.
 
 Twice he got up and went to the window. Twice he made himself sit down again. Naruto would have laughed at him. Naruto would have gone down the hill at noon, shouting, and probably made friends with them by supper.
 

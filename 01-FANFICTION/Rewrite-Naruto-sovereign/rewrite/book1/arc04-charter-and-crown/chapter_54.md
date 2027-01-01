@@ -10,7 +10,7 @@ Sai had eaten two bowls of Karin's broth standing beside the stove while she gla
 
 Three things sat on the scrubbed pine planks between them.
 
-First lay a strip of crimson cloth unwrapped from oilcloth, smelling faintly of horse sweat and salt air. A Cloud courier had dropped it off four days before, with a note from Hōjō written inside Darui's tight hand.
+First lay a strip of crimson cloth unwrapped from oilcloth, smelling faintly of horse sweat and salt air. A Cloud courier had dropped it off four days before, with a note from Hōjō folded inside a letter in Darui's tight hand.
 
 Across the red weave stood the black Uchiha fan. The stitching along every curve ran so tiny and dead even that Karin had squinted at it through a glass lens before dropping it on the bench, mouth pressed tight, muttering that no village seamstress owned a hand that steady.
 
@@ -18,9 +18,9 @@ Hōjō's message sat beneath the fan in plain ink: *Whoever sewed this meant it 
 
 Sasuke dragged one thumb across the tight seam. The wool had never touched wash water once.
 
-Second lay three dense sheets from Kakashi. When Konoha's council broke open Danzō's sealed archive in summer, clerks found half the racks bare and the ledger corners charred black.
+Second lay three dense sheets from Kakashi. When Konoha's council opened the outer storerooms of Danzō's archive in summer, clerks found half the racks bare and the ledger corners charred black.
 
-Kakashi and Sai spent an entire season checking the remaining scraps against what the ledgers claimed belonged there. Those three sheets held every missing entry. Most lines carried names; a handful carried plain codes. Near the bottom margin sat one short code that matched no line in any book Konoha owned.
+Kakashi spent an entire season checking the remaining scraps against Sai's notes on what the ledgers claimed belonged there. Those three sheets held every missing entry. Most lines carried names; a handful carried plain codes. Near the bottom margin sat one short code that matched no line in any book Konoha owned.
 
 Third lay Sai's own road.
 
@@ -84,7 +84,7 @@ At dusk, seven council seats filled the bench house, with the wide plank door ho
 
 Sasuke stood in front of the table and laid down three terms off the tongue. No long speech, no bargaining.
 
-First, pick the regency from the officers the council already held, so nobody dragged a campaign through winter snow. Second, bar judges from the regency chairs, so the court stayed free to tell them no. Third, leave Kenzō alone as heir; nobody on the regency touched the vote six hundred people cast on Founding Day.
+First, pick the regency from the officers the council already held, so nobody dragged a campaign through winter snow. Second, bar judges from the regency chairs, so the court stayed free to tell them no. Third, leave Kenzō alone as heir; nobody on the regency touched the council's vote on Founding Day.
 
 Tane shifted once on her bench and put it to a vote. Every hand lifted before the second lamp caught bright.
 
@@ -110,7 +110,7 @@ Akane leaned shoulder-first against the pine jamb, her ground-down metal fork ja
 
 Akane lifted one thin shoulder and dropped it straight back down.
 
-Sasuke had known her a year and a half. That single shrug landed closer to a yes than anything else he had ever pulled out of her.
+Sasuke had known her nearly a year. That single shrug landed closer to a yes than anything else he had ever pulled out of her.
 
 ---
 
@@ -162,7 +162,7 @@ Sasuke crossed the frozen ruts toward the stable to check his pack before dawn. 
 
 He knelt beside the wooden step, testing the brass buckle on his canvas roll.
 
-The stable door creaked open behind his elbow. Bare soles hit cold boards, followed quickly by wool shuffling over straw.
+The stable door creaked open behind his elbow. Socked feet hit cold boards, followed quickly by wool shuffling over straw.
 
 Natsu stepped out under the narrow overhang with a gray wool blanket dragged crooked over his shoulders and thick socks stained black with stove ash. Both fists stayed clamped around the drawstring of his cloth pouch.
 
@@ -262,7 +262,7 @@ Sasuke stood near the front cauldron, meaning to speak after the rows emptied an
 
 Back by the well rim leaned Naruto, his five-seal envoy letter tucked crisp beneath his jacket, arms folded across his ribs, watching the yard without stepping into the line.
 
-Before Sasuke lifted the big iron pot, Akane broke out of the back rank.
+As Sasuke lifted the big iron pot, Akane broke out of the back rank.
 
 She had taken the last spot of the final row every dawn since the night of the box. Now she walked briskly through Grass boots and Sand cloaks while Hibiki's jaw hung open beside her mother's shoulder. Akane halted an arm's length from Sasuke, fork pulled clear and gripped tight in her fist.
 
@@ -272,7 +272,7 @@ Every throat across six hundred people clamped shut. At the fence, both Cloud in
 
 "Plain eyes," Akane said, chin lifted against the biting wind. "Keep the step locked away. Hide nothing from me. I want to see what's in me now."
 
-Sasuke held her stare for two long breaths. Then he bent, lowered the heavy iron rice pot onto the frozen mud, and planted both heels wide.
+Sasuke held her stare for two long breaths. Then he bent, set the heavy iron rice pot back onto the frozen mud, and planted both heels wide.
 
 "Plain eyes," Sasuke said. "The step stays home."
 

@@ -112,7 +112,7 @@ Black lines crawled out from the diamond and down her cheeks to her jaw. Her gre
 
 He held Daichi's wrists down. The boy bucked against him, teeth bared, bone pushing at the skin beneath his sleeves. Sasuke's fingers tightened until Daichi's arms stopped thrashing. His eyes kept cutting back to the small body on the pallet.
 
-She pushed. The thickened ridges inside the ribcage gave under her palms, grudging, a little at a time, like ice letting go of a riverbank. With her free hand she found the narrow place in the small throat and opened it.
+She pushed. The thickened ridges inside the ribcage gave under her palms, grudging, a little at a time, like ice letting go of a riverbank. She kept one palm there. With the other she found the narrow place in the small throat and opened it.
 
 The girl's whole body jerked.
 
@@ -236,7 +236,7 @@ Then he walked over and held them up for Sasuke to see, one at a time, hardly sp
 
 "Claims," Okabe said. "On these children, every one of them asking something different. The bench will hear them together, at the next sitting."
 
-Shinjirō took none of the letters. His daughter stood in front of him, his son at her shoulder, and the rest of the children watched from the stable door.
+Shinjirō took none of the letters. His daughter stood in front of him, his son at her shoulder, and the other children watched from the clinic doorway.
 
 "Four of them are mine," he told Okabe. "By blood. Is that worth anything at your bench?"
 

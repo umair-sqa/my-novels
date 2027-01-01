@@ -8,7 +8,7 @@ His sand carried his gourd and his pack and left his feet free. The road came do
 
 And a white board by the road, nailed thick with paper, with one red word painted across its top: Kōgetsu.
 
-He stopped and read it all. Two contracts with Mist and Leaf seals. A ruling about water, in a careful Iron hand, which settled whose turn it was by days of the week. A single line in a younger, harder hand, by which the keeper had shut himself out of anything to do with his own kinsman.
+He stopped and read it all. Two contracts with Mist and Leaf seals. A ruling about water, in a careful Iron hand, giving each camp its turn on alternate days. A single line in a younger, harder hand, by which the keeper had shut himself out of anything to do with his own kinsman.
 
 At the bottom, someone had drawn a small fish in charcoal. Its meaning escaped Gaara. He suspected it meant nothing, and that this was the point.
 
@@ -64,17 +64,23 @@ Gaara found him later, by looking for the place farthest from the sail where a p
 
 "You could come down," Gaara said from the eaves.
 
-"I wrote myself out of it." Sasuke's hand was clamped on the ridge tiles. "I come down there, I'll put somebody through a wall. Then it's the Uchiha who wrecked his kinsman's hearing." "Go sit in your chair."
+"I wrote myself out of it." Sasuke's hand was clamped on the ridge tiles. "I come down there, I'll put somebody through a wall. Then it's the Uchiha who wrecked his kinsman's hearing. Go sit in your chair."
 
 They brought Obito out at the first hour of the afternoon.
 
-He walked between Yamato and a Mist sealer, in plain gray clothes, his wrists in the dark cuffs. He was thin and he walked slowly. When he reached the edge of the shade he stopped and looked up, and the five people on the borrowed chairs saw his eye for the first time.
+He walked between Yamato and a Mist sealer, in plain gray clothes, his wrists in the dark cuffs. He was thin and he walked slowly. When he reached the edge of the shade he stopped and looked up, and the four Kage under the sail and the man sitting on the dirt saw his eye for the first time.
 
 Mei's lips parted. Ōnoki stopped complaining about his back.
 
 Gaara felt the sand in his gourd shift, very slightly, as it did near deep water.
 
-"Sit," said Tsunade, after a moment. Her voice was rough. "You asked for us. We're here."
+Obito stopped in front of Darui. "I asked for the Raikage."
+
+"If I say yes, Cloud owes you a yes. If I say no, he won't hear you twice."
+
+Obito studied him a moment. Then he nodded.
+
+"Sit," said Tsunade. "You asked for us. We're here."
 
 ---
 
@@ -102,7 +108,7 @@ Naruto had been sitting very still at the edge of the shade. Now he got up and c
 
 A small disc of dark wood, worn smooth. A mark burned into one face.
 
-"Sasuke found this," Naruto said, "on a man who was taking kids south. Little ones. To a jetty on the Rivers coast."
+"Sasuke gave me this to show you. He found it on a man who was taking kids south. Little ones. To a jetty on the Rivers coast."
 
 His free hand closed on the back of his neck. "Kakashi-sensei sent two people down there the same week. The place was empty. There was a post at the end of the jetty with a black patch on it, about this big. Somebody had burned the mark off."
 
@@ -152,7 +158,7 @@ Darui scratched at his jaw again, slower this time.
 
 Everyone looked at Tsunade.
 
-She sat on the milking stool with her hands on her knees, and Gaara saw her look past Obito, past the circle, to the stable roof where a boy with dark hair sat on the ridge in the hard light. Her gaze rested there a while. Then it moved to Naruto, standing in the middle of the shade with a stolen child's coin on his hand.
+She sat on the milking stool with her hands on her knees, and Gaara saw her look past Obito, past the circle, to the stable roof where a boy with dark hair sat on the ridge in the hard light. Her gaze rested there a while. Then it moved to Naruto, standing in the middle of the shade with the wooden disc on his hand.
 
 "Leaf agrees," she said. "Damn you."
 

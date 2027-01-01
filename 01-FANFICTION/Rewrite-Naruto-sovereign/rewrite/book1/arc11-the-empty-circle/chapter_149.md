@@ -52,7 +52,7 @@ Karin had the bleeding boy on an ore sack and was picking splinters out of his p
 
 "What's your name?" she asked him. She waited as if he might tell her. Then she asked him again.
 
-Darui went down the row while his jonin tied knots. He studied their boots. Boots were usually honest. These had been good ones once, resoled twice, and the last soles were worn through to the sock on the left foot only, every pair the same. They had been standing in one place, swinging from one side, for a long time.
+Darui went down the row while his jonin tied knots. He studied their boots. Boots were usually honest. These had been good ones once, resoled twice, and the last soles were worn through to the sock on the left foot only, every pair the same. Whatever work they had done before the humming started, they had done it on the same foot for years.
 
 He crouched by an old man and turned the brown wrist over. Under the ring there was a second mark, a little ink bird, the kind Cloud porters got on their first trip over the pass. His uncle had one.
 
@@ -88,9 +88,9 @@ The foreman wet his lips.
 
 "They stop when the hill comes in," he said. "It's what the digging's for. The face is the prop wall."
 
-It took Darui one breath to see it. Fifty people, humming, each chopping at the stone that held up the roof over their own heads. They must have been at it since the woman left.
+It took Darui one breath to see it. Dozens of people, humming, each chopping at the stone that held up the roof over their own heads. They must have been at it since the woman left.
 
-Behind him Karin had stopped moving.
+Behind him Karin had stopped moving. One Cloud jonin caught the clerk by the collar. Another hauled the foreman back onto solid ground.
 
 "Darui," she said.
 

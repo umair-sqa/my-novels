@@ -1,0 +1,52 @@
+{
+ "reader": "reader-20",
+ "chapters": [
+  {
+   "chapter": 25,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Older line, untouched by this edit: narration names a feeling.",
+     "quote": "He was surprised at that."
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 44,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 45,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 50,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Older line, untouched by this edit: 'It' follows the iron on his foot, so for a moment the boot seems to be eight years old. Say 'The shaking was eight years old', or similar.",
+     "quote": "It was eight years old. He'd been sat upon that wall the whole time."
+    },
+    {
+     "severity": "minor",
+     "what": "Older lines, untouched by this edit: narration names feelings.",
+     "quote": "Magnus was truly puzzled."
+    }
+   ]
+  },
+  {
+   "chapter": 79,
+   "verdict": "pass",
+   "open": []
+  }
+ ]
+}

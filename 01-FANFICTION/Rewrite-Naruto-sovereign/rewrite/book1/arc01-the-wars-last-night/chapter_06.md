@@ -142,7 +142,7 @@ The Uchiha boy hissed something into his ear. "Idiot. He's the enemy."
 
 "I know! I'm just asking!"
 
-Naruto pointed at the grass with his chin, since both his hands were full of Sasuke. "Is this you? Did you do this?"
+Naruto pointed at the grass with his chin, since both his hands were full of Sasuke. "Are you making this come out of me?"
 
 "No," Madara said.
 

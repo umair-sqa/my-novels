@@ -1,6 +1,6 @@
 # Chapter 14: Court of Borrowed Chairs
 
-*August. Kōgetsu.*
+*August into September. Kōgetsu.*
 
 In the shade of Jūgo's sail, on a hot August morning, every chair in the court belonged to somebody else, and they all had to go back by dark.
 
@@ -62,7 +62,7 @@ The two speakers swung round to stare at him. They wore the same expression, the
 
 "It's fair," Sasuke said.
 
-"You weren't there," said the Rain speaker. "You were off fetching chairs."
+"You weren't there when we struck water," said the Rain speaker. "You were off fetching chairs."
 
 Heat climbed Sasuke's neck. His hand came down flat on his knee, hard enough that the milking stool rocked.
 

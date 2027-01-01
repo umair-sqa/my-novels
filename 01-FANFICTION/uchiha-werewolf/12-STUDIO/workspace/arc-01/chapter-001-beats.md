@@ -1,0 +1,24 @@
+# Chapter 1 — Day Duty and the Dugout (Agent 05; planning beat sheet)
+
+**Template A:** Arc 01; Kaito / close third / baseline; Days 1–2 before dawn through Day2 evening, early autumn, cool and dry (working AU weather); locations home, Police holding block, Elder residence; ~2,200–2,500 words. Objective: remain credible and decide whether to keep the host's commitments. Clocks C01/C02/C03; information delta: he remembers the coming war and distant massacre as risks, discovers administrative pressure, sees emotional history in host's routine; withholds wolf origin (unknown), Elder MS (unknown). Motifs M02/M04/M03.
+
+**Scene 1: The borrowed shift (real time; short entry at home, then early shift).**
+- Spatial: bedroom entry to street is compressed journey ~15 min, then public reception and duty desk with Masanori opposite, Sōma approaching from work corridor; no unobserved custody access.
+- Anchors: scratchy uniform cuff, ledger ink, stone footsteps, old wood. Entry: jōnin uniform familiar but own thought unfamiliar; immediate pressure is a scheduled duty, not mirror self-admiration. Host procedural memory aids movement; personal recall incomplete.
+- Beat 1: Opens with uniform/job friction and unfamiliar name in the day's notes; quickly establishes identity and the known danger of clan name. 2: Enters shift aiming to blend; Masanori requests account of established duty obligations. 3: A detail from his original host's previous shift is missing from recall; he asks to review rather than pretend knowledge; Sōma pushes a challenge for training and complains about assignments. 4 (Yes, but): competence establishes basic credibility, but independent review notice requires attention and mentor notices change in manner. 5: He leaves with obligations, an uncertain future estimate and promise to meet Elder. Subtext: on surface duty, underneath his right to inhabit the host's reputation. No hidden POV. No specific named captive appears before their admission date; independent review notice establishes administrative friction.
+
+**Scene 2: Tea and a borrowed life (real time; Day2 after shift).**
+- Spatial: ~5–8 min walk from home; low shogi table, Elder's usual place, outside household yard; no witness-dependent secret. Anchors tea steam, tatami, click of wooden piece.
+- Goal: learn history and estimate political situation without revealing reincarnation; Elder seeks honest companionship, not dossier interview. 1: Kaito follows an inherited domestic habit. 2: asks a question about recently changed restrictions; Elder turns it into a question about his wellbeing. 3: personal memory gap threatens rapport; Kaito notices familiar care is more than convenient cover. 4 (Costly win): obtains limited context, chooses to keep the relationship even though leaving would be safer; Elder senses changed demeanor but does not identify the secret. 5: leaves with unfinished shogi game and an obligation to return.
+- Subtext: family belonging vs deception. Elder warm yet perceptive; no MS revelation in first chapter, only mundane routine.
+
+**Scene 3: Shelter and calendar (short real time / sequel).**
+- Spatial: home, private shelter below, light and air limited; home upper area holds calendar. Anchors clay dampness, worn cloth, lamp heat. Existing shelter found via host memory (not built during these days). 
+- Goal assess options and establish a private place for rest; resistance limited memory, no reliable strategy, duties/public attention. 1: assesses mundane living situation. 2: finds familiar personal shelter, notes it is finite and needs care. 3: weighs leaving versus Elder and clan; fleeting unnatural sensory cue consistent with dormant engine. 4 (Strategic pivot): decides to stay, accepts use of host's existing resources without declaring a secret research program. 5: schedule confirms tomorrow's full moon on Day3. Sequel: small bodily disturbance, considers mundane explanation and resolves to re-evaluate.
+- Hook (Template D): quiet dread/irreversible personal commitment. Calendar circled for full moon, new symptom disrupts ordinary action. Reader question: what will the approaching moon change now that he has chosen to stay? No premature Alpha/Teen Wolf identification.
+
+**Template C aftermath placement:** after duty and Elder interaction, compress ordinary travel and one night of sleep; show how the missed personal detail changes his conduct toward Elder. Do not repeat identity inventory. This beat sheet is planning-ready with warnings under approved chronology, names and scope; actual prose requires a separate production request. None has yet been written. Chapter 0 has no prior ending. No prose written; no QA or Story Book diff claimed.
+
+---
+
+Historical planning sheet before prose. Executed Days 1–2; see chapter QA report and Story Book diff for results.

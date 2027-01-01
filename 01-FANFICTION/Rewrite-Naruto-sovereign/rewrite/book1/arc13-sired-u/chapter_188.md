@@ -1,6 +1,6 @@
 # Chapter 188: Black Water
 
-*The same night, December, year eleven. Kōgetsu.*
+*Several nights later, mid December, year eleven. Kōgetsu.*
 
 ---
 
@@ -24,7 +24,7 @@ Sasuke's head snapped around. "How wrong?"
 
 Down by the south ditch, Natsu jogged past the stacked cordwood with his slate held tight to his ribs. His sandal slipped once on the rime and caught.
 
-"Checked all three in the yard," Natsu called, holding his lantern up so the neat figures on his board gleamed. "The second lid's wet clear to the chalk mark. The third started ten minutes back, and I haven't been down the lane yet."
+"Checked all three in the yard," Natsu called, holding his lantern up so the neat figures on his board gleamed. "The second lid's wet clear to the chalk mark. The third started running in earnest ten minutes back, and I haven't been down the lane yet."
 
 "Did anyone break a seam?" Sasuke asked, getting up with dirt across one knee.
 
@@ -34,7 +34,7 @@ Naruto folded both arms over his chest and stared toward the moonlit crest. "Shu
 
 Sasuke straightened, his fingers closing on his wrapped sword hilt. Heat throbbed low behind both his eyes.
 
-He paced east toward the second well, where a damp sheen ringed the mortar black under the moon. "These lids have stayed shut for years. At sunrise we drag one off."
+He paced east toward the second well, where a damp sheen ringed the mortar black under the moon. "These lids have stayed shut for years. We drag one off tonight."
 
 "Wait for morning, at least," Karin said.
 
@@ -46,7 +46,7 @@ Higher above the frosted lane, the December wind bit sharp across the clinic roo
 
 Hotaru sat beside the brick chimney with a wool quilt pulled past her shoulders. Her lids were shut, the way they always were when she listened, and her chin was turned north.
 
-Naruto climbed up right behind Sasuke, puffing steam, and dropped down by the railing so he would not block Hotaru's line toward the ridge. Karin waited one rung down with a damp rag and a hot tin cup.
+Naruto climbed up right behind Sasuke, puffing steam, and dropped down by the railing so he would not block Hotaru's line toward the ridge. Karin waited two rungs down with a damp rag and a hot tin cup.
 
 "How far?" Sasuke asked, crouching at Hotaru's shoulder.
 
@@ -60,11 +60,11 @@ Bright blood slid out of Hotaru's left nostril and across her lip. Karin came up
 
 "Let go of it," Karin said. "Ten seconds."
 
-"I'll lose the east turn if I let go," Hotaru said, her teeth pressed tight behind the bleeding lip. "Cloud's south post just broke its stone collar. Mist's spit shaft is dark clear to the rock lip."
+"I'll lose the east turn if I let go," Hotaru said, her teeth pressed tight behind the bleeding lip. "Cloud's south post just spilled over its stone collar. Mist's spit shaft is dark clear to the rock lip."
 
 Sasuke's jaw clamped square. "Can you hear what drives it?"
 
-"Dark water." Her voice thinned against the wind. "Thick. Heavy. Deeper than roots, past the wet shafts, right down under the sea stone. Nothing living swims in it."
+"Dark water." Her voice thinned against the wind. "Thick. Heavy. Deeper than roots, past the wet shafts, right down under the sea stone. I can't hear anything living in it."
 
 "Anything else down there?" Naruto asked. His grin had gone straight off his face.
 
@@ -102,7 +102,7 @@ Naruto came charging up the porch steps behind Sasuke. "Kenzō, get Karin down h
 
 Ren stepped out through the sliding office screen with an ink case rolled tight under one arm. Natsu came two paces behind him, hugging the brass-bound ledger with both elbows.
 
-"Thirteen days a season, Keeper," Ren said. "You've had one week of this one. Spend them all tonight and you've none till March." His eyes dropped for a moment to Kenzō's steaming sleeve before they settled on Sasuke's boots. "The charter keeps your heels inside the white lime."
+"Thirteen days a season, Keeper," Ren said. "You've spent seven already. Take the road to Mist and you'll run out before you see the coast." His eyes dropped for a moment to Kenzō's steaming sleeve before they settled on Sasuke's boots. "The charter keeps your heels inside the white lime."
 
 "Rip that line up," Sasuke snapped, his teeth bright in the moonlight. Red flared in both his eyes, the pale rings locking around the tomoe. "The ground's splitting under five countries and you read me parchment."
 
@@ -122,17 +122,17 @@ The late night wind shook crisp ice off the bare alder twigs beside the Kōgetsu
 
 Shun tore down the slope two steps at a time, his thick leather gauntlet slashed raw by talons, his chest pumping white air. His free fist clutched five iron tubes bound in five village cords.
 
-"All five hit the roost together!" Shun gasped, and dumped the bundle across the flat bench beside Natsu's ledger. "The birds came in soaked and shaking. I've never seen hawks cross winter air that fast."
+"That's all five!" Shun gasped, and dumped the bundle across the flat bench beside Natsu's ledger. "The first came in at dusk. The last one's still shaking."
 
-Ren stepped into the light, cracked the wax seals with his thumbnail, and lined the damp slips up across the weathered timber.
+Ren stepped into the light, lined the five tubes up on the weathered timber and slipped his thumbnail under the Leaf seal.
 
-Sasuke leaned over the wood before the third seal split and pulled the red-stamped paper out from under Ren's thumb.
+Sasuke leaned over the wood as the first seal split and pulled the red-stamped paper out from under Ren's thumb.
 
 "Leaf," Ren said.
 
 Minato's neat hand wasted no ink. *North border cistern, full to the collar stone. Two squads hold the rim. Keep your boots on treaty soil.*
 
-Sasuke pressed the sheet flat on the timber and grabbed the next roll. Ochre wax dusted off onto his knuckles.
+Sasuke pressed the sheet flat on the timber and nudged the ochre-sealed tube toward Ren.
 
 "Sand," Ren read aloud, cracking the seal. *Old oasis bore east of the red ridge. Rising dark with no rain. Seal intact. Guards pulled back.*
 
@@ -140,11 +140,11 @@ Sasuke pressed the sheet flat on the timber and grabbed the next roll. Ochre wax
 
 Natsu laid the clay-sealed roll flat under the lantern glass. "Stone," he said, keeping his thumb clear of the rim. *West pass quarry shaft. Brim full, iron cold, stone lid weeping.*
 
-Shun pushed the fifth damp roll toward Sasuke's wrist last. Blue wax clung split across its iron mouth.
+Shun cracked the blue wax and pushed the fifth tube toward Sasuke's wrist.
 
-"Mist," Shun said. "Chōjūrō's coast mark. Sent after dusk."
+"Mist," Shun said. "Chōjūrō's coast mark. Sent three nights ago."
 
-Sasuke broke it open and read the tilted strokes aloud. *Far spit shaft filled past the lower ledge. Holding watch.*
+Sasuke drew out the strip and read the tilted strokes aloud. *Far spit shaft filled past the lower ledge. Holding watch.*
 
 Silence held across the frosted bench under the white moon. Five damp slips lay edge to edge between two pale rings of lantern light.
 
@@ -168,7 +168,7 @@ Behind them, inside the well yard, stone scraped dull against stone.
 
 ---
 
-The small hours held Kōgetsu under a clear white sky, the full moon balanced straight overhead above the silent well yard. No wind touched the frosted fence posts.
+The small hours held Kōgetsu under a clear white sky, the full moon dropping west above the silent well yard. No wind touched the frosted fence posts.
 
 Sasuke stalked past the timber corner before Naruto could speak twice. At the first sealed well, the frozen ground groaned under his soles.
 
@@ -202,7 +202,7 @@ Flat black met his eyes.
 
 *Asleep. Held. Alive.*
 
-Eight years he had kept that behind his teeth. He had stood on that white dust at the lip of the hollow, and then he had come home and said *the old cutting* to his wife, once a month, a hundred times. The whole yard was at his back now, holding lanterns. Any one of them would have believed him.
+Eight years he had kept that behind his teeth. He had hung a handbreadth above that white dust at the lip of the hollow, and then he had come home and said *the old cutting* to Sakura more times than he could count. The whole yard was at his back now, holding lanterns. Any one of them would have believed him.
 
 Naruto's shoulder was against his. Naruto had already lifted his face to the sky.
 

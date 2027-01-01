@@ -1,0 +1,231 @@
+{
+ "about": "Which kinds of review each arc has had, and on which wording. release_gate.py wants all six before a lock, on the current text. text: a hash for each chapter, or null when it was done on other wording or nobody can say which.",
+ "1": {
+  "continuity": {
+   "evidence": [
+    "reader-reports/auditor-21.md",
+    "reader-reports/auditor-22.md"
+   ],
+   "text": null,
+   "note": "Whole book, against the studio files. Done on earlier wording. Chapters have changed since"
+  },
+  "development": {
+   "evidence": [],
+   "text": null,
+   "note": "Done in the second run. The report wasn't kept"
+  },
+  "cold": {
+   "evidence": [
+    "reader-reports/reader-37.md"
+   ],
+   "text": null,
+   "note": "Reader 37 read all thirty in order. Small changes went into 12 of them after that, and Readers 39 to 41 read those by themselves, so it is not on the current text"
+  },
+  "character": {
+   "evidence": [],
+   "text": null,
+   "note": "Done in the second run. The report wasn't kept"
+  },
+  "read-through": {
+   "evidence": [
+    "reader-reports/reader-37.md"
+   ],
+   "text": null,
+   "note": "Reader 37 read all thirty in order. Small changes went into 12 of them after that, and Readers 39 to 41 read those by themselves, so it is not on the current text"
+  },
+  "state update": {
+   "evidence": [
+    "../08-CONTINUITY/ARC-01-STATE.md"
+   ],
+   "text": {
+    "1": "35980ee06e6f3e8a573548fe2ccd3723c75ec5f9fea90cd8955982b4ff95977e",
+    "2": "e4f065473b2b84d260c8c1e757199a88d286431a02cb464bc76bd65840de9274",
+    "3": "2767893b91caa5f4cf43e93c89d5de9207cceb7ed635bdc408a624a4376c80c3",
+    "4": "69d663917ed6d2d31af7fea662a3b91add8620749746454d22fcf81162af94f8",
+    "5": "48698797391ad6425c5b86aaa2b858999d101f8ab268c2e3ac0974a30b148c29",
+    "6": "64fd515c85b6ea9ed062c6553fe1bc3f2e5f1ef59d13551dd34867a8a1894a2d",
+    "7": "4e72ffdd7c64c9292afbcee68d0f8041e29bbe20e5e4e2647f870ca7ea8e93f9",
+    "8": "b1a81b4f3558440c33ad2e9741f30258edc8a4db21e931117eb351bb83983686",
+    "9": "1b8d2c3333799ad329d1bd90ce36d7854ec9bf025c31813e843f19cd914b5aed",
+    "10": "46ceac670ddf036de36dac2219d360ec5fa95abba5990ce6c67a6462fa0c177b",
+    "11": "13c495a327ff41f90debc9fe9c62bcb6d3d3bb8abe78c7856e1660a71a00b52d",
+    "12": "08103f5f5a584c24a5121a7b81b31260cb840efb76854bbdce2055d5c87dc544",
+    "13": "970f2e2619e449c4142ffe770f7e4e9441a74f4d3a8c978ee9339ec1e31c561a",
+    "14": "3e8f9e8ed77fea1880c92b288a8d3495d2ebe94881a996fd6e10da66d7c4d2f0",
+    "15": "4f935cda59068e921b5f24bc4bbd2743b0df9f592b4624aa45edc2be0d6d1786",
+    "16": "e99c387a593330523019a63d5ae94dd74843d025de720ef964bcb132c51a681f",
+    "17": "8b759f8a05823c7266284ff212077aa7c988300475d875f3c227eb3a7b44adab",
+    "18": "b28b838d00d0ba9fcb8d7a06624ffca44afdc3317a41f7642dba1440001061ff",
+    "19": "863b3cd909a02ed16f12e8b2a650848f77865f5ce361bf88fb082345e19fea17",
+    "20": "7585d99d3e0ea8a7b650750b9f5f1d99250a657031f19f879fef153eb4073133",
+    "21": "8571c9b673f66df2094000b9117ffb61a6da4eb1498c0b2aef9881ce3ce37aa4",
+    "22": "25eb99674941a79882a942ebc0435b8878d1482e08b054da976576eed65ff134",
+    "23": "296355c88206f0f29ce6ceb3ba89e06e468e3559ca3505fb8832b6d02f49aadc",
+    "24": "e6f605cec185ddc429d079233963702f7aff74abf68d380a3fdc8d5ddd0a64cb",
+    "25": "a93372ad860708173c38d4cdc7a1bfa9cbfb2302e3e84083d8970d57afafd465",
+    "26": "7c291f2e05a7b3dbf9df4844d42640c636962690ff8f833d6b0bb60c3f32e522",
+    "27": "4dc268a09c326a1bf488cdbdbbda4d70008485587edeb9b35fcefb123f4cae10",
+    "28": "4db95b3e66f92bdfda519bad7986b5005a66a401d71cc823ffd3a53f7bd30a3d",
+    "29": "7282f41e6643c8b8d5979fd21633c0a996cf83f0dadd12cc545d9397d311f0ab",
+    "30": "e556dbff2b0caf2c4dd8d3036a59b3f0cf7677b27d465755b2b9ae2bedf6e06d"
+   },
+   "note": "Checked by auditors 21 and 22. The writer added what changed in 13, 16 and 23 on 2026-12-31"
+  }
+ },
+ "2": {
+  "continuity": {
+   "evidence": [
+    "reader-reports/reader-08-arc-2-continuity.md"
+   ],
+   "text": null,
+   "note": "Done on earlier wording. Chapters have changed since"
+  },
+  "development": {
+   "evidence": [
+    "reader-reports/reader-09-arc-2-development.md"
+   ],
+   "text": null,
+   "note": "Done on earlier wording. Chapters have changed since"
+  },
+  "cold": {
+   "evidence": [
+    "reader-reports/reader-07-arc-2-cold.md"
+   ],
+   "text": null,
+   "note": "Done on earlier wording. Chapters have changed since"
+  },
+  "character": {
+   "evidence": [],
+   "text": null,
+   "note": "Never done as a review of its own"
+  },
+  "read-through": {
+   "evidence": [
+    "reader-reports/reader-27.md"
+   ],
+   "text": null,
+   "note": "Reader 27 read 31 to 65 in order. A few lines have changed since, so it is not on the current text"
+  },
+  "state update": {
+   "evidence": [
+    "../08-CONTINUITY/ARC-02-STATE.md"
+   ],
+   "text": {
+    "31": "b3d7fe281a4014552cf024b758388225c7f4cc84c6d9f89befd17bbcaeb65bd7",
+    "32": "ae931d210736c3caa5e0fdc4180ae5a8c2b7e4f093d5b2e85d4d510210f4d94f",
+    "33": "354593939f8ce9225f54c0ea685ce9b1a754d50c7fee094b553712e72077a3c7",
+    "34": "129197bf6bff62d6aa25f671589a3051b93ea05af2e91c675c00b2c8df71a5d3",
+    "35": "fda946c2777ac2aaba3d5f0f515222fd59db2365838fc3285ba5dcc9fa6990c0",
+    "36": "5107a64d8d19e031fd2a4eb744e751ad484b51a473aef14daf3f108aa63cccfb",
+    "37": "fa4bdf9f900b25c93ac5a165cb6bad92f38617794b290cf17c05ec8dfec5b12b",
+    "38": "e1596fdd3376c218ac8481b560e88ff204ca24881c91add522491cb7cc2bc92d",
+    "39": "ed0f16229491e2983e61e131200d79e97e25e1c39d0cfa3cfd600a8101dbebef",
+    "40": "ba955ecd1838986c9b87e607dd7669d95e1068547f5a401954e2969d033a813c",
+    "41": "04293819b7c8edafec2fd49851acd6e9483821fe6f32e397330fdbdf7cbe870b",
+    "42": "a77be8d288bdff574b472621b4f1ee08a4024219ea7073b31c029c4dd7acdd90",
+    "43": "3acd43c29b5c7318165f7c23c210df30d8c8915abb475c500f9c1209ecf40ebd",
+    "44": "4927fda8b1eb6ca0e9c778008c24299a406ac5db78e76d53aacaf56263addbea",
+    "45": "528c721fe8689709bd995df04ebd5995294177388897fe6c782394f1ac4bf420",
+    "46": "3368ed7365ca0c6268d03e83e0a57e5ba9680e998e18f26eadf7be920740df5c",
+    "47": "9c2d95e2e7d0225c0fc2833ebddc6d634b23894739ad7e31f752acd566b3a516",
+    "48": "679fc6c261c0660fd24e6df848bcbf9a3572aa6a8a66871b5e264f88fc19c3b7",
+    "49": "9d72d312e3eb52cfb3470fc99165ab6f5ce35ec38e1c46d5c0dcf03e979b4047",
+    "50": "f2bc37500fc0675f6fde8be564476ccd214c2116a96fd53da65f17ebc6103ffa",
+    "51": "2e201fa80b543b29c5750459d13cc71a4468b6197b6f2b8b9837b85903a0f565",
+    "52": "4b43a17a06026cf4bedb7b9b11108ee30104d09d9c60f0ff78fdb41d55c41eba",
+    "53": "df6ab9f8bfaf34059418a7b10966357bace894ea703c858bf151c532be126782",
+    "54": "d1b123be016c4ea205400f13582508e3c9212e145d668a4d32c21d71e6192c26",
+    "55": "4bf695519bc2a180a3e8fa27c6b2116a9e8597e39da13e9ed34c51207c2c3cb7",
+    "56": "6a070069f2f6aa0a461d5fa187a10da29e9716f6d8de9a7cc1b1ed3f685f673e",
+    "57": "5b5780f67b685eaf958a759cdd031832938ea455a4902ccce1039f60f41b58f8",
+    "58": "e60e2c1d42dd99f3882469c5c84dcada69e1a808cab56d74b14c29e46fc551ba",
+    "59": "42b17b9aedbf0d410607d224089ccdf7ea1d536c3c18c4e38b5a315432f28740",
+    "60": "b3d58cedca9a74179dd46b89224205e1a673d7ac21a0357d9a370b2bb3d175c8",
+    "61": "c8ca39836fa3fe21bd0d46ab575925efd4e448f12fad09c675ecad021eec09ef",
+    "62": "55fd60ee8e7f9b417b74f4ab2520c55946cb70a5ab36529830668d986a74f5d1",
+    "63": "0d4d5e261165244d2a0992f59c5fd7a9cb8341c1f76aefa6b4c0b24ab96604c2",
+    "64": "76e61f63f1029b374a106dbeaa8ad6ae0292f9a00391823614b658f43c43ddc2",
+    "65": "d9f4b9cad67893f424080b2f6cb81d7de21c17ed556c9f46d707b35929705271"
+   },
+   "note": "Checked by auditors 21 and 22"
+  }
+ },
+ "3": {
+  "continuity": {
+   "evidence": [
+    "reader-reports/reader-11-arc-3-continuity.md"
+   ],
+   "text": null,
+   "note": "Done on earlier wording. Chapters have changed since"
+  },
+  "development": {
+   "evidence": [
+    "reader-reports/reader-12-arc-3-development.md"
+   ],
+   "text": null,
+   "note": "Done on earlier wording. Chapters have changed since"
+  },
+  "cold": {
+   "evidence": [
+    "reader-reports/reader-10-arc-3-cold.md"
+   ],
+   "text": null,
+   "note": "Done on earlier wording. Chapters have changed since"
+  },
+  "character": {
+   "evidence": [],
+   "text": null,
+   "note": "Never done as a review of its own"
+  },
+  "read-through": {
+   "evidence": [
+    "reader-reports/reader-28.md"
+   ],
+   "text": null,
+   "note": "Reader 28 read 66 to 100 in order. A few lines have changed since, so it is not on the current text"
+  },
+  "state update": {
+   "evidence": [
+    "../08-CONTINUITY/ARC-03-STATE.md"
+   ],
+   "text": {
+    "66": "94eec55b715f45a18d0e7589933ec704d593830c0cc1f5d19f955f58dfca709c",
+    "67": "9f4afcc3ece10eb134ace46f34d70a036667ef699fc85fd204183bdf440ed5b9",
+    "68": "e5bb359187964d5c5ffaba4a1f79c9478ec930682d9eb442e50092c02dd67ad6",
+    "69": "0e17023e69efaa83c9d601432f3d559589f0887ec5121286072f72456d5c0f4a",
+    "70": "e710680a3f173b36f0df5559c6bec6f6d9bd909ced9ea1c84d0496d4b8125877",
+    "71": "14fea9190273f93e221c3351a6d71a380fa02979ce4c1ecbdd475caed55f0ac7",
+    "72": "baeec6e6fab621478d839807d36d8f78e924b0eadd2b4093dfabb3f97bcff24b",
+    "73": "ff6d83c39122133431d6a81cfa9693099d4c19753e9f14625e491d5e8bacaa6f",
+    "74": "ae5384e005d541a4c2ffb90fb3eabe8de1b05ac74c677771c42a3cc8c8871c44",
+    "75": "66d995daee717ea7bfc04ad959ef103a7deffd11cbe5b8416f97673df382dcda",
+    "76": "e7211ca0665a3b8305cc364b83c23da8dc107cf516fb139ea6d7ea322d83e0a9",
+    "77": "43a4c0ff2e1f2f974cbb61252eff4930f6d5761a8e476b9f342159ee0e851f79",
+    "78": "6e8b3af86269251a4857813bf7b91c9b6943d3a1ece78dee00ae1ed12d1f6b7a",
+    "79": "1b3512f97c2874f8a786a1afbcc9a63c6481e18bcac6f7586e8b85028e0f9f37",
+    "80": "3e3361c8601d2ae413090a87786dd03304ec25b172a61f8b7a16b0ae75053fa5",
+    "81": "4f4cfa5230c926498a78eba3a55b4924c5a34a7ad51961c3a43153e3867d74b8",
+    "82": "268166401b1c2fc28fd7c985f4d6d75afa0e8b235b17cf7918d3fbb3324efad6",
+    "83": "46b0c8faa2aafaa2a222d6164d54f5f7e39a45707e8a9ebc5c9dc7a500dfd40f",
+    "84": "7e3e616f060aca63b0dcbbdcf8216c858c990a5d6b63a81baa3a9f6aa45e50d9",
+    "85": "f7c1b3a77a4296f848568da5b542c481ee05d2a52864ef8af08dd11896e663ce",
+    "86": "eba5eb6914b89c97d096b9a3043045a279ee25c66fd8634da81a825ad5bd7799",
+    "87": "9124ceb5a8c50f883257e17fd7f4b44b618e88ef368a2710d217d1e60fb13871",
+    "88": "a6df962db93364ea791d09741d6d5eea57f10876e41938de0cf2d65be8dab033",
+    "89": "474ba7562e045510ad2a772451e8e6183ace7e63eb9c23ef989be5bddf0f6d51",
+    "90": "91afeb38f56ef6a4fb31ff57b6446dace9a8e75cb45cd7c40507fa1c76c33c97",
+    "91": "2018e6d9922248bf6a6012aaeb57dbd4d45e68b476febdc1f67862f101cbb785",
+    "92": "3079606890e965204cc3561a61bbf47c1d532976e5938e0ba94ddeb8939db075",
+    "93": "c90d669093dfb85b55116cb643aa6a9fa408da0ef6b01dc8aa0731e64c00a371",
+    "94": "1f7b0aee04c4b29b4a12cb591d043be1e7343e880b3706c9357e8d701dacc1f6",
+    "95": "a073e367c64e3fe98e710eca77970c6ed0dfe97d5dd6a59038ebf66cc605e7cd",
+    "96": "b1dd03d4ae4456ad752596b44119e746dbdc4e5adc18579088383413e09055b0",
+    "97": "00f9eb07d829a792d322eb9d79b1696a9be653a80efc5b1f5be1d1ef70eac363",
+    "98": "ff172b6f069cf1b337c1fab6c6c56be0fa70786f5aef41f732341280b92b2d47",
+    "99": "bc53af2cb58018694ec015709484d73dc85a69146cd302ece92bd2e522d560b0",
+    "100": "ae1e58ceee68fe070c63cd625e6f13b741fb3c376c8bab9d2d5e3c464a2349bf"
+   },
+   "note": "Checked by auditors 21 and 22"
+  }
+ }
+}

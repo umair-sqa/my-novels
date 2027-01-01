@@ -4,7 +4,7 @@
 
 Sakura took his pulse before the sun was up, kneeling on the packed dirt floor of the stone hut with two fingers on his wrist and the lamp turned low.
 
-Fifty-eight. Steady. Too slow for a man his size who had slept badly, and she knew he had slept badly, because she had heard the cot creak every hour through the wall of the stable.
+Fifty-eight. Steady. Too slow for a man his size who had slept badly, and she knew he had slept badly, because every hour on watch outside the hut she had heard the cot creak.
 
 "Breathe in," she said.
 

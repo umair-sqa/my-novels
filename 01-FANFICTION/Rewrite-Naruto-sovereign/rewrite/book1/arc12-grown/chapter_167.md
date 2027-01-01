@@ -8,7 +8,7 @@ Outside, June midday baked Kōgetsu, while inside, the cold store held its breat
 
 Wet stone. Fish oil. Milk gone almost to cream in the near troughs. Kaito worked barefoot on the packed earth because boots slipped on the melt. Cold through his soles told him when a block had sat too long and gone soft at the edges.
 
-He stacked ice in the far bay. Each block came off the sled with a grunt and a scrape. He set them in a wall two men high, seams tight, cloth pads between the layers so the freeze would leave each block free to move later. His forearms ached in a clean line. Work ache. Useful ache.
+He stacked ice in the far bay. Each block came off the sled with a grunt and a scrape. He set them in a wall a hand above his head, seams tight, cloth pads between the layers so the freeze would leave each block free to move later. His forearms ached in a clean line. Work ache. Useful ache.
 
 Hisame had left a chalk mark on the prop: morning draw done, far trough for Mina, leave the fish row until the salt ran. Kaito read chalk before he read faces. He left the fish alone.
 
@@ -74,9 +74,9 @@ Kaito felt it in his soles first, a wrong lean, then in the air as cold weight d
 
 He did not build a plan in words.
 
-Bone punched up through the skin of his left forearm in a flat pale plate, wide as a serving board, edges ridged where it left him. Pain came bright and local. He got the plate under the falling course with both the arm and the plate together. Ice hit ivory. The sound was a dull crack that filled the cold store end to end.
+Bone punched up through the skin of his left forearm in a flat pale plate, wide as a serving board, edges ridged where it left him. Pain came bright and local. He braced his left elbow in his right hand and caught the falling course on the plate. Ice hit ivory. The sound was a dull crack that filled the cold store end to end.
 
-The stack stopped. One block split and shed a wet corner onto the packed earth. The rest held against the plate. Kaito's shoulder shook. His teeth closed. He shoved the weight back into the wall with his whole body and kicked the stool aside so he could brace his bare heel on the lower course.
+The stack stopped. One block split and shed a wet corner onto the packed earth. The rest held against the plate. Kaito's shoulder shook. His teeth closed. He braced one bare heel against the lower course, kept his other foot planted on the stool and shoved the weight back into the wall.
 
 "Move," he told the boy.
 
@@ -100,7 +100,7 @@ Kaito strewed grit along the base until the slick went dull. He sent the childre
 
 Natsu stayed.
 
-He stood at the bench with Okabe's count open on the slate, the page headed in that careful Iron-taught hand he had learned for the living. Names. Ages. Places. Marks for births and for people who came in from other roads. He wet the brush from the little cup at his hip.
+He stood at the bench with a copy of Okabe's count on the slate, the columns headed in that careful Iron-taught hand he had learned for the living. Names. Ages. Places. Marks for births and for people who came in from other roads. He wet the brush from the little cup at his hip.
 
 Kaito wiped his palms on a cloth. The left sleeve clung. He left it alone. He checked the wall one more time with his right palm and found it true.
 
@@ -116,7 +116,7 @@ Kaito's jaw set. "Forget the plate."
 
 "I keep work," Natsu said. "I write work."
 
-He came down off the grit and halted across the bench from him. Water ran from his hair into his collar. He kept his left arm turned a little behind his hip, sleeve tugged to the wrist bone.
+Kaito came down off the grit and halted across the bench from him. Water ran from his hair into his collar. He kept his left arm turned a little behind his hip, sleeve tugged to the wrist bone.
 
 "People write bones down," he said. "Then other people come with ledgers. You know that."
 
@@ -142,10 +142,10 @@ From the lane came the slap of a bucket at the wells and a woman's call for a ch
 
 He checked the chalk on the prop again. Morning draw done. Far trough for Mina. Fish row waiting on salt. The chalk marks held. Only his sleeve had changed.
 
-He rolled his left shoulder once, testing the joint under cloth. The plate had gone back where it lived. The skin over it was tight and still hot. He could hide that. He had been hiding that since he was small enough to fit in a sleeve for a joke.
+He rolled his left shoulder once, testing the joint. The plate had gone back where it lived. The skin over it was tight and still hot. He could hide that. He had been hiding that since he was small enough to fit in a sleeve for a joke.
 
-Natsu bent over the count of the living.
+Natsu bent over the slate.
 
-He wrote a line. Kaito caught the shape of his own name in the wet black at the rim of his vision, and beside it a short note he could guess without reading: bone, plate, cold store, child. His brush lifted. He turned his head and held his gaze for a long breath, slate angled between them, ink still shining.
+He wrote a line. Kaito caught the shape of his own name in the wet black at the rim of his vision, and beside it a short note he could guess without reading: bone, plate, cold store, child. Natsu lifted his brush. He turned his head and held Kaito's gaze for a long breath, slate angled between them, ink still shining.
 
 Then he drew a hard stroke through the line until the words drowned under the cross, and he pressed the blot flat with a scrap of cloth so it would not bleed into the names that were allowed to stay.

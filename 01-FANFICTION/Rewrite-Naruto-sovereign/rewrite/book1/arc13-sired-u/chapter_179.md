@@ -1,6 +1,6 @@
 # Chapter 179: Escort
 
-*Mid October, year eleven. The guard yard, Kōgetsu.*
+*24 October, year eleven. The guard yard, Kōgetsu.*
 
 ---
 
@@ -36,7 +36,7 @@ Boots came up the south path. Shinjirō walked in front, his gray beard clipped 
 
 Shinjirō stopped at the chalk line.
 
-"First light?"
+"Tomorrow at first light?"
 
 "First light," Akane said.
 
@@ -48,7 +48,7 @@ Tadao eyed the tally board hanging off the rack. "Five around her, then."
 
 "Shinjirō, Hisame, the two of you, and me," Akane said. "Nobody extra."
 
-Gravel crunched hard on the upper lane. Every head turned before Akane moved a heel.
+The bench-house bell called them up the lane to collect the packet.
 
 ---
 
@@ -108,9 +108,9 @@ Then he drew the boot back inside the line.
 
 Kenzō glanced down at the scuffed chalk outside the line. "I'm still counting the bootprint."
 
-He turned and came up the gravel again and slammed the pack against the porch rail hard enough to rattle the shutter hook.
+Sasuke turned and came up the gravel again and slammed the pack against the porch rail hard enough to rattle the shutter hook.
 
-"Two weeks," he said to Akane. A thin red rim with pale rings came up in both his eyes before he blinked it down. "If Mist lays one hand on her, or on him, clause nine can burn."
+"Three weeks," he said to Akane. A thin red rim with pale rings came up in both his eyes before he blinked it down. "If Mist lays one hand on her, or on him, clause nine can burn."
 
 "We bring them home," Akane said.
 
@@ -202,7 +202,7 @@ Hisame was there with the crock. She wrung a hot rag hard over Suzu's knuckles u
 
 "Enough," Akane said.
 
-Suzu wiped her mouth on her wet cuff. She braced one palm on the siding, pushed herself upright on shaking knees, and bent for the stick.
+Suzu wiped her mouth on her wet cuff. She braced one palm on the siding, pushed herself upright on shaking knees, and looked back at the stick five steps away. Akane fetched it and laid it across her palms.
 
 "Again."
 
