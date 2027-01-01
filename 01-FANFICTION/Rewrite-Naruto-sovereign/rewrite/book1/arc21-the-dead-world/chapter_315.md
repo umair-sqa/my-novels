@@ -46,7 +46,7 @@ He was sitting in the empty town on the doorstep of a house, as he often was, wi
 
 "You knew they were there."
 
-"I read them, the first time I came." He stood up, slowly, dusting the back of his robe. "That was a long while ago. I'd forgotten until I saw your face."
+"I read one of them, the first time I came." He stood up, slowly, dusting the back of his robe. "That was a long while ago. I'd forgotten until I saw your face."
 
 She took him back to the library and gave him the lamp, and he crouched over the tablet she had left on the blanket and held the light low beside its edge.
 
@@ -64,7 +64,7 @@ He tapped the stone. "Ripe. Eaten." He touched one of the deep cuts with the tip
 
 "Did you notice?"
 
-"Never, then. We didn't read the edges. We never do." He lifted one shoulder. "There's nothing on the edges of a field."
+"I did. I read one, and put it back on its shelf, and went out to eat with the others." He lifted one shoulder. "Nobody asked what had kept me. We never look at the edges. There's nothing on the edges of a field."
 
 Kirie looked along the shelves into the dark. She couldn't see the end of them.
 

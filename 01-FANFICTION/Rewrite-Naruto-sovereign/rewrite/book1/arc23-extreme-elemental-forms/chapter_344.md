@@ -82,7 +82,7 @@ Shun had watched those mornings too, from the fence, without being asked: Akane 
 
 He could hear it on her now. Her chakra was the steady low hum it always was, the sound of a woman with her hand on a door. Under it, each time she breathed in, something else came up out of the plain into her. Something hot.
 
-The Red skin of chakra came up over her slowly. It ran down her arms and over her hands and stopped at the wrists, where Shun had seen it stop a thousand times on the drill yard. She held it there.
+The skin of chakra came up over her slowly, head to foot, thin as breath on a window. The color came into it last, a red light that woke in her hands and stopped at the wrists, where Shun had seen it stop a thousand times on the drill yard. She held it there.
 
 "Feel anything?" she said, without turning round.
 
@@ -92,7 +92,7 @@ Her head came round, one eyebrow up.
 
 "It's a sound," he said. "It went up. When you breathed in. Like a dog when somebody it knows comes to the gate."
 
-Akane looked back out at the plain. The skin on her arms brightened from red toward orange and dimmed again, slowly, three times. Then she let it go.
+Akane looked back out at the plain. The light on her hands brightened from red toward orange and dimmed again, slowly, three times. Then she let it go.
 
 "Later," she said. "We have company."
 
@@ -162,7 +162,7 @@ To him. Or to the ground under him.
 
 "Shun!"
 
-Akane had him by the collar. He opened his eyes. She was right in front of him, the Red skin up over her arms to the elbow without her seeming to know it, her face streaked with ash, her eyes red and turning.
+Akane had him by the collar. He opened his eyes. She was right in front of him, the red light burning on her hands without her seeming to know it, her face streaked with ash, her eyes red and turning.
 
 "It's the mother," Shun said. His voice came out strange. "The pack. They were never the thing. She's under us. She's been asleep, and the ring woke her, and she's coming up."
 

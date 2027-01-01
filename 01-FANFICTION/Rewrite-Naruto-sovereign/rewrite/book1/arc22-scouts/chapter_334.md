@@ -132,7 +132,7 @@ Nobody said anything for a while.
 
 "Sooner is everything," said Shikamaru. "Sooner means the children are in the cellars before the sky opens. Sooner means the line's standing when they land and not still pulling its boots on. Sooner means Naruto and Sasuke are already there."
 
-"And who pays for it?" said Kurotsuchi. She had sat down again, and her voice had gone dry and practical. "Twelve houses on twelve rocks in the dark. Sensors to sit in them in shifts. Food carried up. Water. Air, if there isn't any. Stone hasn't got that kind of money and neither has anybody else at this table."
+"And who pays for it?" said Kurotsuchi. She had folded her arms, and her voice had gone dry and practical. "Twelve houses on twelve rocks in the dark. Sensors to sit in them in shifts. Food carried up. Water. Air, if there isn't any. Stone hasn't got that kind of money and neither has anybody else at this table."
 
 "Mist has shipwrights," said Chōjūrō. "Who've built for the sea since before any of us were born. A house with no air in it is only a ship that stays still."
 
@@ -156,7 +156,7 @@ He hadn't said anything since he counted the room. He sat in the second row, at 
 
 Shikamaru turned to Ishiki.
 
-The monk thought about it for a moment. Then he lifted one bandaged hand and pointed, very gently, not at the ceiling but past it, up and to the east, toward where the moon would rise that night behind the rain.
+The monk thought about it for a moment. Then he lifted one bandaged hand and pointed, very gently, not at the ceiling but past it, up and to the east, toward where the moon came up at night behind those hills.
 
 "From there," said Ishiki. "He came from there. He said the sea is very calm on that side."
 

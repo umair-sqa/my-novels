@@ -1,6 +1,6 @@
 # Chapter 346: Glacier
 
-*11 to 18 September, year fourteen. Saltglass, the salt island that drifts on Mist's green sea world: the new south quay at first light, then the outer bay, then the ice sheds.*
+*17 to 25 September, year fourteen. Saltglass, the salt island that drifts on Mist's green sea world: the new south quay at first light, then the outer bay, then the ice sheds.*
 
 The scar from Hisame's shoulder to her hip had healed pink and tight, and on cold mornings it pulled.
 
@@ -56,7 +56,7 @@ She sat down on the bench outside the long shed, as she had once sat outside the
 
 "And?"
 
-"They'll go for the ships." Hisame held her cup in both hands, the good one and the bad one. "When the ships go out past the shoal line tomorrow, where the water's deep. They'll come together out there. Eleven pieces of it, maybe more by morning. Enough to take one ship. Maybe two."
+"They'll go for the ships." Hisame held her cup in both hands, the good one and the bad one. "When the ships go out past the shoal line tomorrow, where the water's deep. They'll come together out there. Nine pieces of it. Fewer by morning, and bigger. Enough to take one ship. Maybe two."
 
 Mei drank her tea and said nothing for a while.
 
@@ -70,7 +70,7 @@ Hisame was quiet.
 
 On the land in May, she had watched Suzu come back from Greenreach with ice on her arms that didn't melt.
 
-Rime. She had watched Naruto teach her the breathing on the root ground, and Suzu teach it to her afterward, on the cold world, in the ice sheds, every evening for four months. Breathe down. Breathe the place in.
+Rime. She had watched Naruto teach her the breathing on the root ground, and Suzu teach it to her afterward, on the cold world at first and then here behind the ice sheds, every evening for four months. Breathe down. Breathe the place in.
 
 She had felt it come into her each time, the cold of the cold world, and run up her arms in a skin of ice. And each time she had felt something else under it, much bigger, waiting.
 
@@ -102,7 +102,7 @@ She let it come. It went up her wrists and her forearms, white, and over her elb
 
 She heard it before she turned. A soft sound, like a tide going out over sand. Behind the boat, between them and the quay, the water in the outer bay had begun to move.
 
-It moved in eleven places at once. Eleven green patches came out from under the pilings and the moored hulls and slid across the bay toward each other, faster than any current. They met in the middle. They ran together. The water there humped up, slow and smooth and clear, a long green back as wide as two ships.
+It moved in nine places at once. Nine green patches came out from under the pilings and the moored hulls and slid across the bay toward each other, faster than any current. They met in the middle. They ran together. The water there humped up, slow and smooth and clear, a long green back as wide as two ships.
 
 It knew they were out here. It was coming to see.
 

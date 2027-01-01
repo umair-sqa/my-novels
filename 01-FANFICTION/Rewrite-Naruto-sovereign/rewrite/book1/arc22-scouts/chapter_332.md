@@ -138,7 +138,7 @@ He went round to the other side, step by step, and did the left one.
 
 Momoshiki watched him do it. The young face was close to the ground and the ringed eyes in it were fixed on Madara's, and something came and went in them that Madara had seen in a great many faces, long ago, in the old war, at the end of a long day.
 
-"You're Uchiha," said Momoshiki. His voice was a thread. "The old one. Ishiki's book has your name in it too."
+"You're Uchiha," said Momoshiki. His voice was a thread. "The old one. They've got you written down too. I read it."
 
 "I'd think so," said Madara.
 

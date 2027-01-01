@@ -94,7 +94,7 @@ Okabe wrote it in his own book, under the date. *First square, near the town. On
 
 In the afternoon they measured a row.
 
-Sasuke went with them, and Ishiki, and four of the Whites with the cord. They walked it end to end, laying the cord out and pegging it and lifting it and laying it again, and Natsu counted the lengths aloud. The sun didn't move. Okabe had read that in Kirie's notes, too. A dead world kept a dead sky, gray and even, with no shadow under anything.
+Sasuke went with them, and Ishiki, and four of the Whites with the cord. They walked it end to end, laying the cord out and pegging it and lifting it and laying it again, and Natsu counted the lengths aloud. The light didn't move. Okabe had read that in Kirie's notes, too. A dead world kept a dead sky, gray and even, with no shadow under anything.
 
 The row ran eleven thousand paces before it stopped at a ditch of bare earth. Past the ditch the next field began.
 
@@ -184,7 +184,7 @@ The monk turned his soft brown eyes up from the coals.
 
 "Is it?" said Okabe. "Big, for one of yours? Or ordinary?"
 
-Ishiki thought about it with every sign of honesty. He scratched the side of his bare foot, where the cuts from the paving had closed into thin dark lines.
+Ishiki thought about it with every sign of honesty. He scratched the side of his bare foot, where the cuts from the plain had closed into thin dark lines.
 
 "It's a middling field," he said. "There are larger. The Ten keep the larger ones close to home."
 

@@ -98,7 +98,7 @@ He thought about Kirie at the table in the archive with her brush, copying names
 
 Momoshiki blinked.
 
-"I have a room," said Ishiki. "In a farmer's house. It's small. The window looks over the yard." He folded his brown hands in front of him. "I'm not coming home. I don't think I have one there. I think I have one here."
+"I have a room," said Ishiki. "In a clerk's house. It's small. The window looks over the yard." He folded his brown hands in front of him. "I'm not coming home. I don't think I have one there. I think I have one here."
 
 ---
 

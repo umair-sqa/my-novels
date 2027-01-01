@@ -44,7 +44,7 @@ Kurotsuchi said that Stone's sky was Stone's sky and she'd like to see somebody 
 
 The Raikage said nothing for a long time and then said, very loudly, that Cloud wanted its own stones, with its own crews, under its own flag, and he didn't care who owned the sky so long as Cloud owned some of it.
 
-Gaara, who had come in person for once, said nothing at all. He sat very upright with his hands folded and listened to every word.
+Gaara, who had come straight in from Sand with the road still on his boots, said nothing at all. He sat very upright with his hands folded and listened to every word.
 
 Minato sat for the Leaf. He said, quietly, that the Leaf would follow the Council.
 

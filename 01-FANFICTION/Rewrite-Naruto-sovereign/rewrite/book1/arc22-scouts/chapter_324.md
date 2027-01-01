@@ -142,9 +142,9 @@ It was full dark by the time he came back through the last of the small bays int
 
 The night clerk was asleep again with his chin in his hand. Shikamaru was not asleep. He sat on his cot with his back against the wall and a cold cup of tea, and he looked up when Toki came in.
 
-"Ten," said Toki.
+"Nine," said Toki.
 
-"Ten." Shikamaru made a mark. "Saltglass?"
+"Nine." Shikamaru made a mark. "Saltglass?"
 
 "Mist locks their ring at dusk. Chōjūrō's rule, since the Tide." Toki lowered himself onto the foot of the cot. His legs were shaking a little now, at last, in the big muscles above the knees. "The harbor master opens it at first light. Never a minute before. For nobody."
 
@@ -182,4 +182,4 @@ The smell came through first. Salt, and wet, and under them something thick and 
 
 Then the light from the other side, which should have been gray dawn over a gray sea, and was orange.
 
-Toki stepped through onto the boat landing at Saltglass with the last sheet still in his coat, an hour too late to hand it to anyone.
+Toki stepped through onto the boat landing at Saltglass with the last sheet still in his coat, a few breaths too late to hand it to anyone.

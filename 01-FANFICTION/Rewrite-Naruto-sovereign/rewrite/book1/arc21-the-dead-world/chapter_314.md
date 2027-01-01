@@ -6,7 +6,7 @@ Chōjūrō had read Okabe's paper on the boat home from the shipyards, and then 
 
 The number was not wrong. Okabe didn't write wrong numbers.
 
-So on the third day of the new year he stood in the Gate Hall in the dark with nine other people who governed most of the living world, and waited for a thirty-year-old man with ringed eyes to open a door into a dead one.
+So on the third day of the new year he stood in the Gate Hall in the dark with nine other people who governed most of the living world, and waited for a man of not quite thirty, with ringed eyes, to open a door into a dead one.
 
 The Raikage was stamping his feet. Kurotsuchi had her arms folded and her chin down in her collar. Gaara stood very still, with sand moving restlessly inside his gourd.
 
@@ -90,7 +90,7 @@ Chōjūrō stood up. His knees had gone stiff from the cold ground, and his head
 
 ---
 
-The library floor was bare stone. Okabe had sent ten chairs through the day before and set them out himself, in his scarf, in a ring round the charcoal pan, and that was where they sat.
+The library floor was bare stone. Okabe had sent twelve chairs through the day before and set them out himself, in his scarf, in a ring round the charcoal pan, and that was where they sat.
 
 Kenzō sat for the land. Okabe had the end chair, the blue book open across his lap and a second book beside it, new, with plain gray boards. Natsu sat beside him with his brush.
 
@@ -136,7 +136,7 @@ Chōjūrō turned to the monk. "Is he right?"
 
 The monk thought about it, his fingers laced together over his knees.
 
-"Probably," he said. "I don't know everything a husk does. I only ever ate them. I never planted one."
+"Probably," he said. "I don't know everything a husk does. I only ever ate the fruit. I never planted a row."
 
 There was a short silence in the ring of chairs.
 

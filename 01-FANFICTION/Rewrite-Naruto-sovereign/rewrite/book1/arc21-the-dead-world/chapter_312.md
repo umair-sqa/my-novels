@@ -130,7 +130,7 @@ The monk was quiet a long moment.
 
 Kakashi breathed out.
 
-"Three is enough," he said. "Three is more than anybody has now."
+"Three is enough," he said. "Three is more than any of my people have now."
 
 He thought of the Count's ledgers, and the forty years of Uchiha children sold out of the land and into farm towns and ports who never knew what they were. Kirie's returned. They had the blood. Diluted, scattered, but the blood.
 
@@ -138,7 +138,7 @@ He thought of the Count's ledgers, and the forty years of Uchiha children sold o
 
 "Then the door is already half built." The monk's eyes were on him, mild and steady. "For those, a slow method like yours might take them a great deal further than three. In time. If they live long enough." He shrugged his thin shoulders. "I wouldn't know. We never cared to try. We had our own eyes."
 
-"Three is a great deal." The monk tipped his head. "And your young man went dark because you opened the door before the room behind it was built. Build the room first. Then the door. The eye will open itself, when there's somewhere for it to open into."
+He thought for a moment. "And your young man went dark because you opened the door before the room behind it was built. Build the room first. Then the door. The eye will open itself, when there's somewhere for it to open into."
 
 Kakashi stood very still in the dust between the rows.
 

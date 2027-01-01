@@ -32,9 +32,9 @@ She held. She kept her mouth shut and breathed through her nose and let the heat
 
 She let it come. Her eyes stung. The tomoe in them were turning, she could feel them turning, and the plain round her had gone sharp and slow and red.
 
-Her skin of chakra rose, Red, on her arms.
+Her skin of chakra rose, all over her at once.
 
-It rose as it always had, from the hands, a blush of red light that ran up to her wrists. It stopped there. It had stopped there for six years. She had walked a thousand miles of chalk on the drill yard and it had never once gone higher than her wrists.
+The color came into it as it always had, from the hands, a blush of red light that ran up to her wrists. It stopped there. It had stopped there for six years. She had walked a thousand miles of chalk on the drill yard and it had never once gone higher than her wrists.
 
 She breathed in. The plain breathed into her.
 
@@ -54,7 +54,7 @@ She was good at it because it was how she had breathed in the lab. Up. Out. Up. 
 
 She danced it now.
 
-She lifted her right foot and set it down and the heat rose through her leg. She turned her hips and it rose through her belly. She brought her arms up from her sides, palms in, slow, past her chest, past her face, over her head, and the heat went up through her and out of her hands, and the skin of chakra went with it.
+She lifted her right foot and set it down and the heat rose through her leg. She turned her hips and it rose through her belly. She brought her arms up from her sides, palms in, slow, past her chest, past her face, over her head, and the heat went up through her and out of her hands, and the red light went with it.
 
 It went up her arms. It went over her shoulders and down her back and across her chest and up her throat. Where it went it changed. The red went deep, and then it went orange, and then it lit.
 
@@ -140,7 +140,7 @@ Then she put one huge paw down, very carefully, a long stride from the line, on 
 
 ---
 
-They brought her through the ring at sundown on the plain, which was dusk in Kōgetsu. Sasuke was at the frame. He caught her as she came through, and she felt his hand go stiff where it touched the last of the coat, and then he held on anyway.
+They brought her through the ring at dusk by Kōgetsu's clock, with the red sun on the plain exactly where it had been that morning. Sasuke was at the frame. He caught her as she came through, and she felt his hand go stiff where it touched the last of the coat, and then he held on anyway.
 
 Ryota had a cup of cold water at her mouth before she had even settled. She couldn't swallow it. It ran out over her chin.
 

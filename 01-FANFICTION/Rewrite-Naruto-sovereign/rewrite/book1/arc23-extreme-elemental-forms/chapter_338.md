@@ -6,7 +6,9 @@
 
 At first light on the root ground, the first day, Naruto made her sit.
 
-He chose the place himself. He walked her out past the barley and the fence and the line of moon stones to a patch of low turf by the ford where the ground rose a little, and he kicked off his sandals and stood on it barefoot with his eyes half shut, and moved two steps left, and stood again.
+He chose the place himself. He walked her out past the barley and the fence and the line of moon stones to a patch of low turf by the ford where the ground rose, a few paces upstream of the bull's mound.
+
+There were three green shoots on the mound now, and somebody had put a string round them on pegs so the calf wouldn't eat them. Naruto kicked off his sandals and stood on the turf barefoot with his eyes half shut, and moved two steps left, and stood again.
 
 "Here," he said. "Sit."
 

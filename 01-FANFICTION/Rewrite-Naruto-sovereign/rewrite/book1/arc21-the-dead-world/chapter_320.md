@@ -1,6 +1,6 @@
 # Chapter 320: Warm
 
-*19 March, year fourteen, ten at night by Okabe's clock. The rows of the dead world from the river houses outward, one lamp, one man, and a row in the middle field that he had walked eleven times before.*
+*19 March, year fourteen, ten at night by Okabe's clock. The rows of the dead world from the river houses outward, one lamp, one man, and a row in the middle field that he had walked five times before.*
 
 On his way out of the watch room he touched the jar.
 
@@ -60,7 +60,7 @@ One, two, three. The roots were dry and cold and ridged under his fingers, like 
 
 Halfway to the middle field he stopped, as he usually did, at the crate.
 
-He had carried it out here on the eighth and set it at the side of the lane where a dry gully crossed under the rows, so that he had something to sit on that wasn't the ground. He sat on it now with the lamp between his boots, and took a rice cake out of his pocket, and ate it slowly.
+He had carried it out here on the twelfth and set it at the side of the lane where a dry gully crossed under the rows, so that he had something to sit on that wasn't the ground. He sat on it now with the lamp between his boots, and took a rice cake out of his pocket, and ate it slowly.
 
 The gully ran away to his left, under the cradles, a long shallow trough in the gray earth with rounded stones in the bottom of it. He had found it on his third night. He had walked along it for a while, out of the rows, holding the lamp low.
 
@@ -78,7 +78,7 @@ Toma stopped at the corner and held the lamp low over the dust.
 
 His own prints from three nights ago. Haru's and Noriko's from the night before that, the toes of Noriko's boots turned in a little as they always were. The Whites' from December, faint now, filled in with their own dust. Okabe's square-toed boots.
 
-Nothing narrow. Nothing pulled up. He walked along the square to the corner where Chōjūrō had found it, and the stake was where Sasuke had put it back, and the red cloth was tied on it again, and the dust round it lay just as he had left it last night.
+Nothing narrow. Nothing pulled up. He walked along the square to the corner where Chōjūrō had found it, and the stake was where Sasuke had put it back, and the red cloth was tied on it again, and the dust round it lay just as he had left it.
 
 He re-chalked the corner. He did it every time he passed. It was the sort of job you did whether it needed doing or not, so that you'd notice on the night it did.
 
@@ -86,7 +86,7 @@ Then he went on along the next row, the one that ran out from the square's far e
 
 ---
 
-He had walked this row eleven times. He knew it by now, more or less, as you come to know a stretch of bank.
+He had walked this row five times. He knew it by now, more or less, as you come to know a stretch of bank.
 
 There was a cradle about thirty in where the root had grown crooked and stuck out into the lane, and he always stepped round it. There was one further on, torn open, the split root gray and brittle, that had a scatter of old dust in it shaped like a lying-down body. Past that there was a long run of empties, and then three full ones close together.
 
@@ -112,7 +112,7 @@ A husk lay inside, like the others. It lay curled up, small, hands folded under 
 
 It looked exactly like all the others.
 
-He stood there with the lamp held out and his heart going hard and slow under his coat, and thought about Sasuke's order. *Don't follow anything. Come back, shut the door, send word.* And about the Council's law that Okabe had written out eight times and Natsu had copied: *nobody touches, moves, covers, wakes or takes a husk.*
+He stood there with the lamp held out and his heart going hard and slow under his coat, and thought about Sasuke's order. *Don't follow anything. Come back, shut the door, send word.* And about the Council's law that Okabe had drafted and Natsu had written out eight times: *nobody touches, moves, covers, wakes or takes a husk.*
 
 He hadn't touched it. He wouldn't touch it. His fingers had only ever gone on the root, the same as every night, never on what lay in it.
 

@@ -1,6 +1,6 @@
 # Chapter 351: The Bill
 
-*10 to 20 November, year fourteen. The Gate Hall's newest bay, and the long white infirmary at the foot of its hill, through ten days of first frost.*
+*10 to 19 November, year fourteen. The Gate Hall's newest bay, and the long white infirmary at the foot of its hill, through ten days of first frost.*
 
 Sakura had been sitting on an upturned crate in the eleventh bay since a little after noon.
 
@@ -18,7 +18,7 @@ Neither had she.
 
 They came back at ten minutes to two in the morning.
 
-Minato went. There was no sound, only the place on the floor where he had been sitting, and a little frost. Sakura stood up so fast the crate went over.
+Five of Minato's six marks had gone down with the ice. The last had drifted off on a floe, and for thirteen hours nobody had touched it. Now his head came up. "Somebody's got hold of it," he said, and went. There was no sound, only the place on the floor where he had been sitting, and a little frost. Sakura stood up so fast the crate went over.
 
 He was back almost at once. He had a man under each arm, and he set them down on the cold stone of the bay very carefully, and stepped back.
 
@@ -202,11 +202,11 @@ Sakura got up and stood between them. There was no deciding in it. She was simpl
 
 Madara's eyes moved to her and stayed for a moment. His face did nothing.
 
-"Medic," he said. "I've seen this once. I want to know if it's the same."
+"Medic," he said. "I've read about this once. I want to know if it's the same."
 
 "Where?"
 
-"On the old man who gave the boy his gift. At the very end." He held her gaze and did not blink.
+"On the stone under my clan's shrine. The old man who gave the boy his gift cut it himself, at the very end, with the hand he had left." He held her gaze and did not blink.
 
 Sakura stood aside.
 

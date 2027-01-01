@@ -12,7 +12,7 @@ He opened the door on Noriko of the watch. She had come straight from the bay. T
 
 "When?"
 
-"Ten last night by the clock. He walked back, shut the door and wrote it out. Kirie sent me at four." She swallowed. "She said the jar's changed too."
+"Ten last night by the clock. He walked back, shut the door and wrote it out. The bay only opens from this side, at four, for the change of watch. I was standing at it." She swallowed. "The jar's changed too."
 
 Sasuke reached behind the door for his coat.
 
@@ -34,7 +34,7 @@ He took it down. Even through the glass he could feel it. The black chip lay at 
 
 "When?" he said.
 
-"Between one and two." Kirie turned the book round so he could read it. Toma's hand, then hers. *Ten, found warm, row 214 of the middle field, cradle 63. Did not touch it. Hand held over the face. Heat steady.* Below that, in Kirie's thin quick brush: *Half past one, jar warmer. All six of us felt it. Noriko sent at four.*
+"Between one and two." Kirie turned the book round so he could read it. Toma's hand, then hers. *Ten, found warm, row 214 of the middle field, cradle 63. Did not touch it. Hand held over the face. Heat steady.* Below that, in Kirie's thin quick brush: *Half past one, jar warmer. All six of us felt it. Noriko at the bay, waiting for it to open.*
 
 "It's still going up," said Toma. "A little. I put my hand on it every half hour."
 
@@ -44,7 +44,7 @@ Sasuke set the jar back on the shelf. "Show me."
 
 They went out past the river houses, the three of them, with one lamp.
 
-The barley Naruto had planted in the sage soil stood knee high now in the square, and its heads had gone pale and heavy. Nothing else had color. Past the last of the houses the rows began, and the lamp carried a small yellow room of light that moved along with them through the gray.
+Half of Naruto's barley was cut. What was left stood knee high in the square, and its heads had gone pale and heavy. Nothing else had color. Past the last of the houses the rows began, and the lamp carried a small yellow room of light that moved along with them through the gray.
 
 Sasuke let his left eye open.
 
@@ -82,7 +82,7 @@ Toma saw it at the same moment. A low noise came out of him.
 
 "I believe you."
 
-The face had nothing in it. Ishiki had told them that on the first night, by the fire on the stump: the tree kept what it drank, and these were the leftovers, bodies grown for a purpose and never finished.
+The face had nothing in it. Ishiki had told Kakashi that in December, in the full rows by the stump, and Kakashi had told the rest of them: the tree kept what it drank, and these were the leftovers, bodies grown for a purpose and never finished.
 
 A curve where a brow should go. A ridge for a nose. Two shallow hollows, smooth as the inside of a spoon, where the eyes would have been if anybody had made eyes.
 
@@ -102,7 +102,7 @@ She already had the book open against her forearm. The brush moved.
 
 "Nobody touches one. Nobody moves one or wakes one." Toma's voice was steady, but he was looking at Sasuke's right hand. "I said it to myself every row last night. Sasuke. Whatever lies in there belongs to somebody."
 
-"There's nobody in there." Sasuke kept his eyes on the line. "Ishiki stood in this row and told us so. The people who lived here are in Kirie's book. This is a lamp somebody else lit, so they can read our field by it."
+"There's nobody in there." Sasuke kept his eyes on the line. "Ishiki stood in these rows and said so. The people who lived here are in Kirie's book. This is a lamp somebody else lit, so they can read our field by it."
 
 "Then send for the Council. Send for Naruto." Kirie had stopped writing. "Send for Ishiki, he'll know what it is."
 
@@ -144,7 +144,7 @@ It was cold. As cold as the root. As cold as everything here.
 
 They walked back without the count. Toma kept the lamp low. At the river houses the pale barley moved a little as they passed, though there was no wind on this world to move it, and Sasuke understood it was only their own bodies going by.
 
-In the watch room Haru had the charcoal going again and had put water on. She looked from one face to the next and said nothing and poured three cups.
+In the watch room Haru had the charcoal going again and had put water on. He looked from one face to the next and said nothing and poured three cups.
 
 Sasuke took the jar down from the shelf.
 
@@ -182,7 +182,7 @@ Sasuke let the question sit. He was thinking of Sakura again, and of the little 
 
 Kirie closed the book. "You'll tell the Council."
 
-"I'll tell Shikamaru first. Then the Council." He went to the door and opened it, and the cold of the library came in round his legs. "Double the rounds. Two at a time from tonight, never one. If anything else in those rows is warm, don't hold your hand over it. Shut the door and send."
+"I'll tell Shikamaru first. Then the Council." He went to the door and opened it, and the cold of the library came in round his legs. "The bay stays open from our side, all night, from now on. Double the rounds. Two at a time, never one. If anything else in those rows is warm, don't hold your hand over it. Shut the door and send."
 
 Toma nodded at his cup.
 

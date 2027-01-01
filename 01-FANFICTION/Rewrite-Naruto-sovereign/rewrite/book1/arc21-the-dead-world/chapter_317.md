@@ -4,7 +4,7 @@
 
 Sakura said no on the twenty-first, in the bench-house sickroom, with her hands on her hips.
 
-"Look at him," she said. "His heart skips. Three weeks ago you carried him through that bay with his lips blue. I am not signing off on him walking further into that than anybody has ever walked." She turned on Madara, who sat on the cot's edge lacing his boots. "And you can stop doing that."
+"Look at him," she said. "His heart skips. Four weeks ago you carried him through that bay with his lips blue. I am not signing off on him walking further into that than anybody has ever walked." She turned on Madara, who sat on the cot's edge lacing his boots. "And you can stop doing that."
 
 Madara finished the lace and tied it.
 
@@ -36,9 +36,9 @@ Madara stopped by the bed and leaned on his stick and looked at the barley for a
 
 He didn't say anything else. He walked on, and Sasuke followed.
 
-Out past the rows, past the stump, past the place where Sasuke had stood with Kirie at the end of December and read *Owed*, the eaters' road went on.
+Out past the rows, past the stump, past the last of the empty cradles and the lanes trodden flat between them, the eaters' road went on.
 
-It was the same road. Broad, flat, its edges ruled straight, black under their feet, running away into a dark without stars. Sasuke had walked it as far as the dead world and no further. Beyond the dead world he had sent a toad, and then a hawk, and neither had come back.
+It was the same road. Broad, flat, its edges ruled straight, black under their feet, running away into a dark without stars. Sasuke had walked it as far as the dead world and no further. Beyond the dead world he had sent a snake, and then a hawk, and neither had come back.
 
 Madara set off along it at his own pace, unhurried, stick tapping.
 

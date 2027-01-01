@@ -116,7 +116,7 @@ He did it again, faster. The crack came after again, further after.
 
 On the third time he thought about Minato's posts.
 
-There was one on the fence at the near corner of the yard, two hundred paces west, with a fresh kunai in it from that morning. Kakashi felt for the seal as Minato had taught him in the clause-nine summer, in a hurry, with the sleepwalkers coming down the north road: the small hook of it in the world, waiting to be pulled on. He found it. He pulled.
+There was one on the fence at the near corner of the yard, two hundred paces west, with a fresh kunai in it from that week. Kakashi felt for the seal as Minato had taught him in the clause-nine summer, in a hurry, with the sleepwalkers coming down the north road: the small hook of it in the world, waiting to be pulled on. He found it. He pulled.
 
 He was at the corner post with his right hand coming down.
 
@@ -186,7 +186,7 @@ He lay still. Every evening the lightning came up the insides of his arms, and h
 
 On the evening of the twenty-eighth Minato brought two cups of tea.
 
-He gave one to Kakashi and took the foot of the bed with the other, and for a while they drank without talking. Outside the window the Reds were doing the shapes on the yard for the Founding Day practice, slow, to the small drum, and the beat came in through the open shutter.
+He gave one to Kakashi and took the foot of the bed with the other, and for a while they drank without talking. Outside the window the Reds were doing the shapes on the yard, as they did at the end of every drill day, slow, to the small drum, and the beat came in through the open shutter.
 
 "Sakura says you're mended," said Minato.
 

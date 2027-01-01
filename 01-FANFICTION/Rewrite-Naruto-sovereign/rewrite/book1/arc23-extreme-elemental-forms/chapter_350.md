@@ -104,7 +104,7 @@ The Susanoo was starting to hurt.
 
 It always hurt. Madara had told him it would, and it did: a pressure behind the eyes first, then in the temples, then a long ache down the back of the neck into the shoulders, where the plates pressed on bone that was his.
 
-In Okabe's yard he had held it for a minute and a little more, and then lain by the woodpile for an hour.
+In Okabe's yard he had held it for a minute and never a breath more, and then lain by the woodpile for an hour.
 
 The Hollow's mouth came round at him.
 

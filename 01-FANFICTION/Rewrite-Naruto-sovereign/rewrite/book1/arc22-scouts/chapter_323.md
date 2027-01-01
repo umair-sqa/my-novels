@@ -38,7 +38,7 @@ Behind them, the bull came out of the trees.
 
 She heard it before she saw it. The long creak of the trees as it pushed between them, the snap of branches, the heavy feet. Then it was in the clearing, wet from the ford, steam rising off its great pale shoulders in the cold. The calf came trotting at its heels. It was half grown now, and its horns had come in short and thick since the summer.
 
-The bull went past the bench-house without looking at any of them. It went through the new barley, the rows they had sown three weeks ago, and stopped at the moon stones, where the grass began.
+The bull went past the bench-house without looking at any of them. It went through the new barley, the rows they had sown in January, and stopped at the moon stones, where the grass began.
 
 It put its head down and faced north.
 

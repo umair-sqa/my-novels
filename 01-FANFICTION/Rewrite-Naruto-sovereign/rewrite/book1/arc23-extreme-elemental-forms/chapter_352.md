@@ -26,7 +26,7 @@ Shikamaru sat in his usual place at the head. He began with Okabe.
 
 Okabe stood up with the gray register in both hands. He didn't open it. He had every figure by heart.
 
-"Forms schools," he said. "As of yesterday evening. Greenreach, the white roots, Ironfall, the Saltglass quay, the yard in Cloud. Five schools. All five full." He turned a page anyway, out of habit.
+"Forms schools," he said. "As of yesterday evening. Greenreach, the white roots, Ironfall, the Saltglass quay, the shelf on Thunderhead. Five schools. All five full." He turned a page anyway, out of habit.
 
 "Four hundred and twelve students on the rolls. Ninety-one at White rank. Six at Black. One at Red." He glanced down the table to where Hisame sat with her hands, healed now, folded in her lap. "One Glacier. One Ember Coat. One Storm Crown, which has a long waiting list nobody is on."
 

@@ -50,7 +50,7 @@ Kirie came out of the library to watch, with ink on her fingers and her book und
 
 He tried it the plain way first. He wanted to know.
 
-He walked off the paving to the edge of the square, where the gray earth began, knelt, and laid his palms on the gray dirt, fingers spread. He found the place inside where the Wood Style lived, the old green knot that Hashirama had left in him and the Sage of Six Paths had woken, and he pushed.
+He walked off the paving to the edge of the square, where the gray earth began, knelt, and laid his palms on the gray dirt, fingers spread. He found the place inside where the Wood Style lived, the old green knot that had come down from Asura to Hashirama and then to him, and that the Sage of Six Paths had woken, and he pushed.
 
 Nothing came up.
 

@@ -62,7 +62,7 @@ He let that sit. "Then your wind. Then your fire. Then you." He lifted the stick
 
 He opened the left eye.
 
-There was a path in it that the old man on the moon had never used, because he had never needed to. It was the path that ate. Madara had not touched it in a long time. He let it open now only a crack, and the pull went out across the yard like a draft under a door.
+There was a path in it that the old man of the Six Paths had never used, because he had never needed to. It was the path that ate. Madara had not touched it in a long time. He let it open now only a crack, and the pull went out across the yard like a draft under a door.
 
 The front row swayed.
 
@@ -178,7 +178,7 @@ Sasuke turned his head then and studied him, properly, for a long breath.
 
 Madara thought about it. He found he had no clean answer, and that it was a long time since that had been true.
 
-"Your friend's hand," he said finally. "The gray. I've seen it before. I watched the old man's go up to his shoulder on the moon, and I didn't understand what I was seeing. I understand it now."
+"Your friend's hand," he said finally. "The gray. I'd read about it before. The old man cut it into our stone, how his went up to the shoulder, and I didn't understand what I was reading. I understand it now."
 
 He turned the stick in his fingers. "The boy and you are the only two the world has. You'll both spend yourselves. I'd like it to be on something that matters."
 

@@ -151,3 +151,14 @@ One short page of facts that later chapters keep forgetting. Check it before fix
 - **Silent worlds:** 159 dead, found in May. Oasis 612. Thunderhead held (D-140).
 - **Names changed:** the Mist woman on Station Two is Shizue. The young Waterfall Enjin in 547 to 550 is Haruo. In the bone clan's ward, Kunio and Chizuru. The Red twins in 485 are Mai and Yae.
 - **Order of the goodbyes:** Zabuza and Haku 25 May, the Third Raikage 26 May, Rasa 28 May, the Second Mizukage 31 May, Nagato and Konan 2 June, Hiruzen and Tobirama 10 June, Hashirama 12 June, Jiraiya 14 June, Itachi 16 June.
+
+### Facts from chapters 311 to 356 (Claude, 1 January 2027)
+
+- **The bull's mound:** one shoot on 20 April, three in early May, eleven on 20 October, year fourteen. Something snores under it from October.
+- **Haru** of the Purples is a man (321, 357). Noriko is a woman.
+- **Hisame** and **Suzu** are the only Yuki. Hisame's ice crew are from Mist and Frost.
+- **The Glass Tide** was in nine pieces on 17 September, year fourteen. Glacier was the morning of the 18th.
+- **Form schools, December, year fourteen:** Greenreach, the white roots, Ironfall, the Saltglass quay, the shelf on Thunderhead. None in Cloud.
+- **The Ashen Plain's** sun never moves.
+- **Minato** left six marks on Long Night. One survived, and Naruto reached it thirteen hours later.
+- **New moons, year fourteen,** from D-146: about 7 April, 6 May, 5 June, 4 July, 3 August, 1 September, 1 October, 30 October, 29 November.

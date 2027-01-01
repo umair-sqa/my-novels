@@ -110,7 +110,7 @@ On the evening of the thirteenth, passing the screen with a basin, she heard som
 
 Naruto stopped. Then he laughed so hard that the whole ward turned to look, and Sakura came out from behind the screen with her hand over her mouth and her eyes very bright, and walked straight past Tane to the window and stood there for a while.
 
-On the twelfth she caught Naruto by the sleeve on his way out and turned his left hand over in hers.
+The day before, she had caught Naruto by the sleeve on his way out and turned his left hand over in hers.
 
 The gray had come up past the second knuckle on all four fingers. It was smooth and dry, a little cool, the color of old wax. She pressed it with her thumb and his face stayed the same.
 

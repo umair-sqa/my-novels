@@ -144,7 +144,7 @@ It came back.
 
 It came out of the right palm and the left both, all of it at once, everything they had thrown, twisted together. His own black lightning was in it. He saw it, the black of it, running through the middle of the storm.
 
-Temari's wind was the shape of it. Kenzō's fire from Greenreach was in it, still, and the water from Saltglass, and Konoha's fire from this morning, all spun together into a single wide roaring wall that came across the meadow at the crescent, chest high.
+Temari's wind was the shape of it. Hisame's ice from Saltglass was in it, still, and whatever he had pulled out of Shiori's dragons, and Konoha's fire from this morning, all spun together into a single wide roaring wall that came across the meadow at the crescent, chest high.
 
 The line went down.
 

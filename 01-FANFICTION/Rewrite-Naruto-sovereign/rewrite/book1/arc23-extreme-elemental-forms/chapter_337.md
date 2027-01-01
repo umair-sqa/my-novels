@@ -64,11 +64,11 @@ Sasuke had come down too, with Kakashi behind him. He read Mei's letter standing
 
 Akane took her to the corner of the yard by the water trough, where the ground was flat and nobody was walking chalk.
 
-She had taught this girl to stand, in this same corner, the year they were eleven and nobody owned a coat that fit. Mist had had her since. It showed in her shoulders.
+She had taught this girl to stand, in this same corner, back when the girl was ten and nobody on the land owned a coat that fit. Mist had had her since. It showed in her shoulders.
 
 "What rank did they give you?" she asked.
 
-"Purple. Mist made me sit the Black test last winter." Suzu made a face. "I failed it. I couldn't hold the skin past my wrists."
+"Purple, here. Mist doesn't read your cords. They made me start at the bottom and sit the Black test last winter." Suzu made a face. "I failed it. I couldn't hold the skin past my wrists."
 
 "Hold it now."
 

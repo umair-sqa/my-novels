@@ -136,7 +136,7 @@ Its own crown was up. Kakashi counted fourteen spikes, then sixteen. The air rou
 
 It opened its jaws.
 
-Kakashi had seen what came out of them yesterday. He had seen Susanoo's arm hold it for the length of a breath and then begin to crack. He drew his feet under him, and his hand went to the kunai in the post, and his heart missed and came back, and Hikaru's hand landed flat on his shoulder and pressed him down.
+Kakashi had seen what came out of them yesterday. He had seen Susanoo's arm hold it for the length of a breath, and he didn't think it would hold for two. He drew his feet under him, and his hand went to the kunai in the post, and his heart missed and came back, and Hikaru's hand landed flat on his shoulder and pressed him down.
 
 "He said when you say," she said through her teeth. "You haven't said."
 

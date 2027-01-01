@@ -90,7 +90,7 @@ At four in the morning Rinko said, very quietly, "I can see where she opens it."
 
 "No." Rinko blinked hard; staring had made her eyes run. "I can only see where."
 
-Tane wrote it down. *17 Feb, third ring. Hyūga Rinko can see the place.* She underlined *see.* She thought about it all the next day, while she checked hands and wrote names and turned away a man who'd come drunk and a girl who was plainly fourteen and said she was nineteen.
+Tane wrote it down. *17 Feb, third ring. Hyūga Rinko can see the place.* She underlined *see.* She thought about it all the next day, while she checked hands and wrote names and turned away a man who'd come drunk and a girl who was plainly ten and said she was fourteen.
 
 On the twenty-first, Rinko lit one.
 

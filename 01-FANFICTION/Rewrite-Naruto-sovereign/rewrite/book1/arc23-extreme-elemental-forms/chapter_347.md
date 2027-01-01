@@ -1,6 +1,6 @@
 # Chapter 347: Schools
 
-*3 to 28 October, year fourteen. Okabe's room above the bench house in Kōgetsu, the Gate Hall, and the white roots at the border stone after dark.*
+*3 to 28 October, year fourteen. Okabe's room above the bench-house in Kōgetsu, the Gate Hall, and the white roots at the border stone after dark.*
 
 The new register had a gray cloth cover and four hundred pages, and on the third of October, at a little after seven in the morning, Okabe wrote the first line in it.
 
@@ -106,7 +106,7 @@ Okabe heard about it the way he heard about everything, by someone running.
 
 It was Nao.
 
-She came into the bench house at a little after ten at night, barefoot, with her hair in her eyes. She was eight now, and still small.
+She came into the bench-house at a little after ten at night, barefoot, with her hair in her eyes. She was eight now, and still small.
 
 She had come to sit on the white roots every evening for more than a year, and every evening one of the medics or one of Jūgo's watchers had walked her home, because the law said nobody under twelve and the law was the law.
 
@@ -152,7 +152,7 @@ Okabe set the lamp on a root and took off his coat and laid it over the boy's sh
 
 Jūgo turned his head. His eyes went to Nao, still holding Okabe's coat. They stayed on her for a while.
 
-"She did," said Okabe. "She came to the bench house. She said she heard him."
+"She did," said Okabe. "She came to the bench-house. She said she heard him."
 
 Jūgo was quiet a long time.
 
@@ -174,7 +174,7 @@ He put Ginta under the line for Hisame. *Ginta, of the Land of Grass. Earth. No 
 
 Under that, after a while, he wrote one line more. He wrote it smaller.
 
-*Nao, of the land's south fields, eight years old. Neither element nor form; too young for the law. Heard him going to stone from the bench house road, and came.*
+*Nao, of the land's south fields, eight years old. Neither element nor form; too young for the law. Heard him going to stone from the bench-house road, and came.*
 
 He blotted it, and sat with the brush in his fingers until the lamp began to smoke, and trimmed the wick.
 

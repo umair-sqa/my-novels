@@ -164,7 +164,7 @@ Somebody at the back began to ask what came after. "After that, nobody stands in
 
 The room held still.
 
-Sasuke stared at him from the wall for a long breath. Then at Naruto. Naruto gave him the same small shrug he had given Shikamaru a week ago, by the board, after the vote.
+Sasuke stared at him from the wall for a long breath. Then at Naruto. Naruto lifted one shoulder, a very small shrug, and kept his mouth shut.
 
 "People will die," Sasuke said, "while I stand on the steps."
 

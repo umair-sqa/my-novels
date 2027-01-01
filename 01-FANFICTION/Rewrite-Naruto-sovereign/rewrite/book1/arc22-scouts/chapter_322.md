@@ -32,7 +32,7 @@ He took a brush and drew three short lines down the left side of the page.
 
 He wrote *stake* beside the first line.
 
-"Second. Some time before the twenty-second of January, someone cuts Earth's sign fresh on the post at the fork, at the far end, and adds a word to it. *Ripe.* You and Madara find it. You pick up a chip of black stone from under the post and it's warm."
+"Second. Some time before the twenty-fourth of January, someone cuts Earth's sign fresh on the post at the fork, at the far end, and adds a word to it. *Ripe.* You and Madara find it. You pick up a chip of black stone from under the post and it's warm."
 
 *Sign.*
 
@@ -64,7 +64,7 @@ Ishiki's room on the land was the smallest room in Okabe's house.
 
 He had asked for it himself, two years ago, after the Council.
 
-A plank bed, a stool, a shelf with three cups on it and a window that looked down over the Gate Hall roof. He was sitting on the stool when they came in, barefoot, in the patched gray robe, with his hands loose between his knees, and he looked up at them both with his soft brown monk's eyes and waited.
+A plank bed, a stool, a shelf with three cups on it and a window that looked over the yard to the Gate Hall roof. He was sitting on the stool when they came in, barefoot, in the patched gray robe, with his hands loose between his knees, and he looked up at them both with his soft brown monk's eyes and waited.
 
 Shikamaru told him. All three lines. Then Sasuke told him about the thread.
 
@@ -122,7 +122,9 @@ They talked to Minato at noon, upstairs, with the door shut. Minato read the thr
 
 What Shikamaru needed took eleven days.
 
-He needed to know where they would come. He couldn't know that, so he needed to know quickly when they had, anywhere. There were eleven worlds to watch now with people on them: Greenreach, Saltglass, Ironfall, Amane's green world, the cold world with Hisame's ice stores, and six small holdings that belonged to small nations. The dead world made a twelfth, and it already had its watch.
+He needed to know where they would come. He couldn't know that, so he needed to know quickly when they had, anywhere. There were eleven worlds to watch now with people on them: Greenreach, Saltglass, Ironfall, Amane's green world, the cold world with Hisame's ice stores, and six small holdings that belonged to small nations.
+
+The newest four had rings no taller than a barn door, hung in low bays that Kenzō had knocked into the side wall. The dead world made a twelfth, and it already had its watch.
 
 He spent two days with Shun at the drill yard. Shun was a thin quiet young man, one of the nine from the lab, who felt chakra as plainly as other people heard a noise in the next room, and he had trained eight more to do it, three of them Whites from Greenreach.
 
@@ -146,7 +148,7 @@ Karin and Minato made the flares between them in a back room of the Gate Hall. T
 
 "It only goes one way," said Karin, holding up a pair. "And only once. So don't anybody burn one to see if it works."
 
-They pinned eleven to the board on the twenty-fifth, each under its world's name. Two for Greenreach.
+They pinned eleven to the board on the twenty-fifth, each under its world's name.
 
 He needed a runner. The flares said *come* and nothing else. Somebody had to go through the gates with the rest.
 
@@ -202,7 +204,7 @@ Naruto, beside him, had his arms folded and his mouth pressed shut. He caught Sh
 
 The vote, when they took it, was to keep the gates open and to post Shun's people. Kurotsuchi abstained.
 
-Afterward, while they were folding the chairs, Naruto came over and stood beside Shikamaru at the board of flares, with his hands in his pockets. The left one was still a little stiff. He held it a certain way since last summer.
+Afterward, while they were folding the chairs, Naruto came over and stood beside Shikamaru at the board of flares, with his hands in his pockets. The left one was still a little stiff. He had held it a certain way since the summer before last.
 
 "He was right," Naruto said. "About the gates."
 

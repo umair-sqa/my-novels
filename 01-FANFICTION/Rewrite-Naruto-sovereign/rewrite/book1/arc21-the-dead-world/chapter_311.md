@@ -62,7 +62,7 @@ Ishiki was quiet for a moment, gazing into the red glow.
 
 He began.
 
-There was the eldest, who led them, and who planted the trees: he called that one the Harvester. 
+There was the eldest, who led them, and who planted the trees: he called that one the Harvester.
 
 There was one whose touch made things heavy, so heavy that a mountain would sit down under its own weight. There was one who ate doors. "Roads, rings, gates. Anything that joins one place to another." He glanced at Sasuke as he said it, and away.
 
@@ -168,7 +168,7 @@ He looked at Naruto across the fire, and his eyes in the red light were Jigen's 
 
 "So the book says planted," said Kakashi slowly. "And then nothing."
 
-"And then nothing. The tree was planted with the clan's seed, by two of the Ten, and neither of them ever came back with what it bore. One was thought dead. The other was a thief." Ishiki shrugged, very slightly. "To the clan, your world is a debt. A field that was sown and never harvested. A thief's hiding place."
+"And then nothing. The tree was planted with the clan's seed, by one of the Ten and one of the hundred, and neither of them ever came back with what it bore. One was thought dead. The other was a thief." Ishiki shrugged, very slightly. "To the clan, your world is a debt. A field that was sown and never harvested. A thief's hiding place."
 
 His face went back to the fire.
 

@@ -1,6 +1,6 @@
 # Chapter 336: The Mark
 
-*22 April, year fourteen, from ten at night to a little before three. The cellar under the Gate Hall: twelve steps down from the yard door, a stool, a lamp on its hook, the barred door with Karin's script round the frame.*
+*The night of 21 to 22 April, year fourteen, from ten o'clock to a little before three. The cellar under the Gate Hall: twelve steps down from the yard door, a stool, a lamp on its hook, the barred door with Karin's script round the frame.*
 
 Toki counted the steps on his first night down, and the bars, and the bricks in the arch above the door, and the bands of script round the frame. Twelve steps. Nine bars. Thirty-one bricks. Four bands.
 
@@ -60,7 +60,7 @@ Toki looked down at his notebook.
 
 ---
 
-He had been asked that question a hundred times. By Cloud's own instructors, when he was nine, and could outrun the twelve-year-olds. By the Raikage, at fourteen, the old Raikage, in the big room with the open roof, after the accident with the storm line that had left the burn up his neck. By Shikamaru, in March, with the stopwatch. By Kakashi, two weeks ago, in the Gate Hall.
+He had been asked that question a hundred times. By Cloud's own instructors, when he was nine, and could outrun the twelve-year-olds. By the Raikage, at fourteen, in the big room with the open roof, after the accident with the storm line that had left the burn up his neck. By Shikamaru, in March, with the stopwatch. By Kakashi, two weeks ago, in the Gate Hall.
 
 He gave the same answer every time, and every time it was the true one.
 
@@ -146,7 +146,7 @@ It didn't come up.
 
 He sat on the cellar floor until his legs went stiff.
 
-Then he rose, stepped back out through the barred door, and locked it behind him and hung the key back on its nail. He climbed the twelve steps and stepped over Bunta's slack legs and went out into the yard. It was cold and very clear. The moon was just going down behind the hills to the west, three-quarters full, and the stars were very bright.
+Then he rose, stepped back out through the barred door, and locked it behind him and hung the key back on its nail. He climbed the twelve steps and stepped over Bunta's slack legs and went out into the yard. It was cold and very clear. The moon had started down toward the hills to the west, nearly full, and only the brightest stars showed round it.
 
 He stood in the yard with his head tipped back to the sky. All of it. Every open part of it, over every field and roof and river. Any sky is a door, the monk had said.
 
