@@ -19,3 +19,5 @@ Nothing here is approved by implication.
 15. **The island after the clan leaves.** PROPOSED: Sasuke leaves it to Karin, Suigetsu and Jugo. Konoha's remaining payments are undecided.
 16. **Mikoto's silent word** (Chapter 8). Decide what she was saying before Arc 4 is written.
 17. **Which Chapter 3?** Claude's is active. ChatGPT's is in `11-REVISION/`.
+18. **Arc 2's four choices** (`06A-ARC-2-OUTLINE.md`): Tokuji's death, Kin's father as the dead man, Kabuto learning the jutsu through Sasuke's refusal, and Ritsu leaving alive.
+19. **Arc 1's voice.** Chapters 6 to 15 would need a full rewrite to match Chapter 16, and Chapters 1 to 5 a lighter pass. Not started. Needs Umair's word.

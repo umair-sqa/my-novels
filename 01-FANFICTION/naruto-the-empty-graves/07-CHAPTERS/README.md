@@ -22,4 +22,12 @@ All 15 chapters are first drafts, self-edited by Claude. **None has had an indep
 | 14 | Enough Names | 1,842 |
 | 15 | Empty Hands | 1,840 |
 
+## Arc 2: The Flawed Jutsu
+
+First draft by Claude, in the plain, easy voice Umair liked on 2027-01-01. Self-reviewed only. **Not approved.**
+
+| Ch | Title | Words |
+|---|---|---|
+| 16 | Borrowed Hands | 2,185 |
+
 Files use `CHAPTER-0001-title.md`.

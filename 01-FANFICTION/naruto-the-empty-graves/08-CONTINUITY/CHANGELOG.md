@@ -42,3 +42,10 @@ These replace earlier entries where they differ.
 - Chapter 3, The Dead Speak, drafted. Sasuke leaves the wall in pursuit of Gaara. The roof remains unexplained. Awaiting independent review.
 - Arc 1 drafted in full, Chapters 1 to 15. Chapter 1 has ChatGPT's suggested small fixes. No independent review yet.
 - ChatGPT's Chapter 3 was overwritten by mistake and restored to `11-REVISION/` as an alternate draft.
+
+## 2027-01-01
+
+- AUTHOR: "see if you can start writing on one of them" (the fanfics). Claude picked this novel. Umair can switch.
+- PROPOSED: Arc 2 in 14 chapters, `06A-ARC-2-OUTLINE.md`. Four choices in it are his and are listed there.
+- Chapter 16 drafted in a plainer voice: short sentences, modern American English, wants and dangers said early. Umair said that day that he couldn't read ten lines of the old style of another novel, and he liked a page written this way. Arc 1 is unchanged.
+- No chapter after 16 is written until he has seen its opening page.
