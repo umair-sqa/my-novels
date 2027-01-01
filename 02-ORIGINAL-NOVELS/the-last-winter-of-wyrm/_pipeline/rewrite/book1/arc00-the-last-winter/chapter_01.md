@@ -18,7 +18,7 @@ Above her, Bram Holt broke trail. He was sixty-one and moved like a man of forty
 
 "Then we'll have climbed a long way to look at bones." He grinned at her, and three of his teeth were gold. "I've done stupider things for money."
 
-Behind them, the rest of the line came up out of the white: Sefa with her ward-lamps clinking on their frame, the two Haskel brothers bent under the winch and the coils of chain, and old Corran at the back with the medicine box and the face of a man who had already decided where they would bury him.
+Behind them, the rest of the line came through the white: Sefa with her ward-lamps clinking on their frame, the two Haskel brothers bent under the winch and the coils of chain, and old Corran at the back with the medicine box and the face of a man who had already decided where they would bury him.
 
 Six people. The Guild had offered forty. Ilse had said six, and the Guild had argued for a month, and then the Ledger had argued for her.
 
@@ -88,7 +88,7 @@ Ilse closed the book. She wrapped the oilcloth back around it, corner over corne
 
 In the night the wind dropped. Ilse woke once to a silence so complete that she thought she had gone deaf, and then she heard it, under the silence, coming up through the rock at her back. A slow push. A long pull.
 
-Bram was awake too. His eyes were open in the dark, and his hand had come out of his coat and rested on the haft of his knife.
+Bram was awake too. His eyes were open in the dark, and his hand had left his coat and rested on the haft of his knife.
 
 "Your great-grandfather," he said quietly, "the one with the boats. Did he ever get this close?"
 
@@ -140,13 +140,13 @@ Ilse counted them before she could stop herself. She could see eleven on the nea
 
 Bram had his knife out. He did not seem to know it. Sefa's lamps shook on their poles, and she stilled them, and they shook again.
 
-Ilse took one step forward onto the edge of the hoard. A coin slid under her boot and rang against another.
+Ilse took one step forward onto the rim of the hoard. A coin slid under her boot and rang against another.
 
 The sound went out across the metal. It went up into the dark. It came back.
 
 The breathing stopped.
 
-For a long moment, there was nothing. No breath, no sound, no movement in all that heat. Ilse's own heart thudded in her ears. The spear was in her hands, though she did not remember taking it off her back. Behind her, somebody whispered a name, maybe a prayer, maybe a mother.
+For a moment, there was nothing. No breath, no sound, no movement in all that heat. Ilse's own heart thudded in her ears. The spear was in her hands, though she did not remember taking it off her back. Behind her, somebody whispered a name, maybe a prayer, maybe a mother.
 
 Then the dragon's head moved.
 
