@@ -220,3 +220,7 @@ Approved for this AU on 2026-12-30. These decisions govern the twelve chapters o
 - **Preservation.** The clan owns two Uzumaki stasis scrolls. The one that held Izuna's eyes preserves the arm. Sealing arrests change. On release residual vitality permits brief movement. The hand's closing recalls Izuna. It does not establish consciousness, regeneration of the missing limb or an unlimited supply of tissue. Madara wants enough material to survive repeated failed trials.
 - **Secrecy.** Only Madara knows the objective. Hashirama recognises the deliberate theft. Tobirama infers a search for healing and clan strength. He can interpret the later medical and sealing theft as treatment and defence without deducing the Rinnegan, dream or weapons. Madara declines this chance at revenge. The later unplanned encounter remains decisive.
 - **People.** Kagen is the veteran captain, Mitsu the healer, Kenta the third son of Sogen and father of Ren. Shun is the younger replacement on the list. Keep Sogen's wish for supper available for the final dream.
+
+## Arc II decisions
+
+Approved by Umair on 2027-01-02 ("Write Arc 2", in answer to the 10 choices). The full list is in the [Arc II outline](06A-ARC-2-OUTLINE.md#the-10-choices-approved-2027-01-02).

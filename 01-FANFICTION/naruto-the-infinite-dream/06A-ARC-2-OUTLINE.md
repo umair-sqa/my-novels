@@ -1,6 +1,6 @@
 # Arc 2 Outline: The Silent Uchiha
 
-**PROPOSED. Waiting for Umair's yes.** Written by Claude, 2027-01-01, from his seven-arc plan in `05-STORY-STRUCTURE.md`. Lines marked AUTHOR are his own decisions. Everything else here is a proposal. No Arc 2 chapter is written.
+**Approved by Umair on 2027-01-02** ("Write Arc 2"), with the 10 choices listed below. Written by Claude, 2027-01-01, from his seven-arc plan in `05-STORY-STRUCTURE.md`. The chapters are drafted: [Arc 2 in one file](READING-COPY/ARC-02.md).
 
 **Chapters 13 to 29, about 2,000 words each.** Time covered: spring of Year 1 to autumn of Year 3, ending just before the wedding raid.
 
@@ -43,7 +43,7 @@ The trouble is that his cover story starts to come true. The Uchiha stop dying. 
 
 The arm makes him sick, **so** Mitsu finds out, **so** he needs a cover story. The clan quits, **but** other people's children get the work, **so** Ikue attacks, **so** Ryota is hurt. Madara tries the arm on him, **but** it kills him, **and** Tobirama sees it. The clan wants war, **so** he offers them walls. Walls need the Uzumaki, **and** so does a cage for a beast. They won't sell, **so** he steals. That is Arc 3.
 
-## Needs Umair's yes
+## The 10 choices (approved 2027-01-02)
 
 **Deaths**
 

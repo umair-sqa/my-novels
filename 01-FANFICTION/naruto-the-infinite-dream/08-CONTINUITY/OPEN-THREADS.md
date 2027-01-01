@@ -13,6 +13,10 @@ Settled. See the names and narration notes in `06-FULL-OUTLINE.md`. Arc I has tw
 - Show the first trade delivery, copper sale, food shortage and dissent. Close out Kiso and the escorts. Keep the clan's merchant network a work in progress.
 - Tobirama suspects medical use. Track actual evidence before he revises that theory. He has no knowledge of the tablet or beast programme.
 
+## Arc III handoff
+
+See "Carry into Arc III" in the [Arc II report](../11-REVISION/ARC-02-report-v1.md).
+
 ## Before later arcs
 
 6. How the Uzumaki identify the thieves after a genjutsu infiltration.

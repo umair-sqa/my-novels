@@ -52,4 +52,4 @@ Read [Arc I in one file](READING-COPY/ARC-01.md), made from the 12 `CHAPTER-NNNN
 
 ## Later arcs
 
-Arc II is outlined as a proposal in [06A-ARC-2-OUTLINE.md](06A-ARC-2-OUTLINE.md), waiting for Umair's yes. Arcs III to VII are not outlined yet. See `05-STORY-STRUCTURE.md`.
+Arc II is outlined in [06A-ARC-2-OUTLINE.md](06A-ARC-2-OUTLINE.md), approved on 2027-01-02, and drafted in [one file](READING-COPY/ARC-02.md). Arcs III to VII are not outlined yet. See `05-STORY-STRUCTURE.md`.
