@@ -86,6 +86,10 @@ Marl’s head came up.
 
 She knew about the list. She had bought him the pencil for it. Eight years she’d watched him unfold that sheet of paper by every fire from here to the sea and go through it with his finger, two hundred and four names, moving his lips. She had told him once a year or so that it would be kinder to burn it.
 
+He hadn’t only looked. At first he’d asked. He’d been fifteen, and he had saved up for a clean shirt, and he went to the King’s freight office in Saltgate and asked the clerk where they kept the papers on people. The clerk had been very helpful. He’d said that sales were sealed, and would he mind waiting while somebody fetched the key?
+
+Marl had pulled him out through a coal hole, with two soldiers on the stairs. They’d lost the whole of that winter’s work, and she’d had to sell her good boots. After that he didn’t ask anymore. He only looked at faces.
+
 “Which one?” she said.
 
 “Number thirty-one. Ketta. The smith’s girl.”

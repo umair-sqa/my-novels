@@ -191,3 +191,11 @@ Small things that the plan left open. Tell Claude to change any of these.
 - **Sorrel will tell the King** what she saw. Rusk lied to her and then pulled her out of the river.
 - **In the ledger, beside "Not sold", there is a price: "Paid."** Arc 4 explains it, as planned.
 
+### 2027-01-02: a review of the old Arc 1
+
+Umair sent "New Wolf World: The Packless Wolf, Arc 1 brutal review", with no message. It reads the 30 chapters on main, which are scrapped, so its chapter list and its release gate don't apply. Claude checked the new chapters against its points.
+
+- **Fixed in the new chapters:** why eight years of searching found nobody (a failed try at the King's freight office, in Chapter 5), a few lines that looked into other people's heads, and some "he could see" filters.
+- **Already different in the new book:** the cut happens in the middle of a shift, the first rise is in Chapter 15, and the reader hears about the 204 on the first page.
+- **Open:** the review quotes an Ashmara story book in Google Drive, with rules CAN-ASH-01 to 07. Claude has never seen it, and it isn't in this repository. It seems to change how much stronger an Orange is (about 2 times a Red, where [02-STORY-BOOK.md](02-STORY-BOOK.md) says about 3), and to add Ember-Beasts, mercenaries, crowns for money and a three-note signal. Until it is read, the new chapters follow the story book here. Chapter 9 no longer gives a number for an Orange's strength.
+

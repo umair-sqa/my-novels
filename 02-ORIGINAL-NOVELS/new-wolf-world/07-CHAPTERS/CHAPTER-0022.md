@@ -54,7 +54,7 @@ One of the lights flickered.
 
 He was Red at heart, he always would be, and he had nothing left. He ran on that. He ran along on top of the ice, bent double, looking down between his feet, and she went along below him.
 
-It was like following somebody through a window. He could see her hair. He could see her face turned up. She had seen him, too. Her mouth opened, and a silver bubble came out, and broke against the ice, and ran off in beads.
+It was like following somebody through a window. Her hair streamed out behind her. Her face was turned up. She had seen him, too. Her mouth opened, and a silver bubble came out, and broke against the ice, and ran off in beads.
 
 He got ahead of her. He dropped to his knees and hit it with his fists.
 

@@ -96,7 +96,7 @@ He had a start of perhaps half a minute.
 
 He went straight up the hill. The snow was deep and crusted, and the moon was on it. Behind him he could hear them coming over the wall, one after another, heavy and quick. He counted the thumps. Four. Five. Six.
 
-They were Oranges. Every one of them was three times as strong as he was. They’d been trained for this, and they were warm and well fed, and they’d had a good sleep.
+They were Oranges. Any one of them could have broken him over a knee. They’d been trained for this, and they were warm and well fed, and they’d had a good sleep.
 
 All right, Rusk thought. So I can’t be stronger. What have I got?
 

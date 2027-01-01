@@ -48,7 +48,7 @@ It was wonderfully quiet.
 
 “That’s him,” somebody said, high and clear, out of the ranks. It was a thin girl with cropped hair. “That’s him, ma’am! That’s the Red!”
 
-Captain Sorrel was on her feet. He could see her putting it together. Coal boy. Black eye. *You could tell her about the weather.* Her lips parted.
+Captain Sorrel was on her feet. Rusk watched her put it together. Coal boy. Black eye. *You could tell her about the weather.* Her lips parted.
 
 It’s hard to talk when you’re that shape. The mouth isn’t made for it. But every Stray learns to, because sometimes you’ve got to ask the way.
 

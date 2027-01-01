@@ -44,7 +44,7 @@ Nobody said anything for a moment.
 
 Then Ketta came around the corner of the byre at a dead run, and hit him so hard that the soup went everywhere.
 
-She didn’t say a word. She had him around the neck, and she was shaking. He could feel all of it, that whole long night, how she’d stood there on the path with her hand against a tree, and had felt him go into the water.
+She didn’t say a word. She had him around the neck, and she was shaking. He felt all of it, that whole long night, how she’d stood there on the path with her hand against a tree, and had felt him go into the water.
 
 She had felt him ask. And then there’d been nothing, for hours, except that he was cold. She hadn’t slept. She’d just sat up and held on.
 

@@ -124,7 +124,7 @@ It took about a minute and a half. He counted. He heard the schoolhouse door ope
 
 “There’s just... There was a woman there, with a mop. She says she’s counted them, and it’s always been this many.”
 
-Sorrel shut her eyes. She stood there with the snow settling on her shoulders. When she opened them she wasn’t looking at the soldier. She was looking slowly around the yard, at the sheds, the track, the coal hatch and the coal tub standing by itself in front of the mine. He could see her thinking. She was very quick. He wished that she wasn’t.
+Sorrel shut her eyes. She stood there with the snow settling on her shoulders. When she opened them she wasn’t looking at the soldier. She was looking slowly around the yard, at the sheds, the track, the coal hatch and the coal tub standing by itself in front of the mine. Her lips moved. She was very quick. He wished that she wasn’t.
 
 “Coal,” said Sorrel.
 

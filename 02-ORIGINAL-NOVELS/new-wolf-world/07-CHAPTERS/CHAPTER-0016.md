@@ -1,6 +1,6 @@
 # Chapter 16: Not Made of That
 
-Sergeant Voll felt it first.
+Sergeant Voll looked down.
 
 “Here,” he said. “What’s he...”
 
@@ -78,7 +78,7 @@ She was standing behind the kitchen table. She’d gone as white as candle wax, 
 
 “There’s no back,” she said. Her fingers dug into his fur. “It’s the whole yard.”
 
-He could feel how scared she was. He could feel it exactly. She’d only just got them all again, Wen, and Dunn, and him. She’d had them for about two minutes. She was holding on to them like a woman with her arms full at the top of a flight of stairs.
+She was scared, and he knew exactly how much. She’d only just got them all again, Wen, and Dunn, and him. She’d had them for about two minutes. She was holding on to them like a woman with her arms full at the top of a flight of stairs.
 
 I did this, he thought. I opened the door. They’ve only got to...
 

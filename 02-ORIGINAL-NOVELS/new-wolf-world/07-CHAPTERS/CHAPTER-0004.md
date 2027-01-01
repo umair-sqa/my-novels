@@ -98,7 +98,7 @@ Nobody ever did. Rusk kept to the middle. He hunched his shoulders and let his l
 
 “Mice,” Rusk agreed, without moving his mouth.
 
-He could see the town gate. The tall sentry was there, the one who’d taken his two coppers. He was still leaning on his pike. He hadn’t been relieved, because nobody remembered to, and he was looking at the coins in his palm as though they had writing on them.
+There was the town gate. The tall sentry was there, the one who’d taken his two coppers. He was still leaning on his pike. He hadn’t been relieved, because nobody remembered to, and he was looking at the coins in his palm as though they had writing on them.
 
 Thirty steps. Twenty.
 
