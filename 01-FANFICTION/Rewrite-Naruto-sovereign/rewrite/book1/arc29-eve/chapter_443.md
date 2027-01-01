@@ -1,4 +1,4 @@
-# Chapter 443: Names
+# Chapter 443: Nine Names on a Wall
 
 *26 November. Afternoon, the archive room under the Gate Hall, Kōgetsu.*
 

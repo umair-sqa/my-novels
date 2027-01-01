@@ -158,7 +158,7 @@ It was writing. It had always been writing. Tiny characters, thousands of them, 
 
 He followed it round. Round again. The words repeated, the same three, in a script he'd seen once before on the shut eye in the Cold House strip and never been able to read.
 
-He could read it now. The eye simply knew.
+He could read it now. One eye had never gone deep enough. Two did.
 
 "Counted," Sasuke said. His voice came out strange. "Held. Ours."
 
@@ -180,7 +180,17 @@ She sat without moving. After a while she laughed, once, a short dry sound with 
 
 Sasuke shook it. The man's grip was stronger than he'd expected.
 
-"Kirie," Naruto said, trying it. "Toma." He looked between them and something in his face settled. "Okay. Good. Now Okabe can write you down properly."
+"Kirie," Naruto said, trying it. "Toma." He looked between them and something in his face settled. "Okay. Good."
+
+Sasuke opened his other fist. The disc lay in it, dark wood, worn smooth. He had held its twin at a ford, the first week the land was his, and turned it over and over, and the Sharingan had found nothing in the mark to read. The mark hadn't changed.
+
+"*Counted,*" he read. "*Payable.*" He tipped it toward Naruto. "It's a pay token. The jetty, the crates at Obito's dock, the house she ran from. It was always the same table."
+
+Kirie didn't need to look. "The men get wood," she said. "We got iron."
+
+Naruto took the disc off Sasuke's palm with two fingers, as he'd have picked up something dead, and dropped it in the mud.
+
+"Okabe can write you down properly," he said to her. "Both of you."
 
 "We haven't asked to be counted."
 

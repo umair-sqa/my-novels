@@ -1,4 +1,4 @@
-# Chapter 573: Gates
+# Chapter 573: Two at the Trunk
 
 *10 May, year nineteen. Midday, the long east stair up from the galleries.*
 

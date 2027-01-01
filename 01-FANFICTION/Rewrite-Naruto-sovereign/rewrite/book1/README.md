@@ -96,7 +96,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 68 | Custody | Sasuke | `arc06-trial-and-the-border/chapter_68.md` |
 | 69 | The Trial | Akane | `arc06-trial-and-the-border/chapter_69.md` |
 | 70 | Old Enough | Karin | `arc06-trial-and-the-border/chapter_70.md` |
-| 71 | The Border Stone | Karin | `arc06-trial-and-the-border/chapter_71.md` |
+| 71 | One Sandal | Karin | `arc06-trial-and-the-border/chapter_71.md` |
 | 72 | Rain | Sasuke | `arc06-trial-and-the-border/chapter_72.md` |
 | 73 | What They Carry | Karin | `arc06-trial-and-the-border/chapter_73.md` |
 | 74 | The Bite | Karin | `arc06-trial-and-the-border/chapter_74.md` |
@@ -170,7 +170,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 142 | Points Up | Kenzō | `arc10-clause-nine/chapter_142.md` |
 | 143 | Bandages | Naruto | `arc11-the-empty-circle/chapter_143.md` |
 | 144 | House Hands | Kirie | `arc11-the-empty-circle/chapter_144.md` |
-| 145 | The Trial | Okabe | `arc11-the-empty-circle/chapter_145.md` |
+| 145 | Five Wells | Okabe | `arc11-the-empty-circle/chapter_145.md` |
 | 146 | The Names | Shikamaru | `arc11-the-empty-circle/chapter_146.md` |
 | 147 | Caravan Salt | Gaara | `arc11-the-empty-circle/chapter_147.md` |
 | 148 | Sea Caves | Mei | `arc11-the-empty-circle/chapter_148.md` |

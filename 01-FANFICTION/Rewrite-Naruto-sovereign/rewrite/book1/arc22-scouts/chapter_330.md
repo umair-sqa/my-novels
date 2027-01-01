@@ -1,4 +1,4 @@
-# Chapter 330: Worn
+# Chapter 330: The Man Who Ate the Axe
 
 *9 April, year fourteen, half past eight. The burned meadow below the Gate Hall, between the roofless medics' tent and the river, with the smoke going east on a light wind.*
 

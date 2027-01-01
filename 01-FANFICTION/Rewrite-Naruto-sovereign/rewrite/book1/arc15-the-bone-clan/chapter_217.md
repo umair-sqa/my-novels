@@ -1,4 +1,4 @@
-# Chapter 217: Thread
+# Chapter 217: She's Listening
 
 *30 May, year twelve, near midnight. Warm and close, no moon; the long-house porch in Kōgetsu.*
 

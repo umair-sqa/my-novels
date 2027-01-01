@@ -1,4 +1,4 @@
-# Chapter 175: Cold Store
+# Chapter 175: Spilled Millet
 
 *Late September, year eleven. The cold store, Kōgetsu.*
 

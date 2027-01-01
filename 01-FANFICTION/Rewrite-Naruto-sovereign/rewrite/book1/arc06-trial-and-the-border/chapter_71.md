@@ -1,4 +1,4 @@
-# Chapter 71: The Border Stone
+# Chapter 71: One Sandal
 
 *Kōgetsu, the west boundary. Night of 28 April.*
 

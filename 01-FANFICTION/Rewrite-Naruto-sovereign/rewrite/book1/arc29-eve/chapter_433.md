@@ -1,4 +1,4 @@
-# Chapter 433: The Line
+# Chapter 433: Three on the Steps
 
 *27 October, year eighteen. A gray morning, the east room of the Gate Hall, Kōgetsu.*
 

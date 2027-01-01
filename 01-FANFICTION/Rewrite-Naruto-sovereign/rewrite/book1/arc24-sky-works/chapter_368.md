@@ -1,4 +1,4 @@
-# Chapter 368: The Ring
+# Chapter 368: The Knock on the Sky
 
 *31 December, year fifteen. Sasuke's kitchen above the Gate Hall in the small hours, the quarry on Tōge hill from first light, then the outer deck of Station One on the last night of the year.*
 

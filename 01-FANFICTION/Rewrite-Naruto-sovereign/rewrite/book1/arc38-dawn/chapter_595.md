@@ -1,4 +1,4 @@
-# Chapter 595: Sandals
+# Chapter 595: The Broom
 
 *12 June, year nineteen. Afternoon, Madara's post, the moon's far face.*
 

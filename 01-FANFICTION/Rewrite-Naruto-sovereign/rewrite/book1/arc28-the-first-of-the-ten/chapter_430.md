@@ -1,4 +1,4 @@
-# Chapter 430: Ash
+# Chapter 430: What Kakashi Carried Down
 
 *12 October, year eighteen. Late morning, the open dark outside Station Nine. Then noon, the Gate Hall at Kōgetsu.*
 

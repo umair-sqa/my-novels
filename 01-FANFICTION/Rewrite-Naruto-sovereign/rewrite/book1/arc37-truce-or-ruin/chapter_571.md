@@ -1,4 +1,4 @@
-# Chapter 571: Root Ache
+# Chapter 571: The Hands That Sang
 
 *8 May, year nineteen. Afternoon into night, under the floor of the bowl, then the Gate Hall at Kōgetsu.*
 

@@ -1,4 +1,4 @@
-# Chapter 594: The Professor
+# Chapter 594: A Hat on a Stone
 
 *10 June, year nineteen. Late afternoon, at the edge of Kōgetsu, under the great tree by the border stone.*
 

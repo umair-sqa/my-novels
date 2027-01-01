@@ -1,4 +1,4 @@
-# Chapter 194: Sleepwalker
+# Chapter 194: Hiro Says a Name
 
 *Mid January, year twelve. Morning, the clinic, Kōgetsu.*
 

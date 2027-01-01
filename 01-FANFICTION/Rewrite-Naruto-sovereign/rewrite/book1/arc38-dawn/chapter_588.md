@@ -1,4 +1,4 @@
-# Chapter 588: The Register
+# Chapter 588: The Living
 
 *20 to 30 May, year nineteen. The register room in Hamura's city, and a house under a plum tree in Kōgetsu.*
 

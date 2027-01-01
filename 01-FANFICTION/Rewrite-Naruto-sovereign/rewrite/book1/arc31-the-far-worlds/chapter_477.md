@@ -104,6 +104,10 @@ Amane came up the ladder behind her with her list. She listened to him with her 
 
 "We'll stay," she said, when he had finished. "We went down once. We can stay down." She glanced at the grass. "Tell Yūdachi her flowers are still on the doors. She'll want to know."
 
+"Quiet down there?" Kakashi asked.
+
+"It breathes." Amane almost smiled. "We used to feel it under the grass, mornings, and it scared us half to death. It's the riverbed. Cold air in, warm air out. The far mouth had fallen shut, so we dug it open again." She tucked the list away. "Now it breathes for us."
+
 He told Yūdachi. She closed her eyes and nodded and put her hand on her furled umbrella.
 
 Natsu wrote four lines. *Held. Held. Held. Held.* Then he sat for a moment with the brush lifted, and added a small note beside Rain's: *flowers still on the doors*. Yūdachi came to the table that evening and read it, and went away again without a word.

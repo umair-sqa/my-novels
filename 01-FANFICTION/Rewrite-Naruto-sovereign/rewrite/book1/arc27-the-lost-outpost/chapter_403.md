@@ -140,7 +140,9 @@ Toward the ring hall. Toward the ninth bay.
 
 Ishiki was quiet for a moment.
 
-"That I cannot read off a boy's leg." He shifted the stick. "Somebody came down your boy Kanta's thread. Somebody who had been walking that line for a long while. They stepped off it at the first world with people on it, and they put a seed in the ground, and they went on. A gardener does not stay to watch the field."
+"That I cannot read off a boy's leg." He shifted the stick. "Kanta drew faint lines for your Uchiha, his first month at that window. They are roads. Somebody came down one. Somebody who had been walking that line for a long while.
+
+"They stepped off it at the first world with people on it, and they put a seed in the ground, and they went on. A gardener does not stay to watch the field."
 
 "Went on where?"
 

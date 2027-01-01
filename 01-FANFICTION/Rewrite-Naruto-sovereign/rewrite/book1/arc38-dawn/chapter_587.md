@@ -1,4 +1,4 @@
-# Chapter 587: The Bridge
+# Chapter 587: Fog in the Land of Waves
 
 *25 May, year nineteen. Morning, the Great Naruto Bridge, Land of Waves.*
 

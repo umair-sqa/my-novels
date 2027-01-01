@@ -1,4 +1,4 @@
-# Chapter 445: Power Speaks
+# Chapter 445: The Ninth Bay Stays Shut
 
 *2 December. Before dawn, the Gate Hall, Kōgetsu.*
 

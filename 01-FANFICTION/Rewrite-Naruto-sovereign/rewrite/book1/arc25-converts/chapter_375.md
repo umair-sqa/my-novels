@@ -1,4 +1,4 @@
-# Chapter 375: Power Speaks
+# Chapter 375: A Good Stone Plan
 
 *28 February, year sixteen. The Gate Hall in Kōgetsu, around the long table, from two in the afternoon until full dark, with sleet on the high windows and the river loud below.*
 

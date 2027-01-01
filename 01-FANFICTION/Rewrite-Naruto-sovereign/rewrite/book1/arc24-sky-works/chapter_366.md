@@ -1,4 +1,4 @@
-# Chapter 366: The Watch
+# Chapter 366: The Line in His Hand
 
 *12 to 27 December, year fifteen. Cloud's house on the east road of Kōgetsu, then the watch post on the far side of the moon, through the long night there.*
 

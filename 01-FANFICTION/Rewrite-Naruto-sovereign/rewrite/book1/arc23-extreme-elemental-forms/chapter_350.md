@@ -1,4 +1,4 @@
-# Chapter 350: Side by Side
+# Chapter 350: Did We Win
 
 *9 November, year fourteen. Long Night, on the broken ice above the black water, a few minutes after the road closed.*
 
@@ -204,7 +204,11 @@ Something landed on the ice beside him with a thump. The fox armor had gone. Nar
 
 "Did we win?"
 
-Sasuke considered the stars. His left eye went to the far edge of the plain, out past where the ice had broken, and for a breath he thought he saw a second road standing open there, small and old, and a long shape beside it leaning on a stick. Then it was gone, and there was only ice.
+Sasuke considered the stars. His left eye went to the far edge of the plain, out past where the ice had broken, and for a breath he saw a second road standing open there, small and old, and a long shape beside it leaning on a stick.
+
+He knew that slouch. The old man had walked some road of his own to see how it came out, and he would never say so.
+
+He blinked, and there was only ice.
 
 "Yes," he said.
 

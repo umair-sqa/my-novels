@@ -1,4 +1,4 @@
-# Chapter 556: Worn
+# Chapter 556: Weather
 
 *18 April, year nineteen. Late morning, on the trunk above Hamura's city.*
 

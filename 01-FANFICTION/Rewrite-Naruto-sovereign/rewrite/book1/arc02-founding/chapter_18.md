@@ -202,7 +202,7 @@ Sakura was leaning over him. Her face had gone white. Karin, beside her, had one
 
 "Better than before."
 
-He knew. He could feel them, the pair of them, cool and heavy and even in his head, like two stones of the same weight in two hands.
+He knew. He could feel them, the pair of them, cool and heavy and even in his head. One had come out of the Sage's hand. The other had opened in Obito's skull on a morning full of Naruto's gold, and now it was behind his own brow, and so was the gray room that went with it.
 
 The sky was there, and the falls, and the statues. And over all of it, laid across the valley like a second map, was every thread of chakra in the field: three hundred and twenty bright knots of it in the grass, Kakashi's gray and steady, Yamato's crowded with old green, Karin's a hot red coal. Obito's was gone. Where it had been there was a stillness, cool and complete.
 

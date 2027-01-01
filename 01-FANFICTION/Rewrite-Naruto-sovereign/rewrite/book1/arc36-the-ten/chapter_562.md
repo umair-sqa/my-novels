@@ -1,4 +1,4 @@
-# Chapter 562: Falling Stars
+# Chapter 562: The Last Star
 
 *23 to 24 April, year nineteen. Night, the long galleries between the far side and Hamura's city.*
 

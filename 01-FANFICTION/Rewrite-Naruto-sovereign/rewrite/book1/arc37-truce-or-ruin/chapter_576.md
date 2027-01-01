@@ -1,4 +1,4 @@
-# Chapter 576: Kindling
+# Chapter 576: Two Hundred and Seventeen
 
 *11 May, year nineteen. Late afternoon to dusk, Cedarfall's hill, then the Gate Hall at Kōgetsu.*
 

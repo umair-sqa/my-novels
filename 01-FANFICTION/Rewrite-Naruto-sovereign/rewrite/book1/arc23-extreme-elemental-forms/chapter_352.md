@@ -1,4 +1,4 @@
-# Chapter 352: Up There
+# Chapter 352: Toward the Moon
 
 *14 December, year fourteen. A snowy afternoon of talk in the Gate Hall, and its roof after midnight, with snow on the slates.*
 

@@ -1,4 +1,4 @@
-# Chapter 251: What Is Left
+# Chapter 251: The Root in His Side
 
 *6 July, year twelve. Night, warm and clear, a big moon going over toward the west fields; the roots of the split trunk.*
 
@@ -8,13 +8,13 @@ It was one of the big roots Sakura's fist had broken, lifted half out of the cra
 
 The seam was shut. She had gone back inside at sunset and closed it, and since then the tree had been silent.
 
-Madara lowered himself onto the root beside him, one hand on the bark for balance. It took a long time. Sakura's stitches pulled in his side. His heart missed, and caught, and went on.
+Madara lowered himself onto the root beside him, one hand on the bark for balance. Sakura's stitches pulled in his side. His heart missed, and caught, and went on.
 
 Sasuke did not offer to help. Madara let out a slow breath and kept his eyes on the bark.
 
 ---
 
-For a while they sat without speaking.
+Neither of them had much to say at first.
 
 The field in front of them was empty. Forty thousand people had lain in that barley four days ago, and now there was frost-burnt stubble and a long dent where each one had been, as far as the moonlight showed.
 
@@ -39,10 +39,6 @@ Sasuke said nothing to that. After a while Madara found he was still watching th
 He thought of Izuna, which he had not done in some weeks. His brother at seventeen, on a riverbank, laughing at something Madara had said about the Senju.
 
 Izuna had been loyal too. To him. Loyal all the way into the ground, and past it, because Madara had taken his eyes and gone on. For a long time Madara had called that love. He was less sure of the word now. He was less sure of most words.
-
-"You're quiet," Sasuke said.
-
-"I'm old. Old men are quiet. It's when we're talking that you should worry."
 
 ---
 
@@ -114,6 +110,50 @@ He put his hand flat on his side, over the stitches.
 
 ---
 
+Sasuke turned the wet cloth over on his eye.
+
+"It'll come," he said.
+
+Madara waited.
+
+"The will. Nobody's seen it since the well. I cut the rooted one out from under it, so it has no hands now and nowhere to stand. It went out through a crack in that stone, and that was the same crack she came through." He nodded at the trunk. "It's in there with her."
+
+"It has been in there four days," said Madara. "I've felt it when she sleeps. A draft under a door."
+
+"Then why hasn't it done anything?"
+
+"It's waiting to be needed. It was always patient." Madara studied the backs of his hands. "It told me once that it was my own will. I believed that for most of a lifetime. It agreed with me, you see. I took that for proof."
+
+Sasuke's mouth twitched and flattened out again.
+
+"The night I won," said Madara, "I stood on that slab with the moon going red, and it put its fingers on my spine. Here." He reached back over his shoulder and couldn't quite get there. "They went hard. All of them, in one point, over the heart. I counted two breaths. Then it took them away and told me it had been admiring the sky."
+
+The boy had swung round on the root to face him.
+
+"It was going to kill you."
+
+"It was going to fill me. I was the cup. I think the tree hadn't drunk enough yet, and it meant to come back in an hour." A dry breath went out through Madara's nose. "You two gave it a bad hour."
+
+Somewhere down the line of lamps a Purple coughed. Sasuke's good eye had gone back to the seam. Madara had watched that boy think for twelve years. It always came out as a fight.
+
+"Tomorrow, when you pull that root, she goes," said Sasuke. "So it has to stop you pulling. It'll go for your heart again. From behind."
+
+"It always did stand behind me."
+
+"My sword went through it at the well. So did Akane's fork. It's tar. But it had Daichi by the wrist with both hands, and that was solid." He held up his own hand and closed it on nothing. "It has to go hard to touch anything. Masu makes a cuff out of seal-steel. Chakra can't shift inside the ring. Whatever's solid when it shuts stays solid."
+
+Madara saw it then, the whole ugly shape of it, and something in his chest that had nothing to do with the husk gave a dry little kick.
+
+"You want me to leave my back open," he said.
+
+"I'll be a pace away."
+
+"With one good eye."
+
+"I only get one breath anyway." Sasuke got the cloth settled and tied it. "Don't tell Naruto. He'd stare at your back all morning, and it would see him staring."
+
+---
+
 "Prove it," said Sasuke.
 
 Madara raised his eyebrows.
@@ -126,7 +166,7 @@ She came from the Purple post where she had been sitting with Neji. She came qui
 
 Hinata's veins rose round her eyes.
 
-She was quiet for a long moment. Her face changed while she looked. It went very still. Her brow knit, and the corners of her mouth dropped.
+Her face changed while she looked. It went very still. Her brow knit, and the corners of her mouth dropped.
 
 "Yes," she said. "A thin gray line. It goes from under his ribs straight down through the root he's sitting on, and on down into the earth, and from there into the trunk." She swallowed. "It's very thin. It's beating. Like a pulse."
 
@@ -156,7 +196,7 @@ He walked three paces along the root and stopped and stood with his back to Mada
 
 "No," said Naruto.
 
-He had come up through the dark without either of them hearing, which meant he had been listening for some time. He was standing on the crater's rim in his shirtsleeves, arms crossed, face set and stubborn in the lamplight.
+He had come up through the dark without either of them hearing. He was standing on the crater's rim in his shirtsleeves, arms crossed, face set and stubborn in the lamplight.
 
 "No," he said again. "Absolutely not."
 
@@ -169,8 +209,6 @@ He had come up through the dark without either of them hearing, which meant he h
 "You know what I mean!" Naruto came down into the crater, three long strides, and stopped in front of him. "There's another way. There's always another way. We just haven't found it. Give me a day. Give me two. Kurama and I can..."
 
 "She'll have found a village by then."
-
-"Hinata saw the root," Sasuke said. "Just now. You heard her. It's there, Naruto. It's beating."
 
 "Then we cut it some other way. Without him."
 
@@ -206,15 +244,13 @@ Naruto turned.
 
 "Nanami. Akane's second. She's holding Minato's kunai. Minato can feel it. He says the world she's in won't let go while Kaguya's holding it open." Sasuke's voice was flat and careful. "If we seal Kaguya, it lets go. If we wait, it folds shut with her in it."
 
-Naruto stood very still.
-
-"How long?" he said.
+"How long?" said Naruto.
 
 "Minato thinks a day. Maybe less."
 
 ---
 
-Nobody said anything for a long time.
+Nobody had an answer to that.
 
 Out at the edge of the field, one of the five figures shifted its weight. The old woman. She put her hand on the shoulder of the smaller boy, and he leaned against her side, and they went on standing there, waiting for a mistress who was weak and silent in a tree.
 

@@ -64,7 +64,7 @@ Naruto muttered, "I want off that menu."
 
 They climbed the terrace path in the open. Boots on black stone. Wind in the shaft.
 
-Somewhere below, water moved with a slow thick sound foreign to ordinary wells. Sasuke's Rinne Sharingan read the drop and the holding wire wound through it and set both aside for later.
+Somewhere below, water moved with a slow thick sound foreign to ordinary wells. Rinne Sharingan, Kakashi called what Sasuke had now, rings and tomoe in the one eye, because nobody had a better name for it. It read the drop and the holding wire wound through it and set both aside for later.
 
 A boy with a lamp stepped aside to let them pass and tipped his pole in the house nod. Kirie returned it. Toma's free hand hovered at her elbow and never quite settled.
 

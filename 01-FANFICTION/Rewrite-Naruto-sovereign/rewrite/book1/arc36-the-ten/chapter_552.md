@@ -1,4 +1,4 @@
-# Chapter 552: Seal-Steel
+# Chapter 552: Masu Meets the Smith
 
 *15 April, year nineteen. Evening, the smiths' terrace in Hamura's city.*
 
@@ -112,7 +112,7 @@ Her grandmother had been a smith with one eye and three fingers on her left hand
 
 Masu had come to Kōgetsu at nineteen with a bag of tools and a letter from her village headman that said, in its entirety, *This one is good with metal.*
 
-She had been good with metal for eleven years since. She had made the cuffs that stopped Black Zetsu's hands at the well. She had laid the seal-steel under every station in the ring around the world, two hundred miles up, hanging upside down with a punch in her teeth. She had built Daichi his arm.
+She had been good with metal for eleven years since. She had made the cuff that caught Black Zetsu by the wrist. She had laid the seal-steel under every station in the ring around the world, two hundred miles up, hanging upside down with a punch in her teeth. She had built Daichi his arm.
 
 She had never once made armor for someone she thought might die in it.
 

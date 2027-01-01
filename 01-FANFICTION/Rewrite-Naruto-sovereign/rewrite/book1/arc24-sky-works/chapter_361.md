@@ -1,4 +1,4 @@
-# Chapter 361: The Names
+# Chapter 361: Thirty-One Hands
 
 *12 October, year fifteen. The clerks' room over the Kōgetsu bench house at first light, Sakura's hospital at midday, then the burying ground on the hill behind the long-house from three in the afternoon until dusk.*
 

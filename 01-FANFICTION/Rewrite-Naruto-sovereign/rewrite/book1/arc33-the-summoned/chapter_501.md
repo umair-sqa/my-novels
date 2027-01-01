@@ -6,7 +6,7 @@ The border stone stood alone in the frost on the last low hill before the Leaf r
 
 At dawn on the eighth of February, there were eleven husks laid out in a row in front of it on the frozen grass, each one wrapped in white linen, each with a small square of white cloth on its chest.
 
-Thirteen places had been marked out on the grass with pegs and string. Two stayed empty: one for a man whose body was still somewhere in the sea off Rain, and one that nobody had named.
+Thirteen places had been marked out on the grass with pegs and string. Two stayed empty: one for a man whose body was still somewhere in the sea off Rain, and one that Shikamaru had pegged out himself and never put a name to.
 
 She knelt behind Kushina at the head of the row with her hands on her knees, breathing. Her chains were coiled inside her, under her ribs, waiting. She could feel Kushina's beside them, heavier, hotter, a second heartbeat.
 

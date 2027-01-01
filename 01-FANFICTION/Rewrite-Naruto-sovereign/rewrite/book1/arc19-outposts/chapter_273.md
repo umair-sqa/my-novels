@@ -1,4 +1,4 @@
-# Chapter 273: The Slate
+# Chapter 273: The Last Piece of the Formula
 
 *14 October, year twelve. A cold clear night with the first hard frost; the long room of the bench-house, shutters closed, one lamp on the table and a brazier by the door.*
 

@@ -1,4 +1,4 @@
-# Chapter 580: Storm Crown
+# Chapter 580: The Small Orange Flame
 
 *16 May, year nineteen. The crown of the tree, above the far side.*
 

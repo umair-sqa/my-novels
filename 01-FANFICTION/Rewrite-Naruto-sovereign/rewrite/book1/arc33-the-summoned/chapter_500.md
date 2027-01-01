@@ -44,13 +44,15 @@ Below them, two empty lines. Beside the first, in smaller chalk: *Jiraiya, if hi
 
 Karin, beside her, was polishing her glasses on the hem of her coat. She put them back on and squinted at the board.
 
-"I knew some," Karin said. "Two of them tried to kill me."
+"I knew some," Karin said. "Two of them tried to kill me." She tipped her chin at the last line. "That one was for Asuma. Shikamaru stood there with the chalk for a good while. Then he put the chalk down."
 
-"Only two?"
+"Did you ask him?"
 
-"Only two on that list."
+"Mirai's coming up from the Leaf with the medics. She's been told her whole life that he's at rest."
 
-Kushina laughed, short and surprised. Karin's mouth moved in what might, on someone less tired, have been a smile.
+Kushina's arms tightened across her ribs. "Leave it blank," she said.
+
+Karin nodded. For a moment neither of them had anything to polish.
 
 Orochimaru came in from the stair with a white folder under his arm, and Kirie on Toma's back behind him, and the laughter went out of the room.
 

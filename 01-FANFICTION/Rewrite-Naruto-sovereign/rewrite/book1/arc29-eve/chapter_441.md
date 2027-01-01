@@ -1,4 +1,4 @@
-# Chapter 441: Stone
+# Chapter 441: Natsume of the Carters
 
 *21 November. Morning, the eastern quarry above Iwagakure.*
 

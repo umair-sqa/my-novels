@@ -42,6 +42,18 @@ Haruka's page from August sat alone under a clean weight so nobody's sleeve coul
 
 She took the page and set it under buyer packets. Her good thumb left no smear. The burned fingers twitched once and went still.
 
+Under the buyer packets lay a sheet older than the rest, with a disc of dark wood sewn to its corner. Toma turned the disc over and his lip curled.
+
+"Pay list," Kirie said. "A carter handed his wood in at the jetty and somebody ticked the house off here. The keeper has the other copy. He found it in a cellar full of jars."
+
+Her good thumb went up the column. Sixth Well. Shiohama. Lantern. It stopped at the top line. "*The Orchard.* That was the first house they ever had. They closed it the winter before they bought me, and cut the trees down."
+
+"And the kids?"
+
+"Forty to the Stair House." She slid the sheet out flat. "I learned my letters on their old slates."
+
+Toma put his hand down on the table beside hers and left it there. The sheet went on the pile for the bench.
+
 Mori passed the doorway, face that barely moved, and took in the piles without a speech. Ukai limped as far as the rail, counted stacks with his eyes, and left. Okabe returned at noon with fresh brushes and a cup of tea Kirie did not drink.
 
 "Progress, then," Okabe said.

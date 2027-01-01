@@ -1,4 +1,4 @@
-# Chapter 598: The Count of the Living
+# Chapter 598: The Count at Sunrise
 
 *17 June, year nineteen. Before dawn to sunrise, under the great tree at the edge of Kōgetsu.*
 

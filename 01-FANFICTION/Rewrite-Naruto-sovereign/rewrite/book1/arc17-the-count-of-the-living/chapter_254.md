@@ -1,4 +1,4 @@
-# Chapter 254: The Count of the Living
+# Chapter 254: Three Hundred and Twelve
 
 *10 to 20 July, year twelve. Ten hot days and one night of rain; a table at the border stone, the south road behind it full of carts.*
 

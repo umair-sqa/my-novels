@@ -1,4 +1,4 @@
-# Chapter 559: The Weight
+# Chapter 559: Madara Stands
 
 *22 April, year nineteen. Afternoon, the gallery mouth of Madara's post.*
 

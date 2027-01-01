@@ -1,4 +1,4 @@
-# Chapter 255: Dawn
+# Chapter 255: The Name on the Treaty
 
 *25 July, year twelve. A clear cool morning after a hot week, mist lying in the ditch; the border stone, and the white tree above it.*
 

@@ -1,4 +1,4 @@
-# Chapter 286: Seal-Steel
+# Chapter 286: Somebody Wrote Back
 
 *2 to 31 May, year thirteen. The land in early summer: the forge Masu keeps behind the cold store, the drill yard with its three gate cradles, and the long road of carts that runs between them.*
 

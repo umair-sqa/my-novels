@@ -92,6 +92,12 @@ After a while Naruto said, low, "You think somebody looked."
 
 "I think somebody was waiting to look. Since the knock." Ishiki shifted the bad hip on the stone. "Urashiki was a grandchild. A planter's grandchild, sent down with his elders to see why the field was so quiet, and left behind when they died, to watch it."
 
+"The boots," Sasuke said. "At Chōjūrō's stake. Narrow, no cleat."
+
+"His. And your fence, that first autumn. A gray coat with no band. Your people put him in the log as Mist's." The dry mouth turned down. "He stood there with a book for an afternoon and wrote down every seal your farmers learned."
+
+Naruto said a word he'd picked up from Jiraiya.
+
 He rubbed the swollen knuckle with his thumb. "He fished. He was patient. When the line went, he was cut off, alone under your shield, with nobody to tell him what to do. So he did what grandchildren do." Ishiki's mouth moved, barely. "He tried to impress his elders."
 
 "With the tree," said Sasuke.

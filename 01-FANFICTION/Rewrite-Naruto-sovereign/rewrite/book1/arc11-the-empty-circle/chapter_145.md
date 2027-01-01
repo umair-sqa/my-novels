@@ -1,4 +1,4 @@
-# Chapter 145: The Trial
+# Chapter 145: Guilty
 
 *Border stone, open court. 15 September, year three.*
 

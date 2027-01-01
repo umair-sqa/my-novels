@@ -1,4 +1,4 @@
-# Chapter 321: The Thread
+# Chapter 321: Something Felt the Cut
 
 *20 March, year fourteen, a little before five in the morning. Sasuke's house above the Gate Hall, then the eighth bay, then the dead world's library and the middle field beyond the river houses.*
 

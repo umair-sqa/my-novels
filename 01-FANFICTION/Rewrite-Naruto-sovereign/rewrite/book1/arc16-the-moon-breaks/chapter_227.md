@@ -1,4 +1,4 @@
-# Chapter 227: Haruka
+# Chapter 227: Eighty
 
 *25 June, year twelve. Night; no day or night down here, only the count; the stone room at the foot of the last well.*
 

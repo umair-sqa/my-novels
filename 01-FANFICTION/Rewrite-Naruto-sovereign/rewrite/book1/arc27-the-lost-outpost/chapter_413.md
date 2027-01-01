@@ -1,4 +1,4 @@
-# Chapter 413: The Seal
+# Chapter 413: The Ninth Bay Goes Dark
 
 *21 August, year eighteen. Morning to noon. The Gate Hall and the Council room above it, Kōgetsu.*
 

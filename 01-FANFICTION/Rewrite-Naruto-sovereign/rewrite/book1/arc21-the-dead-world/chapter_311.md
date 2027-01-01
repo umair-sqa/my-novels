@@ -1,4 +1,4 @@
-# Chapter 311: The Hundred
+# Chapter 311: The Word Owed
 
 *27 December, year thirteen, the dead world's long gray night. A charcoal fire in the fold of the stump's bark, where Ishiki had put his hand.*
 

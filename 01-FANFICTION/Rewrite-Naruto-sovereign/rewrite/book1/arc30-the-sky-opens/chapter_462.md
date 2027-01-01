@@ -1,4 +1,4 @@
-# Chapter 462: Terms
+# Chapter 462: The White Figure's Price
 
 *15 December, year eighteen. Midmorning, Station Nine on the shield ring.*
 

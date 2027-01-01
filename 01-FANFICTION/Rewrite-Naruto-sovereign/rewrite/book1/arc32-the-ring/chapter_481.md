@@ -1,4 +1,4 @@
-# Chapter 481: White Eyes
+# Chapter 481: Toki's White Palm
 
 *15 January, year nineteen, a little before midnight, into the first hour of the sixteenth. Station Two, the ring's command post.*
 

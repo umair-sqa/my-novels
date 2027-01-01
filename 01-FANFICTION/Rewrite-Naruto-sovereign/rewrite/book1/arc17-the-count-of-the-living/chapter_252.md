@@ -134,9 +134,35 @@ It was the first time. In five days of ash and bone and frozen worlds her face h
 
 He pressed his own palm to the stitched wound.
 
-And pulled.
+Something black stood up behind him.
 
----
+It came out of the seam thin as smoke. It had no legs. It had shoulders, and two long arms, and one yellow eye, and it went up the old man's back with no more weight than a shadow. Naruto had seen that shape before, wrapped round those same shoulders, under a red moon.
+
+Black Zetsu. The will. Whatever it had been calling itself that year.
+
+His arm was across Madara's chest and his palm was locked to Sasuke's, and he couldn't move a finger.
+
+The black hand settled between Madara's shoulder blades. The fingers spread out flat. Then they drew together, all of them, and went hard, into a single point over the heart.
+
+"You've carried it so far," it said, in a voice of warm oil. "Madara. Let me."
+
+"Well?" said Madara.
+
+He hadn't even turned his head.
+
+Steel clacked shut.
+
+Sasuke's right hand had come round the old man's back with an open ring of dark metal in it, and the ring had closed on the black wrist. Masu's work, every seal on it cut by hand. The fingertips stopped a hair inside Madara's robe and stayed there.
+
+It tried to run. Naruto saw it try. The whole of it went soft at once, arms and shoulders and eye, and poured back toward the seam, and came up short. The wrist hadn't gone with it. The wrist was still a wrist.
+
+"You have to go solid to touch anybody," said Sasuke. A red line ran from the corner of his clouded eye. His teeth showed. "You were solid for that one. You were solid the first time, too. He told me."
+
+The yellow eye went from him to the steel and back. It had talked its way out of every room it had been in for a thousand years. Its mouth opened.
+
+"Pull," said Sasuke, over its head.
+
+Madara dug his fingers into the stitches and pulled.
 
 Naruto would remember the sound for the rest of his life. A wet tearing, low and long. Madara's whole body bent round his hand. His mouth gaped, silent.
 
@@ -146,9 +172,13 @@ It was a cord as thick as a finger, and it came out of his side in a long pull, 
 
 It went on coming. Down into the dirt at his feet, through the broken roots, into the bark under Kaguya's hands. It was all one thing. The old man, the ground, the tree, the woman. Naruto could see it all now in the light from their palms, a single gray thread running through all of them.
 
-And then Madara let go.
+A second ring hung from the first on three links of chain. Madara found it with his free hand, groping behind him, and brought it round, and shut it on the cord.
 
-The cord snapped back.
+"You told me you were my will," he said. He had no breath to say it with. "Then go where I send you."
+
+And he let go.
+
+The cord snapped back, and the black thing went with it, arm first, into the ground.
 
 ---
 
@@ -168,13 +198,21 @@ The light between Naruto's palm and Sasuke's had found the thread. Naruto felt i
 
 She rose. Slowly, her hands still reaching for the crumbling bark. Her hair streamed upward. Her robe lifted round her. Her three eyes were fixed on the old man kneeling at Naruto's feet with his hand pressed to his torn side.
 
+Under her, on the end of a short gray cord, something small and black came up out of the dirt.
+
+It had stopped fighting. It hung there by one wrist with its free hand stretched up toward the hem of her robe and its one eye wide and fixed, and its half a face had gone as soft as a child's.
+
+"Mother," it said.
+
+It had waited a thousand years to be where she could see it. She was looking at Madara.
+
 "You," she said. "You were the only one who ever..."
 
-The thread took her.
+The thread took them both.
 
 ---
 
-She went up it like a bead on a string, fast, faster, a small white shape against the pink of the morning, getting smaller, until Naruto could not tell her from a speck in his own eye. And then he could not see her at all.
+She went up it like a bead on a string, fast, faster, a white shape and a black speck after it, getting smaller, until Naruto could not tell them from the spots in his own eyes. And then he could not see them at all.
 
 The light between their hands went out.
 
@@ -192,7 +230,7 @@ His chest went up. And down. And up.
 
 She was already there.
 
-She knelt in the dust with her hands green and her lips moving, and after a long moment she let out a breath.
+She knelt in the dust with her hands green and her lips moving, and then she let out a breath.
 
 "Heart's steady," she said. "Steadier than it's been in a week. That's insane. That's completely insane."
 
@@ -201,6 +239,16 @@ Madara's lips moved. Naruto bent close.
 "Is it done?"
 
 "It's done."
+
+"Both?"
+
+Naruto twisted round. Up on the lip Hinata stood with the veins raised at her temples and her face turned to the sky. She held up two fingers, and closed them.
+
+"Both," said Naruto. His voice cracked. He turned on Sasuke. "You *knew* it was coming. You could've told me!"
+
+"You'd have looked at his back."
+
+Naruto opened his mouth, and shut it.
 
 The old man closed his eyes. "Good," he said. "Now let me sleep, and if any of you wakes me before noon, I'll set your hair on fire."
 
