@@ -1,6 +1,6 @@
 # Outside review of Arcs I and II, 2027-01-02
 
-Umair asked for this on 2027-01-02 ("Review both arcs"). The reviewers read Arc I draft v5 and Arc II draft v1. This file sums up what they said in Claude's words, and says what Claude thinks should be done. Nothing here has been changed in the chapters yet.
+Umair asked for this on 2027-01-02 ("Review both arcs"). The reviewers read Arc I draft v5 and Arc II draft v1. This file sums up what they said in Claude's words, and says what Claude thinks should be done. Umair then asked for the full revision. See the [report](FULL-REVISION-report-2027-01-02.md).
 
 ## ChatGPT
 

@@ -1,6 +1,6 @@
 # Naruto: The Infinite Dream
 
-Arc 1, Chapters 1 to 12. Draft 5, in plain style. Not approved or published yet.
+Arc 1, Chapters 1 to 12. Draft 6, revised after the ChatGPT and Gemini reviews. Not approved or published yet.
 
 ## Chapter 1: Buried Today
 
@@ -18,9 +18,9 @@ In five days the bandage would come off, and he would be able to see everything 
 
 He was on the floor of Izuna's room, with his back against the wall. There was mud under his fingernails. He could smell it. He kept picking at it with his thumb, and it wouldn't come out.
 
-He had dug the grave himself. Madara was the leader of the clan, and two of the younger men had stepped forward to take the shovel from him. He had turned his bandaged face toward them, and they had stopped. After that, nobody offered.
+He had dug the grave himself. Madara was the leader of the clan, and two of the younger men had stepped forward to take the shovel from him. He had turned his bandaged face toward them, and they had stepped back again. He didn't let other people carry what was his.
 
-He dug by feel. When the hole was as deep as his chest, somebody told him quietly that it was deep enough. So he climbed out, and he asked them to hand him his brother.
+He dug by feel. When the hole was as deep as his chest, a voice told him quietly that it was deep enough. So he climbed out, and he asked them to hand him his brother.
 
 Outside, past the wall, he could hear the Naka River running over its stones. The whole clan lived along that river. Most nights he didn't even notice the sound. Tonight there was nothing else to listen to.
 
@@ -44,7 +44,7 @@ That was at the Kurogane mine, two days' walk to the north. Two lords both wante
 
 One lord had bought the Uchiha. The other had bought the Senju. For a month, the two clans had been killing each other in the mud, over iron that neither of them would ever own.
 
-The Senju were the only clan as strong as the Uchiha. Two brothers led them, Hashirama and Tobirama. So it always went the same way. Madara fought Hashirama, because nobody else could fight Hashirama and live. That left Tobirama for Izuna.
+The Senju were the only clan that the Uchiha had never been able to break. Two brothers led them, Hashirama and Tobirama. So it always went the same way. Madara fought Hashirama, because any other man who tried it was dead by lunch. He had never told anyone how much he looked forward to it. That left Tobirama for Izuna.
 
 "You take the brother," Madara had said that morning, just as he said it every morning. "I'll take Hashirama."
 
@@ -140,7 +140,7 @@ He ate the rice. He couldn't taste it. He ate the way he would have sharpened a 
 
 *Why him?* he thought. *Why am I the one who's still here?*
 
-Madara was the oldest. He had been the first of the five to go to war, and he had fought Hashirama more times than any man alive. If anybody should have been in the ground by now, it was him. Then Izuna would be sitting here tonight with his mouth full, complaining about the broth.
+Madara was the oldest. He had been the first of the five to go to war. He had walked into every battle as if he owned the field, and he had walked out of it again. If any of them should have been in the ground by now, it was him. Then Izuna would be sitting here tonight with his mouth full, complaining about the broth.
 
 But Izuna had stood where Madara told him to stand.
 
@@ -150,11 +150,13 @@ The chopsticks snapped in his hand.
 
 He could go tonight.
 
-He had been thinking about it for hours. He didn't need eyes for it. He would know that cold chakra anywhere. He could walk into the Senju camp and breathe out fire until there wasn't any camp, and Tobirama would be in the middle of it. Hashirama would probably kill him afterward. Madara found that he didn't care.
+He had been thinking about it for hours. He didn't need eyes for it. Blind, and bleeding, and half asleep, he was still the worst thing that could walk into a camp at night, and every Senju alive knew it.
+
+He would know that cold chakra anywhere. He could breathe out fire until there wasn't any camp, and Tobirama would be in the middle of it. Hashirama might even kill him afterward. He was the only man who could.
 
 He was on his feet before he knew it, with one hand on the door.
 
-He wanted it so much that he was shaking. It would be so easy. And what would happen the day after?
+He wanted it so much that he was shaking. It would be easy, too. He had no doubt about that at all. And what would happen the day after?
 
 Hashirama would dig a hole, and climb out of it, and ask somebody to hand him his brother. Then the Senju would come down this valley to pay the Uchiha back, and Madara wouldn't be here to meet them. There would be Hikaku, with his bad leg. There would be old Sogen. There would be a boy of nine who had given away his favorite toy.
 
@@ -250,7 +252,7 @@ She started to cry. She sounded furious about it.
 
 "I'm sorry, my lord. About Izuna. I only heard just now. We all thought he was getting better."
 
-Madara couldn't answer. He was thinking about a man with a gap in his teeth. Kenta was old Sogen's third son. He was the last one Sogen had left.
+Madara gave her a moment to finish. He was thinking about a man with a gap in his teeth. Kenta was old Sogen's third son. He was the last one Sogen had left.
 
 He was also the father of a nine-year-old boy named Ren, who had put a wooden top in a grave yesterday. Nobody had told the boy yet.
 
@@ -264,15 +266,15 @@ He was also the father of a nine-year-old boy named Ren, who had put a wooden to
 
 Mitsu was angry.
 
-"Seven days, I said. This is the third." She pushed him down into a chair by the window. She was the clan's healer, and she was over sixty. She had helped all five brothers into the world, and she had never been afraid of any of them.
+"Seven days, I said. This is the third. You take that off now, and it'll cost you something, and I can't tell you what." She pushed him down into a chair by the window. She was the clan's healer, and she was over sixty. She had helped all five brothers into the world, and she had never been afraid of any of them.
 
 "You buried a man with your bare hands, and you didn't keep them clean, and now you want to *look* at things. If these eyes fail, I haven't got another pair."
 
-"I know."
+"They won't fail," said Madara. "They're his."
 
 Her hands stopped. She laid one of them on top of his head, for just a moment, as if he were a small boy.
 
-"Yes," she said more quietly. "I suppose you do. Hold still."
+"Yes," she said more quietly. "They are. Hold still."
 
 The knot came loose. She unwound the cloth, and with each turn the dark got a little thinner. Black turned to brown. Brown turned to red.
 
@@ -328,6 +330,14 @@ Izuna had seen the world like this every day of his life. He had never said anyt
 
 "Everything," said Madara. "I can see everything."
 
+It wasn't quite true. There was a smear at the far left edge, like a thumbprint on a window. He blinked, and it was still there.
+
+Mitsu held up a finger and moved it until he lost it. Then she put her hand down.
+
+"Four more days," she said. "That's all you had to give me. Well, you've got that one for life. Don't let anything big come at you from the left."
+
+Somebody used to shout when that happened. Neither of them said so.
+
 ---
 
 He waited until evening to try the rest of it. He took Hikaku with him, down to the bank behind the house where nobody would be in the way.
@@ -338,13 +348,13 @@ Hikaku hadn't said much all day. He had been at Sogen's for an hour that morning
 
 "He asked me if his father was fast." Hikaku looked at the river. "I said yes, very fast. Then he asked me why it didn't help."
 
-Madara didn't say anything for a while.
+Madara watched the water for a while.
 
 Every Uchiha who was any good could turn their eyes red. That was the Sharingan. A very few could go one step further, to the Mangekyo, and it gave them power that nobody else could match. It also ate their sight.
 
 Every time Madara had used it, there had been a pain in both eyes like a hot wire, and in the morning the world was a little darker.
 
-He braced himself, and he reached for it.
+He reached for it the way you'd put your hand in a fire.
 
 There wasn't any pain.
 
@@ -360,17 +370,17 @@ The wind of it blew the fish racks over. In the village, doors banged open, and 
 
 Hikaku's arm came down slowly.
 
-Madara stood inside the giant and looked up at it. He could do this every day now, for the rest of his life, and never go blind. His brother had bought it for him.
+Madara stood inside the giant and looked out over the roofs. He could do this every day now, for the rest of his life, and never go blind. Armies had run from him when he could hardly see them. His brother had bought him this, and there wasn't a wall or a lord or a clan in the world that could stand in front of it.
 
-He could take it to the mine tonight. He was finally strong enough to fight Hashirama until that whole black hill was flat.
+One man could. Madara could be at the mine by tomorrow night. He could find Hashirama, and they could go at each other until that whole black hill was flat. His hands had curled up by themselves. He hadn't wanted anything so badly in a year.
 
-And while he was doing it, Tobirama would go from fire to fire through the camp. He would do it a hundred and seventeen more times. Madara could be the strongest man alive, and it wouldn't save one of them, because he could only be in one place. It had always taken two.
+And while he was doing it, Tobirama would go from fire to fire through the camp. He would do it a hundred and seventeen more times. Madara was the strongest man alive, and it wouldn't save one of them, because he could only be in one place. It had always taken two.
 
 *Make us so strong that nobody ever dares to do this to us again.*
 
-He had made that promise three days ago. He already knew that he couldn't keep it. He didn't have a second brother.
+He had made that promise three days ago. He had never yet broken his word to Izuna. And he didn't have a second brother.
 
-He let the light go out. It was very dark without it. Along the bank, people were calling to one another, asking what it was, and somewhere a baby was crying.
+He let the light go out. It was very dark without it. All along the bank, people had come out of their houses. They had seen whose it was, and they had gone down on their knees in the mud.
 
 "What does Lord Tachibana pay us for the mine?" he said.
 
@@ -387,6 +397,8 @@ Twenty-three people. Twenty-four, with Izuna.
 Madara started up the bank toward the lights.
 
 In the whole history of the clan, no Uchiha had ever walked away from a battle that somebody had paid them to fight. It was the thing they were proudest of. People had died for it in every house on this river.
+
+He hated the taste of it. He said it anyway.
 
 "Tell them to pack," he said. "We're running away."
 
@@ -420,13 +432,15 @@ An old man in the second row pushed himself to his feet. The whispering stopped.
 
 "They'll be right."
 
-He had wanted it to hurt, and it did. Angry voices started up all over the hall. Then he saw Kagen's face, and he was ashamed of himself. This man had buried two sons because of a seal on a piece of paper. He needed that seal to mean something.
+He had wanted it to hurt, and it did. Angry voices started up all over the hall. He let them shout. He'd have been ashamed of a clan that could hear that and sit still.
+
+Kagen wasn't shouting. This man had buried two sons because of a seal on a piece of paper, and he needed that seal to mean something.
 
 Madara stepped down off the platform and walked over to him, until they were standing eye to eye.
 
-"If I go back, I can hold Hashirama," he said. He didn't raise his voice, but the room had gone so quiet that everyone could hear. "I can do it better than I ever have. Who holds Tobirama?"
+"You saw the light over the river tonight," he said. He didn't raise his voice, but the room had gone so quiet that everyone could hear. "I could put that hill in the sea. Hashirama is the only man living who could slow me down, and I'd hold him until the end of the world. So who holds Tobirama?"
 
-Kagen didn't answer.
+Kagen's mouth moved.
 
 "Give me a name. You trained every man in this room. If there's one person here who can stand in front of Tobirama Senju for as long as it takes to drink a cup of tea, I'll march tonight. Just tell me who."
 
@@ -454,9 +468,9 @@ Two men were putting their sandals on behind a paper screen. They thought they w
 
 "No, and I'm glad you aren't. But that was half a year's rice he threw away in there. My wife's having a baby in the spring." A strap snapped tight. "And who's going to hire us now? Izuna wouldn't have run."
 
-Madara stood on the other side of the paper. He could see their shadows on it, very sharp and clear. He waited to get angry.
+Madara stood on the other side of the paper. He could see their shadows on it, very sharp and clear. His father would have walked straight through the screen.
 
-*No,* he thought. *Izuna would have stayed. He would have stood in the ring with Kenta, and now I'd have nobody's eyes at all.*
+*No,* he thought. *Izuna would have stayed. He would have stood in the ring with Kenta, and there'd have been six of them sitting in the mud.*
 
 He let them go out first.
 
@@ -494,9 +508,7 @@ She bowed. When she came up again, her face was wet.
 
 "Thank you for the others," she said.
 
-Madara had stood in front of Hashirama's wooden giants and never moved his feet. Now he took a step backward. He didn't know what to do with his hands.
-
-He had sent her husband there.
+Madara had stood in front of Hashirama's wooden giants and never moved his feet. Now he took a step backward.
 
 ---
 
@@ -524,15 +536,15 @@ It was so quiet that you could hear the horse breathing.
 
 Madara walked up to the horse. It rolled its eyes and tried to back away. He put his hand on its nose, and it stood still. Then he looked up at the man on its back.
 
-He could have destroyed him. It was the easiest thing in the world. The Sharingan could push a picture into somebody's head, and make him believe it. Madara could have him screaming on the ground before he finished his next breath, and he would never be right in his mind again. The red was already at the edges of his sight. He wanted to do it.
+He could have destroyed him without lifting a finger. The Sharingan could push a picture into a man's head and make him believe it. Madara could have him screaming on the ground before he finished his next breath, and he would never be right in his mind again. The red was already at the edges of his sight.
 
-Then he saw the man's collar. It had been torn once, and somebody had mended it with very small, careful stitches. Somebody was fond of him.
+Then he saw the man's collar. It had been torn once, and it had been mended with very small, careful stitches. There was a wife in those stitches, or a mother.
 
 "When does the mountain pass open?" said Madara.
 
 The man had to try twice before his voice would work. "N-not until spring. The snow's closing it behind me."
 
-"Then tell him spring. I'll bring him his gold, and he'll give me my father's paper. And he can look at me for as long as he's brave enough to." He took his hand off the horse. "You should hurry. It's getting dark."
+"Then tell him spring. I'll bring him his gold, and he'll give me my father's paper. And he can look at me for as long as he dares. Most men don't get to the end of it." He took his hand off the horse. "You should hurry. It's getting dark."
 
 The man rode out of the gate as if the whole clan were after him.
 
@@ -558,7 +570,7 @@ There was a secret under the Naka Shrine, and the only person who had ever guess
 
 Madara wasn't thinking about that when he climbed the hill. He was thinking about rice. He had gone over the numbers all the way up the path, in the dark, with the snow coming down on his shoulders. They didn't get any better.
 
-He had come up here because nobody would ask him anything.
+He had come up here to be alone. All day long people brought him questions, and then they stood there and waited for him to be certain.
 
 The shrine was a small wooden building in a ring of old cedar trees. It was older than the clan's oldest stories. People came at New Year to sweep the step and leave rice cakes. For the rest of the year it belonged to the owls.
 
@@ -576,7 +588,7 @@ Izuna had been sure that the shrine had a monster. He said that it lived under t
 
 Madara hadn't thought of that in fifteen years. It hurt so much that he had to hold on to his own knees.
 
-After a while he got up. He felt like a fool, but there was nobody there to see him. He went to the door, turned around, and started to walk.
+After a while he got up. He felt like a fool, but only the owls were watching. He went to the door, turned around, and started to walk.
 
 "One," he said. "Two. Three."
 
@@ -616,7 +628,7 @@ They were about the Sage of Six Paths. Everyone had heard of him. He was the man
 
 Then the writing slid away again. There were four more feet of it, and he couldn't read a word.
 
-He realized that he was leaning forward. He wanted to know what it said. It was the first time he had wanted anything simple since the mine.
+He realized that he was leaning forward. Something had shut a door in his face, and he had never in his life walked away from a shut door.
 
 He called up the Mangekyo, and the whole middle of the stone opened up like a door.
 
@@ -631,6 +643,8 @@ One side had the Sage's eyes. The other had his body.
 It didn't give any names. It didn't have to. Madara was thinking of a boy sitting on a rock by the river, eleven years old, with one sleeve torn off. He'd had a long cut down his arm. It had closed up by itself while he was talking, and he hadn't even noticed.
 
 Hashirama.
+
+So that was why. All those years, he had crossed every battlefield straight toward that one man, like iron to a magnet. He had thought that it was because there wasn't anyone else worth his time.
 
 The stone said that neither half could ever be at peace alone. But if one man could hold both of them together, in one body, then he would be what the Sage had been. He would have the Sage's own eyes, the Rinnegan. With those, he could do something that nobody else in the world could do.
 
@@ -652,7 +666,7 @@ It was a story for children. Or it was a story for a man who had just buried his
 
 He knew that. So he did what he always did when an enemy left a gate open. He looked for the trap.
 
-There was one more piece of writing at the very bottom, about as wide as his two hands. He bent down to it, and it slid away. He pushed harder. He pushed until the air hummed and the lamp flame lay down flat. It wouldn't hold still. There was something down there that even these eyes weren't allowed to read.
+There was one more piece of writing at the very bottom, about as wide as his two hands. He bent down to it, and it slid away. He pushed harder. He pushed until the air hummed and the lamp flame lay down flat. It wouldn't hold still. He had the strongest eyes in the world, and something down there was telling him *no*.
 
 So the stone told him what to do, and it kept the last part back. Would a liar do that? A liar would have promised him everything.
 
@@ -674,9 +688,9 @@ He had never thought about that before. He had just been glad that it was easy. 
 
 Down in the village, one of the lamps went out. A moment later it came back on. Somebody was up with a baby, or with one of the wounded, or just sitting there.
 
-He watched it for a long time.
+He watched it until his feet were numb.
 
-"I haven't decided anything," he said to nobody.
+"I haven't decided anything," he told the owls.
 
 He stood up to pull the door shut, and that was when something else came into his mind. It had been bothering him ever since he came up the stairs, and now he knew what it was.
 
@@ -698,21 +712,21 @@ They counted the rice with the door locked, so that nobody would find out how qu
 
 Hikaku drew a line under the last one and looked at it. "If nobody gets greedy, we'll last until spring," he said.
 
-He blew on his fingers to warm them up. "But that's only if we keep getting paid. We've still got four jobs. There's the salt road, the bridge at Kiso, and two lots of guard work. The salt road's the big one. If we lose that, we start getting hungry in a month."
+He blew on his fingers to warm them up. "If we keep getting paid. There's the salt road, the bridge at Kiso, and two lots of guard work. The salt road's the big one. If we lose that, we start getting hungry in a month."
 
 "Then we won't lose it."
 
 It was the middle of winter. Lord Tachibana's gold was sitting in a box in Madara's own house, waiting to be given back. Everyone knew it was there. He had seen people look at the wall it was behind.
 
-The snow had closed the mountain pass six weeks ago. Since then, he had gone down under the shrine on eleven different nights. He knew every word of the stone by heart. He hadn't told anybody, and he still hadn't decided.
+The snow had closed the mountain pass six weeks ago. Since then, he had gone down under the shrine on eleven different nights. He knew every word of the stone by heart. He was hearing it now, while Hikaku folded up the paper. *They would lie down where they were, and they would sleep.* You wouldn't have to count the rice, if everyone was asleep.
+
+He hadn't told a soul.
 
 He was reaching for the door when he heard a child shouting. It was the kind of shouting a child does when he's trying not to cry.
 
 ---
 
-There were a dozen boys standing in a line in the armory yard.
-
-Old Kagen was walking along the line with a list. Behind him, a man was taking armor off a pile and handing it out. The boys were putting it on.
+There were a dozen boys standing in a line in the armory yard, putting on armor. Old Kagen was walking along the line with a list.
 
 At the far end stood the smallest of them. He was fighting with a buckle. His breastplate had been made for a grown man, and it came down to his knees. When he bent his head to see what he was doing, half his face disappeared inside it.
 
@@ -728,11 +742,11 @@ His grandfather was next to him. Sogen was a tall old man who had started to sto
 
 Everybody in the yard went down on their knees. Ren's armor got there before he did, with a clank.
 
-"It's the salt road, my lord," said Kagen. "The new month starts tomorrow, and they want twenty guards. I've only got eleven men who can walk that far. So these nine are going to carry things and keep watch at night, and there's three more in case somebody gets sick." He sounded puzzled. "You signed it. Four days ago."
+"It's the salt road, my lord," said Kagen. "The new month starts tomorrow, and they want twenty guards. Half our fighters are up at the bridge, or on the guard jobs. Mitsu's got forty more flat on their backs. I've found eleven who can walk that far. So these nine make up the rest, and there's three to spare."
 
-He had. He remembered it now. It was just a line on a piece of paper. *Twenty guards, one month.* He had thought about the rice, and pressed down his seal, and gone back up to the shrine to read about how nobody would ever have to fight again.
+He sounded puzzled. "You signed it. Four days ago."
 
-He felt sick.
+He had. He remembered it now. It was just a line on a piece of paper. *Twenty guards, one month.* He had pressed down his seal without looking up, and gone back to the shrine to read about how children would never have to fight again.
 
 He looked at Ren. The boy looked back at him, scowling, with a red nose.
 
@@ -746,9 +760,9 @@ Madara would have known who made it anywhere.
 
 "They brought it home for me," said Ren. "I got most of the blood out."
 
-Nobody in the yard seemed to know where to look. It had started to snow again. Sogen had let go of the buckles. He was brushing the snow off the boy's shoulder, over and over, even when there wasn't any left.
+The men in the yard had all found something to look at on the ground. It had started to snow again. Sogen had let go of the buckles. He was brushing the snow off the boy's shoulder, over and over, even when there wasn't any left.
 
-Then the old man looked up at Madara, and his face changed. He seemed to have made up his mind about something, and it had nothing to do with armor.
+Then the old man looked up at Madara.
 
 "You're too thin," he said. "When was the last time you ate?"
 
@@ -756,9 +770,7 @@ Then the old man looked up at Madara, and his face changed. He seemed to have ma
 
 Madara hadn't sat at this table since he was twelve.
 
-It was the same one. It still had the burn in the corner, shaped like a fish.
-
-In the old days his father was always away at some war, and Sogen and his wife had fed the clan leader's sons along with their own. There had been five of them on that bench by the wall, and Sogen's three, all eating and fighting and talking at the same time.
+In the old days his father was always away at some war, and Sogen and his wife had fed the clan leader's sons along with their own. There had been five of them on that bench by the wall, and Sogen's three, all eating and fighting at the same time.
 
 "Sit, sit. Not that end, it wobbles." Sogen was filling bowls from a pot. "It's mostly radish. I'm not going to lie to you. There's one piece of dried fish in there somewhere. If you find it, say so, and we'll all be happy for you."
 
@@ -776,35 +788,27 @@ He saw Madara looking, and his ears turned pink.
 
 Ren stared down into his soup. He had left the breastplate by the door. Without it, he was a very small boy with ears that stuck out.
 
-They ate. It was hot, at least. The wind rattled the shutters, and Sogen talked, the way he always had, about whatever came into his head. He talked about the winter when Madara fell through the ice. He talked about Izuna, who used to steal pickles out of the jar, and who always came and confessed, because he couldn't stand waiting to be caught.
+They ate. It was hot, at least. Sogen talked, the way he always had, about whatever came into his head. He talked about Izuna, who used to steal pickles out of the jar, and who always came and confessed, because he couldn't stand waiting to be caught.
 
 "He'd sit right there, where the boy is," said Sogen. "Four years old. And he'd look up at me and say, 'Sogen, I've done something *terrible*.'"
 
 He had to put his spoon down. His shoulders were shaking. He was laughing, or it had started out as laughing.
 
-Ren looked up. "Was Izuna strong?"
-
-"He was a pest when he was little. He got strong later on."
-
-"My father said he was the strongest there was, after Lord Madara." Ren turned and looked straight at Madara. He had a very direct way of looking at people. "So why is he dead?"
+"My father said he was the strongest there was, after Lord Madara," said Ren. He turned and looked straight at Madara. "So why is he dead?"
 
 "Ren," said Sogen.
 
 "I just want to know."
 
-Madara put his chopsticks down. In all this time, nobody had asked him that. They had been so careful with him.
+Madara put his chopsticks down. Grown men had walked around that question for two months, as if it were asleep in the middle of the floor.
 
 "He met somebody faster," he said.
-
-"But we're strong. Everybody says so. It's us and the Senju."
-
-"Yes."
 
 "Then what if we got stronger? Not the same as them. A *lot* stronger. Then they'd be too scared to fight us, and nobody would have to die." He thought it over, and he nodded. "Right?"
 
 *Make us so strong that nobody ever dares to do this to us again.*
 
-It was the same thing. It was Izuna's last wish, and here it was again, coming out of a nine-year-old with soup on his chin. Madara had been carrying those words around for two months. He opened his mouth to say yes.
+It was Izuna's last wish, coming out of a nine-year-old with soup on his chin. Madara opened his mouth to say yes.
 
 He couldn't.
 
@@ -812,15 +816,13 @@ He was looking at the three empty bowls.
 
 His father had already done it. That was the trouble. His father had made the Uchiha so strong that lords came to the gate with gold in both hands. After that, there wasn't a war anywhere without the Uchiha in it. And if one lord had the Uchiha, then the lord on the other side needed somebody just as strong. So he went and hired the Senju.
 
-Nobody hired the Senju to fight farmers. Tobirama had been on that hill for one reason. It was because Madara and Izuna were on it.
+You didn't hire the Senju to fight farmers. Tobirama had been on that hill for one reason, and it was because Madara and Izuna were on it.
 
-Being strong hadn't kept Izuna safe. It had gone out and found the one man who could kill him.
+Madara had been proud of his name all his life. He had liked watching what it did to people's faces. That name had gone out and found the one man who could kill his brother, and it had brought him home.
 
-"I don't know," he told the boy.
+"No," he told the boy. "I used to think so."
 
-It was the truth, and it scared him.
-
-Sogen was watching him through the steam. He had a kind, wrinkled, slightly foolish face. He had lost every one of his sons, and it came to Madara that he had never heard him say a single word about revenge.
+Sogen was watching him through the steam. He had a kind, wrinkled, slightly foolish face. He had lost every one of his sons, and Madara had never once heard him talk about revenge.
 
 "Sogen," he said. "If you could have anything in the world, what would it be? I don't mean for the clan. Just for you."
 
@@ -832,7 +834,7 @@ The old man looked along the bench by the wall. He put out his hand and turned t
 
 "I'd have them all home for supper," he said. "All of them, at the same time. Your brothers too. Making that awful noise. You know, I used to yell at them for it. I used to say, 'Can't a man hear himself chew?'" He nodded to himself a few times. "I'd only need one evening. I wouldn't be greedy about it."
 
-Nobody said anything. The fire settled. Ren had moved along the bench, very quietly, until his shoulder was touching his grandfather's side.
+The fire settled. Ren had moved along the bench, very quietly, until his shoulder was touching his grandfather's side.
 
 Madara stirred his soup. The piece of fish was at the very bottom. He picked it out and put it into the boy's bowl.
 
@@ -850,7 +852,7 @@ It was dark when he left. Ren came running after him to the gate, in his socks, 
 
 "I'm taking you off it."
 
-He had thought that the boy would be happy, or that he would be angry. Ren only stood there on one leg, because the snow was soaking through his socks, and frowned. He was working something out.
+Ren stood there on one leg, because the snow was soaking through his socks, and frowned. He was working something out.
 
 "But they need twenty," he said. "So somebody has to go instead of me."
 
@@ -862,15 +864,15 @@ All the way down the lane, there was light behind the shutters. Every one of tho
 
 "Shun's not going either," said Madara. "None of the boys are."
 
-It was still dark at the south gate, and the guards for the salt road were lining up with their bundles on their backs. Madara had taken the list out of Kagen's hand. He held it against the wall of the gatehouse and drew a line through one name after another, until he had crossed out nine.
+It was still dark at the south gate. Madara took the list out of Kagen's hand, held it against the wall, and crossed out nine names.
 
-"My lord." Kagen was trying hard to keep his voice down. "The contract says twenty. If we send eleven, he'll pay us for eleven. Or he'll say that we cheated him, and pay us nothing. Then we don't eat."
+"The contract says twenty, my lord," said Kagen. "If we send eleven, he'll say that we cheated him, and pay us nothing. Then we don't eat."
 
-Madara had been awake all night with the same problem. The clan would starve without that money. He wasn't going to send children out to earn it. So he needed somebody who was worth nine guards all by himself.
+Madara had been awake all night with the same problem. He needed a guard who was worth nine.
+
+He only knew one.
 
 "You'll have twelve," he said. "I'm going."
-
-Somebody laughed, and then saw his face and turned it into a cough.
 
 "The head of the clan doesn't do guard duty," said Kagen.
 
@@ -880,7 +882,7 @@ Somebody laughed, and then saw his face and turned it into a cough.
 
 "My father would have sent the boys."
 
-Kagen closed his mouth. He looked at the list, with its nine black lines. Then he bent down and picked up a big iron kettle. It was the one that Ren had been so proud of getting to carry.
+Kagen closed his mouth. Then he bent down and picked up a big iron kettle.
 
 "The newest one carries the kettle, my lord," he said. There was no expression on his face at all. "That's you."
 
@@ -888,13 +890,13 @@ Madara took it.
 
 ---
 
-The salt road ran south, under the cliffs, where the snow never got deep. At a river landing called Yuno, a fat man in four quilted coats was waiting for them with six wagons. He was the salt master. He counted the Uchiha with his finger, and then he counted them again.
+The salt road ran south, under the cliffs, where the snow never got deep. At a river landing called Yuno, a fat man in four quilted coats was waiting for them with six wagons. He was the salt master. He counted the Uchiha with his finger.
 
 "That's twelve," he said. "I'm paying for twenty."
 
-"Count me as nine," said Madara.
+"Count me as nine," said Madara. "You're getting a bargain."
 
-"And who are you, that you're worth nine men?"
+"And who are you?"
 
 Hikaku leaned over and whispered in his ear.
 
@@ -904,15 +906,13 @@ The finger stayed where it was, in the air. It began to shake. Then it curled up
 
 Madara didn't ride on the wagon. He walked next to it for nine days, with the kettle banging against his hip.
 
-It was the most boring thing he had ever done. He watched ditches. At night he made the tea. Men who had been scared of him all their lives held out their cups, and he filled them, and nobody knew where to look.
+It was the most boring thing he had ever done. He watched ditches. At night he made the tea. Men who had been scared of him all their lives held out their cups, and he filled them. Then the moon came up over the cliffs, and he lay on his back and looked at it for longer than he needed to.
 
-What he remembered afterward was the villages.
+*The light would fall on every person alive.* It looked very small, for a thing like that.
 
-There were people standing by the road in every one of them. They were very thin. They didn't beg. They just watched the salt go by. Some of the women had lifted their children up onto their hips so that they could see it too.
+There were people standing by the road in every village. They were very thin. They didn't beg. They just watched the salt go by. Some of the women had lifted their children up onto their hips so that they could see it too.
 
-You needed salt to keep meat through the winter. If you didn't have any, the meat went bad, and then you didn't have that either. There were a hundred and eighty sacks of it on these wagons, and it was going to a lord who already had plenty.
-
-That was the job. He was here to make sure that those people didn't get any.
+Without salt, your meat went bad before the winter was over. There were a hundred and eighty sacks of it on these wagons, and it was going to a lord who already had plenty. The greatest fighter in the world was here to make sure that those people didn't get any.
 
 On the ninth afternoon, a tree fell across the road.
 
@@ -938,9 +938,9 @@ Madara dropped the kettle. It hit the stones with a noise like a bell. All six h
 
 That was enough.
 
-It was the oldest trick the Uchiha had, and it was called genjutsu. If a man met your eyes, you could put a picture in his head, and he would believe it. Usually it was something bad. You showed him a pit opening under his feet, or his own hands falling off, and he stood there and screamed while you did what you had come to do.
+It was the oldest trick the Uchiha had, and it was called genjutsu. You put a picture in a man's head, and he believed it. You showed him a pit opening under his feet, or his own hands falling off, and he stood there and screamed while you did what you had come to do.
 
-Madara had the pit all ready. Then he saw the face of the boy with the hoe. He had never seen anybody so tired.
+Madara had the pit all ready. Then he saw the face of the boy with the hoe. He had never seen a face so tired.
 
 So he didn't show them anything. He only told them to sleep.
 
@@ -1002,11 +1002,11 @@ The man grabbed his sleeve.
 
 "Put me back," he said.
 
-Madara stared at him. "It wasn't real."
+"It wasn't real," said Madara.
 
 "I know it wasn't. She died last fall. She was seven." The man's fingers twisted in the cloth. There were tears running into his beard. "I don't care if it's real. I don't care about the cold. Please, sir. She hadn't shut the gate yet. Just put me back until she shuts it."
 
-Madara pulled his arm away. He did it much harder than he needed to. The man fell back on his elbow in the snow, and he covered his face, and he cried without making any sound.
+Men had begged Madara for their lives. He'd had plenty of practice at not listening. He pulled his arm away, and he did it much harder than he needed to. The man fell back on his elbow in the snow, and covered his face, and cried without making any sound.
 
 There was a bag of rice in the kettle. It was supposed to be supper for twelve people. Madara put it down by the fire. He woke up the other five, and he didn't look at their faces while he did it. Then he got up and walked away.
 
@@ -1038,11 +1038,11 @@ Madara looked at the pot. For as long as there had been Uchiha, there had only b
 
 "Will you pay in rice?" he said.
 
-They argued about it for an hour. He got two weeks of rice for the whole valley, half of it now and half when the pots came. Nobody had to bleed for it. He was surprised at how pleased he was. He caught himself planning how he would tell Izuna.
+They argued about it for an hour, and the salt master was sweating by the end of it. Madara got two weeks of rice for the whole valley, half of it now and half when the pots came. He hadn't had to draw a sword. He caught himself planning how he would tell Izuna.
 
 Then he remembered.
 
-He thought about it all the way home. He should have been thinking about rice. But he kept seeing a man lying in the snow with blue lips, and the smile on his face, and he kept hearing what the man had said.
+All the way home, he should have been thinking about rice. He kept seeing a man lying in the snow with blue lips.
 
 *I don't care if it's real. Put me back.*
 
@@ -1076,7 +1076,7 @@ He had been so excited that he could hardly get the words out.
 
 A place where all the clans lived together. There'd be a school. Somebody would find out how strong the children were before they were sent anywhere, and nobody who was six would ever have to hold a sword. They could build it right here! He had waved his arms at the trees as if it were already there.
 
-And Madara had seen it. He had never told anybody that. He had looked down at the trees, and just for a second, he had seen the roofs.
+And Madara had seen it. He had looked down at the trees, and just for a second, he had seen the roofs. He was nearly sure that he had never told anyone that.
 
 He bent down and found a flat gray stone.
 
@@ -1096,7 +1096,7 @@ Then one day there'd be a war. It wouldn't be a hundred and forty men on a hill.
 
 Madara threw the stone. It skipped seven times, and it clicked against the rocks on the other side.
 
-He had finally done it right. There was nobody there to see.
+He had finally done it right. He looked around, out of habit, to see if anyone was impressed.
 
 ---
 
@@ -1110,7 +1110,7 @@ He was coming down the bank sideways, because of his leg, with a lantern in one 
 
 There were rice balls in the bundle, and they were still warm. Hikaku let himself down onto the next rock, stretched out his bad leg, and made a face. He put the lantern between them.
 
-"How did you hurt that?" said Madara. He was ashamed that he had to ask.
+"How did you hurt that?" said Madara. Hikaku had limped at his shoulder for ten years, and it had never crossed his mind to ask.
 
 "This? You were there. It was at the Tani crossing. I was sixteen." Hikaku rubbed his knee. "I'd stopped to pull my sister out of the water, and somebody got me with a spear."
 
@@ -1168,11 +1168,13 @@ It would only take one. If a single person stayed awake, with a knife, in a worl
 
 So he couldn't ask anyone. He would have to choose for them.
 
-He was so relieved that he was ashamed of it.
+Well, who else was there? The lords would try to sell it. Hashirama would cry over it. There was one man alive with the eyes to read that stone and the nerve to do what it said. It had been waiting a thousand years for him.
+
+It was like putting down something heavy.
 
 "No reason," said Madara. "I was thinking about Izuna."
 
-It was the first time that he had ever lied to Hikaku. It wasn't even difficult.
+It was the first time that he had ever lied to Hikaku. It was easy.
 
 ---
 
@@ -1186,11 +1188,11 @@ He could make the clan strong. That was what he'd promised. But his father had a
 
 He could take Hashirama's hand, and build the village. It would be a good village. And in twenty or thirty years it would send its children out to fight the other villages.
 
-There wasn't a fourth way. He had spent the whole winter looking for one. People had tried being strong, and they had tried being kind, and nothing had ever stopped them from killing each other. You couldn't talk them out of it. You couldn't scare them out of it.
+There wasn't a fourth way. If there had been, he'd have found it. He had spent the whole winter looking. People had tried being strong, and they had tried being kind, and nothing had ever stopped them from killing each other. You couldn't talk them out of it. You couldn't scare them out of it.
 
 But you could put them to bed.
 
-*I'll keep the other half of it,* he told his brother. *Nobody will ever do this to us again. I swear. There won't be anyone left who wants to.*
+*I'll keep my promise,* he told his brother. *Nobody will ever do this to us again. I swear. There won't be anyone left who wants to.*
 
 One thing did bother him. Those men in the snow had needed somebody to build them a fire. If the whole world lay down and slept, who would keep them warm? Who would feed them?
 
@@ -1200,7 +1202,9 @@ He looked for it on the stone. It didn't say. Maybe it was in the part at the bo
 
 *I'll do it.*
 
-Nothing happened. The stone didn't light up. He was just a man standing in a cellar. But something had been pulled tight across his shoulders ever since the autumn, and now it let go.
+Nothing happened. The stone didn't light up. But something had been pulled tight across his shoulders ever since the autumn, and now it let go. He stood up straight. He felt like himself again.
+
+Every king and lord and priest since the beginning of the world had tried to stop war. He was going to do it.
 
 So. He had the eyes. He still needed the body, and there was only one person that could mean. He had known it since the very first night. He had been walking around it all winter, the way you walk around a hole in the floor.
 
@@ -1218,7 +1222,7 @@ He looked down at himself, and he laid his hand on his own right shoulder.
 
 Yes. That would be enough.
 
-His stomach turned over. He waited for it to pass.
+His stomach turned over. He ignored it.
 
 Then he reached inside his coat and took out the paper scroll. It had been there against his ribs since the night that Izuna died. *If it's warm, it stays warm.* He had told himself that he was keeping it because his brother's eyes had been inside it.
 
@@ -1248,7 +1252,7 @@ Madara's father used to say that a clan leader who traveled alone was a fool, an
 
 "*You're* carrying it," said Yae. "I'm scouting."
 
-Then they came around the bend, and nobody said anything.
+Then they came around the bend, and even Tetsuo stopped talking.
 
 There had been about ten houses. The roofs were gone, and some of the beams were still smoking in the rain. Nobody had fought here. The storehouse door was lying in the road with ax marks all around the lock.
 
@@ -1292,9 +1296,7 @@ The other had his foot stuck in the ox's rope. He was pulling at the knot with b
 
 "Please," he said. "Please. Please."
 
-Madara stood there and waited until he got his foot free and stood up straight. Then he killed him, too.
-
-Afterward, he couldn't think of a good reason for why he had waited.
+Madara stood there and waited until he got his foot free and stood up straight. He let him pick up a sword. Then he killed him, too.
 
 He wiped his sword clean on the hat with the comb in it. His breathing hadn't even changed. Hikaku was untying the ox and talking to it quietly, and his face was gray.
 
@@ -1311,6 +1313,8 @@ That afternoon, Lord Tachibana met them in a room with gold on the walls.
 He was a big man who had gone soft, and he had put on his best clothes. He had also put fifteen archers along each side of the room. He kept looking over to make sure that they were still there. He didn't ask Madara to sit down.
 
 "So this is him," he said. "I thought you'd be taller."
+
+Madara looked along one row of archers, and then along the other. "I thought there'd be more of them," he said.
 
 Tetsuo dropped the box. It broke open, and gold coins rolled all over the beautiful floor.
 
@@ -1336,13 +1340,11 @@ He held out his hand. "My father promised you that the Uchiha would fight for yo
 
 "I could send this paper to twelve lords by tomorrow!"
 
-"Go ahead. Then all twelve of them will know that you've got eight hundred men, and you still had to hire us." Madara shrugged. "Keep it, then. We'll take back the gold."
-
-Hikaku bent down and reached for the box.
+"Send it. Then all twelve of them will know that you've got eight hundred men, and you still had to hire us." Madara turned his back on thirty bows and a lord, and he started to walk. "Keep it, then. Hikaku, pick up the gold."
 
 "Leave that alone!" said Tachibana, much too fast.
 
-"When do you have to pay your soldiers?" Madara asked him.
+"When do you have to pay your soldiers?" Madara asked him, over his shoulder.
 
 One of the archers glanced over at his lord. It was only for a moment, but everybody saw it.
 
@@ -1357,8 +1359,6 @@ The doors closed behind them.
 "He'll do something stupid," said Yae.
 
 "Yes," said Madara. "But it won't be our problem."
-
-He was wrong about that.
 
 ---
 
@@ -1380,7 +1380,7 @@ Tachibana lifted his head. "What did you say?"
 
 "The Senju leader's gone off on a trip. He heard that Madara Uchiha was coming up here to quit, and he wants to catch him on the road home and make friends. Isn't that sweet? And his brother went along to keep an eye on him. The white-haired one. There's hardly anyone left in the camp but children. They were playing dice."
 
-Nobody spoke. The oldest captain was leaning forward over the map.
+The oldest captain was leaning forward over the map.
 
 "If that's true," he said slowly. "If we left right now, we could be there at sunrise."
 
@@ -1472,7 +1472,7 @@ They looked at each other.
 
 There was a clap of air, and a few dead leaves blew across the ground. Tobirama was gone.
 
-Nobody said anything for a while.
+The fire had gone out. None of them had noticed.
 
 "So," said Toka. "Are we going to sit on the rock?"
 
@@ -1510,7 +1510,7 @@ There were three people on the far side. One of them was sitting on a rock with 
 
 His heart had started to pound. It was pounding right against the scroll inside his coat.
 
-He hadn't planned this. He had thought that it would take a year, or two. He had thought that he would have to set some kind of trap, and he had hated the idea. He had never in his life had to trick that man into a fight. Each of them had always just walked out onto the field, and there the other one would be.
+He hadn't planned this. He had thought that it would take a year, or two. He had thought that he would have to lay a trap for that man, like a poacher, and the idea disgusted him. Each of them had always just walked out onto the field, and there the other one would be.
 
 And there he was.
 
@@ -1518,7 +1518,7 @@ Madara counted them. Hashirama. A woman with her hair tied up. A boy. He checked
 
 Tobirama wasn't here.
 
-*It will never be like this again,* he thought.
+*It will never be like this again,* he thought. His hands had stopped hurting from the cold.
 
 "Where's the brother?" Hikaku was looking for the same thing, and his hand was on his sword. "He'd never come without him. It's a trick, my lord, it has to be. Let's go back up. There's another path. We could be past them by tonight."
 
@@ -1526,11 +1526,11 @@ Tobirama wasn't here.
 
 "I don't care what they say!"
 
-"I know," said Madara. "You've got more sense than I have." He started down the path. "Stay behind me. Nobody draws a sword. If he wanted to fight us, he wouldn't be waving."
+"I do," said Madara. He started down the path. "Stay behind me. Keep your swords in your belts. If he wanted to fight us, he wouldn't be waving."
 
 He heard Yae's quick steps come after him, and then Hikaku's uneven ones. It was a few moments before he heard Tetsuo's.
 
-He should have stopped then. He should have turned around and looked at the boy's face. He thought about that for a long time afterward.
+He didn't turn around to look at the boy's face. He was looking across the river.
 
 ---
 
@@ -1546,7 +1546,7 @@ Hashirama looked older. He had tried to do something with his hair, and it hadn'
 
 "I just want to talk. I brought something to drink." He really had. There was a flask hanging on his belt. "It's only the three of us. Tobirama had to go. But I'd have made him stand way over there anyway."
 
-Behind Madara, somebody sucked in a breath.
+Behind Madara, there was a hiss of breath.
 
 It was the name that did it. Tetsuo had held himself together all the way from home. He had held himself together in that village, and in front of that lord. He hadn't slept through the night since the fall. And now somebody had said *Tobirama had to go*, as if the man had been called away from a party.
 
@@ -1614,7 +1614,7 @@ The water ran past their legs. The heron took one slow step.
 
 "What peace?"
 
-He hadn't shouted. He couldn't have. It came up from somewhere very deep, and it hurt his throat.
+He hadn't shouted. It came up from somewhere very deep, and it hurt his throat.
 
 "You've come here with a bottle to tell me about peace," he said. "Peace with who? There were five of us, Hashirama. I buried the last one this fall. I did it with my own hands, and I couldn't even see his face. There's nobody left in my house to have peace *with*."
 
@@ -1628,7 +1628,7 @@ Hashirama stopped.
 
 He watched that go in. Hashirama opened his mouth to answer, and there wasn't any answer. You could see him look for one. His eyes filled up, and the tears ran down into the lines beside his mouth, and he didn't wipe them away. He just stood there in the river with his stupid bottle.
 
-It would have been easier if he had argued.
+Madara had never known what to do about that. Any other man would have argued.
 
 *Let him think that's all it is,* thought Madara.
 
@@ -1638,9 +1638,9 @@ It was nearly all. Every word of it was true. But underneath the grief there was
 
 "I don't want to fight you."
 
-"You never do."
+"You never do," said Madara. "And then you do, and it's the only time that either of us is awake."
 
-Madara filled his chest with air, and he breathed out fire.
+He filled his chest with air, and he breathed out fire.
 
 ---
 
@@ -1650,11 +1650,11 @@ The river turned to steam with a crack like thunder. For a second there wasn't a
 
 The top of the wall was burning. The bottom was still growing.
 
-That was Wood Release. Hashirama could make trees grow out of anything, as fast as he could think of them. Nobody else alive could do it.
+That was Wood Release. Hashirama could make trees grow out of anything, as fast as he could think of them. He was the only man alive who could do it.
 
 Madara was already running. He went up the giant steps of the cliff with his sword in his hand, one cedar trunk after another, with the smoke boiling below him.
 
-He had fought this man all last year half blind. He'd had to listen for him, and guess. Now he saw a hand come out of the smoke, and the fingers start to fold, and he knew which jutsu it was before the second finger bent.
+He had fought this man all last year half blind, and he had still made him run. He'd had to listen for him, and guess. Now he saw a hand come out of the smoke, and the fingers start to fold, and he knew which jutsu it was before the second finger bent.
 
 He jumped. A fist made of roots came up through the place where he'd been standing. He cut it in half on the way past, landed on the next one, and ran down it as if it were a bridge.
 
@@ -1682,7 +1682,7 @@ Madara looked at the cedar. He twisted his head around until he could see its ro
 
 The tree fell over. Hashirama lost his footing, and the branches went loose. Madara tore himself free. And then that whole side of the cliff, with every tree on it, began to slide down toward the bend in the river.
 
-He didn't think about who was on the other side of the bend. He should have.
+He didn't give a thought to who was on the other side of the bend.
 
 ---
 
@@ -1704,7 +1704,7 @@ On the other side of him, the Senju boy was getting to his knees. His nose was b
 
 It went under Yae's arm and into Tetsuo.
 
-Nobody moved. The three of them were so close together that she could feel both of them breathing.
+The three of them were so close together that she could feel both of them breathing.
 
 "I had it," said Yae. Her voice sounded very far away. "I had it. He'd already let go."
 
@@ -1720,7 +1720,7 @@ Then a hot wind blew the mist flat, and all four of them looked up.
 
 The trees were coming down the cliff.
 
-"*Run!*" somebody yelled. It might have been Hikaku. Genzo tried to. A cedar as thick as a barrel rolled over him from behind and threw him against the rocks, and there was a sound that Yae would remember all her life.
+"*Run!*" yelled a voice. It might have been Hikaku. Genzo tried to. A cedar as thick as a barrel rolled over him from behind and threw him against the rocks, and there was a sound that Yae would remember all her life.
 
 Something tugged at her leg as it went by. She reached down to pull her torn trousers together. When she looked at her hand, it was full of blood.
 
@@ -1732,9 +1732,11 @@ The lower steps of the cliff were gone. Broken cedars had blocked the river, and
 
 Madara stood on a rock with his chest going in and out. He had wood splinters in his arm, and he pulled out the biggest one with his teeth.
 
-He couldn't find a way in. It was driving him crazy. Hashirama was so careless! He kept turning blows away from the bend in the river, where the others were. He'd wasted a whole jutsu on stopping a fire from getting to the heron's tree. He left his side wide open to do it, every time. And every time Madara went for that side, there was wood there.
+He couldn't find a way in. He'd taken apart whole armies faster than this.
 
-He noticed that he was smiling. He hadn't known that his face could still do it.
+And Hashirama was so careless! He kept turning blows away from the bend in the river, where the others were. He'd wasted a whole jutsu on stopping a fire from getting to the heron's tree. He left his side wide open to do it, every time. And every time Madara went for that side, there was wood there.
+
+He was smiling. He'd been smiling for some time. There were a great many people who were afraid of him, and there was one who made him sweat.
 
 "You're holding back!" he yelled across the water.
 
@@ -1794,9 +1796,13 @@ This time it didn't stop at the ribs, or at the arms. He reached down to the pla
 
 It stood up, and it went on standing up, until its shoulders were out of the valley and its head was in the sun. Two great wings snapped open and blew the smoke flat for a mile.
 
-It was the perfect Susanoo. Nobody living had ever seen one. It was as tall as a mountain.
+It was the perfect Susanoo. No one living had ever seen one. It was as tall as a mountain, and it was his.
 
-Madara stood inside its forehead with his arms folded. The whole country was spread out at his feet. Far below him, in the mud, there was one tiny man with his head tipped back.
+Madara stood inside its forehead with his arms folded. The whole country was spread out at his feet. Every lord in it could have marched on him that afternoon, and he wouldn't have needed to look down.
+
+Far below him, in the mud, there was one tiny man with his head tipped back.
+
+"Well?" said Madara. His voice went rolling down the valley like a rockslide. "Get up here."
 
 Hashirama looked up at it for a little while. Then he put his hands together.
 
@@ -1810,7 +1816,9 @@ It came climbing out of the valley, hand over hand, with boulders falling off it
 
 A wooden dragon was curled around its shoulders. Hashirama stood on top of its head, no bigger than a grain of rice. When it finally had its feet under it, it was as tall as the Susanoo, and it blocked out the sun.
 
-Madara drew his own giant's sword, and he cut the top off a mountain.
+"That's better," said Madara.
+
+He drew his own giant's sword, and he cut the top off a mountain.
 
 He had been trying for the neck. The wooden giant threw up an arm and knocked the blade aside, and the cut kept going, right across the valley. A mile away, a whole snowy peak slid off sideways. The sound of it didn't reach them for several seconds.
 
@@ -1826,13 +1834,13 @@ Now the sun was behind him. Hashirama put up a hand to keep the light out of his
 
 *Got you,* thought Madara, and he breathed in.
 
-Something huge came at him from the side. The wooden giant's fist hit the Susanoo full in the face, and cracks went all over it like ice on a pond. Through the cracks he saw Hashirama take his hand down.
+Something huge came at him from the left, out of the gray smear at the edge of his eye. For half a second he waited for the shout. Nobody shouted. The wooden giant's fist hit the Susanoo full in the face, and cracks went all over it like ice on a pond. Through the cracks he saw Hashirama take his hand down.
 
 He hadn't been shading his eyes at all. Behind that hand, his fingers had been making signs.
 
 "You *cheat*!" yelled Madara.
 
-He was laughing. He couldn't hear it over the noise, but he could feel it. Nobody else in the world could have stood in front of him today for as long as it takes to fall down. Only this man ever could.
+He was laughing. He couldn't hear it over the noise, but he could feel it. Any other man in the world would have been dead before he knew that the fight had started. Only this one got back up. Only this one *cheated*.
 
 *I'm going to miss this,* he thought. It came to him quite clearly. *When they're all asleep, I'm going to miss this.*
 
@@ -1856,7 +1864,7 @@ Madara's mind simply stopped.
 
 The other four looked up, and they saw the mountain coming down on them.
 
-He could have reached them. It was only two hundred steps, and that was nothing to a Susanoo. He could have put a wing over them, and it would have held. He thought about that afterward, more than he wanted to. He had even started to move.
+He could have reached them. It was only two hundred steps, and that was nothing to a Susanoo. He could have put a wing over them, and it would have held. He had even started to move.
 
 But Hashirama was closer, and Hashirama didn't stop to think.
 
@@ -1878,7 +1886,7 @@ He wasn't looking at Madara. It hadn't even crossed his mind.
 
 Everything went very quiet.
 
-He knew exactly what he was looking at. Nobody was paying Hashirama to do that. Nobody had told him to. He had seen some frightened people who were about to die, and he had put out his hand, and he hadn't cared which side they were on. It was the best thing that Madara had ever seen anyone do. It was what the whole dream was *for*.
+He knew exactly what he was looking at. Hashirama wasn't being paid to do that. He had seen some frightened people who were about to die, and he had put out his hand, and he hadn't cared which side they were on. It was the best thing that Madara had ever seen anyone do. It was what the whole dream was *for*.
 
 And it was a clear line from here to the shoulder.
 
@@ -1906,7 +1914,7 @@ He had fallen over on his side. He was trying to grab his right shoulder, and he
 
 "Get out," he was sobbing. "Get out of there! Toka, get them out, I can't hold it, I can't..."
 
-Far down below, some tiny people were dragging each other through the water. Madara counted them, the way he had counted at the gate. Hikaku had the Senju boy on his back. Toka was holding Yae up with one arm, and between them they were pulling Tetsuo along by his coat.
+Far down below, some tiny people were dragging each other through the water. Madara counted them, the way he had counted at the gate. Hikaku had the Senju boy over his shoulder, and with his free hand he was dragging Tetsuo by the collar. Behind him, Toka had both arms around Yae, and she was half carrying her.
 
 They were clear.
 
@@ -1928,7 +1936,7 @@ Somebody was breathing right behind his ear, hard and fast, with a sob in it.
 
 There was one Hashirama lying on the ground over there. There was another one behind him. It had grown up out of the giant's own head, and there was still bark closing over its cheek. It was a wood clone, a copy. Madara could always tell a copy. He would have known it in a second, if he had turned around.
 
-Nobody had ever gotten behind him before. Not once in his whole life. It was a joke in the clan. *Don't stand at his back, he'll jump out of his skin.* There had only been one person who was allowed to.
+Nobody had ever gotten behind him before. Not once in his whole life. It was a joke in the clan. *Don't stand at his back, he'll jump out of his skin.* Only Izuna had ever been allowed to.
 
 "Give it *back*," cried the thing made of wood.
 
@@ -1950,7 +1958,7 @@ Hashirama watched him come. He didn't try to get up.
 
 "You had me," he whispered. "Up there. You could have had my neck as easily as my arm. I wasn't even looking." There was a line between his eyebrows. It was the same one he used to get when they were boys, and his stone sank, and he couldn't see why. "And you *stopped*. As soon as you had it, you stopped."
 
-Madara didn't say anything.
+The moss dripped.
 
 "What do you want it for?"
 
@@ -1966,13 +1974,15 @@ Then those red eyes came up.
 
 *Tobirama.*
 
-It all came back at once. The dark, and the rain, and the sound that was quieter than a door closing. This was the man. He was ten steps away, down on one knee, worn out from another battle, with his brother dying in his lap. He couldn't jump away. He would never leave him. There wouldn't be a better chance in the whole history of the world.
+It all came back at once. The dark, and the rain, and the sound that was quieter than a door closing. This was the man. He was twenty steps away, down on one knee, worn out from another battle, with his brother dying in his lap.
+
+He couldn't jump, either. One clap of air, and that wound would tear open like wet paper, and he'd be holding a corpse when he landed. And he would never go without him. There wouldn't be a better chance in the whole history of the world.
 
 Madara's hand was already moving.
 
 And what then?
 
-He was bleeding badly. Tobirama was good, and it would take a minute, maybe two. In two minutes Tobirama might get one hand on the scroll. Then it would all be for nothing. Tetsuo, and the arm, and all of it.
+Madara had a hole through his chest, and he would still win. He knew that. It would take a minute, maybe two. And in two minutes Tobirama might get one hand on the scroll. Then it would all be for nothing. Tetsuo, and the arm, and all of it.
 
 He wanted to kill him so much that he could taste it. He stood there with the paper pressed against the hole in his chest, and he could feel the two things side by side, the thing that he wanted and the thing that he had promised. They weighed exactly the same.
 
@@ -2040,11 +2050,17 @@ They laid Tetsuo in the straw. Hikaku had closed his eyes and washed the ash off
 
 "He did cut that sleeve," she said, after a mile or two. She was looking straight in front of her. "I saw it. It was a really long cut."
 
-Nobody said anything else until dark.
+After that, they didn't talk until dark.
 
 When Yae had finally fallen asleep, Hikaku dropped back to the front of the cart. Madara was sitting there, because Hikaku had made him. He was breathing in little sips. Every time the wheel hit a stone, it felt like the spike going back in. And against his skin, all the way, he could feel that the scroll was warm.
 
-"I saw you," said Hikaku.
+Hikaku told him how it had happened. He'd gotten it from Yae, and he told it in about six sentences. She had already gotten the knife away from Tetsuo. He'd let go of it. The Senju boy had his eyes shut.
+
+"He's seventeen," said Hikaku. "He kept saying that he was sorry. I carried him out."
+
+Madara nodded.
+
+"I saw you, too," said Hikaku.
 
 He said it very quietly. He kept his eyes on the road.
 
@@ -2082,7 +2098,7 @@ They could hear the drums from half a mile off. The whole village was out on the
 
 "Madara! *Madara!*"
 
-He walked into the middle of it. He kept his back straight, and it took everything he had. Hands came out of the crowd to touch his coat, and they came away brown, and people stared at their fingers like he had given them a present.
+He walked into the middle of it with his back straight. It took everything he had. He would have died before he let them see him carried. Hands came out of the crowd to touch his coat, and they came away brown, and people stared at their fingers as if he had given them a present.
 
 A man was crying and laughing at the same time, and holding up a tiny new baby so that she could see. Madara knew that voice. He had heard it through a paper screen. *Izuna wouldn't have run.* It was Ryota.
 
@@ -2094,7 +2110,7 @@ The noise died away all around her. She went to the back of the cart and looked 
 
 "Was he good?" she said. "At the end? Did he do all right?"
 
-Everybody was listening.
+They were all listening.
 
 He had started it. He had thrown a knife at a man who was holding out a drink. A boy's back was broken, and Yae was going to limp until the day she died. And he'd been killed by somebody even younger than he was, by mistake, after he had already let go of his knife.
 
@@ -2118,19 +2134,19 @@ She was sewing him up in the little room at the back of the hall. He wouldn't li
 
 He went out to them.
 
-They had filled the hall right up to the doors. It hardly looked empty at all. When he came out onto the platform, they started to cheer again, and he let them. He rested one hand on the wooden post beside him, trying to look casual. He hoped nobody could see that the post was holding him up.
+They had filled the hall right up to the doors. When he came out onto the platform, they started to cheer again. He stood there and took it, with one hand resting on the wooden post beside him, like a man with all the time in the world. The post was holding him up.
 
 Old Kagen was in the front row. He got down on his knees, which took him some time, and he put his forehead on the floor. He had never done that for Madara's father.
 
 "I said that we ran away," said the old man to the floorboards. "I stood in this room, and I said it to your face. I'm asking you to forgive me."
 
-"Get up, Kagen. Somebody had to say it."
+"Get up, Kagen. You were the only one with the nerve."
 
 It had gone quiet. They were all leaning forward, and some of the young ones had a light in their eyes. He knew what they were hoping for. They thought that he was going to give them a war.
 
 "I've got something to tell you, and I'm only going to say it once," said Madara. "Today nobody in the world can call us cowards. So today's the day to do it. The Uchiha are finished with fighting for money."
 
-Nobody breathed.
+You could hear the lanterns hiss.
 
 "I don't only mean the mine. I mean all of it. The salt road's done. The bridge and the other two jobs run until the summer, and then those people are coming home as well. After that, nobody in this clan is going out to die for some lord's iron. Not for gold, and not for rice."
 
@@ -2148,7 +2164,7 @@ Madara looked at Hikaku.
 
 "Two days," said Hikaku.
 
-Two. He had thought that it was four.
+Two. The salt money had gone to the twenty-three families from the mine. Madara had signed it over himself, a year's share for each of them, back when he still thought that there would be more.
 
 "We get another week's worth when the pots go down to Yuno," said Madara.
 
@@ -2164,7 +2180,7 @@ The old man actually looked up at the ceiling.
 
 "I've had it there before."
 
-Somebody laughed. It was only one person, but then there was another. Kagen was studying Madara as if he were a horse that had turned out better than it looked.
+There was a laugh, somewhere in the middle, and then there was another. Kagen was studying Madara as if he were a horse that had turned out better than it looked.
 
 "I'll go with the smith," he said. "If my grandchildren are going to starve, I want to see them weigh the rice." He scratched the place where his ear had been. "And what if the lords don't like it? What if they come here to change your mind?"
 
@@ -2174,7 +2190,7 @@ Somebody laughed. It was only one person, but then there was another. Kagen was 
 
 It was a good story. There was even some truth in it. He stood behind it the way you stand behind a wall.
 
-Somebody was pulling on his coat.
+There was a tug on his coat.
 
 It was Ren. He had wriggled through the crowd under everybody's elbows, and Sogen was struggling along after him, saying sorry to people on both sides.
 
@@ -2226,7 +2242,7 @@ That one hadn't.
 
 He had put it out at the mine, in the rain. He had put it out at the river, with a drink in it. And then he'd put it out to hold up a mountain.
 
-Madara didn't cry. He had no right to. He had known exactly what he was doing, and he would do it again.
+Madara didn't cry. He had known exactly what he was doing, and he would do it again tomorrow.
 
 He laid two fingers on the wrist. He just wanted to know if it was still warm.
 
@@ -2242,4 +2258,4 @@ He stopped breathing. One after another, the fingers bent. They closed around hi
 
 Izuna had done that, at the very end.
 
-It was only a nerve. It didn't mean anything. Madara knew that. He knelt there in the dark for a long, long time, and he didn't pull away.
+It was only a nerve. Madara knew that. The greatest fighter in the world knelt there in the dark, holding hands with another man's arm, and he didn't pull away.

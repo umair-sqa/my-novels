@@ -223,4 +223,4 @@ Approved for this AU on 2026-12-30. These decisions govern the twelve chapters o
 
 ## Arc II decisions
 
-Approved by Umair on 2027-01-02 ("Write Arc 2", in answer to the 10 choices). The full list is in the [Arc II outline](06A-ARC-2-OUTLINE.md#the-10-choices-approved-2027-01-02).
+Approved by Umair on 2027-01-02 ("Write Arc 2", in answer to the 10 choices). The full list is in the [Arc II outline](06A-ARC-2-OUTLINE.md#the-10-choices-approved-2027-01-02). The full revision of 2027-01-02 ("Full revision") added small details, listed in its [report](11-REVISION/FULL-REVISION-report-2027-01-02.md#new-details).

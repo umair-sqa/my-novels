@@ -1,6 +1,6 @@
 # Naruto: The Infinite Dream
 
-Arc 2, The Silent Uchiha. Chapters 13 to 29. First draft. Not approved or published yet.
+Arc 2, The Silent Uchiha. Chapters 13 to 29. Second draft, revised after the ChatGPT and Gemini reviews. Not approved or published yet.
 
 ## Chapter 13: The First Cut
 
@@ -10,11 +10,11 @@ It was still the same night. Down in the village, the singing had finally stoppe
 
 "Stop it," he told it.
 
-He felt stupid as soon as he'd said it. Mitsu had explained this to him once, about frogs. It was only a nerve. He pulled his fingers free, one at a time, and turned the hand over so that the palm was facing down.
+The greatest fighter in the world was giving orders to an arm. Mitsu had explained this to him once, about frogs. It was only a nerve. He pulled his fingers free, one at a time, and turned the hand over so that the palm was facing down.
 
 It was a little easier like that.
 
-The stone stood in front of him with its clean black face. He knew what it said by heart now. One side had the Sage's eyes, and the other had his body. If one man could hold both of them together, he'd have the power to put the whole world to sleep. Nobody would ever have to hand a sword to a child again.
+The stone stood in front of him with its clean black face. He knew what it said by heart now. One side had the Sage's eyes, and the other had his body. If one man could hold both of them together, he'd have the power to put the whole world to sleep. No one would ever have to hand a sword to a child again.
 
 It didn't say how you were supposed to do that. It didn't say how big a piece, or where to put it, or if it would hurt.
 
@@ -24,7 +24,7 @@ He chose a place high on the arm, close to where he'd cut it off, so that it wou
 
 The fingers jerked.
 
-Madara took the knife away. He sat there and breathed for a while. He had cut down six men on a road last week, and his hand hadn't shaken then.
+Madara took the knife away. He sat there and breathed for a while. He had cut down six men on a road last week, and his hand hadn't shaken then. It wasn't going to shake now.
 
 "You won't miss it," he said. "It's the size of a coin."
 
@@ -50,7 +50,9 @@ Then it stopped, and it was warm. It was the first time he'd been warm since the
 
 He woke up at home, in his own bed, and nothing hurt.
 
-He lay there and waited for it to start. It didn't. He sat up. He took a big breath, all the way down to the bottom, and it was like drinking cold water.
+He couldn't remember the hill. But the knees of his trousers were black with mud, and the scroll was sealed up tight against his ribs. He must have crawled the whole way in the dark, and he hadn't left anything behind.
+
+He waited for the pain to start. It didn't. He sat up. He took a big breath, all the way down to the bottom, and it was like drinking cold water.
 
 He pulled the bandage aside. Yesterday there had been a hole in his chest that he could have put two fingers in. Now there was a pink scar with Mitsu's thread sticking out of it. The thread wasn't holding anything together anymore.
 
@@ -76,7 +78,7 @@ It was a bright, cold, windy morning. You could see snow on the mountains. He wo
 
 At noon he ate two bowls of rice. He was reaching for a third when he saw Hikaku looking at him.
 
-He put the bowl down. "I was hungry," he said. He was ashamed of himself. Everybody else had eaten one.
+Everyone else had eaten one. He put the bowl down. "I was hungry," he said.
 
 "You haven't been hungry since the fall," said Hikaku. He sounded careful. "Yesterday you couldn't get down off the cart by yourself."
 
@@ -174,13 +176,11 @@ He could still cut it out. He had the knife.
 
 He picked it up. He put the point against the bandage. It would only take a second, and then in a few days he'd be fine again. He could be an ordinary man with an ordinary wound. He could sell pots. He wouldn't have to do any of it.
 
-Out in the dark, somebody was singing to a baby. He knew whose it was. Ryota had gone up and down the village for three days, showing her to people. Everybody had already seen her twice.
+Out in the dark, a man was singing to a baby. It was Ryota. He had gone up and down the village for three days, showing her to people. They had all seen her twice.
 
-*I'd only need one evening,* Sogen had said.
+Madara looked at the knife. He had never in his life run from a fight because he was losing it. He'd be damned if he was going to start with an *arm*.
 
-*She hadn't shut the gate yet,* said the man in the snow.
-
-Madara's hand was slippery, and it took him two tries to put the knife back down.
+His hand was slippery, and it took him two tries to put the knife back down.
 
 "All right," he said, with his teeth knocking together. "All right. What else have you got?"
 
@@ -194,7 +194,7 @@ Then, a little before dawn, it got quiet. He came back to himself bit by bit. He
 
 The fever had gone down. He'd won. He lay there and listened to the birds start up, and he was as proud of himself as he'd ever been after any battle.
 
-They were leaving for Yuno in an hour. He'd have to walk all day and look like a man that nobody would dare to cheat. So he had better see how bad it was.
+They were leaving for Yuno in an hour. He'd have to walk all day, and look like Madara Uchiha while he did it. So he had better see how bad it was.
 
 He sat up against the wall. The bandage was stuck to him. He picked at the edge with his thumbnail, and it came away with a small, soft, tearing sound, and something sprang up from underneath it, as if it was glad to be let out.
 
@@ -248,9 +248,9 @@ The Hagoromo were a small clan from the hills in the west. They weren't famous. 
 
 "Salve," said Kagen.
 
-"It was one arm," said Madara. "What are you doing here?"
+"It was one arm," said Madara. "You're in my way, Ikue."
 
-"Your job." She jerked her thumb over her shoulder at the wagons. "The salt master needed twenty guards, and nobody came. He waited a whole day. Then he came and found us. We'd been camped down by the tannery since the new year, eating turnips. So I ought to thank you, I guess."
+"I'm doing your job." She jerked her thumb over her shoulder at the wagons. "The salt master needed twenty guards, and nobody came. He waited a whole day. Then he came and found us. We'd been camped down by the tannery since the new year, eating turnips. So I ought to thank you, I guess."
 
 She didn't look as if she wanted to thank him.
 
@@ -276,7 +276,7 @@ Hikaku made a small sound. He had been at the Tani crossing, too. He'd left his 
 
 Her voice had started to shake. "You want to know what I call that?"
 
-"I've been called it already," said Madara. "By better people than you, and in my own house. Let us pass."
+"I've been called it already," said Madara. "In my own house, by a man with more scars than you. Move."
 
 "Make me," said Ikue.
 
@@ -302,15 +302,17 @@ That was the real trouble. Anybody who fought the Uchiha learned to be afraid of
 
 "You can't lift it, can you?" she panted. The spear butt came around and caught him on the hip. "You're hurt. You're *hurt*, and you walked in here like you owned the place."
 
+"I did own it," said Madara. "I'm told I gave it up."
+
 He backed up. He was burning. The fever had been waiting for him to get tired, and now it came roaring back. He turned his eyes red, and the thing in his chest woke up and lunged.
 
 It went for his chakra like a dog after a bone. He felt a root push its way between two of his ribs.
 
-He nearly fell. He could do this once. If he was lucky, he could do it once, for two or three seconds, and then there wouldn't be anything left.
+His knee hit the planks, and he got it up off them again before she could enjoy it. He could do this once. He had two or three seconds in him, and then there wouldn't be anything left.
 
-And she wouldn't look at him.
+Two or three seconds was plenty. She only had to look at him.
 
-She kept coming. He kept backing up. There was a loud crash as somebody fell against the big cart, and the top sheet of copper slid off and came down flat on the road between them, with a clang like a temple bell.
+She kept coming, with her eyes on his belt. He kept backing up. There was a loud crash as somebody fell against the big cart, and the top sheet of copper slid off and came down flat on the road between them, with a clang like a temple bell.
 
 It was a big, heavy plate, as long as a door. For a hundred years it had been green. But Masaru had spent the whole of last night scrubbing it with sand and vinegar so that it would fetch a better price. It was shining like a pond.
 
@@ -334,19 +336,17 @@ Madara walked around the copper plate. He had to think about each foot. He picke
 
 She blinked. She felt the iron against her throat. She looked along the whole length of the spear, and then, because it didn't matter anymore, she looked at his face.
 
-He thought that it must be a pretty bad one. He could feel the sweat dripping off it.
-
 "Go ahead," she said. Her eyes were wet. "What are you waiting for? That's how it's done."
 
-"We're going to cross the bridge," said Madara. "We're going to sell our pots. Then we're going to go home. That's all I want from you."
+"I know how it's done," said Madara. "I was better at it than anyone you ever met." He took the point away from her throat. "I'm going to cross this bridge and sell my pots. Get your people out of the road."
 
 "That's *all*?"
 
-"I don't do the other thing anymore."
+"That's all."
 
-She stared at him. She seemed to be waiting for the rest of it. Then she saw that there wasn't any, and something went out of her shoulders. She looked older, and very tired.
+She stared at him. She seemed to be waiting for the rest of it. Then she saw that there wasn't any, and something went out of her shoulders.
 
-"Well, isn't that nice for you?" she said.
+"You've just stopped," she said. "Well, isn't that nice for you?"
 
 ---
 
@@ -360,7 +360,7 @@ They walked. The wheels rumbled over the planks. Behind them, the Hagoromo were 
 
 "Two," said Kagen bitterly.
 
-"There's something coming through your coat, my lord," said Hikaku. He said it in the same quiet voice. "On the right. It looks like a leaf."
+"There's something green coming through your coat, my lord," said Hikaku. He said it in the same quiet voice. "On the right. It looks like a leaf."
 
 Madara put his hand over it.
 
@@ -378,9 +378,9 @@ Madara stopped walking.
 
 *Somebody has to go instead of me,* Ren had told him, standing on one leg in the snow.
 
-He had taken nine boys off a list. He'd been proud of it. He had walked beside those wagons for a month with a kettle banging on his hip, and after that he'd stood up in front of everybody and said that the salt road was done. They had cheered. It had been the best thing that he'd ever done in his life.
+He had taken nine boys off a list. He'd stood up on a platform and said that the salt road was done, and they had cheered. He had thought that it was finished because *he* was finished with it.
 
-The road was still here. The salt was still here. Nobody had crossed out anything. They'd only written down some other names.
+The road was still here. The salt was still here. He hadn't crossed out anything. They'd only written down some other names.
 
 "My lord," said Hikaku softly. "We should keep going."
 
@@ -388,11 +388,11 @@ The smallest one was at the end of the row. He had a round face and a runny nose
 
 It was the kettle.
 
-It was the very same one. The Uchiha must have left it behind in the wagon. Somebody had told the boy that the newest one carries it, and he was hanging on to it for dear life.
+It was the very same one. Madara had left it on the wagon himself, the day he got his pay. They must have told the boy that the newest one carries it, and he was hanging on to it for dear life.
 
 "How old are you?" said Madara.
 
-The boy looked at his captain on the bridge. He looked at the others. Nobody helped him.
+The boy looked at his captain on the bridge. He looked at the others. None of them helped him.
 
 "Eight, sir," he said.
 
@@ -414,7 +414,7 @@ He let go. It was already too late.
 
 He healed it, of course. It only took him a minute. She sat on his knee and hiccupped while he did it, and by the end she was telling him about a frog.
 
-Her mother said that it was nothing, really, it was just an accident. She said it three times. And then she picked Nami up and carried her home, and Hashirama saw that she was walking quite fast.
+Her mother said that it was nothing, really, it was just an accident. She said it three times. And then she picked Nami up and carried her home, walking quite fast.
 
 He stayed there on the edge of the well.
 
@@ -472,7 +472,7 @@ They'd been at it for two hours. All the senior people were there, packed around
 
 He leaned forward. "If we go down there now, we won't be fighting an army. We'll be fighting a lot of people who just put down their swords. Who's going to do that? I'm not."
 
-Nobody answered him. Several of them were looking at his sleeve. He had put the wooden hand under the table without noticing.
+Several of them were looking at his sleeve. He had put the wooden hand under the table without noticing.
 
 "You didn't see it," he said, more quietly. "He had me. I wasn't even looking at him. He could have taken my head, and he took my arm, and then he just stopped. He wrapped it up as if it was..." He didn't know how to finish that. "He told me to go home."
 
@@ -548,7 +548,7 @@ She stayed for four days. On the last night, Hashirama walked down to the river 
 
 Tobirama shut the shutters.
 
-He lit a candle and sat down at his desk. He'd sent Toka to bed. He had told nobody what he was going to do, because his brother would have asked him not to, and he was tired of saying no to that face.
+He lit a candle and sat down at his desk. He'd sent Toka to bed. He hadn't told anyone what he was going to do, because his brother would have asked him not to, and he was tired of saying no to that face.
 
 He didn't hate the Uchiha. People thought that he did. He just counted. He knew how many Senju had died in the last ten years, and how old they were, and who had done it. Somebody had to keep the numbers. Hashirama couldn't. He kept giving people pears.
 
@@ -576,7 +576,7 @@ Tobirama was a patient man.
 
 He put the brush down inside the pot, and he drew three small black lines.
 
-## Chapter 16: Five People in a Room
+## Chapter 16: The Five
 
 "What," said Mitsu, "is *that*?"
 
@@ -624,25 +624,25 @@ He felt worse about that than he had about the fever.
 
 "What in the name of heaven do you need it *for*?"
 
-It was a fair question. He lay there on the table and looked at the ceiling, where she hung up her herbs to dry, and he understood that he had to answer her.
+He lay there on the table and looked at the ceiling, where she hung up her herbs to dry. He hated this. He had never needed help to win anything in his life.
 
-He couldn't do this by himself. He had thought that he could. But he'd fainted twice this month. He needed somebody to cut the leaves. He needed somebody who could find things out, because the stone had told him about the eyes and the body, and it had gone quiet about everything else. He needed money, and he needed metal.
+But he'd fainted twice this month. He needed somebody to cut the leaves. He needed somebody who could find things out, because the stone had told him about the eyes and the body, and it had gone quiet about everything else. He needed money, and he needed metal.
 
 And he needed all of them not to know why.
 
-"Get me four people," he said. "I'll tell you all at once."
+"Get me four people," he said. "You'll make five. I'll tell you all at once."
 
 ---
 
-They met that night in the forge, because it was the only building in the village where you could shout and nobody would think anything of it.
+They met that night in the forge, because it was the only building in the village where you could shout and no one would come to look.
 
-Masaru had banked the fire. It gave off a low red light, and it was very warm. The five of them sat around it on whatever they could find. Kagen had the only chair. Yae was on an upturned bucket, with her bad leg stuck out in front of her. Mitsu had folded her arms, and she was staring at the floor.
+Masaru had banked the fire. It gave off a low red light, and it was very warm. Four of them sat around it on whatever they could find. Kagen had the only chair. Yae was on an upturned bucket, with her bad leg stuck out in front of her. Mitsu had folded her arms, and she was staring at the floor.
 
-Hikaku stood by the door. He had been standing farther away than he used to, ever since Heron Ford. He never mentioned it.
+The fifth was Hikaku, and he stood by the door. He had been standing farther away than he used to, ever since Heron Ford. He never mentioned it.
 
-Madara had thought all day about how to do this. He'd practiced it, walking up and down in his house with no roof. In the end he just took off his shirt.
+Madara didn't make a speech. He took off his shirt.
 
-Nobody made a sound. Masaru leaned forward to see better. The little white flower looked pink in the firelight.
+The bellows creaked. Masaru leaned forward to see better. The little white flower looked pink in the firelight.
 
 "It's his," said Madara. "It's Hashirama's. I took his arm, and I kept it. I've put a piece of it inside me, and it's alive."
 
@@ -650,17 +650,17 @@ Yae said a word that her mother wouldn't have liked.
 
 "Why?" said Kagen.
 
-"Because nobody can kill him. You all know that. You cut him, and he closes up. He's got more life in him than a whole forest. For as long as I've been alive, that's been the problem." He made himself look around at each of them.
+"Because he's the only thing in this world that I haven't been able to kill," said Madara. "I've cut that man open more times than I can count, and he closes up. He's got more life in him than a whole forest."
 
-"We're strong, and they've got something stronger. So we fight, and we lose ten, and they lose ten, and we all go home and have more children. It never ends. It *can't* ever end, because it's always a little bit too even."
+He looked around at each of them, one after another, until they looked back. "I'm the strongest man you'll ever meet. And I can't end it. We fight, and we lose ten, and they lose ten, and we all go home and have more children. It can't ever end, because there's one of me and one of him."
 
-He stopped for a breath. The next part was the hard one. He had used a lot of weapons in his life, and he'd never used this.
+He stopped for a breath. He had used a lot of weapons in his life, and he'd never used this one.
 
 "The night Izuna died, he asked me for something," he said.
 
 It went so quiet that he could hear the coals ticking.
 
-"He didn't ask me to get back at them. He never even said Tobirama's name. He said, 'Make us so strong that nobody ever dares to do this to us again.'" His voice cracked in the middle. He hadn't planned that. It was real. That was the awful part. "He made me promise. Then he held on to my hand until he was gone."
+"He didn't ask me to get back at them. He never even said Tobirama's name. He said, 'Make us so strong that nobody ever dares to do this to us again.'" His voice cracked in the middle. He hadn't planned that. It was real, and it was working. "He made me promise. Then he held on to my hand until he was gone."
 
 Kagen had taken off his cap. Yae was crying, and not bothering to hide it.
 
@@ -688,7 +688,7 @@ Kagen would have to find the money for all of this, and hide where it went.
 
 "I know," said Madara. "That's why they'll believe you."
 
-The old man flinched. He turned his cap around in his hands a few times. He'd buried two sons. Madara knew exactly what he was thinking about, and he waited, and he hated himself a little bit.
+The old man flinched. He turned his cap around in his hands a few times. He'd buried two sons. Madara knew exactly what he was thinking about. He had won sieges by waiting, and he waited.
 
 "All right," said Kagen in the end. "For the boys. All right."
 
@@ -714,7 +714,7 @@ Mitsu hadn't spoken. She was still staring at the floor.
 
 "That's a dirty trick, Madara."
 
-"Yes," he said.
+"It's a good one, though," he said.
 
 She breathed out through her nose. She got up, and her knees cracked. She came over and took hold of his chin and turned his face to the light, and she looked at the whites of his eyes.
 
@@ -724,15 +724,15 @@ So that was four.
 
 ---
 
-Nobody looked at the door. They were all being very polite about it.
+None of them looked at the door. They were all being very polite about it.
 
 Hikaku hadn't moved. The fire was behind them, and it was hard to see his face from here. He had his arms crossed. He was rubbing his thumb back and forth over his own sleeve.
 
-He had been on that river. The other four had only heard about it. They thought that there had been a fair fight, and Madara had won, and had taken his prize. Yae had been there, but she'd been lying in the water with her leg open. She hadn't been looking up.
+He had been on that river. The other four had only heard about it. They thought that there had been a fair fight, and Madara had won, and had taken his prize. Yae had been there, but she'd been lying in the water with her leg open, and she had only looked up in time to see the rock coming down. She hadn't seen who jumped.
 
 *He had his back to you,* Hikaku could say. He could say it right now. *He was holding up a mountain for us.* It would only take one sentence, and the whole house would fall down.
 
-Madara waited for it. He was surprised to find that a part of him was hoping.
+Madara stood there with his shirt off and looked right at him, and dared him to.
 
 "This weapon," said Hikaku. "When you've got it. You'd never use it?"
 
@@ -742,13 +742,11 @@ Madara waited for it. He was surprised to find that a part of him was hoping.
 
 "No," said Madara.
 
-The fire settled. Hikaku looked at him, across the whole length of the room, for what felt like a long time. They had known each other since they were boys. He had carried Izuna.
-
-He'd seen Madara cry, which nobody else alive had done. He knew what it sounded like when Madara was telling the truth, and he knew what it sounded like when he was telling most of it.
+The fire settled. Hikaku looked at him, across the whole length of the room. They had known each other since they were boys. He knew what it sounded like when Madara was telling the truth, and he knew what it sounded like when he was telling most of it.
 
 "Then I'm in," he said.
 
-Everyone let out their breath. Masaru slapped his knee. Kagen dug around inside his coat and brought out a flask that he had been saving for somebody's wedding, and they passed it around the forge, and even Mitsu took a mouthful. They were all smiling at one another, a little shyly. They'd just been given something to believe in. It had been a long time.
+Everyone let out their breath. Masaru slapped his knee. Kagen dug around inside his coat and brought out a flask that he had been saving for somebody's wedding, and they passed it around the forge, and even Mitsu took a mouthful. They were all smiling at one another, a little shyly. It had been a long time since they'd had anything to believe in.
 
 They drank to Izuna.
 
@@ -770,17 +768,21 @@ So here she was. She had a stick in one hand and the reins in the other. There w
 
 She had learned something this summer. If you had a bad leg, people talked in front of you.
 
-It had started at the gate. Every week a few peddlers came up the river to buy Mitsu's pots. They'd sit on the wall, waiting for the cart to be loaded, and they'd chat. Yae used to sit there too, because it was as far as she could walk. She was just a girl with a bad leg and some knitting.
+It had started at the gate. Every week a few peddlers came up the river to buy Mitsu's pots, and they'd sit on the wall and chat. Yae was just a girl with a stick and some knitting.
 
-And she had heard which lord couldn't pay his soldiers. She'd heard which bridge was down. One man had told her, for no reason at all, that the Senju leader had gotten himself a wooden hand, and that he was sweet on a lady with red hair.
+And she had heard which lord couldn't pay his soldiers, and which bridge was down. She'd heard that the Senju leader had gotten himself a wooden hand, and that he was sweet on a lady with red hair.
 
-"Come back next week," she'd told him, "and tell me something else, and I'll buy you lunch."
+"Come back next week and tell me something else," she'd say, "and I'll buy you lunch."
 
-She had nineteen of them now. They sold pots and needles and paper fans, all over the country, and they all liked lunch.
+She had nineteen of them now. They sold needles and paper fans, all over the country, and they all liked lunch. Every night she read her notebook out loud to Lord Madara. When she got to the end, he said, "More."
 
-It was from one of them that she'd heard about Lord Tachibana. Yae had known him for ten minutes. He had thrown a piece of paper at Madara and screamed that he was a dead man. Well, he was. Lord Onodera's army had walked in at midsummer, and they'd hanged him from his own front gate. He'd asked them if he could put on his good coat first.
+One page in it wasn't for him. It only had a question on it. *Who told Tachibana?*
 
-She'd thought that she would be happy about it.
+Somebody had let that fat man know that the Senju camp was empty. So he attacked it, and Tobirama went running back, and there was no one at the river to stop any of it.
+
+It had all come down to one person who'd opened his mouth on one night, and now Tetsuo was lying in the ground. She wanted to buy that person lunch.
+
+Lord Tachibana couldn't tell her. He'd been hanged from his own front gate at midsummer, by Lord Onodera. But there was a guard from his castle living in the next town, and she was going to see him after this.
 
 The ox blew through its nose. Then the wind turned around, and Yae smelled it too.
 
@@ -792,7 +794,7 @@ She tied the ox to a tree, and she went the rest of the way on her stomach.
 
 It took her half an hour to go two hundred steps. A year ago she'd have done it in the time it takes to sneeze. But she still knew how to be quiet.
 
-There were four of them in the village. She could see the badges on their hats. They were the last of Lord Tachibana's famous eight hundred. They had no lord now, and no pay, and they'd been living here for a while. They had killed the goat.
+There were four of them in the village. They were the last of Lord Tachibana's famous eight hundred. They had no lord now, and no pay, and they'd been living here for a while. They had killed the goat.
 
 They'd put the women in the well house. She could see a girl's bare foot in the doorway. It was the same girl who had sat with her face to the wall in the spring.
 
@@ -802,15 +804,11 @@ She was still wearing Yae's coat.
 
 *Go and get help,* said the sensible part of Yae's brain. It was three days to home and three days back.
 
-She lay there in the weeds. Her leg was throbbing. It always did, after a walk. She'd never been brave like Tetsuo was. Tetsuo never thought about it. He just went, and you ran after him, yelling.
-
-*You noticed that he cut his sleeve,* Lord Madara had said. *You notice everything.*
+*You notice everything,* Lord Madara had said.
 
 "Fine," she whispered.
 
-So she noticed. There were four men, and three of them were drunk. One of them had his boots off. The one who was sober had the bow, and he was sitting on the cart rail, over by the persimmon tree.
-
-The fire was between them and the well house. There were the bags of grain that they'd stolen, stacked up against the tree. They'd used the old rope.
+So she noticed. There were four men, and three of them were drunk. One of them had his boots off. The one who was sober had the bow, and he was sitting over by the persimmon tree, next to the bags of grain that they'd stolen. The fire was between them and the well house.
 
 She crawled all the way back to the ox. She took off its bell, and she patted its big warm neck.
 
@@ -828,17 +826,15 @@ The four men jumped up. The one with no boots stepped in the fire. The one with 
 
 By then Yae was behind him.
 
-She'd come around the other side of the well, hopping. She had her stick under one arm and a knife in her hand. He was lying on his face, and he was just starting to push himself up. She fell on him with her whole weight. That was one.
+She'd come around the other side of the well, hopping, with her stick under one arm and a knife in her hand. He was just starting to push himself up. She fell on him with her whole weight. That was one.
 
-She couldn't get up again fast enough. That was what she had forgotten. Her leg just folded. The second man saw her, and he ran at her with a sword.
+She couldn't get up again. Her leg just folded. The second man ran at her with a sword. Her eyes went red, and everything slowed down. She rolled, and she hooked his ankle with the handle of her stick and pulled.
 
-Her eyes went red. Everything slowed down. She saw the sword start, and she knew where it was going to finish, and she wasn't there anymore. She rolled, and she hooked his ankle with the handle of her walking stick and pulled.
-
-He came down across the rim of the well. She didn't see what happened to him after that. She heard it, though. It was a deep well.
+He went over the rim of the well. It was a deep well.
 
 Two.
 
-The barefoot one had gotten hold of a burning stick. He was screaming, and swinging it around his head, and she scrambled backward on her elbows through the dirt. The fire went past her nose. She threw the knife. It hit him in the arm, which wasn't where she'd been aiming.
+The barefoot one had gotten hold of a burning stick. He swung it at her face, and she scrambled backward on her elbows through the dirt. She threw the knife. It hit him in the arm, which wasn't where she'd been aiming.
 
 He looked at the knife. He looked at her. He started to laugh.
 
@@ -846,13 +842,13 @@ He looked at the knife. He looked at her. He started to laugh.
 
 "Yes," said Yae.
 
-Somebody had cut the rope at the wellhead while nobody was looking. It must have been the girl. She was standing there with a piece of broken pot in her hand, and blood all over her fingers, and her face was as white as paper.
+Behind him, the rope at the wellhead had been cut. The girl was standing there with a piece of broken pot in her hand, and blood all over her fingers.
 
 And the woman with the kitchen knife got up off the ground. She picked it up from beside the fire, where they had been using it to carve her own goat. She didn't hurry. She walked up behind the man with the burning stick, and she put it in, and she turned it.
 
 Three.
 
-The fourth one had run. They listened to him crashing away through the trees for a long time.
+The fourth one had run. They listened to him crashing away through the trees.
 
 "You're late," said the woman. She sat down, suddenly, as if somebody had taken away her bones. She looked at what was left of the cart. "You said that you'd bring it back."
 
@@ -864,7 +860,7 @@ The woman's mouth twitched. Then both of them were laughing, leaning against eac
 
 Her name was Osen. She'd had a husband and two brothers and a paper shop.
 
-There were four women left, and the girl, who was called Michi. She was thirteen. She had cut that rope. It was the first thing that she had done by herself since the winter, and she hadn't said anything about it. She still didn't talk.
+There were four women left, and the girl, who was called Michi. She was thirteen. She had cut that rope, and it was the first thing that she had done by herself since the winter. She still didn't talk.
 
 "We were going to stay," said Osen. "I thought, if we stayed, and we fixed the roofs, then it'd still be a village." She rubbed her wrists. "They'd only have to come back. It wouldn't be the same ones. But there'd be some more."
 
@@ -876,7 +872,7 @@ Osen looked at her.
 
 "More than a third. And we've got a big fence, and a river, and people are really, *really* scared of us." She was talking too fast. "Nobody's going to ask you to do anything. There's a lady who makes salve. She needs somebody who can read labels. You had a paper shop. It's just, it's a place. That's all."
 
-Nobody said anything. Michi had picked up the ox's bell from somewhere. She was holding it in both hands, so that it wouldn't ring.
+Michi had picked up the ox's bell from somewhere. She was holding it in both hands, so that it wouldn't ring.
 
 "They'll say that you can't bring us," said Osen.
 
@@ -886,27 +882,19 @@ Nobody said anything. Michi had picked up the ox's bell from somewhere. She was 
 
 Madara looked at the five people and the ox standing in his front gate. He looked at Yae, who was holding herself up with a stick that had somebody's teeth marks in it.
 
-He looked terrible. His collarbones were sticking out. He'd started wearing a high collar, and only five people knew why.
+He looked terrible. His collarbones were sticking out. He'd started wearing a high collar, and only five people knew why. But the whole street had gone quiet when he came out, all the same.
 
-Old Kagen was the one who made the noise. He said that they had rice for so many people and no more. He said that it had never been done. He said that they might be anybody! Madara let him go on until he was finished.
+"It's never been done," said old Kagen. He had a good deal more to say. They had rice for so many people and no more. And these might be anybody! "No outsider has ever slept inside this wall, my lord. Not once, in all the time that there's been a wall."
 
-"The house at the end of our street is empty," said Madara. "It's Tetsuo's uncle's. The chimney's good."
+"Then it's been done now," said Madara. "The house at the end of our street is empty. It's Tetsuo's uncle's. The chimney's good."
 
-That was all he said about it. He nodded to Osen, and he went back inside. He walked like a man carrying a full bowl.
+He didn't look to see if anyone minded. He nodded to Osen, and he went back inside, like a man carrying a full bowl.
 
 So that was that. Yae had been practicing her speech for three days, and she hadn't even gotten to use it.
 
-She went home, and she put her leg up on the stool, and she got out her notebook. It was where she wrote everything down. She wrote it in a code that only she could read, and it looked like a knitting pattern.
+She went home, and she put her leg up on the stool, and she got out her notebook. It was in a code that only she could read, and it looked like a knitting pattern. She turned to the page with the question.
 
-There was a page for Tobirama. There was a page for old stories. And there was one page that she'd started for herself. It only had a question on it.
-
-*Who told Tachibana?*
-
-She'd been thinking about it all summer. Somebody had let that fat man know that the Senju camp was empty. So he attacked it. So Tobirama went running back. So he wasn't there, at the river, at noon. And so there was nobody to stop any of it. Lord Madara got his arm, and Genzo got his back broken, and Tetsuo was lying in the ground.
-
-It had all come down to one person who'd opened his mouth on one night. She wanted to know who it was. She wanted to buy him lunch.
-
-So she'd asked. She'd found three people who had been in Tachibana's castle that evening, before they ran. She'd paid them well. They all remembered it. It was a salt seller, they said. He was standing in the kitchen yard, and they'd brought him up to the map room, and he had told the captains everything.
+She had her answers now. There were three of them. They'd all been in Tachibana's castle that evening, and she'd paid them well, and they all remembered it. It was a salt seller, they said. He was standing in the kitchen yard, and they'd brought him up to the map room, and he had told the captains everything.
 
 What did he look like? Well, that was easy.
 
@@ -930,7 +918,7 @@ This one didn't have a seal. It had just been folded up small, and there was a n
 
 *I don't know your name,* it began. *I am sorry. I have tried to find out. My name is Genzo. I am eighteen. I am a Senju and I killed your son at Heron Ford. I have to write this lying down so the letters are bad.*
 
-Yae read it all the way through. Then she got up and bolted the door, though there was nobody there.
+Yae read it all the way through. Then she got up and bolted the door, though she was alone in the house.
 
 It was all true. That was what was so awful about it. He hadn't left out a thing.
 
@@ -990,7 +978,7 @@ So Yae did. She read it straight through, with the rain coming down on the roof.
 
 "You were talking to him. What did you say?"
 
-Nobody had ever asked her that. Yae had to hunt around for her voice.
+In six months, no one had asked her that. Yae had to hunt around for her voice.
 
 "I said, 'Look at me,'" she told her. "I said, 'It's only Yae.' And he looked at me, and he made that face. You know the one he used to make, when he was little, and he'd been acting tough all day and then he fell over? He did that. And he let go."
 
@@ -1039,6 +1027,8 @@ Fumi had shut her eyes. She was nodding a little bit, in time with the words. Sh
 "Thank you," she said. She opened them again. They were wet, but she was smiling. "You tell it very well. I knew that it wasn't so, you know. I think I knew it right there at the gate. He never in his life stood in front of anybody. He was always off to one side, yelling."
 
 "I'm sorry," said Madara.
+
+Yae had known him all her life. She had never heard him say that to anyone.
 
 "Oh, you meant it kindly. I know that. You saw this stupid old woman holding on to a cart, and you wanted to give her something." She reached up and straightened his collar, just as if he were anybody's son. He let her. "It was a good story. It got me through the summer. I'm not complaining."
 
@@ -1100,9 +1090,11 @@ High up in a poisoned valley, he said, there was an old ruin with the Sage of Si
 
 They were called the Chinoike. Madara's grandfather had known them.
 
-It had been a job. A lord in the north had married a Chinoike lady, and then he died in his bed one night, and somebody had to get the blame. His sons had wanted the whole family gone.
+It had been a job. A lord in the north had taken a Chinoike girl as his mistress, and his wife had never forgiven either one of them. Then he died in his bed one night. The wife said that the girl had done it, with those red eyes of hers, and she wanted everyone with that name gone.
 
-They didn't have the nerve to do it themselves. So they had sent for the Uchiha, and the Uchiha had rounded up every man, woman and child with that name, and marched them into a place where nothing would grow.
+Her own soldiers didn't dare. The Chinoike could put a man into a dream as easily as the Uchiha could. So she'd sent for the only eyes in the country that couldn't be fooled.
+
+The Chinoike had sent a letter, asking if they could talk about it. Madara's grandfather had written *No* on the back. Then he'd rounded up every man, woman and child, and marched them into a place where nothing would grow.
 
 It was two days' work. They'd been paid in silver. There was a cup at home that had been part of it. Madara used to drink his milk out of it.
 
@@ -1122,7 +1114,9 @@ But since the snow melted, something had changed. The roots had quit wandering. 
 
 That was all it did, so far. But he'd sat and looked at that thumb for an hour.
 
-He still couldn't use much chakra. The roots always drank some of it. So he was listening hard. And he heard it, just past a bend, where the path ran along a ledge above the red water. It was a small wet sound, like somebody stepping out of a bath.
+He still couldn't use much chakra, because the roots woke up if he did. *Don't feed it,* Mitsu told him, every single morning. *I can cut what it grows. But if you ever feed it, I can't promise you where it'll stop.*
+
+So he was listening hard. And he heard it, just past a bend, where the path ran along a ledge above the red water. It was a small wet sound, like somebody stepping out of a bath.
 
 "Stop," he said.
 
@@ -1154,9 +1148,7 @@ Madara burned the first one. He blew fire straight down its throat, and it burst
 
 "Get up high!" Madara yelled. "Stay out of the splashes!"
 
-He didn't know what the splashes did. He had a feeling that it would be something bad.
-
-He ran up the cliff. They were throwing things at him now, little sharp darts as thin as needles. They were made of dried blood. He twisted between them. He could see every one, and where it was going to go, and it was almost easy.
+He didn't know what the splashes did. He ran up the cliff. They were throwing things at him now, little sharp darts as thin as needles. They were made of dried blood. He twisted between them. He could see every one, and where it was going to go. They'd been waiting sixty years for an Uchiha, and nobody had told them which one they'd get.
 
 And then a boy of about fifteen jumped out from behind a rock with a broken knife. Madara turned the blade aside, and raised his fist to knock him down, and saw how thin his wrist was.
 
@@ -1180,31 +1172,41 @@ Hikaku screamed his name.
 
 It hit him in the chest like a hammer. He dropped to his knees. His nose was bleeding, and so were his ears. He felt his heart swell up like a wineskin.
 
-And then something else in there woke up, and it was *thirsty*.
+He could feel the roots, all along his ribs. They had gone stiff. They were as frightened as he was, if a root could be frightened. For a year he had kept them small, and starved, and half asleep.
 
-Every root he had turned around at once. They went into that cold stuff, and they pulled. He could feel them doing it. They'd been eating his chakra for a year, because there was nothing better to be had.
+*Don't feed it,* said Mitsu.
 
-Now somebody had poured a bucket of strong, strange, angry life right on top of them, and they drank it down to the last drop. They went looking for more.
+He'd been beaten by one man in his life, and that had been a draw. He was not going to die on his knees in a ditch for his grandfather's silver.
+
+*All right,* he told the thing in his chest. *You want to eat? Then eat.*
+
+He let go. He took every scrap of chakra that he had, all of it, and he poured it straight down into the roots.
+
+They woke up like dogs when you drop the whole pot on the floor. They tore through him. He heard himself yell. They ran up the side of his neck and down his left arm, and they went into that cold stuff, and they *pulled*. They drank it down to the last drop, and then they went looking for more.
 
 The old woman's fist was shaking. She squeezed harder. Nothing happened.
 
 Madara stood up.
 
-He wiped his nose. There was a tickling feeling on his arm, and he looked down. The scratch had closed. There was a small green leaf growing out of it.
+He wiped his nose. There was a tickling feeling on his arm, and he looked down. The scratch had closed. There was a small green leaf growing out of it. Above his collar, something hard had climbed as far as his jaw.
+
+He tried to make a fist. The last two fingers on his left hand had gone as brown as twigs. He couldn't feel them at all.
+
+So that was the price. He'd paid more for less.
 
 It was so quiet that he could hear the fog hiss.
 
 "What *are* you?" whispered the boy.
 
-He really didn't know how to answer that one.
+"Annoyed," said Madara.
 
 ---
 
 He could have killed them all after that. He saw them realize it.
 
-He didn't even need the giant. He walked up the cliff, and they threw everything they had at him, and it broke on his sleeves. He took the knife away from the boy.
+He walked up the cliff, and he didn't hurry. They threw everything they had at him, and it broke on his sleeves. He took the knife away from the boy.
 
-He took a club away from an old man, and laid it down gently on the ground. He looked them in the face, one after another, and they folded up and went to sleep. He was getting tired. There were only thirty-four of them.
+He took a club away from an old man, and laid it down gently on the ground. He looked them in the face, one after another, and they folded up and went to sleep. There were only thirty-four of them.
 
 There had been three hundred.
 
@@ -1242,9 +1244,9 @@ The girl looked at that. Her chin started to wobble. She pushed it out farther t
 
 "I know," she said. She was breathing very fast. "You'd have to, though."
 
-He had met Hashirama's wooden giant on an open field and hadn't been sure of winning. He'd stood in front of armies. He looked at the stick. It was pointing at the middle of his stomach, and it was shaking so hard that he could hear the bark rattle.
+Armies had turned around and gone home at the sight of him. He looked at the stick. It was pointing at the middle of his stomach, and it was shaking so hard that he could hear the bark rattle.
 
-Somebody had told his grandfather to clear out a valley, and he had counted heads, and taken the money, and bought a cup. Nobody had put the girl on any list. Nobody had even known that there'd be a girl.
+His grandfather had been told to clear out a valley, and he had counted heads, and taken the money, and bought a cup. The girl hadn't been on any list. It had never crossed anyone's mind that there'd be a girl.
 
 She planted her feet. There was no sole left on one of her shoes.
 
@@ -1254,7 +1256,9 @@ She planted her feet. There was no sole left on one of her shoes.
 
 "How much rice?" said the girl.
 
-Madara had sat down on a rock. He'd decided that she would be less likely to hit him with the stick if he was shorter than she was. He had a splitting headache, and somebody needed to clean the blood out of his ears.
+Madara had sat down on a rock. He'd decided that she would be less likely to hit him with the stick if he was shorter than she was.
+
+He had a splitting headache, and there was blood in his ears. He kept rubbing the two dead fingers on his left hand. They'd turned back to the right color, and the hard thing on his jaw had gone down under his collar again. But Mitsu was going to have a great deal to say.
 
 "Ten sacks," he said.
 
@@ -1278,11 +1282,9 @@ Behind him, Hikaku made a noise and turned it into a cough. He was sitting on th
 
 "What's that worth?" she said.
 
-She wasn't being rude. She really wanted to know. Nobody had ever offered her one.
+She wasn't being rude. She really wanted to know. No one had ever offered her one.
 
-Madara opened his mouth. He thought about his father's paper, and a cup, and a list. He looked at Hikaku, and he didn't get any help there.
-
-"I don't know," he admitted. "I've broken some. I kept one that cost me a lot of money."
+"Ask the Senju," said Madara. "I promised them for years that I'd be back in the spring."
 
 She chewed on the inside of her cheek. Her name was Beni. She was ten, or maybe eleven. Nobody had written it down.
 
@@ -1334,13 +1336,15 @@ One had one tail. One had two. The fox had nine.
 
 It was so simple that he could have cried.
 
-The stone had told him about the eyes, and it had told him about the body. And then it had gone quiet. He'd thought that it was keeping something back from him. But it hadn't been able to say it, maybe. Maybe there hadn't been room. Having the Sage's eyes and the Sage's body only made you into an empty jar. You needed something to put in it.
+The stone had told him about the eyes, and it had told him about the body. And then it had gone quiet. Having the Sage's eyes and the Sage's body only made you into an empty jar. You needed something to put in it.
 
 You needed *that*. And nobody had it anymore, because the old man had been afraid of it. He had broken it into pieces on the last day of his life, and he'd let all the pieces go.
 
 They were still out there. Everybody knew about them. They were the tailed beasts. Every country had a story about one of them. It had sunk somebody's ships, or it lived in some desert. People stayed away from them. There wasn't a clan in the world that had ever been crazy enough to go and *look* for one.
 
 There were nine of them, and they used to be one.
+
+He wanted to start tonight.
 
 "My lord?" said Hikaku. He had finally found his way in. He was squinting up at the wall. To him it must have been nothing but shadows. "Is it what you wanted? Is it about a weapon?"
 
@@ -1354,7 +1358,7 @@ By the time they came out, the Chinoike were waking up. They were sitting on the
 
 "He's going to give us rice," Beni announced. "It's twice a year. I made him."
 
-The old woman looked at her for a long time. She looked at Hikaku, who had taken a loaf of bread out of his pack and was breaking it into thirty-five pieces, frowning over it, because he wanted them to be fair.
+The old woman looked at her, and then at Hikaku, who had taken a loaf of bread out of his pack and was breaking it into thirty-five pieces, frowning over it, because he wanted them to be fair.
 
 "Is that right?" she said.
 
@@ -1372,25 +1376,21 @@ She wiped her eyes, and there was nothing funny in them at all. "And then what? 
 
 "No? You're standing there like a dog that's brought back a shoe."
 
-He didn't say anything.
+She'd stopped laughing.
 
 "There were three hundred of us," she said. "I was four. I can remember the color of our front door. My mother carried me in here on her back, and it took her nine years to cough herself to death. I've buried every one of my sisters. I've buried five of my own. And now you've come along, and you want something, so you're being *kind* about it."
 
-She leaned toward him on her sticks. "We'll take your rice. I'm not proud. But you tell me one thing, Uchiha. You people took everything we had. And now you're going to give us a little bit of it back. Why should we be grateful?"
+She leaned toward him on her sticks. "You people wrote *No* on the back of our letter. You took everything we had. And now you're going to give us a little bit of it back. Why should we be grateful?"
 
 The wind had changed. It was blowing the yellow fog up against the bottom of the cliffs.
 
-He was good at answering questions like that. He'd had a clever answer for Kagen, and one for Ikue, and he'd had one for Hashirama in the middle of a river. He waited for this one to arrive.
+*I'm going to give it all back,* he could have told her. *I'll give you the door, in the right color. Your mother will open it. You'll never have been here.*
 
-It didn't.
+"Don't be," said Madara. "I didn't ask for it. Hate me, and eat the rice."
 
-*I'm going to give it all back,* he wanted to tell her. *I'll give you the door. It'll be the right color. Your mother will open it. You'll never have been here.*
+She looked at him for some time. She'd had sixty years to get ready for an Uchiha who was sorry, or one who had come to finish the job.
 
-And he heard a small, kind, tired voice, as clearly as if she were standing at his elbow. *I'd have liked it if you'd asked me,* said Fumi.
-
-"I don't know," said Madara.
-
-"No," said the old woman. She turned her back on him. "I didn't think so."
+"Well," said the old woman. "That's a longer letter than we got from your grandfather." She turned her back on him. "Don't forget the salt."
 
 ---
 
@@ -1424,7 +1424,7 @@ Beni had stopped chewing. She frowned at him.
 
 "I said something about you once," said Ryota. "I've been trying to tell you for almost two years."
 
-He was driving the front wagon, and Madara was walking next to the wheel. It was the end of summer, and the road along the river was white with dust. In an hour and a half, one of them would be lying on it with a spear in his stomach. But it was a beautiful day, and nobody was thinking about that.
+He was driving the front wagon, and Madara was walking next to the wheel. It was the end of summer, and the road along the river was white with dust. It was the kind of day when nothing could go wrong, and Ryota had decided to get it over with.
 
 "What did you say?" said Madara.
 
@@ -1442,11 +1442,13 @@ Ryota dropped the reins. The mule looked around to see what was the matter.
 
 On top of the load, Ren laughed so hard that he nearly fell off. He was eleven now, and it was the first time that he'd been allowed to come. He'd been promised that there wasn't going to be any fighting. He'd asked if they were sure.
 
-They had five wagons. They were full of salve, and kitchen knives, and good steel nails, and it was all their own. Twice a month they went down to Yuno and came back with rice and cloth. Nobody hired them to do it. There were people in the village now who had put on weight.
+They had five wagons, and it was all their own. The last four were full of salve, and kitchen knives, and good steel nails, to sell at Yuno. They went down twice a month. There were people in the village now who had put on weight.
 
-Madara had his sword on his hip. He'd started wearing it again in the spring. He'd practiced with it, behind his house, where nobody could see. His arm worked. The cut on his thumb had closed, and so had everything else. Mitsu only had to trim him about once a week.
+The front one was rice. It was twenty sacks, and a barrel of salt, and it was going on from Yuno by boat, to an old woman in a poisoned valley. Madara had given his word to a girl with a stick.
 
-He hadn't had to use it yet. He had noticed that he was hoping he wouldn't.
+He had his sword on his hip. He'd started wearing it again in the spring. He'd practiced with it, behind his house, where nobody could see. His arm worked. The cut on his thumb had closed, and so had everything else. Mitsu only had to trim him about once a week.
+
+He hadn't had to use it yet. He would have liked to, just once.
 
 "How's your daughter?" he said.
 
@@ -1466,9 +1468,9 @@ Ryota's whole face lit up. He snapped the reins, and the mule sighed, and they w
 
 The first arrow hit the mule.
 
-It went down on its knees, screaming, and the wagon slid sideways across the road. The second wagon ran into the back of it. Nails went everywhere.
+It went down on its knees, screaming, and the wagon slid sideways across the road. The second wagon ran into the back of it, and tipped over. Two hundred pots of salve went smashing down onto the stones.
 
-"Get down!" Ryota had Ren by the back of the shirt before anybody else had moved. He threw him off the top of the load and under the axle. "Stay there! Don't you move!"
+"Get down!" Ryota had Ren by the back of the shirt before anyone else had moved. He threw him off the top of the load and under the axle. "Stay there! Don't you move!"
 
 They came down through the trees on the left side. They weren't shouting. That was what was wrong with it. Most people shout. There were only seven of them, and they were so thin that their armor was sliding around on them, and they came straight for the wagons as if there weren't any guards there at all.
 
@@ -1478,13 +1480,15 @@ They had a white badge on their shoulders. It was so dirty that it took him a mo
 
 He drew his sword.
 
-It came out so easily. It was like shaking hands with somebody he used to know. He had been sick for a year and a half, and he'd been afraid, and he'd sold pots, and now his arm went up by itself and his feet moved into their places. Heaven help him, it felt wonderful.
+It came out so easily. It was like shaking hands with an old friend. He had been sick for a year and a half, and he'd sold pots, and he'd been *patient*, and now his arm went up by itself and his feet moved into their places. Heaven help him, it felt wonderful. He laughed out loud.
 
-The first man swung an ax at him. Madara stepped inside it and hit him in the jaw with the hilt. He took the next one's sword out of her hand with a flick, and it went spinning off into the river. He didn't have to cut anyone. They were weak. It was like fighting people who were under water.
+The first man swung an ax at him. Madara stepped inside it and hit him in the jaw with the hilt. He took the next one's sword out of her hand with a flick, and it went spinning off into the river.
+
+He went right through them and thirty steps down the road, and it took him a moment to notice how weak they were. It was like fighting people who were under water.
 
 "Ikue!" he shouted. "Stop it! Talk to me!"
 
-She didn't answer. She'd gone right past him. She didn't care about him. She was going for the food. It was in the third wagon, twenty sacks of it, and there was only one person standing in front of it.
+She didn't answer. She'd gone right past him. She didn't care about him. She was going for the front wagon, and the rice, and there was only one person standing in front of it.
 
 It was Ryota. He had his sword out, and he was holding it well enough. He was a decent fighter. He could have jumped out of her way.
 
@@ -1520,7 +1524,7 @@ She slid down the wheel and sat there. She'd been built like a door. He remember
 
 "Kiso."
 
-His stomach turned over. He knew the bridge at Kiso. They had guarded it for eleven years. It was one of the last four jobs that he'd let run out. He had put a line through it himself, and Kagen had poured everyone a drink.
+He knew the bridge at Kiso. They had guarded it for eleven years. It was one of the last four jobs that he'd let run out. He had put a line through it himself, and Kagen had poured everyone a drink.
 
 "It was good money," said Ikue. "I asked them, how come it's such good money? And they said, well, the Uchiha used to do it. Nobody ever bothered the Uchiha. They just had to stand there."
 
@@ -1528,11 +1532,9 @@ She rubbed her neck, slowly. "Somebody bothered us. It was the third night. It w
 
 "You had the boys with you," said Madara.
 
-He hadn't wanted to say that. He hadn't wanted to ask. He was hoping that she'd tell him something else.
-
 "I put them in the back," she said. "I put them at the far end, where it was safe. And then they came from the far end."
 
-Nobody spoke. Even the mule had stopped.
+Even the mule had stopped screaming.
 
 She got up. She had to use the wheel to do it. Hikaku reached for his knife, and Madara shook his head. She went over to the place where she had come out of the trees, and she bent down and picked up a bag that she'd left there.
 
@@ -1546,7 +1548,7 @@ She untied the string. She didn't look at any of them.
 
 His voice didn't sound like his own.
 
-She came and stood in front of him. He could see right down into her eyes, and there was nobody home.
+She came and stood in front of him. He could see right down into her eyes, and there was nothing in there at all.
 
 "He was so proud of it, you know," she said. "He polished it. He wouldn't let anyone else carry it. He used to sleep with his arm around it. His name was Jun."
 
@@ -1572,7 +1574,7 @@ Ren was on the floor by her feet. He hadn't washed. There was dried blood all do
 
 "He was supposed to jump," he told Madara. "Why didn't he jump?"
 
-Madara couldn't look at him.
+Madara had been thirty steps down the road, laughing. He didn't tell him that.
 
 He put his hand on his own chest, under his coat, where the scar was. He could feel the roots in there. They'd been quiet for months. They were warm. That scratch in the Valley of Hell had closed up while he was looking at it.
 
@@ -1584,11 +1586,11 @@ He hadn't meant to think of it. It had been in his head since the moment that he
 
 She'd backed up against her shelves. He had closed the door behind them. There were pots stacked up all around them, from the floor to the ceiling, hundreds of them, each one with its crooked leaf.
 
-"It works on me," said Madara.
+"I beat it," said Madara.
 
 "It *nearly killed* you! I've been cutting branches off you for a year and a half!"
 
-"And now I heal. I'm better than I was before. You said so yourself. He'd only need a small piece. It doesn't have to make him strong. It just has to close up one hole."
+"And it didn't. I broke it, like you'd break a horse, and now it does what I tell it. He'd only need a small piece. It just has to close up one hole. And I'll be sitting right there. If it wants him, it'll have to get past me."
 
 "You aren't the same as him! I don't know what you are! You had the fever for a *year*, and any other man would have been dead in a week. You know what I thought, every morning? I thought, why isn't he dead?"
 
@@ -1598,7 +1600,7 @@ She took hold of his sleeve with both hands. "There's something in you that fits
 
 She was probably right. He knew that she was probably right.
 
-But he didn't know it for *certain*. Nobody did. If it worked on Ryota, then it would work on anyone. Nobody would ever have to sit on that bench in the hallway again. And there was something else, too, something further down, and he made himself look at it.
+But people had been telling him what couldn't be done since he was seven, and he'd done most of it. If it worked on Ryota, then it would work on anyone. No one would ever have to sit on that bench in the hallway again. And there was something else, too, something further down, and he made himself look at it.
 
 Sooner or later he was going to need other people who could carry this. He was going to need it in wood, and in steel, in other people's hands. He had to find out what it did.
 
@@ -1624,9 +1626,9 @@ They had put him in the little room at the back of the workshop, where it was wa
 
 "Oh, good." He lay back down. He was sweating. "I was sort of hoping that you'd catch it, to tell you the truth. The spear. I kept thinking, he's really fast. Any second now."
 
-"I wasn't fast enough," said Madara. "I'm sorry."
+"I was showing off," said Madara.
 
-"No, no." He seemed embarrassed. "I'm not complaining."
+"Oh." Ryota thought about that. He seemed embarrassed. "Well, I'm not complaining. It looked amazing."
 
 Madara pulled the stool over and sat down. He had sat just like this, by another bed. There had been six candles.
 
@@ -1696,7 +1698,7 @@ Her mouth opened and shut a few times. "I don't believe it," she whispered. "I d
 
 *It works,* he thought.
 
-It was like standing up on that cliff when he was ten, looking down at the roofs. He could see it all going on, for miles and miles. There'd be no more benches. There'd be no more empty bowls. He had been so afraid of what he was turning into, and look, look what it could *do*.
+It was like standing up on that cliff when he was ten, looking down at the roofs. He could see it all going on, for miles and miles. There'd be no more benches. There'd be no more empty bowls. Death had walked into this room with its hand out, and Madara Uchiha had told it *no*.
 
 He put his head down on the edge of the bed. He only meant to shut his eyes for a minute.
 
@@ -1718,15 +1720,19 @@ He was hungry all the time. He ate five bowls of rice at Sogen's table and then 
 
 "You should have seen him!" he told Madara. "It was like feeding a fire!"
 
-Nobody knew exactly how it had been done. They thought that it was Mitsu. People stopped her in the lane and kissed her hands. An old man came up to Madara, outside the hall, and he took off his hat. His son had died at the mine with a sword in his stomach.
+They didn't know exactly how it had been done. They thought that it was Mitsu. People stopped her in the lane and kissed her hands. An old man came up to Madara, outside the hall, and he took off his hat. His son had died at the mine with a sword in his stomach.
 
 "So nobody has to do that anymore?" he said. "Is that it? Is that over with?"
 
-"I hope so," said Madara.
+"That's over with," said Madara.
 
-He'd never been so happy in his life. It frightened him. He went around with it very carefully, as if it were a full cup.
+He'd never been so sure of anything in his life. He walked down the middle of the lane with his head up.
 
-He sent ten sacks of rice up to the Hagoromo camp, and he didn't tell Kagen until it had gone. He told Masaru to start on the metal. He even slept. And when he went down under the shrine, in the evenings, he didn't look at the part about the moon. He only looked at his hands.
+The girl with the stick got her twenty sacks. Then he sent ten more up to the Hagoromo camp, and he didn't tell Kagen until they had gone.
+
+Mitsu had two hundred broken pots to make up for, so she sent to Yuno for empties. *All of them,* she said. *The chipped ones, too.*
+
+Madara told Masaru to start on the metal. He even slept. And when he went down under the shrine, in the evenings, he didn't look at the part about the moon. He only looked at his hands.
 
 *What if this was it?* he thought. *What if I don't need the rest of it?*
 
@@ -1766,7 +1772,7 @@ Emi was wide awake. She was patting it.
 
 "Hold very still," said Mitsu.
 
-She had come in behind them. She'd already seen it, and she was already moving. She had her silver scissors. She started at the edge of the blanket, and she cut the wool, a little at a time, in a circle around his hand. You could hear the blades. Nobody breathed.
+She had come in behind them. She'd already seen it, and she was already moving. She had her silver scissors. She started at the edge of the blanket, and she cut the wool, a little at a time, in a circle around his hand. You could hear the blades.
 
 Once a finger twitched. It slid half an inch toward the baby's neck. Ryota made a noise like an animal, and grabbed his own wrist with his other hand, and hauled it back.
 
@@ -1786,7 +1792,7 @@ It went fast after that.
 
 It went up his arm by breakfast. You could watch it, if you were patient. Mitsu cut. She cut the way that she'd always cut Madara, close to the root. It bled, and two more came up in the place where there'd been one. She cut those. She tried salt, and she tried fire. Ryota bit through the leather.
 
-It had been careful with Madara. That was the only way he could think of it. It had been like a strange dog that had growled at him for a year, and bitten him, and then finally lain down. He'd thought that it was learning to put up with people.
+It had been careful with Madara. That was the only way he could think of it. It had been like a strange dog that had growled at him for a year, and bitten him, and then finally lain down. He'd thought that he had won.
 
 But it had only been him. The two halves fit. Inside Ryota, it couldn't find the other half. So it was looking for it. It was going into every corner of him, and it was opening every door. It wasn't angry. It was only alive, and it wanted to grow, and he was good soft ground.
 
@@ -1832,7 +1838,7 @@ There was a branch growing up out of Ryota's collarbone. It had reached the ceil
 
 The lamp was burning low.
 
-*You have to ask,* Fumi had told him. And he had. He'd been so pleased with himself. He had asked the question, and he'd left out the one thing that would have changed the answer, and he'd stood there and watched a man say yes.
+*You have to ask,* Fumi had told him. And he had. He'd been so pleased with himself. He had asked the question, and he'd left out the one thing that would have changed the answer.
 
 "No," he said. "There wasn't anybody else. You were the first one."
 
@@ -1844,7 +1850,7 @@ Ryota's eyes went to his face. They were brown and ordinary, and they stayed the
 
 The leaves moved a little, up in the dark, though there wasn't any wind.
 
-He had thought that Ryota would curse him. He would have been glad of it. He'd have deserved all of it. But Ryota only lay there, breathing in and out with that awful whistle, and he looked puzzled, and hurt. He looked like a man who's been pushed down the steps by a friend.
+Men had cursed Madara with their last breath. He was used to it. Ryota only lay there, breathing in and out with that awful whistle, and he looked puzzled, and hurt. He looked like a man who's been pushed down the steps by a friend.
 
 "I'd have said yes anyway," said Ryota. "You dope. She's got my *nose*." His face crumpled up. "You could've just *told* me."
 
@@ -1874,13 +1880,17 @@ There was somebody standing at his back.
 
 Tobirama had a clear shot at Madara's back, and he didn't take it.
 
-He'd been jumping to that pot about once a week for more than a year. Every time, it was the same thing. He came out in a dark shed in Yuno that smelled of cats. He would look around, and sigh, and go home. Tonight he'd put on his armor, and picked up two knives, and jumped, and he was already thinking about his supper.
+He'd been jumping to that pot about once a week for more than a year. It had a chip in the rim, and whoever loaded the cart always left it for last. He would come out in a dark shed in Yuno that smelled of cats, and sigh, and go home.
 
-And it was warm. It smelled like herbs and lamp oil and fresh-cut wood. There was a wall of clay pots in front of him.
+Then a hawk had come in tonight, from his man at the landing. The shed was empty, it said. The Uchiha had sent for every pot in the place. So he'd put on his armor, and he'd picked up two knives.
+
+He had expected a storeroom.
+
+It was warm. It smelled like herbs and lamp oil and fresh-cut wood. There was a wall of clay pots in front of him.
 
 And there, three steps away, was Madara Uchiha, bending over a bed, with his back turned.
 
-It was what every Senju dreamed about. Nobody had ever been given it. Tobirama's arm had come up all by itself. He was looking at the exact place, between the shoulder blade and the spine.
+It was what every Senju dreamed about. Tobirama's arm had come up all by itself. He was looking at the exact place, between the shoulder blade and the spine.
 
 Then he saw what was in the bed.
 
@@ -1900,9 +1910,7 @@ Tobirama had been in forty battles. He felt the hair stand up on his arms.
 
 "No," said Madara. "He's going to wait."
 
-It wasn't a question. It wasn't a threat, either. It took Tobirama a moment to understand what it was. He had heard it so seldom from that direction.
-
-Madara was asking him.
+It sounded like an order. He had never heard that man ask for anything in his life. It took Tobirama a moment to understand that he was hearing it now.
 
 He knew that wood. He'd have known it anywhere. He saw it every day, across the breakfast table. It had the same pale grain, and the same smell. That was his brother's hand, and his brother's stupid, stubborn, generous flesh, doing the only thing that it knew how to do. And it was eating that boy alive.
 
@@ -1916,7 +1924,7 @@ He waited.
 
 Madara could feel him there. It was like standing with his back to an open door in the middle of winter.
 
-Nobody stood behind him. Nobody ever had, except for one person. And this was the one who had killed that person, and he was three steps away with a knife in his hand. Every nerve in Madara's body was howling at him to turn around.
+Only Izuna had ever been allowed to stand behind him. A thing made of wood had done it once, and he still had the scar. And this was the man who had killed Izuna, and he was three steps away with a knife in his hand. Every nerve in Madara's body was howling at him to turn around.
 
 He kept his eyes on Ryota.
 
@@ -1928,13 +1936,11 @@ He kept his eyes on Ryota.
 
 "Will I know that it's not real?"
 
-Hikaku had asked him that. Everybody asked him that.
-
-*If you were really just lying somewhere, asleep,* he had said. *Would she be happy, in there?*
+Hikaku had asked him that, by the river.
 
 "Do you want to?" said Madara.
 
-It was the first time that he had ever given anyone the choice. Ryota thought about it. His brown eyes were swimming. Up in the corner of the ceiling, something cracked.
+Ryota thought about it. His brown eyes were swimming. Up in the corner of the ceiling, something cracked.
 
 "No," he whispered. "No. I don't think so. I think I'd just like to go home."
 
@@ -2012,9 +2018,11 @@ He had three marks in the room already. He had one on the doorframe, and one on 
 
 That was how. He'd come in the front gate on the back of one of Madara's own wagons, in a little clay jar with Mitsu's leaf on it. They'd probably paid somebody two coppers for it.
 
-A line of fire opened across his ribs. He didn't even look at it. He could feel it closing.
+A line of fire opened across his ribs, on the left, out of the gray. He didn't even look at it. He could feel it closing.
 
-Tobirama saw that. His eyes went to the cut, and he saw the skin crawl together, and his face changed.
+"Is that all?" he said.
+
+Tobirama was looking at the cut. He saw the skin crawl together, and his face changed.
 
 "It's in *you*," he breathed.
 
@@ -2022,7 +2030,7 @@ It was only half a second, but it was the first mistake that he'd made.
 
 Madara got him by the front of his fur collar. He slammed him back against the shelves, and about a hundred pots jumped up in the air and came down again with a sound like applause. He had his forearm across that white throat. The short knife was in his other hand. And at last, for once in his life, Tobirama Senju was holding still.
 
-It had taken him six hundred nights to get here. He had counted every one.
+It had taken him almost seven hundred nights to get here. He had counted every one.
 
 He could see himself in those red eyes, very small. He could feel a heart going, under his wrist, fast and light, like a bird's. It was only a heart. It had never occurred to him that the man would have one.
 
@@ -2058,19 +2066,19 @@ By the time that he'd fought his way out from under it, the entire village was a
 
 There was broken clay everywhere. There was salve running down the walls. There was a long black-handled knife sticking out of the doorframe, and another one stuck in the floor, and there was nobody in the clan who didn't know whose those were. They all had friends who'd been killed by one.
 
-There was a strip of white fur hanging from Madara's own blade.
+There was a strip of blue sleeve hanging from Madara's own blade.
 
 And there was the bed.
 
 Hikaku got there first. Kagen was behind him, with his shirt on backward, and then Masaru, and then more and more of them, until the doorway was full. They held up their lanterns. Madara watched the light move over the floor, and up the side of the mattress. It got to the red stain on the blanket. It stopped there.
 
-Nobody made a sound. Then Nao pushed through.
+Then Nao pushed through.
 
 She didn't scream. She walked over to the bed. She touched Ryota's cheek with the backs of her fingers. He still had that grin on his face, that huge, foolish grin, as if someone had just told him the best news in the world.
 
 She picked up his left hand and turned it over. It was only a hand.
 
-"He's cold," said Nao, in a wondering sort of voice. "Mitsu told me that he was sleeping. I thought she'd cut it out. Look, it's gone. He was getting *better*."
+"He's still warm," said Nao, in a wondering sort of voice. "Mitsu told me that he was sleeping. I thought she'd cut it out. Look, it's gone. He was getting *better*."
 
 "It was him!" somebody shouted from the back. "I saw him! I saw his hair, through the shutters! It was the white one!"
 
@@ -2086,9 +2094,7 @@ He was holding a knife. It had blood on it right up to the handle. They thought 
 
 It would only take one word. He had it in his mouth. *No.*
 
-*You have to ask,* said Fumi. *You have to tell them.*
-
-If he said it, then they'd want to know why. And he'd have to tell them about the piece, and the arm, and what it was for. And there'd be no weapon. There'd be no moon. There would only be Nao, standing there, finding out.
+If he said it, then they'd want to know why. And he'd have to tell them about the piece, and the arm, and what it was for. And there'd be no weapon. There'd be no moon. There would only be Nao, standing there, finding out. And who would finish it then? There was only one of him.
 
 "My lord," she said. Her lips were white. "Was it him?"
 
@@ -2101,6 +2107,8 @@ He didn't say anything at all.
 They smashed nine hundred pots, looking for three small black lines.
 
 It took them the whole day. They carried them out of the workshop and the sheds and the wagons, and they broke them open on the stones in front of the hall, and Madara went down the rows and looked inside every one. People stood around in the drizzle and watched him do it. They had their swords on. Most of them hadn't worn them for a year.
+
+He'd seen to the knives himself. There were two, and the marks on them wouldn't scrape off. So he had stood over Masaru's furnace, before sunrise, until they ran like water.
 
 It was five months of work. Mitsu sat on her own front step with her back to it. She hadn't said a word since the night before last.
 
@@ -2116,23 +2124,59 @@ He saw Nao, standing by herself near the well, with Emi on her hip. They were th
 
 "No," he said.
 
-It took him a long time to make them hear it.
+The shouting went right over it. So he let his eyes go red, and he looked along the front row, and then along the one behind it. The sword stopped hitting the shield.
 
-"That's what he'd like," he told them, when they finally let him talk. He was so tired that the words came by themselves. "If we go up there, we'll lose half of you. Then there'll be a hundred more kids in that room. I'm not doing it. I didn't bring you all home so that I could do it over again with Ryota's name on it."
+"I'll tell you when we march," said Madara. "Nobody else will. He'd like it if we came up there. We'd lose half of you. Then there'd be a hundred more kids in that room. I didn't bring you all home so that I could do it over again with Ryota's name on it."
 
-"Then what *are* we going to do? Sit here?"
+"Then what *are* we going to do? Sit here?" said the young man. But he said it quietly.
 
 "We're going to make it so that he can never get in again. Not him, and not anybody. There are seals that'll do it. There are walls that he can't jump through." It was the first time he'd thought of it. It opened up in front of him like a road. "There are people who know how to build them. We'll find them. We'll pay whatever they ask."
 
-He thought that it wouldn't be enough. He waited for somebody to call him a coward again. But they were quiet. They looked at one another, and at the heap of broken clay.
+They looked at one another, and at the heap of broken clay.
 
 "Make it a high one," said Kagen hoarsely.
 
-The swords went back in, one after another. He had done it again. He didn't even feel glad about it. It was getting so easy.
+The swords went back in, one after another. He had done it again. It was getting so easy.
 
 ---
 
-It was the next evening that the guard came running up from the gate.
+On the other side of the mountains, Tobirama was looking for his brother, and he found him lying on the floor with his head under the bed.
+
+"I'm busy," said Hashirama.
+
+He had built a village down there, out of sticks. It had a school, and a river made from a strip of blue cloth. He was trying to glue a very small roof onto a very small house, and the wooden hand kept crushing it.
+
+"There's been another hawk from Yuno," said Tobirama. "They're saying that I murdered a sick man in his bed."
+
+Hashirama came out from under the bed. He had glue in his hair. He saw his brother's torn sleeve, and the marks on his throat, and he stopped smiling.
+
+So Tobirama told him everything. He told him about the pot, and he told it badly, staring at the wall. He had been in forty battles, and he kept stopping. There had been a tree, he said. It had a face. It had said hello to him.
+
+"It was you," he said. "It was your hand, growing out of that boy, and it was eating him, and it wouldn't let him die. And Madara asked me to wait. So I waited."
+
+Hashirama had sat down on the edge of the bed. He was holding the wooden hand in the real one.
+
+"He killed him," said Tobirama. "It was quick. Then he pulled the blanket up, and he folded it down at the top. Like Mother used to." He rubbed his throat. "And then he tried to cut my head off."
+
+"And you let them say that it was you?"
+
+"What should I do, send them a letter? If they find out that he did it, they'll tear him to pieces. Then there won't be anyone left who can hold that clan back. They've called me worse." He picked up the little roof from the floor, and he looked at it without seeing it. "He has it inside him, too. I cut him, and it closed."
+
+"Then that's all he's got," said Hashirama. "It doesn't work on anyone else. He's seen that now. He'll stop. He has to."
+
+"Will he?"
+
+It was Mito. She was visiting for the week, and she'd been standing in the doorway for some time. She had her glasses in her hand.
+
+"You told me that it was medicine," she said to Tobirama. "All right. He gives it to a man, and the man dies. A healer would burn the rest of it, after that. Or he'd send it back to us, and beg our pardon." She folded up the glasses. "Did he look to you like somebody who was going to send it back?"
+
+Tobirama didn't answer. He was thinking about a voice, saying *Get out of my house*.
+
+"So then it was never medicine," said Mito. "And I should very much like to know what it is."
+
+---
+
+The next evening, on the Naka River, a guard came running up from the gate.
 
 "There's people," he said. "My lord, there's a *lot* of people. I don't know what to do. They're just standing there."
 
@@ -2156,7 +2200,7 @@ He looked around. He knew who he was looking for. She'd come out with a shawl ov
 
 Everybody hushed.
 
-It wasn't fair, and he knew it. But he had sat down and thought about what Fumi would say, and this was the only thing that he could come up with. He could ask somebody, just once, and actually do what she told him.
+It wasn't fair, and he knew it. But Fumi had told him what he ought to do with people, and here was one that he could afford to ask.
 
 Nao looked at Ikue. She looked at her for so long that one of the babies started to fuss. Ikue didn't lower her eyes. She stood there and took it.
 
@@ -2166,7 +2210,7 @@ Nao looked at Ikue. She looked at her for so long that one of the babies started
 
 "She's one and a half. She keeps going to the window." Nao's voice was flat. She pulled her shawl tighter. Her eyes went along the line, from one wet little head to the next. "That one hasn't got any shoes on," she said.
 
-Nobody answered her.
+The rain came down.
 
 "They can't just stand there, can they?" she said, and it came out angry. "Somebody should heat up some water. What's the matter with you all? They're *freezing*."
 
@@ -2230,7 +2274,7 @@ He had turned around at last. He was looking right at Madara, and his plain, tir
 
 He could.
 
-It went through him like a wind through a house. He could just stop. He could go up to the shrine, and put the mat down, and nail it shut. He could burn the arm. He could have supper at Sogen's table. He'd get old, and he'd complain about the noise, and maybe there would be a war one day, and maybe there wouldn't.
+It went through him like a wind through a house. He could go up to the shrine, and put the mat down, and nail it shut. He could burn the arm. He could have supper at Sogen's table, and get old, and complain about the noise.
 
 He stood in the middle of the street with his mouth open. He had the word right there.
 
@@ -2252,15 +2296,13 @@ She didn't cry. She was very polite. She looked him up and down, and then she tu
 
 Madara counted. He couldn't help it. He always counted.
 
-She was one and a half. When had they given Izuna his first sword? He'd been five. Madara had tied the belt on him.
+She was one and a half. Izuna had been five when he got his first sword. Madara had tied the belt on him.
 
-So there were three and a half years.
+That was three and a half years.
 
-It might be a good town. It might be the best one that there ever was. But there were lords all over this country who were adding up what it was worth. There was a white-haired man in the north who had seen what he'd seen, and he would be back.
+It was the best town in the country, and every lord for a hundred miles was adding up what it was worth. There was a white-haired man in the north who had seen what he'd seen, and he would be back.
 
-Jun had been eight. They'd put him in the back, where it was safe. And he was lying under the bridge at Kiso because Madara had crossed out a line and gone home and felt good about it.
-
-Nothing you built was ever going to be enough, as long as there was one person left outside it with a sword. You could only make it longer. You could only make it three and a half years, or ten, or twenty.
+Jun had been eight. They'd put him in the back, where it was safe.
 
 *Give me those twenty years,* said Hashirama. *Isn't that worth something?*
 
@@ -2272,7 +2314,21 @@ He said it out loud, and Emi looked around.
 
 He went back out into the street. The sun was going down, and everyone's windows were lit. Hikaku was still standing where he had left him, with the basket over his arm.
 
-He'd waited. He looked at Madara's face, and he looked for a long time. And then he nodded, as if somebody had told him something that he already knew, and he bent down and picked up an onion that he'd dropped, and he wiped it on his sleeve.
+He'd waited. He looked at Madara's face, and the hope went out of his own.
+
+"She'll be five in three and a half years," said Madara.
+
+"And who's going to hand her a sword?" said Hikaku. "You threw out the list. You'd break the man's arm."
+
+"I would. What about after me?"
+
+"Then there'll be somebody else. Somebody who grew up on this street." Hikaku put the basket down. "You're scared. That's all that is. It isn't a *number*. You looked at a baby, and you got scared, like everybody else who ever had one."
+
+It was true. Madara had stood in front of every army in the country, and he was afraid of a window with a little girl in it. He wasn't going to live like that. He wasn't going to let anyone else live like that, either.
+
+"I can end it," he said. "I'm the only one who can. I'm not going to stop because it's nice here."
+
+Hikaku nodded slowly, as if he had been told something that he already knew. He bent down and picked up an onion that he'd dropped, and he wiped it on his sleeve.
 
 "All right," he said. "What do you need next?"
 
@@ -2294,7 +2350,7 @@ None of them ever jumped off the far end of it. He had noticed that.
 
 They'd come a long way. It was the third summer since Heron Ford. Yae had thirty-one peddlers now, and all through the winter they'd been bringing her stories. She was on her fourth notebook. He had asked her for monsters, and so she'd gotten him monsters. Most of them turned out to be bears.
 
-Then a man who sold needles had told her about a lake. He'd never been there himself. He had heard about it in some inn, from a fellow who was going around with salt. It was a funny thing, the fellow had said. It wasn't on any map. And nobody who lived there ever seemed to think that there was anything odd about it.
+Then a man who sold needles had told her about a lake. He'd never been there himself. He had heard about it in some inn, from a fellow who was going around with salt. It was a funny thing, the fellow had said. It wasn't on any map. And the people who lived there never seemed to think that there was anything odd about it.
 
 "What does it look like?" said Madara.
 
@@ -2316,11 +2372,11 @@ Kagen had cried too, when he saw what it cost.
 
 "So we find this beast," said Hikaku. He pulled on the oars. "And you put it in there."
 
-"If I can."
+"Yes."
 
 "It eats boats. That's a bucket."
 
-"It's only a test," said Madara. "I want to see if I can take just a piece of it. I want to know if it can be done at all."
+"It's only a test," said Madara. "I want to see if I can take just a piece of it. People say that it can't be done. They've never sent anyone who was any good."
 
 Hikaku rowed for a while. The village had gotten small behind them. There was no wind. The oars creaked, and the drops ran down the blades and fell off, and made rings.
 
@@ -2334,7 +2390,7 @@ He'd never said another word about the onions. He came to work every day, and he
 
 "It's a lot better than a list."
 
-"It just doesn't sound like you," said Hikaku. "You never liked it when people were scared."
+"It doesn't sound like you, that's all," said Hikaku. "You used to love it when people were scared. I thought you'd gotten tired of it."
 
 The boat bumped against something.
 
@@ -2366,7 +2422,7 @@ It was everywhere. It was like trying to find out where the smell of salt comes 
 
 The sun went down, and the lake turned pink. They built a little fire. Hikaku made tea. There was some bread left over, and an onion, and he cut it in two and held out the bigger half. Neither of them mentioned it.
 
-It was so peaceful. Madara couldn't think of the last time that he'd just sat somewhere. He could feel the ground against his back, and it was warm, even though the sun had gone. It had been warm all day.
+Madara couldn't think of the last time that he'd just sat somewhere. He could feel the ground against his back, and it was warm, even though the sun had gone. It had been warm all day.
 
 "My wife's going to have another one," said Hikaku.
 
@@ -2380,7 +2436,7 @@ Madara turned his head.
 
 The fire popped. A long way off, on the shore, you could see the lamps in the forty houses. They were lying on the black water like a handful of seeds.
 
-*He's already given it to me,* thought Madara. *Every single thing that I said that I'd do it for. It's all sitting right there. And I'm out here in a boat with a bucket.*
+*He's already got it,* thought Madara. *It's all sitting right there, at his table. And he's out here with me, in a boat, with a bucket.*
 
 "He'd have hated that," he said, when he could. "He'd have said that it was a terrible thing to do to a baby."
 
@@ -2476,9 +2532,13 @@ He met it with the sword. The sword broke.
 
 ---
 
-He'd been so bored. He hadn't known it until now.
+He'd been so *bored*.
 
-He'd sold pots. He had been good, and careful, and sick, and sorry. And now there was a thing in front of him that could break a mountain in half, and there were only two people in the world who could have stood here. His blood was singing. He was ashamed of himself, and he was grinning like a fool.
+He'd sold pots. He had been good, and careful, and patient, and sick. He had sat in meetings about cabbages. And now there was a thing in front of him that could break a mountain in half, and there were only two people in the world who could have stood here, and the other one was at home picking out flowers for his wedding.
+
+His sword was gone. He spat out some blood, and he was grinning from ear to ear.
+
+"Again!" he yelled.
 
 It spat water at him. Each ball of it was as big as a barn, and they came one after another. He cut three of them out of the air. The fourth one took off a wing.
 
@@ -2500,9 +2560,13 @@ It was quiet.
 
 He was standing in shallow water, up to his ankles. There wasn't any sky. There was only a soft gray light, going on forever in every direction. And sitting in the middle of it, with its hands tucked in under its chin, was the Three-Tails.
 
-It had stopped. It had just stopped, with its mouth open and that terrible black ball hanging there in front of it, like a picture of itself. He could feel it straining. It was like having a whale on a fishing line. But his eyes were on its eye, and it couldn't move.
+It had stopped, with its mouth open and that terrible black ball hanging there in front of it, like a picture of itself. He could feel it straining.
 
-*It works,* he thought. *I've got it.*
+It was nothing like a man. You could put a picture in a man's head, and turn your back, and it would stay there. This thing was a thousand years old, and its mind was as deep as the lake. It kept closing up behind him, like water behind a stick.
+
+No one had ever tried this before. He only had it for as long as his eyes were on it.
+
+*Got you,* he thought.
 
 "You've got his eyes," said the Three-Tails.
 
@@ -2546,11 +2610,11 @@ He was hanging in the air, in front of the eye, outside. He hadn't moved, and ne
 
 He'd been staring at it for most of an hour.
 
-His eyes were on fire. Tears were pouring down his face, and his neck had locked. And he understood that he was never, ever going to be able to do this.
+His eyes were on fire. Tears were pouring down his face, and his neck had locked. And he understood, with his teeth clenched, that he was going to lose.
 
-It was so stupid. It was such a *small* thing. He was strong enough. He could hold it. He could hold it there all night, and all day, for as long as he kept on looking at it. And he had to blink.
+It was such a *small* thing. He was strong enough. He could hold it there all night, and all day, for as long as he kept on looking at it. And he had to blink.
 
-Everybody had to blink. Everybody had to sleep. He could keep the thing locked up inside his own two eyes for an hour, maybe two. And then he'd sneeze.
+Maybe he'd get better at it. Give him ten years, and he might learn to leave a hook in a thing like this, and walk away. In one of them. There were nine.
 
 He groped behind him with one hand, without looking around, until he found the jar. It had been tied to his belt the whole time. He held it up, and he pulled, just a little. He only wanted a cupful.
 
@@ -2572,7 +2636,7 @@ If he held on for long enough, he might think of something. He might get a littl
 
 He might never find it again. It would go to the bottom of some ocean, and it'd be ten more years. What were forty houses? They were all going to get them back. In the end, they'd all get everything back.
 
-He thought it quite clearly, in those words. He heard himself think it.
+He thought it quite clearly, in those words.
 
 The moth walked across his eyelid.
 
@@ -2614,7 +2678,7 @@ He was lying on his back in the mud. Somebody was putting a wet cloth over his e
 
 "It's gone. It went down the river to the sea." He'd felt it go by. It had stopped for a moment. It had looked at him with its one big eye as he lay there in the shallows, as blind as a kitten. It could have put its foot on him.
 
-"I had it, Hikaku. I held it. I couldn't do *anything* with it. I need something that can look at it for me, all day and all night, forever. It has to never blink. It has to never get tired. There isn't a jar in the world that's big enough."
+"I beat it, Hikaku. I had it in my hand, and I couldn't do *anything* with it. I need something that can look at it for me, all day and all night, forever. It has to never blink. It has to never get tired. There isn't a jar in the world that's big enough."
 
 He could hear the people up on the hill. Some of them were crying, and some of them were calling out names, and other voices were answering them. A rooster was crowing its head off.
 
@@ -2622,9 +2686,7 @@ Hikaku wrung out the cloth.
 
 "You could have kept hold of it," he said. "I saw you up there. I was blowing that whistle, and I thought, he's not going to do it. He's going to pretend that he didn't hear me."
 
-Madara didn't say anything for a while.
-
-"I thought about it," he said.
+"I thought about it," said Madara.
 
 "I know you did." Hikaku laid the cool cloth over his eyes, and he held it there with his hand. "But you let go."
 
@@ -2714,9 +2776,7 @@ Yae's heart gave a great thump. She kept her face still. She was good at that.
 
 "If Lord Madara sent that back to me," said Mito, "then I would come to your village myself. I'd build you your wall with my own two hands.
 
-"I'd put it around every house, and I'd put it around that little girl's window. I wouldn't charge you for it. And I would *make* my husband's brother come and stand in front of it, and say that he was sorry."
-
-Nobody spoke.
+"I'd put it around every house, and I'd put it around that little girl's window. I wouldn't charge you for it. And I would *make* my husband's brother come and stand in front of it, and say that he was sorry. He has something to be sorry for. We all know that."
 
 Kagen had gone red, and then white. He knew what was in the scroll. He had been there that night in the forge, and he'd said yes, for the boys.
 
@@ -2750,9 +2810,7 @@ Yae held out her arms as wide as they'd go. Then she let them drop, and she poin
 
 Mito looked at the hill. She looked at Yae. She had gray eyes, and they were very clear, and for a second Yae felt like a letter that somebody was holding up to a lamp.
 
-"Yes," said Mito. "There are some. We don't teach them. They're kept over there." She nodded at a long white building out on the point, on the other side of the harbor. It didn't look like much.
-
-It looked like a place where you'd store rope. "My great-grandfather worked some of them out, and he wished that he hadn't. He said that once you've learned how to put something in a box, you start to look at everything as if it might fit."
+"Yes," said Mito. "There are some. We don't teach them, and we don't talk about them. And now I've talked about them." She looked annoyed with herself. "My great-grandfather worked them out, and he wished that he hadn't. He said that once you've learned how to put something in a box, you start to look at everything as if it might fit."
 
 She started walking again.
 
@@ -2776,17 +2834,25 @@ She held out her hand. Yae took it. It was cool and dry and strong.
 
 The fat pilot had brought the boat around. Kagen was already in it. He was sitting on his four chests, with his back to everybody.
 
-Yae went down the steps one at a time. She had to hold the rail. It took her a good long while, and nobody hurried her.
+Yae went down the steps one at a time. She had to hold the rail. It took her a good long while, and they didn't hurry her.
 
 That was the nice thing about a bad leg. People looked the other way, so that you wouldn't feel bad.
 
 She didn't want to do it. She told herself that it was only a habit. She'd been doing it since she was thirteen years old, and she couldn't have stopped if she'd tried. She put her hand in her pocket, and she held on to the shell, and her eyes just went on working all by themselves.
 
-There were two guards on the harbor gate. There were two more on the white building, one at each end. They were talking to each other about fishing.
+There were two guards on the harbor gate. They were talking to each other about fishing.
 
-They changed over when the bell rang. It rang every four hours. There was a gap, when the old ones had left and the new ones hadn't come out yet. They were having a cup of tea.
+There was a long white building out on the point. It looked like a place where you'd store rope. But there was rope lying all over the dock, going moldy, and no one had bothered to put it in there.
 
-She counted it. It was about as long as it takes to say a prayer.
+Some boys were kicking a ball. It bounced away from them and rolled toward the white wall, and all of them stopped dead, at the same place, as if they'd come to the edge of a cliff. One of them went to get a grown-up.
+
+So there was a line there. Yae shaded her eyes. She could just see it, very thin and bright, painted across the grass from one side of the point to the other.
+
+She went down another step. A bell rang. Two guards came out of the white building, yawning, and one of them bent down and rubbed out a piece of the line with a wet cloth, so that they could step over it. The new ones weren't there yet. They were finishing their tea.
+
+She counted. It was about as long as it takes to say a prayer.
+
+Then the new guards came, and one of them knelt down with a brush and closed it up again. She looked back, once. Mito was standing at the top of the steps with her hands folded. She was looking at the white building, too.
 
 "Come again!" yelled the little boy.
 
@@ -2804,7 +2870,7 @@ Madara heard it from Osen. She'd heard it from a man buying string. So Yae went 
 
 "Is it true?" said Madara.
 
-"Yes. I checked. They're sending twenty-six people. It's practically everybody who can hold a brush." She rubbed her eyes. "There'll be four guards on the whole harbor. They're not expecting anything. Why would they be? Nobody's ever robbed them. They're *nice*."
+"Yes. I checked. They're sending twenty-six people. It's practically everybody who can hold a brush." She rubbed her eyes. "They put six more guards on that white building, the week after I left. But they'll need those for the boats. It'll be back to four." She shut her eyes for a second. "They're *nice*. They think that six is a lot."
 
 She didn't look at him when she said it. She'd been like that ever since she came back.
 
@@ -2822,7 +2888,7 @@ They met in the forge. It was raining.
 
 "Everything they've got on walls. Everything on holding things. And they have a shelf of healing scrolls. They've been studying it for a hundred years." He turned to her. "You could find out what went wrong, with Ryota. You could make sure that it never happens to anyone again."
 
-She shut her eyes. He'd known that it would work. He was getting very good at this. He hardly had to think about it at all.
+She shut her eyes. He'd known that it would work.
 
 "So now we're thieves," said Kagen.
 
@@ -2864,7 +2930,9 @@ He was picking his words out one at a time, like a man crossing a river on stone
 
 The coals hissed where the rain came down the chimney.
 
-Madara could have argued. He could have said that it was for Emi, and it was for the new baby. It was even true. He had a hundred true things, and he had gotten so good at stacking them up.
+"They should have sold it to me," said Madara.
+
+It was the sort of thing that Lord Tachibana would have said. He heard that, and he let it stand.
 
 "You think that I'm wrong," he said.
 
@@ -2888,7 +2956,11 @@ It was the best town in the country. He had made it, and he was going to burn it
 
 He didn't ask anymore.
 
-He counted the mats. He went down the stairs. He had worn a path in the dust by now. There were some little white grains on the bottom step, and they crunched under his boot. He really ought to sweep down here.
+He counted the mats. He went down the stairs. He had worn a path in the dust by now. There were some little white grains on the bottom step, and they crunched under his boot.
+
+He stopped. He bent down and picked one up. He hadn't guarded a salt wagon in almost three years, and these were new boots.
+
+He stood there with his head on one side. Then he looked up, at the thin cracks between the floorboards, and he had it. People left a pinch of salt on the shrine step at New Year, for luck. It must have been sifting down through the cracks for a hundred years. He wiped his fingers on his coat.
 
 He lit the lamp, and he sat down in front of the stone.
 
@@ -2898,7 +2970,9 @@ It stood there, black and clean and patient. He had been coming here for three y
 
 "It's nine of them. I have to get them all. Then I need to put them into something that never blinks. I know where to go for that." He rubbed his eyes. They still ached when it rained. "I've got the metal. I've got the wood."
 
-He took out the scroll, and he unrolled it on the ledge. He laid his fingers on the wrist. He always did that first. It was still warm. There was a piece about as long as his hand gone from the top of it, all in little squares. He'd used more of it than he had planned. There were a lot of things that hadn't worked.
+He took out the scroll, and he unrolled it on the ledge. He laid his fingers on the wrist. He always did that first. It was still warm.
+
+There was a piece about as long as his hand gone from the top of it, all in little squares. Masaru's metal had eaten most of that. There'd been one in every jar, and he had ruined nineteen. None of it had gone into a person, since Ryota.
 
 The fingers closed around his. They always did that, too.
 
@@ -2908,7 +2982,7 @@ It held on to him.
 
 He thought about a man in the snow. He thought about a big nose, and a grin, and a voice that said, *Look how tall you got.* He thought about a small husky one. *I won't fit in there. It'll be dark.*
 
-There'd been so many of them. He could hear every one. And each time, he had been so sorry, and he'd meant it with his whole heart, and then he'd gotten up the next morning and gone on.
+He could hear every one of them. He'd gotten up the next morning each time, and gone on.
 
 It used to hurt more than this.
 
