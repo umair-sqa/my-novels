@@ -2,25 +2,35 @@
 
 *The Crownspine, above the Cinderfall Basin. Longcold, CR 3712.*
 
-The snow on the Crownspine came sideways that year, and it came for forty days.
+The dragon lay dead.
 
-Ilse Marr climbed through it with a spear across her back and a book inside her coat. The book was wrapped in oilcloth and tied with two cords, and it sat against her ribs where she could feel its corners with every step.
+Or so it looked. In her last winter the Wyrm had stopped hunting. She was an ancient dragon, about three thousand one hundred years old, and she lived under the mountain. Her ribs showed. She did not come out.
 
-She had carried it up three thousand feet of switchback since dawn. Her legs had stopped hurting an hour ago. She took that as a bad sign and kept climbing.
+The Crownspine was the mountain wall above the Cinderfall Basin. Dragons lived in that high country, and people lived in the valleys below it. The Guild was the company that hired hunters when a dragon became a danger to those valleys.
 
-Above her, Bram Holt broke trail. He was sixty-one and moved like a man of forty, short steps, weight forward, his boots finding the old rock under the drift without looking. Every hundred paces he stopped and lifted his face to the wind with his eyes closed.
+Ilse Marr was one of those hunters. She had come up the Crownspine to kill the Wyrm.
+
+She carried the Marr Ledger inside her coat. Edda Marr started that book three thousand years ago, after she met this same dragon and was spared. Since then the Marr line had recorded the Wyrm and hunted her. The Ledger was how they knew her breath and her hunts.
+
+The Guild had offered forty hunters. Ilse brought six. Forty would wake the dragon. Six might get close enough to finish her while she was weak.
+
+If they failed, the Wyrm would live, and the valleys would still have a dragon under the mountain. If they woke her, six people would not be enough.
+
+Her legs had stopped hurting an hour ago. She took that as a bad sign and kept climbing.
+
+The book sat against her ribs, wrapped in oilcloth and tied with two cords. She could feel its corners with every step. The spear rode across her back.
+
+Above her, Bram Holt broke trail. He was sixty-one and moved like a man of forty. Every hundred paces he stopped and turned his face to the wind, eyes closed.
 
 "Well?" Ilse said, when she reached him.
 
-"Nothing on the wind." He wiped ice off his beard with the back of his mitten. "That's good. Means she isn't out."
+"Nothing on the wind." He wiped ice off his beard. "She isn't out."
 
 "Or she's dead."
 
-"Then we'll have climbed a long way to look at bones." He grinned at her, and three of his teeth were gold. "I've done stupider things for money."
+"Then we climbed a long way to look at bones." Three of his teeth were gold. "I've done stupider things for money."
 
-Behind them, the rest of the line came up out of the white: Sefa with her ward-lamps clinking on their frame, the two Haskel brothers bent under the winch and the coils of chain, and old Corran at the back with the medicine box and the face of a man who had already decided where they would bury him.
-
-Six people. The Guild had offered forty. Ilse had said six, and the Guild had argued for a month, and then the Ledger had argued for her.
+Behind them the rest of the line came on: Sefa with her ward-lamps, the two Haskel brothers under the winch and the chain, and old Corran with the medicine box. Corran already looked like a man choosing a grave.
 
 ---
 
@@ -38,7 +48,7 @@ The mouth was black. Snow fell into it and did not lie.
 
 "That's her." He did not raise his voice. "Stone doesn't breathe."
 
-Ilse took the spyglass from her belt and found the cave mouth. It took her a while to see what he meant. Steam came out of the dark, a thin gray breath, and it rose, and then it stopped. She counted. Eleven. Twelve. Thirteen. The steam came again, slow and long, and thinned, and stopped.
+Ilse took the spyglass from her belt and found the cave mouth. Steam left the dark, a thin gray breath, and it rose, and then it stopped. She counted. Eleven. Twelve. Thirteen. The steam came again, slow and long, and thinned, and stopped.
 
 She lowered the glass. Her fingers had gone stiff around it.
 
@@ -54,9 +64,9 @@ That evening they camped in the lee of a boulder, a stone's throw back from the 
 
 Ilse sat with her back against the rock and unwrapped the book on her knees. The Haskels were checking the winch by feel. Sefa was hanging her lamps on the frame one by one, a dull blue glow in each, and the snow hissed where it touched them. Bram was asleep sitting up, his chin on his chest, his hands inside his coat.
 
-The book was the first volume. There were forty-one now, in the vault under the Marr house in Hearthmere, and they took up a whole wall.
+This was the first volume. There were forty-one now, in the vault under the Marr house in Hearthmere.
 
-Ilse had read every one. She had copied the maps out of nineteen of them by hand when she was eleven years old, because her grandmother said a Marr who could not draw the Cinderfall galleries from memory was a Marr who would die in them.
+Ilse had copied the maps out of nineteen of them by hand when she was eleven. Her grandmother said a Marr who could not draw the Cinderfall galleries from memory was a Marr who would die in them.
 
 This one was different. Its leather had gone soft and brown as a glove. Its pages were rag paper that had been wet and dried and wet again, and the ink on them had faded to the color of tea.
 
@@ -88,7 +98,7 @@ Ilse closed the book. She wrapped the oilcloth back around it, corner over corne
 
 In the night the wind dropped. Ilse woke once to a silence so complete that she thought she had gone deaf, and then she heard it, under the silence, coming up through the rock at her back. A slow push. A long pull.
 
-Bram was awake too. His eyes were open in the dark, and his hand had come out of his coat and rested on the haft of his knife.
+Bram was awake too. His eyes were open in the dark, and his hand had left his coat and rested on the haft of his knife.
 
 "Your great-grandfather," he said quietly, "the one with the boats. Did he ever get this close?"
 
@@ -140,13 +150,13 @@ Ilse counted them before she could stop herself. She could see eleven on the nea
 
 Bram had his knife out. He did not seem to know it. Sefa's lamps shook on their poles, and she stilled them, and they shook again.
 
-Ilse took one step forward onto the edge of the hoard. A coin slid under her boot and rang against another.
+Ilse took one step forward onto the rim of the hoard. A coin slid under her boot and rang against another.
 
 The sound went out across the metal. It went up into the dark. It came back.
 
 The breathing stopped.
 
-For a long moment, there was nothing. No breath, no sound, no movement in all that heat. Ilse's own heart thudded in her ears. The spear was in her hands, though she did not remember taking it off her back. Behind her, somebody whispered a name, maybe a prayer, maybe a mother.
+For a moment, there was nothing. No breath, no sound, no movement in all that heat. Ilse's own heart thudded in her ears. The spear was in her hands, though she did not remember taking it off her back. Behind her, somebody whispered a name, maybe a prayer, maybe a mother.
 
 Then the dragon's head moved.
 
@@ -164,6 +174,6 @@ One eye opened.
 
 *Cinderfall Wild Dungeon. Late Thaw, CR 612.*
 
-The heat was the first thing she knew, before light or sound or the shape of her own body. Heat on every side of her, holding her. A beat inside it, slow and deep.
+Heat held her. A beat moved inside it, slow and deep.
 
-Three thousand and one hundred years before the snow, under the same mountain, in the dark, the dragon began.
+Under the same mountain, three thousand one hundred years before the snow, the egg began to stir.

@@ -1,177 +1,211 @@
-# Chapter 47: Sealed
+# Chapter 47: The Ox
 
-*Cinderfall Wild Dungeon, the deep gallery. Highsun into Longcold, CR 617.*
+*Cinderfall Wild Dungeon, the black water crossing. Longcold, CR 616.*
 
-The mountain had fewer ways through it now.
+The ox had been tied to the rock before the lamps were hooded.
 
-The breach was shut with timbers. Beyond them, the humans' scratched stones hummed without a pause. The long passage that ran up to the black water was the humans' now, and their smell came down through the cracks around the timbers: oil, sweat, new wood, the dust of their work.
+Edda could hear it from the far bank. Its hooves scraped the stone, and stopped. A low call rolled across the crossing and was lost under the roar of the black water.
 
-Above, the wind chimney had its iron. The sky was there, past the bars, and the stones along the bars stung anything that came near.
+The stream ran between them, swollen with Longcold melt from somewhere in the mountain. The Company's bridge crossed it on thick timber legs, its planks dark with wet. Beyond the bridge, on the near bank, the long passage climbed away toward the deep.
 
-The family had the deep gallery, and nothing else.
+It stood open.
 
-There were the hot vents along the walls, breathing warm air up from the mountain's belly. There were the narrow runnels of warm water across the floor, with a few blind fish still slipping pale under the stones. There were bats in the high cracks with their wings folded tight.
+They had pulled the timbers out of the breach that afternoon, every one, and carried Ashe's stones away from it in their box. Corrick had wanted the whole way clear, from the dragons' dark to this bank, with nothing in it that hummed.
 
-The old hollow where they slept had taken their smell into the stone. Their scales and breath and waste, the scraps they had dragged there. The air there had gone stale, and every time Kesh moved through it, she breathed the same smells back.
+On that bank, the dragons' side, the ox stood tethered to an iron ring driven into the rock. Steam rose from its nostrils in the cold. It tossed and leaned on the rope.
 
-The vents breathed. The water ran. The bats shifted overhead.
+On this side, a timber screen hid the springald.
 
-And the hum went on. Kesh felt it even with her head flat on the floor. It came through the breach and along the stone under her jaw, until it was part of the deep, like the water and the heat in the walls.
+Edda had watched it come down the stair in pieces and go together here. A great crossbow on a low wooden frame, braced against the floor, its thick string wound by a winch. Three bolts lay in their channels. Ashe had scratched every iron head with his awl and sung over it, and they hummed faintly, a thin shiver she could feel through her boots.
 
----
+Corrick stood at the screen with a palm on its top beam and his stick against his hip. Varro stood behind him in a dark cloak. Lieutenant Brisk, the March's officer, kept the warden's licence in a leather case at his belt. Ashe crouched by the springald, two fingers on the iron heads. Four guards waited along the wall.
 
-Mother went to the timbers every dim time.
+Edda stood at the end of the screen beside Corrick, where he had put her, with the Company book under her arm. Varro had ordered her down. The recorder records.
 
-She stood in front of them with her burned muzzle low and listened. The burn had healed badly. The skin of her lips was cracked in places, and the edges stayed wet, and when she breathed the air caught on them.
-
-The first time she put her nose close to the wood, the hum threw her back shaking her head, and blood showed in the cracks of her muzzle. She waited a while. Then she tried again, and the sting threw her before her nose touched the timber, and she hit the floor with one foreleg and stood breathing through her mouth.
-
-Kesh watched from behind her.
-
-After that, Mother lay down in front of the breach, but she did not go close to it again.
+The lamps were hooded with tin shutters, each flame a small trapped glow. Hers stood at her feet. She had been told to keep the shutter shut until the first bolt was away. A light, Corrick said, and the animal looks at the light.
 
 ---
 
-The dead man lasted many sleeps. Then the bones. Kesh cracked the small ones in her jaws and licked the marrow out of the big ones. Rook carried a thick bone to his sleeping place and worried it until the ends split. The bones went clean and white.
+The ox lowed again.
 
-The hunger came back.
+"Check the catch," said Corrick to the man at the release.
 
-The bats were the first thing they learned to catch.
+"Checked it."
 
-Wisp found where they hung thickest, in a high crack above one of the hot vents. She climbed up to it while Kesh and Rook waited below. Her crooked foot turned out on the stone as she reached the opening and put her head in, and the bats shifted, and their wings rustled dry against each other.
+"Check it again."
 
-Wisp scraped the wall.
+The man did.
 
-One shot out. Kesh snapped and missed. It veered toward the floor and hit a ridge and flapped there, and Rook lunged at it and bit empty air and his shoulder knocked Kesh off her feet, and the bat climbed away over both of them.
+The cold had come up through Edda's boots and settled in her toes. She pressed against the pocket of her coat, where Pell's compass sat in its cloth. The brass was cold through the wool.
 
-Wisp scraped harder.
+"How long?" said Brisk.
 
-They came out all at once. They burst into the gallery like scraps of dark cloth thrown in the air, and for a little while the place was all wings and claws. Kesh pinned one against the wall. Rook snapped one out of the air and chased another under the hollow. Wisp dropped off the crack and caught one going past her.
+Corrick watched the passage. "As long as it takes."
 
-Kesh ate two. Rook ate one and went for Wisp's, and she struck him on the muzzle with her crooked foot and climbed away with it.
+"That beast's been standing there for hours."
 
-The next time, the bats had learned. Wisp scraped and scraped, and none came. She pushed her head in deeper, and they moved back beyond her reach. One came out when she drew back, keeping high along the roof, and Kesh leaped and hit the stone with her chest, and it went over her head into another crack.
+"Then it's been standing there for hours."
 
-After that, the bats stayed in.
+Brisk turned to Varro. She gave him nothing. He opened his leather case, checked the licence, and shut it again, and the clasp clicked loud in the quiet.
 
-The warm runnels gave less too. At first Kesh could take one or two fish each time she waited over them. Then their smell faded from the water. The last of them hid under stones too narrow for a claw. Rook searched the deeper pools, slipping on the wet floor with his stiff foreleg, and came up with nothing. Wisp searched the cracks in the walls.
+Corrick had said it to the springald men twice, while the light lasted. *Wait for the kill. Let her come all the way.* And when one of them asked how long they would have, he had tapped the screen with his stick. *When her head's down in the ox. That's your moment.*
 
-They were hungry all the time now.
+The stream went on. The guards shifted their feet. Ashe rubbed his palms and bent to the springald. Varro did not move at all.
 
----
-
-There was one fish left in the runnel by the hollow.
-
-Kesh smelled it before she saw it, a pale shape under the water where the stone narrowed. She put her head down and waited.
-
-Rook came from the other side. His nostrils opened. He had smelled it too.
-
-They struck together, and their heads cracked into each other, and the fish darted away between their claws. They both turned at once.
-
-Kesh's crest came up.
-
-Rook's came up to answer it. His shoulders lifted, and he planted his feet wide across the runnel. The old wire scar on his foreleg showed pale against the dark scales.
-
-Kesh stepped closer. Rook shoved her with his shoulder.
-
-She slid and caught herself and pushed back, and their bodies hit together. He was heavier. He drove her against the wall. She opened her wings and beat them once, hard, and struck his flank with the leading edge of one.
-
-Rook snapped at her neck. His teeth caught the scales below her crest and closed hard enough to hurt, but did not go through. Kesh twisted and bit the side of his neck back and felt his scales shift in her jaws.
-
-He pushed. She had grown longer than him, and she had the reach. She came round his shoulder from the side before his weight could settle on her, and drove him back a step. And another.
-
-The heat rose in her throat.
-
-It came fast, out of the deep place under her chest. She opened her jaws to growl, and a puff of smoke came out between her teeth.
-
-Rook flinched. His head jerked away, and he stood with his crest up and his eyes on her mouth.
-
-Kesh took a step.
-
-Mother struck the floor with one forefoot. The sound cracked through the gallery.
-
-She came between them and filled the space. Her head went low toward Kesh, then toward Rook. Neither of them moved.
-
-Then Mother stepped into the runnel and took the fish in one quick strike and carried it to the wall, where Wisp was watching from above, and set it down.
-
-Wisp came down and ate it in small bites.
-
-Kesh's crest settled. Rook turned away with his tail dragging. The heat in her throat sank slowly back down and left a bitter taste. Mother went back to the breach and lay down.
+Edda's fingers had gone numb. She glanced at her lamp. The shutter had a small tin catch. One movement of her thumb would free it.
 
 ---
 
-When there was nothing left to catch, Wisp went looking for a way out.
+A scrape came down the long passage.
 
-She went round the whole gallery testing every crack with her nose. Most of the vents breathed warm air up from somewhere deep. She went into them as far as her narrow body would go, and backed out when the stone closed.
+It was faint under the water, a heavy dragging that stopped, and came again. Corrick lifted one palm, and every man behind the screen went still.
 
-At the far edge of the gallery, behind a ridge of black stone, she found a different one.
+The ox threw its head up. Its rope went tight.
 
-It was low and narrow, and the hot air came out of it in short hard breaths, and its smell was sharper than the others, bitter enough to sting Kesh's nose from a body length away. And it went down.
+Something moved beyond the passage opening. Edda saw no shape at first. Only a deeper black crossing the black.
 
-Wisp went in sideways, turning her crooked foot to fit between the edges. Her shoulders went in. Then only her tail was outside, twitching.
+Then the dam came into the light.
 
-The air out of the crack grew hotter. Kesh heard Wisp's claws scrape, and stop. A small sound came from inside.
+She was bigger than Edda remembered from the slope at dawn, and much thinner. Her hide hung loose, each rib moving as she walked. One wing hung crooked against her side.
 
-Wisp backed out.
+Her muzzle was worse than any of it: raw, cracked, healed in patches and not healed in others, where the wards had burned her. A dark wet line ran from one corner of the scar.
 
-Her scales were hot to look at. She shook her head, and her eyes ran, and she rubbed her muzzle on the cool floor and then pressed her whole face into the shadow under the ridge and stayed there.
+Behind her, low in the passage opening, three pairs of eyes caught the light. Each pair at a different height, and the dark hid the rest.
 
-Kesh put her nose to the crack. Under the bitter smell there was only deep stone and heat, nothing else, nothing open.
+The dam stepped down onto the bank.
 
-There was no way out there.
+The ox bellowed and threw itself against the ring. The dragon dropped and crossed the last of the rock in two strides, and her jaws closed across its neck.
 
----
+One sharp crack.
 
-Kesh climbed the chimney often.
+The ox's legs folded under it, and its voice stopped.
 
-She lay on the shelf under the grate with her head up and the stars showing between the iron. The cold came down in thin breaths, snow and grass and stone. The human's grease had faded out of it by now. The stones along the bars still hummed, and she felt it in her teeth before she reached the top.
+The dam rose with blood black on her muzzle. Then she bent over the carcass and settled her weight, and her head went down out of sight behind its body.
 
-The heat in her throat was strongest there.
+Corrick's grip tightened on the beam.
 
-It gathered whenever she lay under the iron looking at the sky. Her breath went slow, and a bitter warmth rose out of her chest and sat behind her jaws.
+The man at the release had both palms on it and his face turned to Corrick.
 
-One dim time, she breathed out at the bars.
+"Now," Corrick said.
 
-A small curl of smoke went up through the gaps into the cold air beyond and thinned and was gone under the stars.
+Edda's thumb moved.
 
-She breathed in, and moved closer. The hum bit her teeth. She breathed out again, and a thread of smoke went up after the first.
-
-The bar nearest her mouth was warm when she touched it.
-
-She put her head down on the stone and slept there, under the iron.
+The shutter sprang open.
 
 ---
 
-The cold season came down into the mountain slowly.
+Light leaped across the water. It hit the dam's head and ran over the scarred muzzle, the crooked wing, the blood on her.
 
-At first the air from the chimney only smelled more of snow. Then it smelled of nothing but snow, and the cold reached further down the crack, and thin skins of ice formed around the edges of the warm runnels where they met the cold.
+Her head came up and turned toward it.
 
-The bats stayed deep in their cracks. The fish were gone. Rook turned over every loose stone on the floor. Wisp climbed and came back with nothing.
+The springald went with a hard wooden crack.
 
-Mother hardly crossed the gallery now. Her breath came slow and heavy through the cracked line of her muzzle. She lay by the breach through the bright time and the dim time, and sometimes she lifted her head to listen, and mostly she did not.
+The bolt crossed the water faster than Edda could follow it and struck high in the dam's left shoulder, too far forward, and the iron head went in under the scales.
 
-They slept near the hot vents, all of them together, for the warmth. Rook with his stiff foreleg tucked in close. Wisp curled in a crack above. Kesh against Mother's side, with the steady heat in her own throat under her scales.
+For one beat, the dragon stood quite still.
 
-One dim time, Kesh woke.
+Then they heard it. The hum. It rose from the wound, thin and vicious, Ashe's song inside her, and her whole body jerked, and she screamed.
 
-Something was missing.
+The sound filled the crossing. Grit came pattering down out of the hanging stone overhead onto the bridge and the banks. A guard ducked. Another fell against the wall.
 
-She lifted her head. The gallery lay still. The runnels moved softly. A drop fell from the roof and struck the stone.
+The dam took the ox anyway.
 
-The hum was gone.
+She dragged it away. Her claws scraped across the rock. The rope parted at the ring, and the carcass slid after her into the passage opening, and she was gone with it.
 
-For the first time since the hole had opened, the stones beyond the breach were silent.
+"Second!" said Corrick.
 
-Mother's head came up off her forelegs.
+The crew worked the release. The second bolt went low and hit the stream, and the water burst white around it, and it spun once in the current and went under.
 
-Then, from beyond the timbers, a scraping. Wood on stone. Something being dragged. Human feet, and low voices, and then the feet going away, up the long passage, and fading out.
+The third lay in its channel, humming.
 
-Silence again.
+Edda could not move.
 
-A cold draft came through the breach where the timbers had been. The hole stood open and dark.
+At the very rim of her light, one of the young stood in the open.
 
-And on the draft, from far up the long passage, toward the black water, came a smell. Warm and thick and heavy. Hide. Hay. Dung. A big animal, alive.
+The dark one. The notch made a small clean break in the line of its crest. It was longer than any drawing in her book, long and dark and heavy in the shoulder, and its eyes were on her. Straight across the water, at her and at the lamp in front of her.
 
-Then, faint, a low lost lowing.
+For one beat it held her there.
 
-Mother stood up.
+Then it turned and was gone.
+
+---
+
+"Hold," said Corrick.
+
+Nobody moved. Ashe got up from the springald, favoring one knee. Varro came forward to the screen.
+
+The crossing held only the water. The ox's rope lay coiled by the iron ring. A wide smear of blood ran up the rock into the passage opening.
+
+At Corrick's word they unhooded the lamps, and the crossing filled with yellow light. The springald. The wet stone. The empty bank.
+
+Edda closed her own shutter and picked the lamp up. The light shook with her.
+
+Corrick came across the bridge, his bad leg dragging a little on the planks, and stopped beside her. He checked the lamp first. Then her face.
+
+"Your lamp."
+
+"My hand slipped."
+
+He studied her. The stream roared between the banks. Behind him a guard had begun winding the springald, and the winch ticked on its ratchet.
+
+Corrick waited.
+
+Varro came over with Brisk and Ashe. "Whose light was that?"
+
+"Mine." Corrick tapped his bad leg with the stick. "This went, and I knocked a shutter."
+
+Brisk checked the lamps standing along the screen, and Corrick's leg, and wrote.
+
+Varro's eyes went past them both to the open passage. "And the dam?"
+
+"She turned at the last."
+
+"She had her head down."
+
+"They do that. A sound, a light, a shift in the air. She turned."
+
+"Where did it strike?"
+
+"High in the shoulder."
+
+Varro turned to Ashe.
+
+Ashe had taken one glove off. He held his bare fingers above the empty channel where the first bolt had lain, as if it were still warm.
+
+"The song stays in the iron till the iron comes out," he said. "A wound with my iron in it won't close."
+
+"Then she'll be dead before Thaw," said Varro.
+
+"If the head stays where it went."
+
+"Can we follow her?"
+
+"No," said Corrick. "That passage is hers tonight. We go in after her while it's black, we lose men. The bolt's done its work."
+
+Varro watched the dark passage for a long while.
+
+"Then we wait."
+
+"We wait," said Corrick.
+
+Brisk wrote in his own book against the timber screen, his pen steady, the March's witness. The guards began taking the screen down. Ashe gathered up the last humming bolt in a cloth.
+
+Nobody asked Edda about the lamp again.
+
+---
+
+The tent smelled of damp wool, ink, and the little stove.
+
+Edda sat at the table with the Company book open. Outside, men were carrying gear up toward the stair, their voices coming through the canvas in pieces.
+
+She dipped her pen and wrote the hour, the names of those present, and the result.
+
+*Bolt struck the dam high in the left shoulder. Dam withdrew with the bait.*
+
+She read it once. Then she closed the Company book and took the small brown one out from under her coat. Its corners had gone soft. She turned to the notched one, the drawing she had made by lamplight in the crack, with its head on its forefeet.
+
+Someone outside called for a lantern, and another voice answered, and the camp went on with its work.
+
+Edda dipped her pen again and wrote under the drawing.
+
+*My hand did not slip.*

@@ -1,155 +1,154 @@
-# Chapter 25: Thirty Men and a Lift
+# Chapter 25: The Humming Line
 
-*The rift camp, the north slope of the Cinderfall Basin. Early Thaw, CR 614.*
+*Cinderfall Wild Dungeon, the high crack over the grazing gallery. Early Thaw, CR 614.*
 
-The lift was finished on the ninth day, and on the tenth, Ines Varro rode up the slope to look at it, and Edda Marr watched the Factor's face and learned what money looked like when it was pleased.
+The humans came down out of the sky in a cage, and the whole mountain groaned with it.
 
-It stood over the mouth of the rift like a gallows. Four great timbers, dragged up from the pines on sledges, braced together over the hole with iron pins as long as Edda's arm.
+Kesh watched them from a crack in the gallery wall, high up near the ceiling, where she lay flat with Wisp pressed against her side. Wisp had found the crack.
 
-A wheel at the top, bigger than a cartwheel. A cage of iron straps hanging from the wheel on a chain, big enough for six men, and a winch beside it with four long spokes that took two men each to turn.
+She had found it on the first day of the hammering, ten sleeps ago, when the noise came down the stair from the top and rang through the gallery like the mountain was being struck by a great stone, again and again.
 
-"It'll take a mule," said the wardsmith. "With its pack. Or a man in full harness and his dogs."
+She had climbed up the gallery wall to it after the seams dimmed, finding the holds the way she found them, and Kesh had followed her claw marks. From up here, they could see the whole length of the gallery and the bottom of the stair, and nothing below could see them.
 
-His name was Corvin Ashe and he had come from Stonewake with Varro, and he was the first person Edda had ever met who wore rings on every finger. They were plain iron rings, each one scratched with marks she could not read, and when he moved his hands near the lamps, the rings ticked and hummed faintly, like a hive.
+Rook was not with them. Rook was with Mother.
 
-"Good," said Varro. She walked once all the way around the lift with her hands behind her back, looking up at the wheel. "Good. Captain?"
+The cage came down the stair slowly. It was a box of iron, hanging from a chain that went up and up into the gray light at the top, and it creaked and swung and knocked against the rock as it came.
 
-Pell stood a little apart, by the cairn.
+There were humans inside it. Five, six, packed together. The cage stopped at the bottom of the stair with a clank, and the side of it swung open, and they stepped out with their fire-cages held high.
 
-He had built it himself last Thaw, the morning after the funeral, with Hask and Tobin and the stones of the slope. It stood where Jory had lain. Somebody had tied a strip of Jory's shirt to a stick at the top, and the winter had bleached it to the color of bone.
+Then the cage went up again, empty. And came down again, full.
 
-"It's a good lift," Pell said.
-
-"And?"
-
-"And she can hear it." Pell did not look away from the cairn. "Every pin we drove. Every time the winch turned. Ten days of hammering on the roof of her house, Ines. She's down there now, listening."
+It did that many times.
 
 ---
 
-They were thirty, not counting the Factor or the dogs.
+By the time the seams were bright, the gallery was full of them.
 
-Edda had counted them on the road from Brackenford, because counting things was what she did now. Twenty Company delvers in leather and canvas, with picks and lamps and pikes. Four rope men, Hask and Tobin among them, Tobin's arm long healed but stiff.
+Kesh had never seen so many of anything that was not grazers. There were more of them than she could hold in her head at once. They moved everywhere, all the time, in twos and threes, with their lights and their iron sticks and their packs.
 
-Corvin Ashe the wardsmith, and his two apprentices, boys younger than Edda who carried his boxes and did not speak. Pell. Edda. And Dace Holloway, the hound master, with his twelve dogs.
+They spread out across the moss. They went along the walls. They stood at the near opening, where the passage led toward the fork and the nest, in a tight group, with long iron-tipped sticks held out in front of them.
 
-The dogs were the worst.
+The noise of them was everywhere. The chattering. The clank of iron. The scrape of boots.
 
-Edda liked dogs. She had grown up with sheepdogs on the farm at Ashbarrow, quick black-and-white things that lived in the barn and slept on the hearth when her father was not looking. These were another kind of dog altogether.
+The herd had gone. It had gone at the first clank of the cage, all fourteen, out through the near opening and down toward the hanging-stone cave, bawling. Kesh had heard them go. She had not heard them return.
 
-They were tall and gray and rough-coated, deep-chested, long in the jaw, and they did not bark. They lay in the snow by the lift in a silent row, chained to a stake, and watched the hole in the mountain.
+And there were the other animals.
 
-"Wolfhounds," Holloway had said, the first night, when he saw her looking. He was a small, bent man with a voice like a creaking gate, and his hands were scarred all over, white seams across the brown, from wrist to knuckle. "Out of the Rhyven border kennels. Bred to course wolves on the open steppe. Two of them'll pull down a grown wolf. Four'll pull down a bear."
+They had come down in the cage after the first humans. There were many of them, tall and gray and rough-coated, on chains. They were like the gray animals of the snow, the ones that had made the ring around Mother and the elk, but bigger.
 
-"And a dragon?"
+Longer in the leg. Their heads were long and narrow and their chests were deep. They made none of the wavering sound. They made no sound at all.
 
-Holloway had looked at her for a while, the way the hounds looked at the hole.
+They walked on their chains beside a bent small human with a creaking voice, and every one of them had its nose to the ground.
 
-"That's what we're going to find out, miss," he said.
+Kesh watched one of them stop at the bottom of the stair, at the place where Mother had wet the iron pin a year ago. It put its nose down. It stood there while the line hummed. Its tail, which had been held high and still, slowly lowered.
 
----
+Then it lifted its head and stared across the gallery, straight up at the crack where Kesh lay.
 
-At dusk, Varro called them all together by the lift.
+She did not breathe.
 
-She stood on an upturned crate so that the men at the back could see her, with her gray coat buttoned to the chin and her breath smoking. She did not shout. She did not need to. When she spoke, the delvers stopped stamping their feet and the rope men stopped coiling, and even Holloway's hounds turned their long heads toward her.
+The tall gray animal stared and stared. Then the bent human jerked its chain and said something in his creaking voice, and it turned away.
 
-"Tomorrow we go down," she said. "Here's how. Captain Pell and twelve delvers take the gallery and hold it. Master Ashe sets his wards behind them. Then the mapping crew goes in behind the wards with Marr. Hounds go first, every time, into every passage. Nobody goes where a hound hasn't been."
-
-She looked along the line of faces. "We don't hunt her. Understand? We map. We sample. We learn where she goes and when. If she comes, we fall back behind the wards and let them do their work, and we come up the lift in good order. Nobody plays at being a hero for the songs."
-
-Somebody laughed. Varro let it go.
-
-"Questions."
-
-A big delver at the back put up his hand. "And if we find the young ones, Factor?"
-
-Varro did not smile. "Then Master Holloway's hounds will hold one for me," she said. "Alive. And unhurt, if they can manage it. There's a bonus in it. A large one. For every man on the slope."
-
-The line of men went quiet in a different way.
-
-Pell had been standing at the end of the line with his arms folded. He unfolded them.
-
-"Ines."
-
-"Captain."
-
-"A word."
-
-They went off together behind the lift, out of the firelight. Edda could not hear what they said. She could see them, two shapes against the snow, Pell's broad and still, Varro's thin and still. It went on for a long time. Once, Pell's arm went out toward the hole in the mountain, and stayed there, pointing.
-
-When they came back, Varro got up on her crate again.
-
-"The Captain reminds me," she said, "that a dam will kill to keep her young, and that a man holding a young dragon is a man she'll come for. He's right. So." She looked along the line. "Nobody touches a young one unless the dam is gone from the gallery. That's an order. Breaking it costs your wages and your place."
-
-The men nodded. Some of them looked at each other.
-
-Pell did not nod. He went back to the end of the line and folded his arms again, and he did not look at Varro for the rest of the night.
+Kesh stayed flat. If she moved now, the gray animal would find the crack again. Wisp's scales were tight against hers, and neither of them shifted.
 
 ---
 
-That night, there was a fire, a big one, because Varro said fires were cheap now.
+In the bright time, a human wearing iron rings made the line.
 
-Edda sat at the edge of it with her little brown book on her knee. She had written very little in it over the winter. A drawing of the lampmoss, done from her pressed sprig. A list of the questions she had: *What does she eat in winter? Where does she go? Does she sleep?* And the stories from Ashbarrow.
+At first it looked like nothing. He went along the gallery with two small humans behind him carrying boxes, and he stopped at the near opening, and knelt, and took things out of the boxes and set them in the floor.
 
-The stories had started in Fall. She had heard them first from her father, when she went home with the Company's wages at the end of Highsun.
+They were small. They were stones, or something like stones, pale and smooth, each the size of Kesh's claw. He set them in the rock in a row across the opening, a pace apart. He touched each one with a ring.
 
-"Lost four ewes on the high pasture," he had said, over supper, not looking at her. "Gone in the night. No tracks. No blood. Just gone. And old Hesk lost six." He had chewed for a while. "Hesk says it's wolves. Hesk is a fool."
+Then he stood up and stepped away. The humans around him stepped away too.
 
-Through the winter, it got worse. The letters from home came once a month with the Company's carrier, in her brother Rafe's careful, crooked hand. *Hesk lost his whole flock fold. Ten. Something tore the roof off the fold.*
+The air across the opening changed.
 
-And then: *Father and Hesk and the Brune boys set the old harvest blades in the pass above the high pasture, the way grandfather used to for bears. Hesk found one sprung this morning. There was blood on it all the way down the pass. Black blood. Hesk says it smelled like a forge.*
+Kesh felt it from the crack, all that distance away. It came up through the rock into her belly and her teeth. A prickle. A faint, fine, high hum, too high to hear, that she felt in the roots of her teeth and the plates of her crest. Beside her, Wisp's crest went up flat against her skull and stayed there.
 
-And then, near the end of Longcold: *They went up with torches after the snow. Found the wolves on a kill at the foot of the north slope, a big elk, half eaten. Killed three. The rest ran.
+There was a smell, too. Sharp and clean and strange, like the smell the seams in the nest gave off on the hottest days, when they flared bright, but colder. A smell like the air in the instant before something breaks.
 
-But Father says the elk's hind leg was torn off at the hip. Torn off, Edda, not chewed. And there were tracks in the snow going up toward your mountain. Big ones. And small ones with them.*
+The human with the rings went to the far wall of the gallery and did it again. Then to the bottom of the stair.
 
-Edda had read that letter many times.
-
-Now she turned the pages of her little book to the end, where she had copied it out, and read it again by the firelight, and then she looked across the fire at the dark shape of the lift against the stars, and the black hole underneath it.
-
-*Small ones*, she thought. *With her.*
+Three lines. Three humming lines across the three ways out of the gallery.
 
 ---
 
-Pell sat down beside her. He had a cup of something hot in each hand, and he gave her one.
+The humans worked in the gallery through the whole of the bright time.
 
-"You should sleep," he said.
+Kesh watched them. She could not stop watching. There were so many things they did that she had no shape for.
 
-"So should you."
+They hit the walls with iron and broke pieces off and put the pieces in bags. They pulled up clumps of the moss and pressed it flat in books.
 
-He grunted and drank.
+They stood in groups with their lights and their chattering and pointed at the ceiling, at the walls, at the long bare patch under the stair. Some of them held long poles with marks on them against the walls. Some of them walked in straight lines across the floor, slowly, counting under their breath.
 
-They sat for a while without talking. Across the fire, Varro was going over the map with Corvin Ashe, Edda's map from last Thaw, inked over clean onto a big sheet of vellum. Ashe was making marks on it with a silver pencil. Small circles. One at the bottom of the stair. One at the far end of the gallery. One at the opening where the cave boar had fled.
+The small one was there.
 
-"Wards," said Pell. "He'll set them in the morning. Three lines of them. Once they're up, nothing bigger than a dog walks past them without getting stung."
+Kesh knew her as soon as she stepped from the cage. She was taller than she had been. Her smell had changed a little, the way all their smells had changed over the year, but under the sweat and the smoke the dry dust smell was the same.
 
-"Stung?"
+She stepped out with a fire-cage and a book, and she stood at the bottom of the stair and scanned the gallery for a long time, as she had scanned it a year ago.
 
-"That's what he calls it." Pell turned the cup in his hands. "I've seen one work, once. In the Stonewake deeps. A cave bear walked into a line of them and went over like it had been kicked by a horse. Got up and ran. It doesn't kill. It hurts. Bad enough that the animal remembers."
+She found the gap in the rubble where Kesh had lain.
 
-"Will it work on her?"
+She walked to it. She crouched in front of it and peered into it, with her light held up. It was empty. She stayed there a long time anyway.
 
-Pell did not answer for a long time.
+Then she stood up and scanned the gallery walls, slowly, one after another, the way Wisp studied walls.
 
-"Ashe says it will," he said finally. "Ashe also says he's set wards in eleven deep sites and never lost a man. That's a thing a man says before he loses one." He looked at her.
+Kesh pressed herself flatter in the crack.
 
-"Stay behind the hounds tomorrow. Stay behind the wards. Stay behind me. If I say go up, you go up. You don't stop for your book, you don't stop for your lamp, you don't stop to look at anything."
+The small one's eyes went along the wall below them. Past it. Again.
 
-"Yes, Captain."
+Then the big one with the gray face called out, and the small one turned and went to him.
 
-"I mean it, Marr."
+---
 
-"I know you do."
+When the seams went dim, the humans left.
 
-He looked at her a while longer. Then he got up and went to check the winch, and Edda sat by the fire and listened to the hounds.
+They went up in the cage, a few at a time, with their bags and their boxes, and the clank and the groan went up the stair, over and over, until the gallery was empty. They left the three humming lines behind them. They left their smell on everything.
 
-They had started whining. All twelve of them, low, one after another, a thin steady keening that went along the row and back again. They were standing up on their chains. Their noses were pointed at the hole in the mountain.
+The tall gray animals went up last.
 
-Holloway came out of his tent with a lamp and stood among them, talking to them in his creaking voice. They did not stop.
+Kesh and Wisp lay in the crack until the gallery was silent. Then they climbed down, slowly, by Wisp's holds, to the floor.
 
-Then, from deep under the slope, so deep that Edda felt it through the seat of her trousers before she heard it, came a sound.
+The gallery stank. It stank of humans, and of the tall gray animals, and of smoke and iron and burned oil, and under all of it the strange sharp smell of the humming lines. The moss was trampled flat and torn up in patches. There were holes in the walls where the humans had broken the rock. There were bits of things everywhere: crumbs, scraps of cloth, a broken strap.
 
-It was a long, low, grinding roar. It went on and on. It shook the snow off the lift timbers in little falling clouds. And when it stopped, the hounds did not whine anymore.
+Near the bottom of the stair, where the humans had sat to eat, Kesh found a piece of the brown lumpy thing.
 
-They had all lain down flat in the snow, with their ears back and their eyes on the hole.
+She knew it before she reached it. The smell came across the gallery to her through all the other smells, warm and burned and sweet, the smell from a year ago that she had wanted and not known how to want. It was lying against the foot of the wall, half trodden into the moss, the size of her claw.
 
-Every one of them.
+She stood over it.
+
+Wisp came and stood beside her and smelled it too. Her narrow head went down close to it, and away, and down again.
+
+Kesh picked it up.
+
+It was dry. It crumbled. It was nothing like meat, or fish, or the crunching things from the pool, and when she chewed it, it stuck to her teeth in a soft paste.
+
+And it was sweet. It was sweet in a way that nothing she had ever eaten was sweet, a deep warm sweetness that filled her whole mouth and made her jaw ache.
+
+She swallowed it. She stood working the last of the taste with her tongue.
+
+Then she put her nose down to the moss and went along the foot of the wall, smelling, and found another crumb, and another, and ate them both, and Wisp came behind her and found one Kesh had missed and ate that.
+
+There were only a few, nowhere near enough. When they were gone, Kesh stood at the bottom of the stair with her nose up, breathing in the place where the humans had sat, and the sweet warm smell was still there, faint, soaked into the stone.
+
+
+Kesh went to the near opening. To the line.
+
+She stopped a body length from it. The prickle was strong here, in her teeth and her crest and the skin of her wings. The small pale stones in the floor did not look like anything. They were only stones. But the air above them was wrong. It hummed. It pressed on her face like the heat of Mother's open throat, but cold.
+
+She took one step closer. The prickle became a sting, all along her snout, sharp, like the bite of the small quick things.
+
+She stepped away.
+
+Wisp had come up beside her. She stood watching the line, head tilted, her narrow eyes moving from stone to stone. Then she studied the wall beside the opening. Then up.
+
+Kesh followed her look. Above the opening, the wall went up, rough and cracked, to the ceiling. There were holds on it. Ledges. A crack that ran sideways above the opening and came down on the other side, past the end of the line.
+
+The humans had put their stones across the floor. They had not put any on the walls.
+
+From the passage on the far side of the line, faint and far away, came a sound. It was the sound Mother made when she was looking for them: the short low note that climbed at the end.
+
+*Come.*
+
+Behind them, from the top of the stair, very faint, came another sound.
+
+The clank of the cage, still coming down the stair, full again, while the three lines hummed and Mother called from the far side.

@@ -1,193 +1,199 @@
-# Chapter 53: Thin Prey
+# Chapter 53: The Bolt Head
 
-*The high slopes above Cinderfall. Thaw, CR 618.*
+*The Cinderfall rift camp. Thaw, CR 617.*
 
-Many sleeps after the iron, Mother walked out of the shelter.
+Ten days after the grate, Corvin Ashe laid the burned iron on two trestles and would not let anyone else touch it.
 
-The wound had closed under a thick dark scab, with a raw swollen edge around it. The scales there stood crooked, and her left foreleg came down carefully and took less of her weight than the other three.
+Meltwater ran under the tents. It cut narrow channels through the mud and carried ash from the cookfires down to the mule lines, where the animals stamped and pulled at their ropes and shed their winter coats in clumps.
 
-She stopped under the pines.
+Edda stood by the record tent while Dace Holloway dug.
 
-Water ran over the stone below her claws. Snow still lay in the shadow of the overhang, but the open slope had softened. Meltwater moved under the white crust and came out between the rocks in thin bright streams.
+The hound master had chosen a patch of ground past the last tent, where the slope rose toward the pines. His coat hung open, and mud covered his knees. The other handlers kept their distance from him.
 
-Rook came out after her, pushing past Wisp at the shelter mouth, and shook the snow off his crest. Wisp climbed onto a low branch and looked up toward the ridge.
+Corrick had brought the dog down the evening before, in a sack. It was what he had found of it, high under the crag, in a rock shelter where the dragons had lain. Its neck was broken, and most of the rest was gone.
 
-The barking animals' smell had faded from the shelter, but it lay below, among the trees. Leather and smoke came up from the slope with it.
+Holloway tipped the sack into the hole and laid the empty collar on top of it.
 
-Mother turned away from it and began to climb.
+One of the handlers began to say something. Holloway shook his head and filled in the hole with his spade, and tamped it, and walked away down the slope.
 
----
-
-They went along the ledge under the crag and then up a narrow rise between two shelves of bare rock. The pines grew shorter as they climbed, their branches spread flat to the ground by years of snow.
-
-Mother moved slowly. Every few steps her left foreleg paused before it took her weight. Once her tail dragged across the stone, and she stopped to breathe. Kesh stayed by her shoulder.
-
-Above them the high country opened into long ridges and shallow valleys. Snowfields lay between the bare rock, gray and rotten where the thaw had reached them, and the crust broke under their feet. In places black wet earth showed through.
-
-The big animals had lived up here once.
-
-Kesh found them everywhere along the ridges. Old droppings, dry and pale, under the dwarf pines. Bark rubbed off a trunk at the height of a shoulder. Paths pressed into the earth by many feet, running across a basin and away under the snow.
-
-All of it was old. She found no fresh droppings, no warm breath on the wind, no new prints in the mud by the springs.
-
-From the ridge she could see why.
-
-The humans' track cut across the mountain's flank in a long pale scar, winding between the trees and the bare stone. Heavy-backed animals went up it all through the bright time with humans walking beside them, and came down again with their backs empty. Their dung and sweat came up the slope in pieces on the wind.
-
-Beyond the track, the valley made a different sound. A hard chopping, and then a long tearing crash. Another tree went over. Smoke spread thin above the valley, and the smell of cut wood and fire came with it.
-
-Mother watched the track for a long while. Then she turned away from it and went higher.
+Edda went into the tent.
 
 ---
 
-The boulder fields lay under the highest ridge.
+Varro had ordered the chimney filled. A work party had hauled broken stone up the slope for three days and tipped it into the outlet until the hole was buried to the rim. Edda had recorded it.
 
-They were broad slopes of broken stone with deep cracks between the bigger rocks. The snow had gone from the tops of the boulders, and the wet stone shone in the weak sun. Under the edges of the rocks, small holes opened into the earth.
-
-Mother stopped beside one.
-
-A thin whistle came from underground, short and high.
-
-Mother put her muzzle to the hole and breathed, and scraped at the earth with her good foreleg. A warm small-animal smell rose out of the stone.
-
-She dug. Her claws tore the soft earth and dragged loose stones away from the mouth, and she worked slowly, shifting onto her right side whenever the wounded shoulder pressed the ground. The hole opened. Something moved inside.
-
-Mother thrust her muzzle in and snapped. She pulled out a fat brown animal with short legs and blunt claws. It kicked once, and she killed it and swallowed it.
-
-Rook went to the next hole and dug with both forelegs. The earth collapsed under him, and a flat stone dropped across the opening. The whistling stopped. He struck the stone and shoved it, and it rolled deeper and closed the hole. He sniffed round it and went on to another.
-
-Kesh dug too. The earth fell in, and the animal smell went away into the dark.
-
-She stopped.
-
-The sun had reached the upper face of the boulders, and the stone was growing warm. She walked round the burrow. Its mouth faced down the slope, under a flat stone, with a patch of bare earth in front. The wind came down off the ridge and passed over the hole toward her.
-
-She lay down below it with her belly on the wet earth and her forelegs stretched in front of her, and put her head down between them.
-
-She waited.
-
-The light moved across the stone.
-
-A small nose came out of the hole. Its whiskers moved. A head followed, turning toward the sun, and two front paws came out onto the warm rock.
-
-Kesh struck.
-
-Her jaws closed round its middle. It twisted and kicked, and she pulled it clear and bit down, and the whistle stopped.
-
-She ate it in three bites. It barely filled her mouth.
-
-She lay down again.
+A runner from Varro's tent had come at dawn with a second order. The upper slope was to be searched again, and anything iron found in a dragon lie was to be brought to the Factor before it went into the book.
 
 ---
 
-The goat lay in a gully below the ridge.
+The grate lay beside the stores on two trestles, and in the afternoon Corvin Ashe was bent over it.
 
-It was half under the snow, with one horn sticking up out of the white. The smell came to them before they reached it: old blood, hide, meat that had lain long in the cold.
+He had brought a lamp out into the daylight and set it on the end of the trestle, and he went along the bars one stone at a time with his awl in his fist. He did not look up when Edda came. The rings on his fingers clicked against the iron.
 
-Two gray animals stood over it. They were lean, with thick coats and narrow heads. One had a pale mark down its muzzle. The other had a strip of hide in its teeth.
+"Eleven," he said.
 
-They lifted their heads.
+"I counted eleven."
 
-Mother walked at them.
+"I set eleven." He lifted one split half from its socket and held it close to the lamp. Its scratched face was black, and the black went right through it. "I've had stones crack in frost. I've had a mule kick one in half. I've never had one cooked."
 
-She was still thin, and the wounded shoulder rode high under her scales, but she kept her head low and came straight on, one careful step after another, breathing through her nose.
+"Can you set them again?"
 
-The gray animals gave way. The pale-muzzled one went three steps up the side of the gully and turned side-on with its ears forward. The other slipped behind a rock and watched.
+"On this?" He put the half stone down on the trestle and wiped his fingers on his apron. "I can set new ones. She's learned what heat does to them now. A thing that's learned that."
 
-Mother reached the goat and tore into its belly.
+He looked up the mountain toward the crag, where the rubble showed gray against the black rock. "You can fill a hole, Miss Marr. You can't make a thing forget it found the way out of one."
 
-The gray animals circled along the top of the gully, keeping the rocks between themselves and her, moving whenever she turned her head.
+He bent over the bars again and went on counting, though there was nothing left to count.
 
-The family ate. The goat had been dead a long time, and its upper side had dried hard, but under the snow the belly was still soft. Rook took the hindquarters. Kesh worked at the neck until the hide came loose. Wisp sat on the far bank and watched the gray animals more than she ate.
+The grate's entry was already in the book. Edda added Ashe's words under it, as he had said them.
 
-Kesh pulled a strip from beside the ribs.
+Every evening Lieutenant Brisk came to the record tent and countersigned her entries.
 
-Rook turned. His crest rose, and his shoulders dropped, and he stepped across the carcass and growled.
+He sat at the narrow table with his gloves folded beside the inkpot and his finger moving under each line as he read. He never hurried. If a word was unclear, he had her write it again. If a measurement lacked a reference point, he sent her to supply one.
 
-Kesh showed her teeth.
+That evening he read the page about the hound twice.
 
-He shoved his shoulder into hers. The strip fell onto the stone, and he took it and swallowed it.
+*Dog recovered from rock shelter under the crag by C. Corrick. Neck broken. Largely eaten.*
 
-Mother's head was turned toward them. She watched until Rook had finished. Then she put her muzzle back into the goat.
+He looked at her over the page.
 
-One gray animal lay down on the upper bank with its chin on its forepaws. The other paced the edge.
+"Eaten by what?"
 
-When the family had eaten what they could, Mother turned uphill. Wisp climbed out first, then Rook, then Kesh.
+"I didn't see it, Lieutenant."
 
-The gray animals waited until the last of them had passed beyond the rocks. Then they went down to the goat, and their heads disappeared under its ribs.
+He looked a moment longer. Then he signed, and stood, and drew on his gloves.
 
----
+"Varro wants the upper slope searched again tomorrow."
 
-Wisp found the cliffs some sleeps later.
+"She has Corrick's report."
 
-The family had moved along the upper ridges where the snow had thinned. Mother rested often, and while she lay under the dwarf pines the young searched the rocks.
+"She wants it searched." He lifted the flap. "Tomorrow's entries before supper, Miss Marr."
 
-Wisp climbed ahead along a narrow shelf over a steep valley. There the stone broke away in a sheer wall, and the wind came up from below and struck the face of it, and with the wind came a smell of feathers and droppings and old nests.
+His boots went away across the mud. A mule snorted at the picket line, and somebody swore at it.
 
-She leaned over the edge.
-
-Far below, pale birds turned over the valley with sharp broken cries, and bigger black birds called roughly from the ledges. Nests clung all along the wall, some under overhangs, some in bare hollows of stone.
-
-Wisp went down.
-
-Her crooked forefoot turned out as she tested each hold. She kept her belly to the wall and moved from ledge to ledge, stopping whenever grit slid under her claws. Kesh watched from above.
-
-At the first nest a big black bird burst out and beat its wings in Wisp's face and struck her shoulder. She flattened herself against the rock until it went. Then she put her muzzle into the nest and took one of the two eggs inside.
-
-The pale birds came round her as she climbed lower, sweeping past her head and screaming. One dropped at the ledge, and Wisp snapped at it, and it went away.
-
-On a lower shelf she found a young bird, its feathers ragged, its wings too small to carry it. It opened its mouth at her. She took it carefully between her jaws and started back up.
-
-The climb was slow. Her crooked foot slipped once, and she struck her belly against the rock, and held still with the bird in her mouth until she found the next hold.
-
-At the top she laid the bird beside Mother.
-
-Mother smelled it. Her head came up, and she took it and crushed it and swallowed it.
-
-Wisp stood over her, panting. Mother touched her muzzle to Wisp's neck. Then she put her head down on the ground again.
+Edda blotted the page and closed the book. The lamp burned low.
 
 ---
 
-The light grew longer through the thaw, but the prey stayed thin.
+Corrick came after the camp had settled into its evening work.
 
-The snow drew back from the ridges into the deep gullies. Green shoots came up under the dwarf pines. The wind off the peaks stayed cold.
+She heard his stick on the packed ground before he lifted the flap. He had gone up the slope alone every day since the grate was found. Varro had told him to stay with the search parties. He had gone anyway, and returned each evening with nothing to say.
 
-They hunted every bright time. Mother dug where she could, and her left foreleg tired quickly, and often she stopped after only a little. Wisp brought eggs and young birds from the cliffs. Rook searched the boulder fields and caught whatever came out into the sun. Kesh learned which burrows held many and which faced the wind, and she lay and waited and struck.
+His beard was damp tonight, and snowmelt darkened the hem of his coat. He carried a small bundle wrapped in brown cloth.
 
-The young brought back more than Mother did now.
+"Brisk gone?"
 
-Rook still ate first whenever he could. Once Kesh had a whistling animal in her jaws when he came at her. He shoved her shoulder, and she twisted away, and the animal fell, and Rook caught it before it touched the ground. He ate half of it and carried the rest off.
+"Yes."
 
-Mother watched from under the rocks and made no sound.
+He set the bundle on the table between the lamp and the inkpot, and unwrapped it.
 
-The next time Kesh caught one, she took it to a narrow shelf where Rook could not come at her from the side, and ate it there alone.
+The bolt head lay in the cloth.
 
-It left her hungry. She went to look again.
+It was shorter than she had thought it would be. Thick at the base and tapering to a hard point, with a ragged end where the shaft had torn away. Dried blood and yellow matter had gone black in its creases. Along one side ran Ashe's scratches, and over them, other marks.
+
+Edda leaned close. A faint tremor came up through the table into her fingertips. When she lifted the lamp toward the iron, the flame shivered.
+
+She set the lamp down.
+
+"Where?"
+
+"The shelter under the crag." Corrick lowered himself onto the other stool with his bad leg stretched under the table. "Blood all over the floor. Old blood and new. What was left of Holloway's dog. And this, pushed out over the rim into the snow, like something put out of the house."
+
+"Tracks?"
+
+"Four sets, going out and up. I lost them on the bare rock."
+
+Edda looked at the other marks on the iron. Some were shallow and irregular. Some cut deeper, bright under the dried blood, and they followed the curve of the metal and came again where something had slipped and caught hold a second time.
+
+"The iron's out," said Corrick.
+
+She looked up.
+
+"Somebody pulled it. The dam couldn't have. You can't reach your own shoulder." He tapped the table beside the iron. "One of the young pulled Ashe's iron out of its mother with its teeth."
+
+Neither of them said anything for a moment. Outside, water ran in the channels under the tents.
+
+"Is she alive?"
+
+"Maybe. She was alive when they left that shelter. She walked out on her own feet. I'd know her track anywhere now."
+
+"And the licence?"
+
+"The licence was spent on that." He nodded at the iron. "Varro went to the March and said the dam would kill men, and the March gave her a year to do it. She did it with a bolt she said would finish the job. And here's the bolt, out on the snow."
+
+"If she sees this," said Edda, "she'll say the dam can still be finished."
+
+"She will." Corrick kept his voice low. "And she'll send the hounds up that slope again before the week is out."
 
 ---
 
-The cliff stood over a valley full of thawing snow, and Kesh climbed to its upper edge in a hard wind.
+Edda wrapped the cloth over the point without touching the metal.
 
-Below her the wall dropped away in a long gray face broken by narrow ledges, and birds turned beneath the overhangs with their wings tilting against the wind. Far down, meltwater ran in dark lines through the snow, and a narrow stream shone at the bottom. Beyond it, ridges rose one behind another into the distance.
+"Why bring it to me? Why not Varro?"
 
-Kesh stood near the edge.
+"She'd put it in a box and call it evidence."
 
-The wind struck her face. It came hard up the cliff, carrying loose feathers and snow dust and the smell of birds and cold water.
+"That's what it is."
 
-Her wings shifted at her sides.
+"Aye." He looked at the iron for a while. "Years ago I took a bear cub. Up past Stonewake. Its mother had been killed near a duke's hunting ground, and the cub was small enough to carry. The duke wanted one for his menagerie. He paid me well."
 
-The wind pressed under them.
+He scratched the side of his beard.
 
-She opened them a little. The skin stretched between the bones, and the air caught under the edges and lifted her chest, and her forefeet came loose from the stone.
+"They put it in a pit with stone walls and an iron gate. Fed it. Kept the rain off it when somebody remembered. Eleven years." His thumb moved along the head of his stick. "I went to see it once. It had worn the fur off its hide pacing against the wall.
 
-For one breath, all four of her feet were off the rock.
+It knew the keeper's boots. It stood up when he came and sat down when he went. The duke's men called it the bear. They couldn't have told you which bear. They'd forgotten it was ever a cub on a mountain."
 
-Then the wind changed, and she dropped.
+"You sold it to them."
 
-Her forefeet struck first. Her hind claws scraped across the ledge and sent small stones over the edge. Her wings beat once, hard, and she caught herself against the rock.
+"Aye. I did."
 
-Below her, the birds scattered.
+He did not look away.
 
-Kesh stood with her wings half open, her claws dug in, breathing.
+"A thinking animal ought to be kept and known, if it's kept at all. You learn what it eats and where it goes and what it does when the weather turns. You learn which one it is.
 
-The wind came up the cliff again.
+You don't throw it in a hole for men who can't tell one from another." He put a finger on the cloth. "I want the notched one alive. And I want her taken by somebody who knows what she is."
+
+"And that's you."
+
+"I know more than most in this camp."
+
+"That isn't much of a measure."
+
+The corner of his mouth moved. "No. It isn't."
+
+He turned the bundle so the marked side of the iron faced her through the cloth.
+
+"You write down what happens. You saw the strike. You saw the young come out. Everything else in this camp gets carted off or burned or buried. The record's the only thing here that lasts."
+
+"I don't trust you," said Edda.
+
+"No," he said. "You'd be a fool to."
+
+He took his stick and stood, and at the flap he stopped.
+
+"One thing. That morning at the grate. Which way did your bearing point?"
+
+Edda kept her hands flat on the table. Pell's compass sat in her coat.
+
+She said nothing.
+
+Corrick nodded once, as if she had told him, and went out.
+
+---
+
+The lamp had burned down to a small blue edge round the wick by the time she opened the Company book again.
+
+The iron lay on its cloth beside the page. It was quieter than the ward stones had been, but she could feel it through the table, a low note under the ordinary sounds of the camp. A man emptied a bucket outside. A mule shifted in its harness.
+
+She dipped her pen.
+
+*Bolt head recovered by C. Corrick at the rock shelter under the crag, high slope. Dried blood and pus on the metal. Fresh marks along the shaft end consistent with teeth. Considerable blood on the shelter floor. Four tracks leaving the shelter, uphill. The wound is evidently cleared of the iron. The dam may live.*
+
+She read it once and did not change a word.
+
+Under it she left the countersign line empty for Brisk.
+
+The iron lay in the lamplight with a thin strip of yellow running along one edge. She reached out and put her fingers on it, and felt it tremble against her skin like something small and alive in her hand.
+
+Boots stopped outside the tent. The canvas shifted. Whoever stood there did not lift the flap.
+
+Varro said, "Is the recorder still awake?"

@@ -1,201 +1,233 @@
-# Chapter 52: The Iron
+# Chapter 52: Open Sky
 
-*A rock shelter on the high slope above the Cinderfall rift. Early Thaw, CR 618.*
+*The high slopes above Cinderfall, then the bird cliffs. Thaw into Late Thaw, CR 617.*
 
-The barking animal came up through the pines alone.
+Mother put her weight on the torn side and the leg folded.
 
-Kesh smelled it before she heard it. Wet fur, old meat, human leather and the hot breath of an animal that had run hard uphill. Its feet broke the crust of the snow under the trees.
+The wound had closed under a thick dark scab, with a raw swollen rim around it. The scales there stood crooked. She caught herself, and the left foreleg took less of her weight than the other three.
 
-The family had gone only a little way from the hole.
+She stopped under the pines.
 
-The ledge under the crag ran along the mountain's face with a long drop below it and black pines growing out of the cracks above. Past the trees it ended under a rock overhang, a shallow shelter with a dry floor and a back wall that kept the night's warmth. Mother had reached it and gone down on her side, and she could go no farther.
+Water ran over the stone below her claws. Snow still lay in the shadow of the overhang, but the open slope had softened. Meltwater moved under the white crust and ran between the rocks in thin bright streams.
 
-Rook lay by the shelter's mouth. Wisp had pressed herself into a crack high in the back wall. Kesh stood at the edge of the overhang and watched the slope.
+Rook came out after her, pushing past Wisp in the opening, and shook the snow off his crest. Wisp climbed onto a low branch and looked up toward the ridge.
 
-Far below, human voices carried through the trees. Smoke, leather and iron came up with them on the wind.
-
-The animal came out between two pines. It was gray and brown and heavy in the chest, with its head low over their tracks. At the fallen trunk below the shelter it lifted its muzzle and bayed.
-
-Rook stood.
-
-His crest rose along his neck. His stiff foreleg touched the snow, and his weight came forward over it.
-
-The animal bayed again.
-
-Rook went down the slope.
-
-He went low through the trees with his belly close to the snow, and his short hind leg caught once on a root and found its place again. The animal heard him and turned and opened its mouth.
-
-Rook hit it behind the fallen trunk.
-
-His jaws closed across its neck. He drove it sideways into the snow, and its legs kicked at the roots, and he shook it once, hard. It went slack.
-
-The baying stopped.
-
-He held it for another breath. Then he took it by the loose skin of its neck and dragged it uphill through the pines, its legs trailing.
-
-Below, a human voice called, and another answered. The voices moved along the slope, and then they went away down toward the lower trees and were gone.
+Mother turned away from it and began to climb.
 
 ---
 
-The shelter smelled of wet fur and blood.
+They went along the ledge under the crag and then up a narrow rise between two shelves of bare rock. The pines grew shorter as they climbed, their branches spread flat to the ground by years of snow.
 
-Mother lay along the back wall with her head on her forelegs. Her wounded shoulder stood up high under the scales. The swelling had pushed the scales apart at their edges, and dark wetness gathered between them.
+Mother moved slowly. Every few steps her left foreleg paused before it took her weight. Once her tail dragged across the stone, and she stopped to breathe. Kesh stayed beside her.
 
-The iron hummed.
+Kesh found them everywhere along the ridges. Old droppings, dry and pale, under the dwarf pines. Bark rubbed off a trunk at the height of a tall grazer's withers. Paths pressed into the earth by many feet, running across a basin and away under the snow.
 
-Kesh felt it in her teeth before she reached Mother's head.
+All of it was old. She found no fresh droppings, no warm breath on the wind, no new prints in the mud by the springs.
 
-Rook dropped the dead animal by the mouth of the shelter and tore at its belly. Wisp came down out of her crack and took a strip from its flank and carried it to the back wall to eat. Rook took a piece in his jaws and laid it by Mother's muzzle and pushed it toward her.
+The humans' track cut across the mountain's flank in a long pale scar. Heavy-backed animals went up it all through the bright time with humans walking beside them, and came down again with their loads gone. Their dung and sweat came up the slope in pieces on the wind.
 
-Mother smelled it. Her nostrils moved once. Her jaw stayed shut.
-
-Rook stood over the meat a moment and went back to the carcass.
-
-Kesh did not eat. She went to the wound.
+Mother watched the track for a long while. Then she turned away from it and went higher.
 
 ---
 
-The sour smell had grown stronger since the climb. The skin around the iron was hot enough to warm the air above it. The swollen flesh had pushed against the edges of the torn place, and between two lifted scales, deep in the meat, a dark line showed.
+Mother stopped beside one.
 
-The iron. The swelling had brought it up.
+She put her nose to the hole and breathed, and scraped at the earth with her good foreleg. A warm small-animal smell rose out of the stone. She dug slowly, shifting onto her right side whenever the wounded shoulder pressed the ground. The hole opened. Something moved inside.
 
-Kesh put her nose near it.
+Mother thrust her nose in and snapped. She pulled out a fat brown animal with short legs and blunt claws. It kicked once, and she killed it and swallowed it.
 
-The hum struck her teeth, and she jerked back. Her jaws snapped shut. The sting ran behind her eyes, and she shook her head and breathed through her nostrils until it faded.
+Rook dug the next hole with both forelegs. The earth collapsed under him, and a flat stone dropped across the opening. The whistling stopped. He struck the stone and shoved it, and it rolled deeper and closed the hole.
 
-Mother's eye opened.
-
-Kesh stood still. Mother breathed against the floor, and her shoulder twitched once, and the iron answered with its thin steady sound.
-
-The light outside had moved across the snow when Kesh tried again.
-
-One corner of the iron caught the light now under the lifted scales, with yellow matter clinging to it. Kesh set her teeth on the edge.
-
-The sting went through her jaw and into her skull. She pulled back so hard her neck struck the wall, and a thread of smoke came out between her teeth. She tasted blood where a tooth had cut her cheek.
-
-Rook lifted his head from the carcass. His jaws were wet. He looked at Kesh's mouth, then at the wound.
+The sun had reached the upper face of the boulders, and the stone was growing warm. The burrow's opening faced down the slope, under a flat stone. The wind came down off the ridge and passed over the hole toward her.
 
 ---
 
-Kesh put her forefeet against Mother's shoulder.
+Mother walked at them.
 
-The scales shifted under her claws. She spread her feet wide on the curve of the swollen muscle and braced, and lowered her head, and opened her jaws.
+She was still thin, and the wounded shoulder rode high under her scales, but she came straight on, one careful step after another, breathing through her nose.
 
-She caught the edge.
+Mother reached the goat and tore into its belly.
 
-The sting came before she had begun to pull. It filled her mouth and ran through every tooth and struck the back of her skull. Her jaws began to shake. Her eyes ran until the wound blurred.
+The family ate. The goat had been dead a long time, and its upper side had dried hard, but under the snow the belly was still soft. Rook took the hindquarters. Kesh worked at the neck until the hide came loose. Wisp sat on the far bank and watched the gray animals more than she ate.
 
-She pulled.
+Rook turned. His crest rose, and he stepped across the carcass and growled.
 
-Mother screamed.
+Mother watched until Rook had finished. Then she put her nose into the goat.
 
-Her head came up, slow and heavy with the fever, and swept round with her jaws wide, and the swing threw Kesh sideways. Kesh's teeth skidded along the iron with a scraping sound, and the hum went sharp and high until her whole head shook with it.
-
-Rook threw himself across Mother's neck.
-
-He landed with his chest over the thick muscle under her jaw and spread his claws on the floor. Mother struck the stone with her good foreleg, and Rook slid, and dug in again, and held her head down.
-
-Wisp flattened herself against the back wall with her tail pressed to the stone.
-
-Kesh found the iron again and closed her jaws on it.
-
-She pulled backward with her whole body. Her forefeet slid on the scales, and she set them harder and pulled. Mother's head thrashed under Rook.
-
-The iron moved.
-
-It moved a little, and something inside the wound ground against it with a wet sound. The hum broke into a rough shiver. Kesh's jaw shook so hard her teeth began to slip. She pulled with everything in her neck.
-
-The iron tore free.
-
-It came out all at once, and a gush of yellow matter and dark blood ran over Mother's scales. Kesh went over backward with the iron in her teeth, and her hindquarters struck the stone, and she spat it out.
-
-It hit the floor and rolled once.
-
-A small hard spike lay between them, broad at one end and narrow at the other, with scratches along its dark surface and yellow matter on one side. Blood ran out from under it in a thin line.
-
-It hummed. By itself, on the stone, it went on humming.
+When the family had eaten what they could, Mother turned uphill. The gray animals waited until the last of them had passed beyond the rocks. Then they went down to the goat, and their heads disappeared under its ribs.
 
 ---
 
-Mother's head dropped to the floor. Rook lifted his chest off her neck and stepped back.
+When Mother could walk the ridge without stopping, Wisp found the cliffs.
 
-The hum in Mother's shoulder was gone.
+The family had moved along the upper ridges where the snow had thinned. Mother rested often. While she lay under the dwarf pines the young searched the rocks.
 
-Kesh put her muzzle to the wound. The smell was sour and thick, and yellow matter still ran down between the scales, and dark blood after it, slow and heavy.
+Wisp climbed ahead along a narrow shelf over a steep valley. There the stone broke away in a sheer wall, and the wind came up from below and struck the face of it, and with the wind came a smell of feathers and droppings and old nests.
 
-Mother panted against the floor.
+She leaned over the drop.
 
-Kesh touched the edge of the wound with her tongue. Mother's skin twitched. Kesh licked again.
+Far below, pale birds turned over the valley with sharp broken cries, and bigger black birds called roughly from the ledges. Nests clung all along the wall.
 
-When they were small, Mother had licked their torn scales and scraped the dirt from their mouths. She had held them between her forelegs and cleaned them until they stopped pushing at her, her tongue rough and hard, her breath warm over their heads.
+Her crooked forefoot turned out as she tested each hold. She kept her belly to the wall and moved from ledge to ledge. Kesh watched from above.
 
-Kesh licked the wound the same way.
+At the first nest a big black bird burst out and beat its wings in Wisp's face and struck her shoulder. She flattened herself against the rock until it went. Then she put her nose into the nest and took one of the two eggs inside.
 
-The sour stuff came away in thick streaks. Under it the torn flesh welled with blood that was red and clean. She licked again, working round the lifted scales as far as her tongue could reach.
+On a lower shelf she found a young bird, its feathers ragged, its wings too small to carry it. She took it carefully and started up. Her crooked foot slipped once, and she struck the rock, and held still with the bird in her jaws until she found the next hold.
 
-Mother's breathing slowed.
+At the top she laid the bird beside Mother.
 
-Rook pressed his muzzle against her good foreleg. Wisp came down and touched Mother's neck with her nose.
-
-On the floor, the iron still hummed.
-
-Kesh turned and put her nose to its broad end and pushed. It scraped across the stone, and the hum came up through the floor into her jaw. It caught on a ridge in the rock, and she struck it with her muzzle until it turned and slid past.
-
-At the lip of the shelter she pushed it over into the snow.
-
-It sank a little way and lay there, a dark mark with blood spreading pink around it in the white. She could still hear it.
-
-She turned away and went back to Mother.
+Mother smelled it. She took it and crushed it and swallowed it. Then she touched her nose to Wisp and settled on the ground again.
 
 ---
 
-Evening came into the shelter with wet snow and a colder wind.
+The snow drew off the ridges into the deep gullies. Green shoots came up under the dwarf pines. The wind off the peaks stayed cold.
 
-Mother slept against the back wall. The wound stayed open under the torn scales, and the blood had dried dark on the floor beneath it. The sour smell was still there. The other sound was gone.
+They hunted every bright time. Mother dug where she could, and her left foreleg tired quickly. Wisp brought eggs and young birds from the cliffs. Rook searched the boulder fields. Kesh learned which burrows held many and which faced the wind, and she lay and waited and struck.
 
-Kesh lay against Mother's belly. Rook settled along her back with his stiff foreleg out across the floor. Wisp curled by Mother's head, where her breath reached.
+The young brought more than Mother did now.
 
-Kesh's throat hurt. Her teeth ached in their roots when she closed her jaws, and she found a sore place along the inside of her mouth where the iron had scraped it.
+Rook still ate first whenever he could. Once Kesh had a whistling animal in her jaws when he came at her. He shoved her shoulder, and she twisted away, and the animal fell, and Rook caught it before it touched the ground.
 
-Mother breathed. The wet sound was gone from it.
-
-Kesh lifted her head at every breath, listening for the thin shiver that had lived in the wound all through the dark. She heard only the slow pull of air through Mother's nose, and the wind moving over the rock above them, and snow slipping off the pine branches outside.
-
-She slept, and woke, and listened, and slept.
-
-There was no hum.
+The next time Kesh caught one, she took it to a narrow shelf where Rook could not come at her from the side, and ate it there alone.
 
 ---
 
-The gray before dawn came through the pines.
+The cliff stood over a valley full of thawing snow, and Kesh climbed to its upper rim in a hard wind.
 
-The snow had stopped. The wind had dropped to a low movement over the rocks. Kesh lay with her head against Mother's ribs, and the shelter smelled of blood and old meat and damp scales.
+Below her the wall dropped away in a long gray face broken by narrow ledges. Birds turned beneath the overhangs. Far down, meltwater ran in dark lines through the snow, and a narrow stream shone at the bottom. Beyond it, ridges rose one behind another into the distance.
 
-Mother lifted her head.
+Kesh stood near the drop.
 
-Her neck trembled as she raised it. Her nostrils opened, and she smelled the air. Her eyes went over Rook and Wisp and Kesh, and then they went to the dead animal.
+The wind struck her face. It came hard up the cliff, carrying loose feathers and snow dust and the smell of birds and cold water.
 
-Rook was already standing over its last hindquarter.
+Her wings shifted at her sides. The wind pressed under them.
 
-Mother reached for it. She took it in her teeth and pulled it away from him, and Rook stepped back.
+Then the wind changed, and she dropped.
 
-She ate.
+Her forefeet struck first. Her hind claws scraped across the ledge and sent small stones over the drop. Her wings beat once, hard, and she caught herself against the rock.
 
-The first bite was small. She chewed a long time and swallowed and rested her chin on the stone before she took another. Her neck shook between bites.
+Kesh stood with her wings half open, her claws dug in, breathing.
 
-She ate the meat off the leg and cracked one bone and left the rest. The head and the broken neck lay by the wall where Rook had dropped them, and she did not look at them. She put her chin down again.
+The wind came up the cliff again.
 
-Rook waited until her eyes had closed. Then he took the leavings to the far wall and ate them there, quietly, all but the head.
+---
 
-The wound was still open. Her shoulder hung lower than the other, and her bad wing lay along the floor.
+The wind came up the face with the smell of wet stone and old feathers. She opened her wings into it, rose a little, leaned, then folded and dropped onto the stone. She did it again.
 
-She turned her head to the mouth of the shelter.
+The shelf smelled of droppings and old blood. Black feathers were caught in the cracks along its rim. The birds nested below it, on ledges too narrow for her. After a while they stopped screaming at her and only watched with their heads turned sideways.
 
-Beyond the black pines the valleys lay white under the paling sky. The wind came down from them with stone and pine in it, and far off, faint, the smell of living animals.
+Each time she let the wind take a little more of her.
 
-Mother lifted her muzzle into it.
+She learned to shift her hind feet, lifting one claw and then the other. Once the ledge dropped away under her by the length of a claw, and she hung there with her wings spread and her tail low, until a gust struck her left side and rolled her, and she slapped her forefeet down on the rock and caught it. Her claws left white lines on the stone.
 
-Then she looked at each of them in turn. Rook, Wisp, Kesh. Her nostrils widened over them, taking them in.
+She learned to wait for the rise, and to spread her wings before it reached her. When it came weakly, she folded them and waited. When it came hard, she let it lift her and did not fight.
 
-Kesh felt the old weight of that look come down on her, and on all three of them, and stay there.
+She did not go off the drop.
+
+---
+
+On the third bright time Rook came and watched.
+
+He stood behind her on the shelf, broad and low, his stiff foreleg set carefully on the rock. The wind flattened the scales along his sides.
+
+Kesh opened her wings. The air took her. Her forefeet rose, and she hung above the stone with her tail swinging slowly until the gust weakened, and then she settled on all four feet.
+
+Rook came forward beside her and spread his wings. They were shorter than hers and thick at the roots, and one tip was torn from an old scrape.
+
+The wind struck.
+
+Rook leaned into it. He lifted, and he beat his wings once, hard and uneven, and the gust caught all that broad surface and rolled him over sideways.
+
+His short hind leg hit the rock first. He came down with a heavy crack, scraping along the shelf and one wing folded under him.
+
+He dragged the wing free and stood and shook himself. A low sound rose from him.
+
+He looked at the drop. He looked at his hind leg. Then he turned and walked away toward the pines, and he did not come to the drop again.
+
+Later Wisp went past below, down the cliff face along the narrow ledges, setting her crooked forefoot carefully. She took a bird from a nest and climbed with it held crosswise in her jaws.
+
+The wind lifted one of Kesh's wings. She let it.
+
+---
+
+That evening Mother came to the cliff.
+
+She walked slowly. The wound had closed along its edges, but the skin around it was thick and dark, and she favored the left foreleg where the ground sloped down. Kesh moved aside for her.
+
+Mother stood at the drop facing the valley. She lifted her good wing, and then the torn one, as far as it would go. The torn one did not open true. Its outer bones were bent wrong, and the skin between them hung slack in one place.
+
+The wind ran under both.
+
+Mother rose. She leaned forward with her claws gripping the rock, and the wind filled the skin of her wings with a low shudder, and her eyes half closed.
+
+She could not fly. Kesh smelled it in the torn wing, the old hurt under the cold smell of the wind. That wing would not hold her.
+
+At last Mother lowered it.
+
+She stayed at the drop, looking down over the valley. Kesh opened her own wings beside her, and the wind pressed under them both.
+
+---
+
+It roared up the face and struck the cliff hard enough to tear feathers out of the nests. Grit skipped across the shelf. Kesh felt it against her chest before she opened her eyes.
+
+She went to the drop.
+
+The valley lay far below, pale with scree and old snow, and the far ridges were dark under a low bank of cloud. The birds clung to their ledges with their heads tucked down. Mother and Rook and Wisp were behind her on the ridge.
+
+Kesh spread her wings.
+
+The cliff fell away.
+
+She was over the drop.
+
+The wind pressed up under her wings like water carrying her. It ran along her scales and pushed under her chest and tugged at the long edges of her wings. Her tail swung.
+
+She held her wings wide.
+
+The cliff drew away. The birds became dark flecks on the pale rock. The valley turned slowly beneath her as the wind carried her out.
+
+This was sky. Open air under her belly, the valley turning, the wind holding her.
+
+Her left wing dipped.
+
+Her body slid sideways, and the wind hit the top of her right wing, and her tail whipped round. The drop opened under her, wider than it had ever looked from the shelf.
+
+She spread her left wing farther. The air caught it, and she rolled level, and then she tipped the other way. The low wing had gone too low. The pressure went out from under it all at once, and she slid toward the valley with her shoulder twisted.
+
+She stopped beating, and the wings held. Her fall slowed. Her tail swung beneath her and pulled her straight. She lifted one wing a little, then the other, and felt the turn answer.
+
+She spread her wings again, and the wind held her for one more breath.
+
+Then the slope hit her.
+
+Her hind feet struck first and tore through the loose stones, and her body pitched forward, and her chest slammed into the scree. One wing folded under her, and its bones scraped hard on the rock.
+
+Stones burst up around her.
+
+---
+
+The cliff rose over her, a great dark wall. The shelf where she had stood was a small notch far up near the sky, and three small shapes stood on its rim.
+
+Mother. Rook. Wisp.
+
+*Here.*
+
+Her call went up the cliff face, thinned by the wind, and broke against the rock.
+
+*Here.*
+
+---
+
+The slope was steep, but the stones were big enough to grip. She climbed on all four feet with her sore wing pressed tight to her side. The wind was weaker in the gully. She passed under the first bird ledges, and the birds had gone quiet in the dusk.
+
+Near the top the wind returned. It smelled of Mother and Rook and Wisp.
+
+Warm hide. Wet breath. Grass torn and chewed. Many bodies, moving together.
+
+Big grazers.
+
+Mother's nostrils widened.
+
+Kesh stood beside her with her sore wing pressed against her ribs and breathed it in, the warm living smell of the herd, coming up the far side of the ridge.
+
+One of the big grazers lifted its head and looked toward them.

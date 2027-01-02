@@ -1,259 +1,155 @@
-# Chapter 42: Corrick
+# Chapter 42: Bolted Shut
 
-*The Cinderfall rift camp. Highsun, CR 615, the morning after the net.*
+*Cinderfall Wild Dungeon, the wind chimney, the deep gallery and the black water. Highsun into Fall, CR 615.*
 
-The first light reached the rift while the two delvers were still carrying him down.
+The cold air still came down the chimney.
 
-Edda saw them from the water barrels. They came along the lower track with a hurdle between them, its poles on their shoulders, and a man lying on it under a folded blanket. One boot hung over the side and dragged in the dust. Behind them, high on the slope under the crag, a thin line of smoke marked where grass had burned in the night.
+Kesh climbed toward it alone, a few sleeps after the net, at the dim time. Her claws found the old holds without looking for them. She knew where the wall leaned in and where the floor fell away under the thin shelf. The climb had gone into her body.
 
-"Make room!" one of the delvers called.
+Near the top, something touched her teeth.
 
-Men came out of the shelters. Someone pulled a handcart off the track. The man on the hurdle turned his head as they passed.
+A faint hum ran through the rock, too low to hear, but it made the roots of her teeth prickle. She stopped with one foreclaw raised and tasted the air. Iron. Stone dust. The bitter sting of the humans' scratched stones.
 
-He was lean, with a narrow face and a dark beard threaded with gray, and he wore greased leather that Edda could smell from the barrels: bear fat and smoke. One sleeve had been torn open, and there was blood under it.
+She went on up.
 
-His left leg was wrapped from above the boot to the knee, and the wrapping had soaked through. A strip of skin on one hand had blistered and peeled, where he had beaten out the burning grass with it. He kept that hand against his chest.
+The squeeze opened above her, where the gray light used to show. She reached the last shelf and pushed her muzzle forward.
 
-"Easy over that stone," he told the carriers.
+Iron bars crossed the hole.
 
-His voice was low and level. His eyes went over the camp as if he were being shown round a place he had asked to see.
+They stood close together, wedged into the rock on both sides and held there with thick pins. Along them, in rows, small stones had been fixed, with the same scratches on them that had stung her in the gallery long ago. They hummed against her teeth.
 
-So this was Corrick.
+Beyond the bars was the sky. Stars showed between the iron. The cold came through thin and clean, snow and dry grass, and under the wind, faint, the grease of the human from the slope.
 
-Pell came out of the main tent pulling his coat on. He looked at the leg, and the sleeve. "Who was with him?"
+Kesh pushed her nose toward the gap.
 
-"Nobody," said a delver. "Found him above the crag on his own. Crawling."
+The sting struck. It burst across her muzzle and into her jaw, and she jerked away and hit the wall with her shoulder. Her crest rang. The bitter taste of the stones filled her.
 
-"I told them I could walk," said Corrick.
+She crouched on the shelf until it faded. Then she reached forward with one claw and hooked a bar and pulled.
 
-"You tried," said the other delver.
+It did not move. She tried another, and set her shoulder against it and pushed. The hum rose through her teeth. The iron stayed where it was, fixed in the rock. She struck it with her foreclaw, and the sting ran up from the claw into her jaw, and she sprang away shaking her foot.
 
-"I was making progress."
+The wind still came through. The stars were clear. The open air smelled close enough to touch.
 
-"Get him to the surgeon," said Pell.
-
-Edda went after the hurdle with her pencil already out.
+The way out was shut.
 
 ---
 
-The surgeon worked under the main tent while the camp gathered outside.
+Rook's foreleg healed slowly.
 
-Corrick lay on a narrow table with his leather coat cut off him. The bite on his forearm was four deep holes and a fan of dragging cuts. His leg was worse: the skin above the boot torn open in a long ragged wound. The basin under the table had gone pink.
+The swelling went down. The split skin closed and left a dark ridge above his foot. He could put his weight on it, but he held the leg stiff, and on a slope his short hind leg dragged as well.
 
-Varro came in before the first stitch. Pell set a stool for her. Edda stood by the tent pole with the Company book open.
+He was clumsy in the narrow passages now, and he snapped at anything that came near his bad side. Wisp learned to stay above him. Kesh kept away when his teeth showed.
 
-"From the beginning," said Varro.
+She had her own marks from the net and the pole. The cut above her eye had closed, but the scales around it stood up rough. Sometimes, licking her muzzle, she tasted the human again. Salt and iron. Greased leather. Blood. It lived behind her teeth.
 
-Corrick watched the surgeon thread the needle. "Three young."
+Mother lay near the foot of the chimney, though she no longer lay across it. The iron had done what she could not. When the cold air came down the crack now, it carried a new smell with the snow. Iron. The sky had a human smell on it.
 
-Edda's pencil stopped.
-
-"Three?" said Pell.
-
-"Three. I saw all of them." The needle went into his leg. His fingers tightened on the table edge. His voice stayed level. "The biggest is broad and heavy. Male, I'd say. Old weakness in one hind leg. He'd been in one of my ground loops a night or two before. Fresh wire cut on the foreleg."
-
-Edda wrote.
-
-"The second is small and narrow. Quick on rock. Goes where a bigger animal would have to go round. Right forefoot turned out. It worked at my net while I had the male."
-
-"And the third," said Varro.
-
-Corrick's eyes went to Edda, and back to Varro.
-
-"Dark. Female. A notch in her crest."
-
-Edda pressed the pencil hard enough to dent the page.
-
-"She came at you," said Pell.
-
-"She came from the dark side. Outside my lamp. I had the male under the net and the loop on his head, and she crossed the ground without a sound. Took my leg above the boot and pulled. The way a wolf takes a deer. I was on the ground before I could turn."
-
-"You didn't see her first?" said Varro.
-
-"I felt the teeth first."
-
-"You went up there alone."
-
-"Two men make four times the noise, and they all smelled two men in that wind." Corrick looked at the stitches going into his leg. "I wanted one young one, Factor, under a net, before its dam knew. One man can do that. I'd done it with bears."
-
-The surgeon drew the thread through. Corrick breathed in through his nose, once.
-
-"I hit her across the head with the pole. She had blood on her face after. My lantern broke, and the oil took the grass. She came back at my arm." He looked at the arm as if it belonged to someone else.
-
-"The small one opened the net. The male went through the gap and down the hole with my pole on him. It jammed in the squeeze and snapped. I lost the loop with it."
-
-Edda wrote it down. *Net, weighted, torn. Catch pole, broken. Lantern, broken.* Then the wounds.
-
-"What hole?" said Varro.
-
-"Under the crag above the rift. A narrow gap among the rocks. Warm air comes out of it. They go in and out by it."
-
-"How did you find it?"
-
-"Goat paths. And steam over the rocks, on a cold morning. I watched the place two nights before I set the net. Saw the dark one come out first, the earlier night, then the others."
-
-At the tent door, Hask had come to stand with one shoulder against the canvas. At *under the crag* his eyes had gone to Edda, and stayed there.
-
-He looked down at the ground and said nothing.
-
-Varro watched Corrick a moment longer. "Did you find it yourself, or did you follow a map?"
-
-"Goat paths and steam," said Corrick. "The mountain shows you where its air comes out. I followed it."
-
-Varro turned on the stool.
-
-"The high ground survey, Marr. You marked a warm vent under that crag."
-
-"Yes."
-
-"And the tracks by it?"
-
-"Fox."
-
-Hask shifted at the door. Varro looked at him.
-
-"You were with her, Hask."
-
-"Yes, Factor."
-
-"What did she tell you?"
-
-Hask looked at Edda. His face was tired and plain, and there was no edge in it at all. He seemed to look for a way round the question, and not to find one.
-
-"She said it was a spring vent and fox tracks," he said. "I believed her."
-
-"Wait outside."
-
-He went. The canvas fell shut behind him.
+Kesh climbed to the bars a few more times. Each time she stopped below them, and listened to the hum in the stone, and smelled the thin air beyond. She did not touch the iron again.
 
 ---
 
-The map tent held the day's heat. The table was crowded with survey sheets, route marks, and the Company's working maps.
+The first hammer came while she was drinking from a warm runnel at the gallery's edge.
 
-Varro took off her gloves and laid them side by side on a rolled chart. Then she put one finger on the crag on Edda's survey sheet, on the small vent sign Edda had drawn beside it.
+A far ring passed through the floor. Kesh rose with water dripping off her muzzle. After a long pause, it came again.
 
-"You found the opening."
+Mother raised her muzzle.
 
-"Yes."
+Kesh put her claws against the wall and felt it, faint and heavy, a ring and a pause and a ring.
 
-"You found tracks going into it."
+The humans had hammered before, far off, in the outer passages and the old pool. Now the sound came from behind the deep gallery and above it, through rock that had been still since before Kesh broke her shell.
 
-"Yes."
+It went on after that. It came while they slept and after they woke. Some blows were far away, little tremors under the floor. Others shook dust from the roof. Over many sleeps the sound moved. First from the direction of the old pool and the nest. Then lower. Then from where the room of hanging teeth must be.
 
-"You knew what made them."
+And between the blows, the hunger grew.
 
-"Yes."
-
-"And you hid both."
-
-"Yes."
-
-Varro's finger stayed where it was.
-
-"You knew we were looking for the young. You knew we had nets at every mouth we knew of. You let me sign a survey that showed a spring and a fox." She said it without raising her voice at all.
-
-"Corrick found it in two nights. He's lost a net, a pole and a lantern, and he may lose the use of that leg. He's started a grass fire on Company ground. And the animals are still below."
-
-Edda looked at the sign on the map. In her brown book the same place had a hole drawn in it, and tracks, and an arrow.
-
-"Do you understand what you did?"
-
-"I understand what I hid."
-
-"Then tell me why."
-
-The tent smelled of hot canvas and ink. Edda took a breath of it.
-
-"The young are breeding stock, under the charter. The warden said they may not be destroyed."
-
-"Nobody is destroying them."
-
-"You set nets to take them."
-
-"Alive."
-
-"Corrick went up there to trap them."
-
-"Alive." Varro slid the survey sheet aside. Under it lay the Company's copy of the charter, weighted with a brass sighting rule. "The charter says we may not kill them except in immediate defense of life. It does not forbid taking them. You know that. You were in the hall."
-
-"I know what it says."
-
-"Then you know what it allows." Varro picked up her gloves. "I could take you out of the survey office tonight. Send you back to Brackenford to copy water figures until your hand fell off."
-
-Edda's fingers curled against her palms.
-
-"I won't. I need a recorder who knows the ground. And now I know something about you I didn't know yesterday." Varro drew on one glove. "You'll lie when the truth threatens something you've decided to keep. That's worth knowing. A recorder who's lied to me once is a recorder I own, Marr. Remember that every time you dip your pen."
-
-She drew on the other glove.
-
-"From today you go where Corrick goes. You write down everything he finds. Every track, every trap, every hole, every place he looks. You bring me the account each evening. You leave nothing out because you don't like what it means."
-
-"Yes, Factor."
-
-Varro turned the survey sheet round on the table so that the false spring faced Edda.
-
-"Leave that where it is," she said. "I want it to stay in this tent."
+The pale fish were fewer. The bats had moved up into high narrow cracks where nothing could follow. The grazers that used to leave fresh droppings along the walls of the old galleries had gone. Their smell was dust.
 
 ---
 
-The orders went round the camp before midday. Edda heard them through the canvas, sorting her papers.
+Mother took them up to hunt at the dim time.
 
-"Get Ashe up here," said Varro. "I want a warded iron grate over that hole under the crag. Set into the rock. Whatever is below it stays below it."
+She led along the long passage with her shoulders brushing the walls. Kesh came close behind her. Then Rook, placing his stiff foreleg with care. Wisp went along the high cracks above them.
 
-"And below?" said Pell.
+The air grew wet as they climbed. The black water was beyond the last bend, sliding through its old cut with its low steady roar. The walls shone. The stone smelled of fish and cold mud and the old dark.
 
-"We go in from the drain. Start a new gallery out of the old pool bed and follow the air. Down past that stream of Marr's. Toward wherever the warm air comes from."
+Mother stopped at the bank and tasted the air, and Kesh tasted it with her. The grazers had fed here once, where the passage widened. Their droppings had dried to pale flakes. There were no fresh tracks at all.
 
-"That'll take months."
+Mother stepped into the water.
 
-"Then start today. Shore it properly. Mark every chamber as it's opened. Monitor the water."
+It rose around her legs. She stood still. A pale shape moved under the surface, and her head struck down in a burst of spray and came up with a small fish crosswise in her teeth. She ate it in three bites.
 
-Pell was quiet a moment. "If we reach a chamber with the young in it?"
+Kesh went in beside her. The cold seized her legs. She held still until a shadow slid under her claws, and struck, and the fish slipped on her teeth, and she caught it again before it was gone and swallowed it whole.
 
-"We take them alive."
+Rook took one near the bank. His bad foot slid on the wet stone, and he stumbled in, and snapped at the water and missed, and lunged again and came up with something small. Wisp hung on a low shelf above the stream and dropped a claw when a fish passed close, and missed, and it darted away.
 
-"And the dam?"
+They caught a few. Mother ate last, what the young had left, and stood afterward with the hard lines under her scales showing. The old scar along her jaw had gone pale.
 
-"She's to be avoided unless she threatens the men. I want the passage secured before anyone goes near her."
+Kesh pressed against her side.
 
-Pell's boots went away across the stones.
-
-Edda opened her book.
-
-"Record the order, Marr," said Varro through the canvas, without looking in.
+Mother turned toward the far bank.
 
 ---
 
-By evening the fire under the crag was out. A black patch was left on the high slope, and the wind brought the smell of burned roots down into the rift.
+The human smell was there.
 
-They had moved Corrick to a small shelter by the surgeon's tent. He lay propped on folded blankets with his leg raised on a wooden frame, gray under the beard. His burned hand rested on a cloth.
+Tar. New-cut timber. Oil. Fresh enough to stand out sharp against the wet stone. Kesh went along the water's edge, low. On the far side of the stream a line of stakes had been driven into cracks in the rock, their cut ends pale.
 
-Edda brought his supper on a tray: broth, bread, a little salt meat. She set it across his knees.
+A thick rope ran between them and sagged out over the water. The stakes smelled of sap and of the humans' iron tools. Oil had spilled near the bank and left a slick on the stone, and Kesh could smell where their lamps had stood.
 
-"Thank you." He looked at the food, and at her. "You were in the tent this morning. Writing."
+Mother put one forefoot into the water toward it, and took it away. The rope moved a little over the stream. One of the stakes creaked in its hole.
 
-"I'm the recorder."
+The humans were making a way across the black water.
 
-He lifted the cup with his good hand. It shook once, and he steadied it, and drank. Then he looked at the brown book under her arm.
+Mother turned and led them down. The hammering followed them into the long passage. A ring, a pause, a ring. Dust drifted from a seam.
 
-"May I see that?"
+---
 
-"No."
+The lights came while they were fishing, a few sleeps later, at the dimmest time.
 
-He looked at it a moment longer and nodded and reached for the bread. He tore it into small pieces with his fingers and ate slowly. His leg lay still under the blanket, but the muscle in his thigh jumped whenever he shifted.
+Kesh had one forefoot in the water and her muzzle low. A fish had passed under her twice, keeping close to the bank, and she was waiting for it to turn.
 
-"I've trapped bears," he said after a while. "Wolves. A cave cat, down in the Stonewake deeps." He set the bread down. "They all had habits. A bear goes to the easiest food. A wolf tests a fence before it crosses it. A cave cat watches your light and waits for it to move away."
+Then the room of hanging teeth, up the slope above the stream, filled with light.
 
-He pulled the blanket straighter over the leg.
+Many fire-cages came into it, carried by humans who spread out along its shelves. The light ran over the stone and down toward the water. And the hanging stone threw huge shadows across every wall. With every swing of a fire-cage the shadows stretched and folded over one another, and the whole room seemed to move.
 
-"Not one of them ever came at me from the side where my light wasn't."
+Kesh rose.
 
-Edda held the book against her ribs.
+A hammer struck.
 
-Corrick looked past her, up toward the high slope. The light had gone off the crag, and the hole under it was hidden in the dark.
+It was no faint shake in the stone now. It rang out over the water, loud enough to shake grit off the stone points, and it went into Kesh's jaw. Then another, close behind it. And another.
 
-"That one was thinking," he said.
+With a shriek the bats poured out of the cracks above. They streamed through the light, beating against each other, brushing the walls. Some hit the stone and fell into the water. Others went low over Kesh and on down the passage in a roaring cloud.
 
-He reached for the cup again, and his burned hand caught on the cloth. He stopped, and took it with the other hand instead. Then he looked back at Edda.
+Rook reared away from the stream, and his stiff foreleg slipped, and he hit the bank with his shoulder. Wisp flattened into a crack above them with her claws dug deep.
 
-"I want that one."
+Mother moved.
+
+She put her body between the young and the light and filled the passage with it. Her crest came up, and her shoulders spread. The scar on her jaw caught one stripe of firelight as she turned toward the room.
+
+Then she stepped away.
+
+Slowly, a step at a time, she pushed them from the bank. Her tail swept across the stone behind her and kept Rook from turning toward the lights. She waited for Wisp to come down off the wall, and took another step.
+
+She made no call. No sound came from her at all. There was only the scrape of her claws on the wet stone.
+
+Kesh backed away with the others. The light stayed up in the room. The great shadows slid over the stream, and the hammers rang, and rang. At the next bend the light stopped reaching them, and the hammering went dull, and Mother kept on at the same slow pace until the black water was far behind.
+
+---
+
+In the deep gallery, Mother lay down by the old wall.
+
+Rook lay beside her with his stiff foreleg out in front of him. Wisp went up to a high shelf and tucked herself into a crack. Kesh stayed awake on the floor and listened to the mountain.
+
+The seams had dimmed. Above them, far off, past the long passage and the iron grate, the last of the sky had gone dark.
+
+It was the time when the humans stopped. Always, in all the time Kesh had known them, their lamps went out at the dim time, and their feet went away, and the stone went quiet.
+
+The ring came through the floor under her jaw.
+
+A pause.
+
+Another.
+
+It went on, steady, while the others lay still, while the seams stayed dim, while the mountain should have been sleeping.
+
+For the first time, the humans were working through the dark. The iron still hummed in the chimney above them, and the hammers kept time with it, and Kesh lay listening while the stone shook.

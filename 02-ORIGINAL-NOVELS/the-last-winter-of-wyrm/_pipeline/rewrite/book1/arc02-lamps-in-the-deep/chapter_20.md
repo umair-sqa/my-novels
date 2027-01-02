@@ -1,184 +1,141 @@
-# Chapter 20: The Company Office
+# Chapter 20: The Failed Hunt
 
-*Brackenford, at the western edge of the Cinderfall Basin. Late Thaw, CR 613, nine days after the slope.*
+*Cinderfall Wild Dungeon, the grazing gallery. Highsun, CR 613.*
 
-They buried what the birds had left of Jory in the churchyard above the ford, on a gray morning with rain coming down the valley, and nobody from the Company came but the four who had been there.
+The young grazer was three lengths away and chewing, and Rook was going to ruin it.
 
-Edda stood at the back. Her boots were wet through. Tobin stood beside her with his right arm strapped across his chest in a sling, and every time the priest said Jory's name, Tobin's left hand went up to the copper charm at his throat and rubbed it.
+Kesh could feel him going to ruin it. He was lying in the lampmoss on the far side of the herd, she on the near side, both of them flat, and the young grazer stood between them with its head down.
 
-Jory's mother stood at the front. She was a small woman with a face like a shut door. She did not cry. When it was over, she walked down the line of them and stopped in front of Pell.
+It was the one with the torn ear. It had been born that spring, after the quake, and it was half grown now and slow and stupid with eating, and it had drifted away from the herd toward the warm wall where the moss grew thickest.
 
-"How much," she said.
+It was perfect. Kesh had been creeping toward it since the seams went bright.
 
-Pell looked at her. "Ma'am?"
+And Rook was gathering his legs.
 
-"How much does the Company pay. For a son." She held out her hand, palm up, as if he might put it in her hand right there. "He said there was a sum. In the papers. For if."
+She could see it from here. The muscles in his hindquarters were bunching under the scales. His tail had gone stiff. His head was up, too high, above the moss, and his eyes were fixed on the grazer's flank with a look she knew from the brown animal, from the fish, from every meal he had ever lunged at too soon.
 
-"There is," Pell said. "I'll see you get it. I'll bring it myself."
+She made the sound.
 
-She looked at him for a while longer. Then she put her hand away and walked off down the hill toward the ford without looking back, and the rain came down harder.
+It was Mother's sound, the two low notes close together, but small, pressed flat, so quiet it was more a shiver in her throat than a noise. *Down.*
 
----
+Rook's head turned. He watched her across the moss and the grazer's legs. His crest twitched up.
 
-The Company office in Brackenford was two rooms over a saddler's shop on Bridge Street, and by noon it was full of a woman Edda had never seen.
+Kesh made it again.
 
-She was sitting in Pell's chair, behind Pell's desk, when they came up the stairs. She was perhaps forty, tall and thin, in a gray riding coat so well cut that it made the room look shabby. Her hair was pulled back hard from her face. She had a cup of the saddler's wife's tea in one hand and Edda's notebook in the other, open.
+He did not go down. But he did not go either. He stayed where he was, gathered, watching her, and the young grazer cropped another mouthful and shuffled a step closer to the wall.
 
-"Captain," she said, without getting up. "Sit. You look terrible."
-
-Pell did not sit. "Factor Varro."
-
-"Ines, please. I've ridden four days from Stonewake on a hired horse that hated me, and I don't intend to be called Factor by a man who's just buried somebody." She turned a page of the notebook. "Is this the apprentice?"
-
-Edda's ears went hot. "That's my book."
-
-"It's the Company's book. You wrote it on Company paper, on Company time, by Company lamplight." Ines Varro looked at her over the top of it. Her eyes were very pale gray, like rain on slate. "It's also the best field book I've read in six years. Who taught you to draw?"
-
-"Nobody. I just look at things."
-
-"Then keep looking at things." She closed the book and held it out, and Edda took it, and held it against her chest with both arms. "Sit down, all of you. Hask, is it? Tobin? There's tea. The saddler's wife makes it like tar but it's hot."
-
-They sat. Edda sat on the window ledge because there were not enough chairs. Rain ran down the glass behind her.
+Closer to Kesh.
 
 ---
 
-"Tell me about the moss," said Varro.
+They had been hunting together since the beginning of Highsun, though neither of them had decided it.
 
-Pell told her. He told it the way he wrote reports, flat and short, and Varro listened with her eyes half closed and her fingers steepled under her chin. When he came to the lampmoss, she opened her eyes.
+It had started with the herd. After the slope, after the humans, Mother had stopped going to the gallery in the bright times. She went in the dim times only, quickly, and when she returned she went to the opening of the far passage first and smelled it, breath after breath, before she lay down.
 
-"Show me."
+The young went with her. They saw her stand over the place where she had left the iron pin, and wet it again, and scrape the stone, and they saw her watch the stair for a long time.
 
-Edda opened the notebook to the back. Between the last two pages, flattened, was the sprig she had pulled from the gallery floor. It had dried to a pale brown fern. When she put her hand over it to shade it, it still glowed, faintly, a cold green.
+The herd was bigger again. The nine had become fourteen, with the new calves. But the herd had learned too. It fed now in a tight knot near the gallery opening, close to the way out, where it could run, and it put its biggest ones on the outside.
 
-Varro bent over it. She did not touch it. She looked at it without a word, the way a buyer looks at a horse.
+Mother could still take them. She was big enough to break the outer ring and pull out whatever she wanted. The young could not.
 
-"Nine days," she said, "and it still has light in it. What does it eat, I wonder."
+So they had started taking the strays.
 
-"The heat," said Edda. "The ground's warm under it. It grows thickest where the stone's warmest. I wrote it on the next page."
+A stray was a young one that drifted. An old one that limped. A sick one that stood apart. Rook had found the first one, an old grazer with a lame foreleg, standing alone where the rubble met the wall.
 
-Varro turned the page and read it.
+He had charged it the way he charged everything, straight in, and it had swung its heavy head and knocked him flat, and then it had limped away, and Rook had lain in the moss with his crest down and no breath in him.
 
-"So you did." She sat back. "Do you know what that is, Captain? That is a lamp that needs no oil. A mine lamp that won't set fire to gas. Every deep working in the Crownspine would pay for it by the cartload.
+Kesh had watched it go. She had watched where it went: along the wall, into a narrow bay between two fallen rocks, where it stood with its head down, breathing hard.
 
-And that's only what grows on the floor." She tapped the desk with one long finger. "What's in the rock underneath, to make the rock that warm? What's in the water?"
+She had gone around the rocks the other way. When she slipped in behind it, it was still facing the gallery, still watching for Rook.
 
-"A dragon," said Tobin.
+It had not been watching for her.
 
-Everyone looked at him. He went red, and rubbed his charm.
+She had come down on it as she had come down on the burrower, and found the throat under the heavy jaw, and held. It was much bigger than the burrower. It nearly threw her.
 
-"Yes," said Varro. "That too." She did not sound troubled. "Tell me about the dragon."
+It would have, if Rook had not come in from the front at that moment, roaring his small roar, and the grazer had swung its head at him, and that swing had pulled its throat tight into Kesh's teeth.
 
----
+They had held it together, Rook on its foreleg and Kesh on its throat, until it went down.
 
-Pell told her that too.
+That was the first one. Since then, there had been three more. Rook drove. Kesh waited. It worked better than either of them alone.
 
-He told her about the two young in the gallery, and the bolt across the big one's shoulder, and the roar. He told her about the slope at dawn. His voice did not change, but his hand, on his knee, closed slowly into a fist and stayed that way. When he came to Jory, he stopped.
+It did not always work.
 
-"It took him in the open," he said. "In daylight. It came up the slope at a walk, Ines. A walk. I put a bolt at its eye from forty paces and it moved its head. That's all.
+The third time, Rook drove too hard. The stray was a yearling, and it ran the wrong way, straight into the middle of the herd, and Kesh broke from hiding into the middle of fourteen grazers all turning at once.
 
-Moved its head, the way you'd move your head for a fly." He opened the fist and looked at his palm. "Then it killed him and stood on him and looked at us. And then it left him."
+She did not remember much of it after. Legs. The thick gray hides closing around her like walls. A hoof the size of her head coming down beside her, and another, and the floor shaking so hard that she could not tell up from down.
 
-"Left him?"
+Something hit her in the side, and she heard a crack inside her own chest, and the breath went out of her and did not return.
 
-"Didn't eat him. Didn't drag him off. Smelled him and walked away. Like he was something it didn't like the taste of."
+Then the herd was gone, and she was lying in the trampled moss on her side, and Rook was standing over her making a high thin noise she had never heard from him.
 
-Varro was quiet for a moment.
+It was four sleeps before she could breathe deep without the crack in her side stabbing. Mother licked the place where the hoof had hit, every bright time and every dim one, until the bruise went from black to yellow. Rook brought her a fish from the pool.
 
-"And the young?"
+He had never brought anyone anything. He dropped it in front of her nose and then stood there watching it as if he did not understand why he had done it, and when she ate it, he went and lay down at the far side of the bowl with his tail to her.
 
-"Three. We saw two. The girl says the small one..." Pell looked at Edda.
-
-Edda held the notebook tighter. "The small one pulled the big one off Jory," she said. "When the bolt hit. It came out of the rocks and went right past me and grabbed the big one by the neck and dragged it into the dark.
-
-It had a notch in its crest. It was looking at me before that, for a long time, and it didn't..." She stopped. "I wrote it down."
-
-"You did." Varro looked at her, and something in her pale face changed a little, sharpened, like a hawk's when it sees a movement in the grass. "You wrote that it didn't move."
-
-"It didn't."
-
-"It could have reached you."
-
-"Yes."
-
-"And it chose not to."
-
-Edda did not answer. Rain ran down the window behind her.
+After that, Rook drove a little more carefully.
 
 ---
 
-"Here is what's going to happen," Varro said, after a while.
+The young grazer with the torn ear lifted its head.
 
-She stood up. She went to the window, beside Edda, and looked down at Bridge Street, where a cart full of charcoal was trying to get past a flock of wet sheep.
+Kesh froze. She had moved too fast. She had let one foreleg come up out of the moss, and the moss had glowed where she pressed it, and the grazer had seen something. Its ears turned. Its nostrils worked. It stared straight at the place where she lay.
 
-"I'm going to write to Stonewake tonight. The Company will fund a full survey of the Cinderfall rift for next Thaw. Thirty men, not five. A wardsmith. Proper lamps. A lift at the top of the rift, so nobody climbs ropes in the dark.
+It snorted.
 
-Hounds." She did not turn around. "We'll map every passage we can reach and sample every seam. In the Fall, we'll take the map and the samples to the March warden at Hearthmere and petition for an operating charter."
+Across the gallery, a big grazer on the outside of the herd lifted its head too. Then another.
 
-"The dam won't let you map anything," Pell said.
+Kesh did not breathe. The young grazer stood with its head up and its ears pointed at her. She could see the white of its eye. She could see its nostrils flare and close, flare and close, the way her own did. It was smelling for her. It knew something was there. It did not know what.
 
-"Then we'll learn what she will let us do. Every animal has a pattern, Captain. When she hunts. Where she sleeps. What makes her back away." Varro turned around. "She has young. Young need food. A dam who has to feed three growing young can't guard every passage at once. She'll be stretched thin. She'll have to choose."
+It took a step toward the herd.
 
-"And when she chooses wrong," said Pell, "you'll have thirty men in the dark with a dragon."
+Rook went.
 
-"I'll have thirty men, a wardsmith and a dozen hounds in the dark with a dragon," Varro said. "Which is not the same as five men and a crossbow."
+He went the way he always went, all at once, bursting from the moss in one great scrabbling bound with his wings half open and his small roar rising. But this time he did not go at the grazer. He went at the herd.
 
-She looked at Edda.
+He went straight at the big ones on the outside, roaring, and they swung around to face him with their heavy heads down, and the whole herd bunched and turned, and for one breath every eye in the gallery was on Rook.
 
-"You'll go back. You'll map."
+The young grazer with the torn ear turned to look too.
 
-Pell got up so fast his chair went over. "She's sixteen."
+Kesh broke from the moss.
 
-"She's the only one who's looked it in the eye and come out with a drawing." Varro did not raise her voice. "She knows the gallery. She knows the moss. She notices things.
+She hit it from the side, low, with her shoulder in its ribs, and it went over. It was smaller than the old lame one. It went down easily, kicking, bawling, and she was on it before it could get its feet under it. She found the throat. She held.
 
-I want her book, Captain, and I want the hand that wrote it, and I want it down there with a lamp when we go." She looked back at Edda. "Unless you'd rather go home to Ashbarrow and dig turnips."
+Behind her, the herd broke. It went the way the herd always went when it broke, all together, toward the near opening, and the ground shook with it.
 
-Edda thought about the turnips. She thought about her father's farm on the lower slope, and the money the Company sent home every month, and her little brothers. She thought about the gallery, and the moss glowing green under her boots, and the amber eyes in the gap.
+Rook came running through the moss with his short leg skipping, and he did not go to the grazer's foreleg this time. He went to its hind legs, where they were kicking, and threw his weight across them, and pinned them.
 
-"I'll go," she said.
+The young grazer stopped kicking.
 
----
+They lay on it together in the trampled glowing moss, panting, until its heart stopped under Kesh's bite. Then Kesh let go, and Rook lifted his crest, and they watched each other across the dead thing between them.
 
-That afternoon, between the rain showers, she went down to the market by the bridge with four coppers of her own in her pocket.
+Rook's crest came up. He made a sound. It was his small roar, but short, and it went up at the end in a way it never had before.
 
-The stationer had a stall under the arch of the bridge, out of the wet, and Edda stood in front of it until the rain had soaked through her shoulders.
-
-The Company books were there, the tall gray ones with the Company's crossed picks stamped on the cover, the kind Varro had held. Next to them was a heap of small cheap ones, bound in plain brown calf, the size of her hand.
-
-She bought one of the small ones. It cost three coppers. The stationer threw in a stick of charcoal for the fourth.
-
-She took it back to her room above the tavern and sat on the bed with it on her knees and opened it. The pages were rag paper, rough and soft. They smelled of glue.
-
-She did not write anything on the first page. She did not know why. She turned it over and left it blank, and on the second page she began to draw.
-
-She drew the gap between the two rocks. She drew the shape lying in it, flat on its belly, with its chin on the ground. She got the head wrong, too big, and the wings she did not know how to draw at all, so she drew them folded.
-
-But she took her time with the crest. She drew it plate by plate, from the brow back over the skull, and near the front of it, carefully, she drew the notch.
-
-Under it, in her square hand, she wrote the line from the Company book again: *The one with the notch did not move.*
-
-When she was done, she sat and looked at it while the light went out of the window.
-
-Then she wrapped the little book in a piece of oilcloth from her pack and put it under her pillow, where Varro could not call it the Company's.
-
+Kesh had no meaning for it. She made it to him anyway.
 
 ---
 
-That evening a Company runner knocked at her door with a note. The Factor wanted her at the office. When Edda got there, the others had gone down to the tavern and the rain had stopped. Varro sat behind Pell's desk with the last of the tar-black tea, and Edda took the window ledge again, and saw her smile at nothing.
+They ate on the spot, side by side, with their faces in the grazer's opened belly, and for once they did not fight over it. There was too much. When they were full, they lay down against it and slept, and when they woke the seams were dimming and Mother was standing over them.
 
-"Factor?"
+She had come in from the near opening. She stood over the half-eaten grazer, head lowered, smelling it, and then smelling them. She smelled the blood on Kesh's jaw and the moss crushed into Rook's scales and the bruise on Rook's flank where a big grazer's head had caught him.
 
-"Ines."
+Then she ate the rest of the grazer.
 
-"Ines. Can I ask something?"
+She did it in her usual few great bites, bones and all, while the two of them watched from the moss. When she was done, she licked the blood from her scales, and watched them, and made the *Come* sound, and turned toward the opening.
 
-"You can ask."
+Kesh got up to follow. So did Rook.
 
-"Why do you want the young? You asked about them twice."
+At the opening, Kesh stopped and turned. The gallery was dim and green and empty. The herd was gone. Beyond, in the far passage, the stair went up toward the sky, and at the bottom of it, faint and sharp, was the smell of Mother's mark on the iron pin.
 
-Varro looked at her over the cup. Then she put the cup down.
+There was another smell there too. It was faint, fainter than the mark. It was narrow and light and dry, and it went past the bottom of the stair and along the foot of the wall, and into a crack in the rock so thin that Kesh would never have seen it.
 
-"Do you know what a live dragon is worth, Marr? A young one. Young enough to be taught."
+It was Wisp's smell.
 
-Edda shook her head.
+Kesh turned her head. Wisp was not with them. Wisp had not been with them all through the bright time. Kesh had been so busy with the grazer that she had not noticed.
 
-"Neither does anyone," Varro said. "Because nobody has ever had one." She picked up the cup again. "The King of Ordel keeps a lion in a golden cage in his garden at Auren, and he has never once let anyone forget it. Think what he would give for a dragon."
+She crossed the gallery to the crack and put her nose against it.
+
+The smell went in, and up. It was fresh. Wisp had gone into the rock, into a space no wider than Kesh's head, and she had not come out.
+
+Kesh pushed her nose farther in. The crack would not take her. The smell stayed, going up, and from far above, out of the crack, very faint, came the sound of wind.
+
+She stayed there with her nose in the crack. Wisp had gone up into the rock, and she had not come out.

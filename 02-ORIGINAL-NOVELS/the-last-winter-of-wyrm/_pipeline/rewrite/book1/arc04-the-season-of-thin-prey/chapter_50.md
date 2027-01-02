@@ -1,237 +1,225 @@
-# Chapter 50: Fire in the Chimney
+# Chapter 50: The Broken Grate
 
-*Cinderfall Wild Dungeon, the wind chimney and the crag. Longcold into the first thaw, CR 618.*
+*The crag above the Cinderfall rift. Early Thaw, CR 617.*
 
-The flame went out.
+The hounds had the smell before the men had the tracks.
 
-Kesh held her jaws open under the grate and breathed through the raw place in her throat. Smoke drifted between the bars and thinned into the cold beyond. The nearest scratched stone had split across its middle, and its hum was gone.
+They pulled on their leashes among the black pines with their noses low and their paws slipping in the wet snow. There were three of them, and two handlers, and the handlers leaned against the leather and swore at them in low voices.
 
-The bar beside it was hot. She touched it with the edge of her muzzle and pulled back. The iron smelled sharp and scorched, with something bitter under it.
+Edda climbed behind Corrick.
 
-The other stones still hummed.
+Her right ankle had begun to ache before the first stand of pines. The old break stiffened in the cold, and every step on the hidden stone under the snow was a small argument between her boot and the slope. She kept her hands free and put her feet where Corrick put his stick.
 
-Her throat worked once, and a dry scrape came up from deep in her chest. There was no more heat in it.
+The slope rose toward the crag in a long ridge of dark rock. Black pines grew wherever the mountain gave them a crack of soil, and their lower branches sagged with wet snow that fell in soft loads whenever the wind touched them.
 
-She climbed down.
+Far below, the rift cut its dark wound into the mountain, and the Company's camp lay beside it in a scatter of canvas and smoke. The new mule road ran pale along the mountain's flank and bent out of sight behind a fold of rock.
 
-Her claws found the holds in the dark, and her belly brushed the walls past the squeeze and the loose slab where Wisp had once been pinned. At the bottom the warm air of the gallery moved over her scales, and with it came the smell of Mother's shoulder. Sour meat, old blood, and under them the thin hum.
+Lieutenant Brisk came behind her with his leather case under his arm. Hask followed with a coil of rope.
 
-Kesh went to the runnel and drank until her belly was tight. Then she lay down against Mother's flank and slept as if something had struck her.
-
----
-
-Two sleeps later she climbed again.
-
-The air under the grate smelled of snow. She set her forefeet on the shelf and raised her head to the bars. The split stone was silent. The others shivered in their scratches.
-
-She drew in air.
-
-The heat came faster this time. It rose from deep in her chest and ran up her throat and gathered behind her teeth, and her neck tightened, and her nostrils went wide.
-
-Fire struck the bars.
-
-It ran along the iron in a short orange sheet, bright in the dark chimney. Kesh held it until her breath broke and the flame fell apart. The stone beside the first one gave a sharp crack, and its hum stopped.
-
-She hung her head with her mouth open. A little smoke came out with each breath. When the shaking in her neck had settled, she climbed down and drank, and drank again after she rested, and slept hard.
-
-After that she climbed whenever the heat gathered.
-
-She learned the holds by the feel of her claws, and the places where the rock bit her belly. She learned where to set her hind feet so the iron stayed in front of her mouth.
-
-Each time the fire came a little sooner. Each time she held it a little longer. And each time she came down with her throat raw and her legs trembling, and drank until her belly pressed the floor.
+The dogs had been barking at the crag since before dawn. Nobody had gone up while it was still night.
 
 ---
 
-The rock around the bars began to break.
+The grate lay thirty paces below the chimney, half buried in wet snow.
 
-At first the sounds were small, quick snaps like thin ice over the runnels. Then flakes of stone came loose and fell onto the shelf.
+One end had caught between two rocks, and the rest lay across the slope with its bars twisted out of line. A corner of the frame was gone. Where the pins had torn out of the rock, the iron ended in jagged stubs.
 
-Kesh stopped and watched.
+Corrick reached it first and stood over it with his stick planted beside it. His eyes went along the bars, then to the torn corner, then up the slope to the black opening under the overhang.
 
-She breathed fire again. A wet seam beside the bars burst with a crack like a bone breaking, and a piece the size of her claw struck the shelf and split in two. White frost showed in the new break, already running to water in the heat.
+Hask crouched by the bars. The ward stones Ashe had set along them were split, every one. Some lay in two halves, black at the edges. Others had shattered into small pieces that glittered in the snow.
 
-She put her nose to it. The stone was wet and warm and smelled of burning.
+"Those were Ashe's," said Hask.
 
-She breathed again, and another piece fell.
+"I can see that," said Brisk, and opened his case.
 
-So the cold wet rock broke under her heat. Kesh learned that the way she had learned where the bats roosted, by watching it happen. After that she moved her head as she breathed, from one side to the other, and let the flame wash over the stones and the rock that held the iron. The bars glowed dull red in places. The rock hissed. Frost burst out of it.
+They climbed to the hole. The rock around it had gone black, and its surface had split into thin plates that curled away from the stone beneath, like the crust on a burned loaf. Water had collected in the cracks, and a faint steam rose where the warm stone met the snow.
 
-Her throat stayed rough for a whole sleep now after every climb. She kept climbing.
+Hask put his gloved fingers to it, and the rock crumbled under them. He drew his hand away and looked at the black grit on the leather.
 
----
+"It's warm."
 
-The deep gallery grew quieter.
+Edda opened the Company book. She had learned to begin with the things that could be seen. A position. A condition. A count.
 
-Mother's breath had changed. It came in heavy pulls, each one ending in a wet sound. The swelling around the wound had pushed the scales apart, and the smell reached the far wall.
+*Iron grate found thirty paces below the chimney outlet. One corner torn from the setting. Bars bent. Ward stones on the bars fractured and blackened, eleven. Setting rock scorched, surface flaked and crumbling, warm to the touch at the second hour after dawn.*
 
-She no longer rose when the young came near.
-
-Rook stayed against her side. He slept with his head across her foreleg, and when Kesh came close he lifted his muzzle and watched her and put it down again. He did not hunt. He did not climb.
-
-Wisp still went up the walls. When the bats were gone she went to the foot of the chimney, where snow had drifted down through the bars and lay in a small gray heap, and took it in her mouth and carried it across the gallery. She laid it against Mother's lips.
-
-Mother licked it.
-
-Wisp went back for more. The mouthfuls grew smaller, and Mother's tongue moved slower over them, and sometimes her head settled to the floor before Wisp had finished.
-
-Kesh watched. Then she went to the squeeze.
+She did not write who had burned it.
 
 ---
 
-The squeeze lay halfway up the chimney, between the gallery and the upper crack.
+The tracks left the hole and crossed the slope toward the pines.
 
-The passage narrowed there between two walls of black stone. The loose slab stood across the lower side, its top edge wedged under a ridge. Kesh could pass beside it, sideways, with her ribs scraping. Mother's shoulders were twice as wide.
+Corrick followed them on his stick, slowly, where the snow thinned over rock. He had taken his gloves off, and his narrow fingers hung above each print without touching its edges.
 
-The way out was up, and Mother could not go up through this.
+"Four."
 
-Kesh put her shoulder to the slab and pushed. It ground against the wall and settled back.
+Three lines of smaller prints ran close together, crossing and separating where the ground narrowed. The fourth set was much larger. Its foreclaws had driven deep and pushed the snow up in ridges. On one side the track was uneven, and twice the left forefoot had slipped on bare stone before it found a hold.
 
-She opened her jaws.
+Beside it ran a long shallow groove.
 
-The flame struck the wet stone around the slab. Water hissed out of the cracks. Something burst inside the wall with a deep crack, and a flake fell beside her forefoot. She breathed again, lower, along the seam where the slab met the rock, and the seam cracked in three quick bursts.
+"Wing," said Corrick. "She's dragging it."
 
-Over the sleeps that came after, she burned the squeeze and the grate in turn. She climbed and breathed fire and drank and slept, and climbed again. Her legs shook on the holds. She coughed smoke against the walls. The slab began to lean out into the passage, and the water that had lain trapped behind it ran down in thin streams over her claws.
+Below a low pine the snow had gone dark. Blood had soaked into it and frozen in a thin crust, and beyond it lay a thicker patch with yellow matter pressed into the ice. When the wind turned, the smell reached Edda, heavy and sour, with a sharp animal stink under the blood.
 
----
+"She lay here." Corrick pointed with his stick at a long hollow pressed down to the stone. One side of it was black. "Shoulder. Left."
 
-The last stone went silent at dim time.
+Small claw marks crossed the stain. One of the young had stood in the blood beside the dam. Another had lain against her, where the snow was flattened in a curve.
 
-Kesh had climbed up after sleeping against Mother's side, and the air at the shelf stung her nostrils with cold. One stone still hummed. She raised her head and opened her jaws, and the heat came at once.
+Corrick straightened.
 
-A bright crack split the stone's scratched face. Its hum broke into a ragged shiver and stopped.
+"She came out dying, and the young brought her out."
 
-The grate was silent.
+Brisk wrote, and looked up. "You can't establish that from a trail."
 
-The rock under the iron had gone black and soft. Flakes fell away from the bars when she breathed on them, and along one corner a dark gap showed where the pins went into the stone.
+"She's got Ashe's iron in her shoulder, and it won't let the wound close. She's leaving blood and pus on the snow, and she's dragging a wing." Corrick tapped the ground. "She came out dying."
 
-Kesh put her shoulder under the bars and pushed up.
+He turned toward the black hole under the crag.
 
-The grate groaned. Dust and grit fell into her eyes. She braced her hind feet on the shelf and drove upward, and felt the iron bite into her back.
+"The small dark one burned that grate," he said. "Nobody taught her that."
 
-The corner moved.
+Hask turned toward the chimney. "How do you know which one?"
 
-She dropped, drew in air, and breathed fire into the black rock around the pins. The flame ran into the cracks. Water spat. A chunk broke away and rattled down the chimney past her tail.
+"Not the biggest. The heavy one drags a hind foot, and his prints never go past the first ledge. The pale one toes in on the front.
 
-She pushed again.
+This one is light and long in the leg, and her prints go up and down that chimney a dozen times." Corrick rubbed his thumb along the side of his forefinger. "She worked at it for days. Then she came down for the dam."
 
-The corner tore free. The grate tipped up and away from her, and she drove her head and shoulders into the gap and heaved, and the whole frame slid off the lip of the hole and went over. It struck the slope outside and slid, scraping and ringing, down through the snow, and the sound of it went away into the dark.
-
-Then the wind came.
-
-It poured down through the open hole, full of snow and pine. It struck her face and lifted the loose scales along her neck.
-
-Kesh climbed over the burned edge and pushed her head out.
-
-Cold covered her muzzle. Snow touched her nose and melted there. The dark spread wide in every direction, and the stars burned over the crag. She breathed, and the air went deep into her chest, wet earth under the snow, pine bark, old leaves, water moving far away.
-
-She stood on the snow under the stars.
-
-Then she turned and climbed back down.
+Edda thought of the drawing in her brown book. The notch in the crest. The eyes across the black water.
 
 ---
 
-She went past the leaning slab and down into the gallery to the hollow.
+Varro came up before the men had finished marking the trail.
 
-Mother lay on her good side. Rook was curled against her belly. Wisp sat by Mother's muzzle with a little snow still on her chin.
+Her mule climbed with its muzzle low and its ears flat, and her clerk came behind on foot with a map case under his arm. She got down beside the grate and looked at it without touching it.
 
-Kesh pressed her nose to Mother's neck.
+"Show me."
 
-*Come.*
+Brisk showed her. The grate, the stones, the scorched rock, the four tracks.
 
-Mother's eye opened. Her head lifted a little and settled again.
+"How fresh?" said Varro.
 
-Kesh went round to her face and pressed against the scarred skin.
+"Last night," said Corrick.
 
-*Come.*
+"The hounds have it?"
 
-Rook got up. He put his head under Mother's jaw and pushed, gently and then harder, leaning his whole weight into her neck while his stiff foreleg slid on the stone.
+"They have the smell."
 
-Mother's claws moved. She dragged one foreleg under her chest and lifted her head, and her wounded side sagged, and her muzzle went down to the floor again.
+"Then send them."
 
-Kesh went to the foot of the chimney and called from there.
+One of the handlers stepped forward. Brisk lifted his hand.
 
-*Come.*
+"Factor. The licence covers the dam alone, at Cinderfall, with an officer of the March present at the kill. The young may not be harmed."
 
-Mother raised herself.
+"I know the licence. I am standing beside the officer."
 
-Her hind legs straightened first, then her good foreleg. She stood with her head low and her wings hanging at her sides and the wounded shoulder high and swollen under its lifted scales. Then she took one step toward Kesh, and another.
+"Dogs don't read it."
 
----
+Varro took off her gloves and laid them side by side on the bent frame of the grate.
 
-The chimney was black and cold, with the wind coming down it.
+"The dam has left the mine. Every day she lives out here, she is a danger to stock on three farms, and to anyone on this slope. I have a trail, a wounded animal, and three hounds."
 
-Wisp went first. Her narrow body slipped up through the crack, and her crooked foot found the holds without looking. Kesh climbed above Mother, turning at every narrow place to look down. Rook came last, below Mother's tail.
+"Hounds will scatter the young," said Corrick.
 
-Mother went in headfirst. Her shoulders filled the passage. The stone pressed her wings flat against her back, and her claws scraped and caught along the rising floor.
+She looked at him.
 
-At the first ledge she set her good forefoot on a ridge and hauled her chest up. Her hind claws scrabbled on the lower stone, and Rook put his broad head against her haunch and shoved.
+"They'll go for whatever runs," he said. "The young will run into the trees and climb where no dog can follow, and your dogs will go over a ledge after them. Or the young will turn. Holloway lost nine dogs to that family in the deep."
 
-Mother came up onto the ledge.
+"Then what do you suggest?"
 
-Her wounded shoulder struck the wall.
+"She'll lie up close. She can't go far with that shoulder. A hollow, an overhang, somewhere out of the wind. The young will hunt for her, and they'll come and go from the same place. Find the place. Then you do it once and do it clean."
 
-The iron inside it hummed, and a sound came out of her that filled the chimney and shook dust from the roof. She stopped with her head against the rock.
+Varro looked at the yellow stain in the snow.
 
-Kesh came down one hold and pressed her muzzle to Mother's cheek.
+"How long before she stops moving?"
 
-*Up.*
+"With that iron in her? Days. Unless she's dead already."
 
-Mother moved again.
+"Then we find where she lies up," said Varro, "and finish it within the licence." She drew her gloves on, one finger at a time. "Lieutenant."
 
-At the squeeze she pushed her head past the leaning slab, and her shoulders jammed. She set her forefeet against the wall above and pulled. Her wounded side ground against the burned seam, and the iron sang, and she struck the wall with her good foreleg, and black stone broke away.
-
-The slab shifted under her shoulder. A crack ran across it.
-
-Kesh found a ledge above Mother's head, braced her hind feet, and leaned down and pushed against the ridge of Mother's neck. Below, Rook set his chest against Mother's haunches and drove.
-
-Mother heaved forward.
-
-The slab broke. It tore out of the wall and dropped past Rook, and he flattened himself against the floor as it struck the passage below him in a burst of fragments. One piece hit his back and spun away into the dark. He got up and pushed again.
-
-Mother's shoulder came free.
-
-She dragged herself through. Her belly scraped over the broken floor with a long rasp of scales. One foreleg reached the upper shelf, and her claws caught a crack, and she pulled until her chest cleared the squeeze. Then her hind claws found the slope beyond, and she drove with them, and the whole chimney shuddered under her weight.
-
-Cold air struck her muzzle. Her head came up toward it.
+Brisk shut his case. "Within it. The pines are still Cinderfall ground, Factor. The far side of that ridge is not."
 
 ---
 
-Wisp was already outside, standing in the snow with her head up into the wind.
+The men went down toward the pines with the trail, and the slope behind them emptied.
 
-Kesh climbed out after her and turned at the lip.
+Edda went up to the hole.
 
-Mother's head came up through the hole, then her shoulders. Her chest caught on the burned edge. Her wings dragged behind her, still pinned by the walls.
+She stood at the burned rim and looked down. The chimney dropped away steeply, narrowing a short way below, and warm air rose out of it in slow breaths. It smelled of burned stone and of something older, from deep inside the mountain.
 
-She pulled. The wounded shoulder struck the lip, and she cried out again, raw and short. Her good foreleg reached over the edge into the snow, and her claws dug into the rock under it.
+The heat touched her face.
 
-Rook came up behind her, pushing with his chest.
+Ashe's stones had stopped the dam. They had burned her muzzle to the meat at the breach and held her for one winter. A young one had sat in that dark and burned through them one at a time.
 
-Her hindquarters rose. Her body slid forward over the stone, and for one breath her belly lay across the edge. Then her hind claws found the rock outside, and she pulled herself clear and went down on her side in the snow.
+Edda took Pell's compass out of her coat.
 
-Steam rose off her.
+The brass was warm from her body. She opened the lid with her thumb and let the needle settle, and turned until the sight lay along the four tracks where they went into the pines and bent along the mountain's upper ridge, toward the high valleys.
 
-Rook came out last, dragging his short hind leg over the lip. He shook himself once and went straight to Mother's neck and lay against it.
+She read the bearing twice.
+
+Then she took out the small brown book, its corners soft from handling, and wrote the bearing on a clean page under the date. The Company book stayed shut in her satchel.
+
+She put the brown book under her coat.
 
 ---
 
-Snow lay deep on the ledge under the crag, and the sky had begun to pale in the east.
+Corrick's stick crunched in the snow behind her.
 
-The stars still showed overhead. Wind moved through the black pines below and brought the smell of wet bark up the slope. Far down past the broken rock, small lights burned at the rift. Human fire-cages, a line of yellow points beside the dark of the mountain.
+He stopped at the burned rock and looked down the chimney. Melted snow beaded in his beard.
 
-Mother breathed slowly against the snow. Her wounded shoulder was dark and swollen, and steam curled from the torn scales and blew away.
+"That compass still true?"
 
-Kesh stood by her head.
+"Yes."
 
-The eastern sky grew gray.
+"Pell's."
 
-Mother lifted her head. Her nostrils widened, and she drew in the wind from the high valleys, the snow packed in their hollows, the frozen streams, the bare ridges swept clean.
+"He gave it to me before he left."
 
-Then a sound came up from somewhere down the slope.
+Corrick nodded. He did not look at her coat, where the book was. He did not ask what she had written. He stood there in the warm air rising from the mountain for a while, saying nothing.
 
-One sharp bark.
+"Do you know what a fever smells like on an animal?" he said.
 
-Kesh turned her head.
+Edda looked down at the dark hollow in the snow. "I know what sickness smells like."
 
-A second bark answered it, and another, from farther off. Mother's claws pressed into the snow.
+"It's different. It comes through the skin. The breath goes sweet and rotten. You can smell it on a sheep before you lay a hand on her." He picked up a flake of burned rock and turned it in his fingers. "That dam has had it since Longcold. Longer, maybe."
 
-The whole slope below them filled with barking.
+"Can she live?"
+
+"With that iron in her, I wouldn't put silver on it."
+
+He dropped the flake.
+
+"Most young things run when the old one falls," he said. "Wolves. Bears. Those three carried theirs up a mountain."
+
+"Varro wants her dead."
+
+"Varro wants what the licence allows."
+
+"And you?"
+
+Corrick turned his narrow face toward her. "I want to see what that young one does next."
+
+He started down the slope. Edda stood a moment longer at the hole, then followed him.
+
+---
+
+The handlers had stopped at the pines, and the hounds were pulling toward the trees.
+
+The biggest of the three, a gray-and-brown dog with a brass ring on its collar, had its nose pointed into the gap between two rocks. A low sound rose from it.
+
+"Easy," said its handler.
+
+The dog bayed.
+
+The sound broke through the pines and rolled down the mountain, and the other two answered it. The big dog threw its weight against the collar. The handler planted his boots and pulled, and the collar slid up over the dog's ears, and the dog was gone into the trees with the empty collar swinging from the leash in the man's fist.
+
+"Get him!" Corrick called.
+
+The baying went up through the pines, loud and steady, farther and farther, toward the crag.
+
+Then, among the trees, something heavy struck the snow.
+
+The baying stopped.
+
+Nobody on the slope moved. The other two dogs stood with their hackles up, staring into the trees.
+
+The silence went on.
+
+Corrick said, "Nobody goes in after him."

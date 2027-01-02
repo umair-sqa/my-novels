@@ -1,247 +1,207 @@
-# Chapter 59: The Renewal
+# Chapter 59: The Hollin Lease
 
-*The Warden's hall at Hearthmere. Fall, CR 618.*
+*The Cinderfall rift camp. Early Thaw, CR 618.*
 
-The rain followed them all the way down the road into Hearthmere.
+Varro put a widow's lease on the table and told Edda to record it.
 
-It ran off the horses' manes and darkened the shoulders of their coats, and it pooled in the ruts between the cobbles. In the square, carts stood under dripping awnings, piled with apples and wool bales and sacks of grain, and two merchants argued over a broken wheel while a boy dragged a handcart round them through the mud.
+Meltwater ran under the tent ropes and gathered in the wheel ruts. Snow still lay on the high shelves above the mine, and meltwater dripped off the black rock.
 
-The town climbed up from the river in narrow streets. The March's hall stood above the water on a broad stone platform, gray and plain, with narrow windows and a square tower at one end. Rain poured off its roof into channels cut along the steps.
+Edda stood by the store tent with the Company book open when the Stonewake wagon came up the mule road.
 
-Brisk got down first and helped Edda down without a word and led the horses off to the covered yard. Corrick swung out of his saddle and followed Varro up the steps, his stick knocking on the wet stone.
+Six men came with it. The wheels sank to the hubs, and the axles groaned under the load.
 
-Edda's ankle held on the stairs, though the damp had set the old break aching in her boot. She was twenty-one that month. She had the Company book under her arm and the brown one inside her coat.
+The load was a cage.
 
-"Keep the record straight," said Varro, without turning round.
+It stood bolted to the wagon bed, iron sections joined with thick pins, a heavy roof, a narrow door, a sliding bolt on the outside. Scratches ran along every bar, where the iron had been struck and sung. Edda knew the work. She had watched Corvin Ashe make those marks on the grate.
 
----
+The cage smelled of forge smoke and oil.
 
-The anteroom had a long bench under its windows and a table covered in old notices.
+A Stonewake man climbed down with a split through one eyebrow and handed her a delivery sheet.
 
-Rafe stood by the far window with four Ashbarrow men. Their coats were soaked at the shoulders, and their boots were caked to the ankle.
+"Weight's on there."
 
-Edda stopped.
+Edda checked the figures and wrote the arrival into the book. *Six men, one wagon, one sectional iron cage, warded, from Stonewake. Weight as declared.* She left a line for the receiving signature.
 
-Her brother looked older than he had at the inquiry. The white scar along his jaw stood out against skin the weather had darkened. His hair was cut shorter. His coat had been patched at one elbow.
+"Where's it going?"
 
-His eyes went to her Company coat. To the badge, the dark buttons, the strap of the writing case.
+"Where we're told."
 
-Edda looked at his hands. They were broad and rough, with small cuts across the knuckles, and a strip of cloth was wound round his right palm.
-
-"Edda."
-
-"Rafe."
-
-"You're with Varro."
-
-"I'm recording the hearing."
-
-"That's what I said."
-
-She moved the Company book against her ribs. His eyes went to it.
-
-"Eleven sheep in a week," he said. "Three nights out of seven they came. And a dog. Mine. We found him under the high wall with his neck broken."
-
-The hand with the cloth on it closed.
-
-"I'm sorry," said Edda.
-
-He breathed out through his nose. "Are you on their side or ours?"
-
-He said it low. The men behind him had gone still.
-
-Edda looked down at the badge on her own coat.
-
-"I'll write what happens in the hall."
-
-"That's no answer."
-
-"No."
-
-He came a step closer, and the scar along his jaw pulled as his mouth worked. "You came down off that mountain with them. You wear their coat. You carry their book."
-
-"I know what I carry."
-
-"Do you?"
-
-A door opened, and a clerk came in with a stack of papers and said the Warden was ready.
-
-Rafe stepped back. "We'll see what you write," he said, and turned toward the hall.
+Across the camp, Corrick stood by the mule picket, stick planted. He had grown thin over the winter. He saw her looking, and lifted two fingers, and looked at the cage.
 
 ---
 
-The hearing room had a long table under three high windows. Rain tapped on the glass, and beyond the wall the river ran swollen and brown under the bridge.
+A clerk had left a bundle of Company papers on her table to be copied: the Stonewake delivery papers, a feed account, two receipts for rope, and a lease.
 
-Aldous Fenn sat at the head of the table with a clerk on either side of him. He looked as he always had, thin and gray, with ink on the fingers of his right hand. Varro took the chair at his right, and Brisk the one opposite. Corrick stood by the wall until the Warden pointed him to a stool. Rafe and the Ashbarrow men sat on the bench behind.
+She opened the lease.
 
-Edda sat at the foot of the table, where she could hear every speaker, and opened the book.
+The holding was called Hollin. It lay below the north crags: a farmhouse, a stone byre, three grazing fields, a spring, and a strip of rough ground running up toward the crags. The owner was a widow. The holding was leased to the Crownspine Survey and Delvers' Company for grazing and storage for three years.
 
-"Factor," said Fenn. "You asked for this hearing."
+On the second sheet, the Company had bought forty sheep. Their cost, their carriage, their feed, all charged against the lease.
 
-Varro laid a paper on the table and her gloves beside it, side by side.
+Edda read the boundary twice.
 
-"The dam has left the Cinderfall mine. Her young are grown. They hunt across the high ground and take stock from the holdings round the mountain. They are a danger to men and animals on every pasture within reach of Cinderfall."
+She took the Company's field plan from the box and unrolled it and laid the lease beside it. Hollin's boundary climbed the lower slope toward the north crags, close under the ridge where Corrick had stood with his glass all through the autumn.
 
-Her voice did not rise or fall. "I ask for a new licence to kill the dam outside the mine. And leave to take the young alive into Company keeping, for their own safety and the March's."
+The sheep would be Company stock. The ground would be Company ground for three years. Anything that came onto it among the flock would be among the stock.
 
-Rafe stood up.
+Varro had signed it. The Company's seal sat under her name, pressed deep.
 
-"And I ask for Ashbarrow's right to kill any dragon found on our ground. Any of them."
+Edda copied the lease, checking every turn of the boundary against the plan, and blotted it.
 
-Varro turned her head. "You want leave to kill animals your men have hardly seen."
-
-"I want leave to keep what's ours."
-
-"Losing sheep doesn't make every holding in the March a battlefield."
-
-"Eleven sheep and a dog. How many do you need?"
-
-Fenn lifted his inked hand. "Let him finish."
-
-Rafe stayed on his feet.
-
-"They come down at night. They take what they want and go. My men can't watch every wall on every slope all night long. We paid your fine for the drain fire, Warden. We've kept off Company ground like you told us." His voice tightened. "We won't stand there and watch them take the rest."
-
-"The young can be held," said Varro. "The Company has the means."
-
-"Your cage isn't here."
-
-"It's being made."
-
-Rafe laughed, once, short. "With a wagon and a net."
-
-Corrick shifted on his stool. Fenn looked at him.
-
-"You've spent the summer on that ridge. What have you seen?"
-
-Corrick set both hands on his stick.
-
-"The young are near grown. They hunt with the dam now, all four together. They know the high ground better than any of us."
-
-"Will they stay with her?"
-
-"Another year, maybe two. Then they'll leave her and scatter, the way young animals do. After that nobody will hold them."
-
-"Could they be taken now?" said Fenn.
-
-"Maybe. If you can get close."
-
-"Could they be killed?"
-
-Corrick looked at Rafe. "Aye."
-
-Rafe sat down.
+Outside, iron clanged as the cage door was tried and shut.
 
 ---
 
-Fenn made a mark on his paper.
+They were putting the cage together on firm ground above the camp when she went out. A man was driving a pin through two joined bars.
 
-"Recorder. The tally."
+Corrick stood watching them.
 
-Edda stood and turned to the last pages.
+"Where's it going?" said Edda.
 
-"Since Thaw the Company has recorded four feeding sites in the upper Greywater valley. Two red deer. One mountain goat. One animal too scattered to name. The tracks at each show four dragons, one grown and three young."
+"Hollin."
 
-She turned a page. "Marmot burrows dug out on the upper slopes, numbers uncertain. Reported by Ashbarrow: eleven sheep and one dog on the high grazing, within one week. The Company did not witness either killing."
+"You've found where they wintered."
 
-"Attacks on people?"
+"From the ridge, with the glass, on a clear morning. A cave under a shelf of rock below the north crags. Narrow entrance, deep chamber. Four of them." He tapped the cage frame with his stick. "And she flies now. The dark one. I've watched her cross the high ridges on her own. She goes off hunting without the dam."
 
-"None."
+The hammer drove the pin home, and the joined bars gave a low ring.
 
-Fenn looked at her over the table.
+"You've read the lease," said Corrick.
 
-"Do they come for men?"
+"Yes."
 
-The room went quiet. The rain went on against the glass.
+"Then you know."
 
-"Not once since the breach, Warden," said Edda. "Every record shows them moving away from men. They've never come near the Company camp or a search party. When the Ashbarrow men came out of the hut with lamps, the dam stood and looked at them, and they stopped, and she went."
+"I know the Company has leased a widow's farm and bought forty sheep."
 
-Varro was watching her. Edda kept her eyes on the page.
+"Fenn wrote the ruling," said Corrick. "Varro read it."
 
-"Those are the recorded observations," she said, and sat down.
+He said the next part slowly. "Any holding. Its own stock. Its own ground. In the act. By any means. A net's a means. A cage is a means. One of them comes down among the Company's sheep on the Company's lease, and we take it. Nobody's killed. There's nothing to report to the March."
 
-Rafe's eyes stayed on her for a moment. Then they went back to the Warden.
+"And the sheep are there to bring it down."
+
+"The ruling doesn't say how a holding has to keep its sheep."
+
+Edda looked past him at the coils of rope beside the wagon. They were black and shining, and the smell came across the mud to her.
+
+"That's tarred."
+
+"It rots in a wet summer otherwise."
+
+"She burned through an iron grate."
+
+"She did." Corrick did not look at the rope. "And she's off on the high ridges most days, hunting on her own. The one that comes down to sheep is the big one, and he's never once shown fire. I can't make a net that won't burn, Marr. I can pick the day."
+
+"And the cage? No wagon goes up under those crags."
+
+"The wagon goes as far as the Hollin track. We sled it up from there."
+
+The cage door swung in the wind, and its hinges scraped.
+
+"What do you want from me?" said Edda.
+
+Corrick set both hands on top of his stick.
+
+"I want you on the lease as recorder. Count the sheep morning and night. Mark every loss. If one of the young comes in among them, your book says where it was and what happened. Brisk signs your pages. Your book makes it lawful."
+
+"You want my name on it."
+
+"I want somebody there who knows what she's looking at." His eyes stayed on her. "You've been close to them. You know the dam's walk and the young one's track. You had Ashe's iron in your own hands with that young one's marks on it."
+
+Edda's fingers closed on the book.
+
+"The family's gone thin through the winter," he said. "They have to eat. That young one hunts alone now, and she'll come for easy meat. She's near grown." He shifted his weight off his bad leg.
+
+"And the other way this goes is Ashbarrow. Blades and fire. Your brother's lost sheep and dogs, and he'll kill whatever comes on his ground. He won't wait for a cage. He won't ask which one it is."
+
+"You're using my brother."
+
+"I'm telling you what he'll do."
+
+Behind him the Stonewake men called for another pin and fitted it through the bars.
+
+Edda shut the book.
+
+"No," she said.
+
+His face hardly moved.
+
+"I won't go on the lease. I won't keep your tally. I'll record what happens. That's all I'll do."
+
+He watched her a moment. His thumb moved along the worn place on his stick.
+
+"I'll do it without you, then," he said. "It'll be rougher. For the animal. For the men. For anyone who's close."
+
+He turned to the crew.
+
+Edda stood by the cage a little longer. The door was big enough for a young dragon to walk through with its wings folded.
+
+She left before they hung it.
 
 ---
 
-Fenn read for a long time.
+By evening the camp had gone quiet.
 
-The clerks waited with their pens wet. Varro sat with her hands folded beside her gloves. Rafe's wrapped hand lay on his knee.
+The cage stood finished on the firm ground with its roof bolted on and a lantern burning beside it. One of the Stonewake men sat against a wagon wheel and watched its empty door.
 
-At last the Warden put the papers square.
+Edda tied the tent flap shut.
 
-"The licence of last year was granted for the dam's destruction at Cinderfall. It ran out at midsummer, and I did not renew it, because she had left the mine. That matter is closed."
+She put the Company book and the copied lease to one side and took out the brown book. She turned to the morning of the grate.
 
-He turned to Varro.
+The bearing was there in her own hand.
 
-"Your request for a new licence against the dam outside the mine is refused. Your request to take the young into Company keeping is refused."
+She unwrapped Pell's compass and set it on the table. The needle trembled, and settled.
 
-Varro's fingers did not move.
+She unrolled the field plan.
 
-He turned to Rafe.
+The grate's position was marked with a small cross below the crags. She laid a straight edge on the cross and turned it until it lay along the bearing in the brown book, and drew the line in pencil, lightly.
 
-"The March will not grant any man a general licence to kill dragons. Your request is refused."
+It ran north. Across the steep ground, past the black pine shelf, up to the lower slope under the north crags.
 
-Rafe's jaw set.
+Hollin.
 
-Fenn laid both hands flat on the table.
+She laid the lease beside the plan. Its boundary climbed that same slope. Its strip of rough ground ran up toward the shelf where Corrick had found the cave.
 
-"This is my ruling. Any holding may defend its own stock on its own ground, in the act, by any means it has. Each killing is to be reported to the March. This grants no right to hunt dragons past the bounds of the holding, onto Company ground, or onto another man's land. The March will look into every killing reported."
+She checked the bearing again with the compass. The line held.
 
-The clerks wrote.
+In the brown book, under the date, she wrote: *Hollin leased by the Company. Forty sheep bought as Company stock. Boundary runs to the north crags, on the bearing taken at the grate.*
 
-"And the means, Warden?" said Varro. "The ruling names none."
-
-"It names none. A man defends what is his with what he has to hand. I will not sit in Hearthmere and tell a shepherd which stick to use."
-
-Varro inclined her head.
-
-"Understood," said Rafe.
-
-"Understood," said Varro. "I'll have the ruling in writing, Warden. Signed."
-
-"You shall have it."
+She read it once and closed the book and set the compass on top of it.
 
 ---
 
-The rain was still coming down when they came out onto the steps.
+Rafe would put Ashbarrow's flock on the high grazing as soon as the snow was off it. He had said so on the steps at Hearthmere, in the rain. *We'll sit up with them.*
 
-The Ashbarrow men had already gone down to the square. Varro stopped under the stone arch, and Corrick came out and stood beside her, rubbing the rain out of his beard with the back of his hand.
+Edda took a clean sheet from the writing box and dipped her pen.
 
-Varro spoke without looking at him.
+The first lines came easily. His name. The date. A line about the thaw and the state of the road.
 
-"Then we'll need them on someone's ground."
+Then she wrote:
 
-Edda was three paces behind them. She heard every word.
+*The Company has leased Hollin.*
 
-Corrick said nothing.
+The ink spread a little where the damp had soaked the paper.
 
-"Find me when the Stonewake crew comes," said Varro, and went down the steps into the rain.
+She stopped.
 
-Corrick looked back at Edda. "Come on," he said.
+The morning courier went down past Ashbarrow. Rafe would have it in two days. He would know what forty Company sheep under the north crags meant the moment he read it. And then Ashbarrow men would go up there too, with their blades and their fire, onto ground that was the Company's now, where the Company's men would already be waiting.
 
----
+Her pen stayed over the paper. A dark bead of ink gathered on the nib and hung there.
 
-Rafe was at the hitching rail by the apple carts, tightening his girth, with the Ashbarrow men round him. One had a coil of rope on his saddle. Another had a long pole strapped along his horse's flank.
+It fell, and struck the last word, and began to spread.
 
-He saw her coming and pulled the strap tight.
+She watched the black run out through the letters until *Hollin* was gone and only *The Company has leased* was left.
 
-"The ruling's what we needed," he said.
+Then she lifted the sheet by one corner and held it to the lamp. The flame took the bottom edge and climbed. She turned it so the fire went up through the ink, and dropped the last of it in the tin dish and pressed the ash flat with the end of her pen.
 
-"You wanted more."
+She took a second sheet. His name. The date. The thaw, and the state of the road, and a line asking after the lambing.
 
-"I wanted the ground. I've got it." He put his boot in the stirrup. "We're putting the whole flock up on the high grazing next week."
+She folded it and sealed it and wrote *Ashbarrow* on the outside.
 
-"All of it?"
+It said nothing at all.
 
-"All of it. Men with it day and night. Every rise watched. Every wall manned."
+In the gray before dawn the courier was already mounted at the mule lines. Edda put the letter in his hand.
 
-"They've been there, Rafe."
+"Anything I should tell them?"
 
-"I know where they've been." He swung up into the saddle, and the rain ran off his hat brim, and the white line along his jaw showed under it. "That's why we're going."
-
-"Rafe."
-
-He gathered the reins and looked down at her.
-
-"We'll sit up with them," he said.
+Edda said, "No."

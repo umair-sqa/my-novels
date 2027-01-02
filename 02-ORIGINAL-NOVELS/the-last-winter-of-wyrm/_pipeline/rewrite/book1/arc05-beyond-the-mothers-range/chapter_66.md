@@ -1,199 +1,253 @@
-# Chapter 66: The Clearance
+# Chapter 66: The Old Gallery
 
-*Hollin, under the north crags. Fall, CR 619.*
+*The Greywater valley and the old mountain. Longcold, CR 618.*
 
-The lights came back down from the crags a little before midnight.
+The first bright time after the bird cliffs, Mother lay up under a slab of rock on the valley side and did not move until dark.
 
-Edda watched them from the open end of the Hollin camp, where the track widened beside the sheep pen. The wind came off the slope with wet grass in it, and tar from the new timber, and the warm stink of forty sheep packed against a stone wall.
+The slab leaned against the hill like a roof. Under it there was room for the three of them pressed together, and dry earth, and the smell of some old animal that had used it before. Mother lay along the back with her bad shoulder against the earth. Wisp lay in the curve of her neck. Kesh lay at the open side, where she could see out.
 
-Three lights came first, swinging low. A fourth hung higher among the rocks, stopped, and came on.
+Below them the valley went down in long slopes of brown grass to the river. Beyond it the old mountain stood up dark into the clouds.
 
-Below the pen, Dace Holloway stood among the tethering stakes with his thumbs hooked in his belt. The new pack had come up from Stonewake that afternoon in two covered carts. They were bigger than the dogs he had buried, deep in the chest, dark-coated, and their eyes threw back the firelight green whenever they lifted their heads toward the crags.
-
-One of them stood and strained at its chain.
-
-"Down," said Holloway, and it went down.
+Mother watched it all through the bright time. At dusk she got up and they went on.
 
 ---
 
-Corrick came off the slope first, leaning on his stick. Hask followed with one hand pressed flat to his side, where the rope had crushed his ribs against the wall at the net. Behind them two hounds walked with their tongues out and their coats black with dew, and a guard with a lantern brought up the rear.
-
-Varro came out of the command tent before they reached the pen.
-
-"Well?"
-
-"Found the mouth." Corrick stopped and breathed. "Under a shelf below the north crags. Narrow. No wider than a cart. Goes back deep."
-
-"You saw them?"
-
-"Heard them. Close enough to hear one turn over in its sleep." He tapped the stick once on the ground. "Three. One big and slow. Two lighter. The big one breathes like a bellows with a split in it."
-
-"And the dogs?"
-
-"Took the scent at the last stones and wanted to go in. I brought them off."
-
-Hask lowered himself onto an upturned bucket. "Two paths up," he said. "One along the west face, open the whole way. One under the shelf, through broken rock. They meet on the ledge in front of the mouth."
-
-Varro looked past them to the frame standing on its sled at the head of the track. Corvin Ashe was bent over it with a lantern hung from one of its arms, running his thumb along a cord.
-
-"Ashe."
-
-He straightened.
-
-"From the bend above the pen," said Varro, "can you cover the open slope under the crags?"
-
-"Most of it. The shelf hides the mouth." He wiped the awl on his apron. "Anything that comes out and runs, I'll see."
-
-"Holloway?"
-
-"Six on the west path. Four under the shelf. That's all ten. I'll be with the west six." Holloway did not look up from the dogs. "These have worked the Stonewake cuts. They'll hold a line."
-
-Corrick said nothing. He looked at the dogs for a while, and then at the crags.
-
-"Command tent," said Varro. "All of you. Marr, bring the book."
+In the dim times they crossed the open slopes at Mother's pace, with Wisp ahead finding the way. In the bright times they lay up under ledges, in gullies, once in a thicket of thorn that scraped Kesh raw. Every bright time the barking animals came, noses on the ground, humans walking behind them.
 
 ---
 
-The command tent stood against the widow's byre, where the east wall had fallen and the Company had roofed the gap with canvas. Inside, two planks on two barrels made a table. A lantern hung over it, its glass browned with soot, and the field plan lay under it with its corners held down by a knife, Pell's brass compass, and a broken pick head.
+Mother could not hunt.
 
-It was past midnight. The canvas breathed in and out with the wind.
+She tried once, on the third dim time. A tall old grazer stood alone in a hollow below them. Mother went down at it from above, low, the way she always had.
 
-Edda stood at the end of the table with the Company book open and the ink stone warming in her hand.
+When Kesh came down to her, Mother pushed her away.
 
-Brisk came in last, with his leather case.
+*Go.*
 
-He took out the lease, not the old licence, and laid it beside the field plan. Then he took out the copy of Fenn's ruling with the March seal on it, and laid that above them both. He smoothed each one flat with the side of his hand.
+Each time she brought the meat back and laid it by Mother's head.
 
-"Factor," he said, "before anything goes into the book."
-
-Varro waited.
-
-Brisk put one finger on the schedule of the lease and the other on the field plan, and moved them together up the slope. Hollin's boundary ran from the lower stream, past the hut and the pen, up the broken ground toward the crags.
-
-Near the top it met a row of three marker stones drawn as small black triangles. Corrick's pencil cross sat between the middle stone and the eastern one.
-
-"The cave mouth is on the line itself," said Brisk. "Right on it. The ground behind the mouth runs back into the crags, and the crags are March land."
-
-"The lease includes its boundary."
-
-"The lease includes the ground in its schedule. A boundary is where one man's ground stops." He tapped the sealed copy. "And the ruling is narrow. A holding may defend its own stock, on its own ground, in the act. In the act, Factor. When there is a dragon in the pen."
-
-"Forty sheep sit under that cave."
-
-"And none of them is being attacked tonight."
-
-Varro took off her gloves.
-
-She laid them on the plank side by side, fingers pointing the same way, and set her hands flat beside them.
-
-"Lieutenant. At midsummer they came down on this pen and burned a Company net, broke a man's ribs and threw another over a wall. They have taken sheep from three holdings. They will come again. The Company will not sit in the dark and wait for it."
-
-"Then the Company may ask the Warden for a licence."
-
-"The Warden has refused one."
-
-"Yes," said Brisk. "He has."
-
-The canvas moved. Outside, a dog whined and was quieted.
-
-Ashe cleared his throat. "If it helps the law, I can't promise which one I'd hit, in smoke, at that range."
-
-Nobody answered him.
-
-Brisk took his pen from the case, uncapped it, and turned to Edda.
-
-"Recorder. A separate entry, before the order. In my words."
-
-Edda dipped her pen.
-
-"The cave above Hollin lies on the northern boundary of the leased ground," said Brisk, slowly, so she could keep up. "At the hour of this order no attack on Company stock is in progress.
-
-An operation to drive or kill dragons at the cave is a clearance. It is no defense of stock under the ruling of the Warden at Hearthmere. Any killing above the pen is outside that ruling. The March's officer attends as witness only, and has so stated."
-
-He waited until her pen stopped. Then he leaned over and read it, and signed under it.
-
-Varro read it upside down.
-
-"Then write it, Lieutenant," she said. "After. You have written it now, and you will write it again after, and the Warden will read both." She picked up her gloves. "Marr. The order."
-
-Edda turned the page.
-
-"Clearance of the cave above Hollin at first light," said Varro. "Smoke at the mouth. Hounds on both paths under the dog master. The springald at the bend above the pen under the wardsmith. Corrick to guide. Officers present. Equipment as listed."
-
-Edda wrote it. Her hand made the same small upright letters it made for feed accounts and rope receipts. She wrote the hour. She wrote each name.
-
-When she was done, Varro signed, and drew her gloves on, one finger at a time.
+Mother ate first, a little. Then she pushed the rest to Wisp. Kesh ate what was left, if there was anything left.
 
 ---
 
-The tent emptied. Holloway went out calling for his handlers, and Ashe went back to his frame. Brisk put the sealed copy and the lease back in their case and buckled the strap.
+On the fifth dim time, the snow came.
 
-At the flap he stopped.
+It came without wind, small and dry, and lay on everything. On the grass. On the rocks. On Mother's back as she walked.
 
-"Miss Marr. If the men go past the mouth into the crags, write where. And keep the start of this apart from whatever happens after it. Two entries, two times."
+Their tracks went down it in a long dark line through the white. Mother's, big and dragging, with the drag mark of her torn wing beside them. Wisp's, small and crooked. Her own. The line ran all the way down the slope and across the valley floor.
 
-"Yes, Lieutenant."
+Mother looked at the tracks too. Then she turned toward the river and the old mountain beyond it, and went down toward the water.
 
-He went out.
-
-Corrick was still at the table. He stood with both hands on his stick and his eyes on the pencil cross between the marker stones.
-
-"Get an hour's sleep, recorder," he said. "They'll want you on the track before light."
-
-He limped out into the dark.
-
-Edda sat down on the bench.
-
-The lantern hissed over the plan. She took the brown book out of her coat and opened it on her knee, under the edge of the table, where the light fell yellow across the page. Her spring entry was there in her own cramped hand. *Hollin leased by the Company. Forty sheep bought as Company stock. Boundary runs to the north crags, on the bearing taken at the grate.*
-
-Under it the page was empty.
-
-She thought of the other sheet. Rafe's name at the top, and the thaw, and the road. *The Company has leased Hollin.* The ink drop spreading over the last word. The corner of the paper catching in the lamp flame, and the black running up through the letters, and the ash pressed flat in the tin dish with the end of her pen.
-
-The courier had carried the other letter down past Ashbarrow at dawn. Rafe would have read about the weather. He would have asked after the lambing in his reply. He had.
-
-Outside, a dog barked once, and another answered from the far side of the pen.
-
-She wrote the date, and the hour, and: *Clearance ordered. Cave on the line.*
-
-She closed the book and put it back against her ribs.
+The snow had taken their hiding. The river was the only place the line would break.
 
 ---
 
-The camp was moving again long before the gray came.
+The river ran fast and loud. Snow fell into it and was gone.
 
-Edda stood at the bend in the track above the pen with the Company book under her arm and her bad ankle stiff from the cold. Frost had come down in the night. It lay white on the pen wall and on the sheep's backs, and her breath hung in front of her face.
+There was one place where the bed spread out wide and shallow, and the water broke white over stones. Mother went to it as if she had always known where it was. She stood on the bank with the snow settling on her crest and smelled the water a long time.
 
-The springald sat on its sled across the track. Four men had dragged it up the last pitch by lantern light, and they leaned on its runners now with their chests heaving. Its two thick arms stood out to either side, drawn back and lashed. A bolt as long as a man's arm lay in the trough, its iron head wrapped in a strip of oiled cloth.
+Mother went in.
 
-Ashe unwrapped it.
+The water came up her legs and pulled. She leaned against it and went on. It came up to her chest. The current pushed against her bad side and turned her, and she set her feet and turned back.
 
-Edda heard it before she saw it. A thin note, high and steady, the sound she had last heard in a tent with the lamp burning down.
+Wisp stood on the bank, her crooked forefoot lifted out of the cold.
 
-"Mark the sled," said Ashe without looking round. "The bend above the pen. Forty paces under the open slope."
+Mother stopped and looked back at her.
 
-She marked it.
+Wisp jumped. She landed on the rocks at the water and went out along them and leaped again, short, and came down on Mother's back and dug her claws in behind the crest.
 
-Holloway's handlers went past her up the track in two files, the dogs on short leads, their nails scraping on the frozen stones. The dogs did not bark now. They pulled with their heads high and their mouths shut, toward the crags.
+Mother went on with Wisp on her back.
 
-Brisk stood a little apart on the bank, at the first of the old marker stones, with his case under his arm. He did not come closer to the sled.
+Kesh opened her wings and went up off the bank into the snow.
 
-Varro came up the track with the field plan folded in her hand.
+---
 
-"Recorder. The start."
+From above, the river was a pale line, and Mother was a dark shape low in it with the water piling white against her.
 
-Edda looked at the sky.
+The reeds. The trees behind them. The snow falling between the trunks.
 
-The eastern ridge had gone from black to iron gray. The crags above the pen were still dark, all one shape, with no shelf and no mouth to be seen in them.
+Then light.
 
-Somewhere up there the wind was coming out of a crack in the rock and bringing down the smell of cold stone and something older under it, thick and close, like the inside of a tent where animals had slept.
+A fire-cage opened behind the reeds, and another beside it, and another, a line of them coming open all at once. Barking burst out under the trees. Humans stood up out of the reeds where they had lain with the snow on their backs.
 
-She wrote the time.
+Mother was in the middle of the river.
 
-Two handcarts went past her, pushed by Corrick's men. Clay pots rode in them packed in straw, a dozen to a cart, their lids sealed with pitch. Hask walked beside the first cart with a hooded lantern and a coil of fuse cord over his shoulder.
+She stopped. The water roared round her. On her back, Wisp opened her mouth.
 
-At the top of the track the carts stopped. The men lifted the pots out one at a time and slung them two to a pole, and started up the broken ground toward the shelf.
+---
 
-A spark showed at Hask's lantern.
+She came down along the bank, low, just above the reeds. The fire-cages swung toward her and their light went over her wings.
 
-The first smoke pots went up the slope in the gray before dawn, trailing thin white threads behind them into the still air.
+She hit the first human she came to with her hind feet and knocked it flat. She went on along the line and came back, and as she came she opened her jaws, and the heat came up out of her.
+
+She breathed it out over the reeds.
+
+The reeds were wet and did not burn. But the fire went over them in a bright sheet, and the snow hissed, and the humans threw themselves down. The barking animals broke away with their lines dragging. A fire-cage fell into the water and went out.
+
+She came round again over the river and looked down.
+
+Mother was moving. She came on through the deepest water, bent against the current, with Wisp flat on her back. She came into the shallows on the far side, downstream of the humans, and dragged herself up out of the river with water pouring off her.
+
+A barking animal came at Mother along the bank, alone, its line gone.
+
+Kesh came down between them.
+
+She landed with her wings still open and struck it across the head, and it went over sideways into the water and was carried away kicking. It came up far downstream on a gravel bar, shook itself, and did not come back.
+
+Then the human with the crook came along the bank.
+
+It came quickly, with its own quiet animals running ahead of it. It had a fire-cage in one hand and the crook in the other. It stopped where the snow was trampled, a few lengths from Kesh, and held the light up.
+
+It looked at her. It looked past her, at Mother going up the bank into the trees with Wisp sliding off her back.
+
+It did not come on. The human with the crook had seen them clear. It had not called the others on.
+
+Kesh turned and went after Mother.
+
+---
+
+They climbed the old mountain in the snow, in the last of the dark.
+
+The slope above the river was steep and broken and white. Mother went up it in short pulls, stopping, going on. Her left foreleg dragged now. She left blood on the snow. Wisp went ahead of her. Kesh came behind, looking back.
+
+Far below, the fire-cages moved along the riverbank, small and yellow.
+
+They stayed on the far side of the water.
+
+The gray came. The snow stopped. The mountain stood up over them, and there were the rocks Kesh knew, the long rift low down on the face, the great crag high above it.
+
+Below it, on the slope, the iron bars lay where they had fallen when Kesh broke them, half sunk in the snow, bent and blackened.
+
+Mother passed them without looking.
+
+She went up the last of the slope to the hole and put her head into it, and the cold breath of the deep came out over her face.
+
+Wisp went in after her. Kesh stood a moment longer, looking back down the mountain.
+
+The valley lay white. Their tracks went down through it in a long dark line to the river.
+
+---
+
+Mother went ahead, slowly, her body filling the crack. Twice she stopped, and Kesh heard her breathing below, loud and uneven against the stone. Twice she went on.
+
+They came through the squeeze where the slab had once lain across Wisp's foot. The slab was gone. Kesh's flame had cracked the rock round it, and Mother had broken it out, the dim time they climbed out.
+
+The cold came up off the stone, cold that had never seen the sun. It came with the sound of water dripping, far off, and the faint wet breath of the black water, and under all of that the oldest smell Kesh knew.
+
+Warm stone. Old scales. Bones. The black water, and the cracked shells in the dust where she had come out into the world.
+
+Mother lay down on the old stone and did not get up again that night. Kesh lay where she could smell the chimney and the dark beyond it, and listened to the mountain.
+
+---
+
+They went down into the deep of the old mountain.
+
+The chimney let them out onto the old ledge above the black water, and Kesh stopped there with her claws on the stone.
+
+The deep smelled wrong.
+
+Old stone lay under everything, damp and cold, the smell she had known before she knew anything else. But other smells cut across it. Burned oil from fire-cages. Iron that had been hot. Human sweat soaked into wood. And dust, fresh dust, pale and dry, the smell of rock broken open where no water had ever touched it.
+
+Mother lowered her muzzle and smelled the ledge.
+
+*Close.* Mother's call, low.
+
+Wisp went under her belly. Kesh came behind. They went along the ledge toward the galleries.
+
+---
+
+The first gallery had been made wider.
+
+Mother passed it without stopping.
+
+At the next bend the passage opened over the black water, and there was the thing across it.
+
+Two long timbers lay across the gap from one ledge to the other, with planks laid over them and ropes running along both sides, tied to iron rings driven into the rock. It sagged in the middle. When the cold air moved up from the water, it creaked.
+
+Mother touched Kesh with her muzzle and turned her away.
+
+---
+
+They found the old gallery after many turns, deeper, where the humans' cuts did not go.
+
+Its roof went up out of sight. Water had worn shallow channels down its walls. At the deep end, a seam of warm rock ran through the wall from somewhere much deeper in the mountain, and the stone round it was always warm to lie on.
+
+The hollow under the warm seam. The floor worn smooth by Mother's body over more sleeps than Kesh could count. In the dust at the far wall, the old shell pieces, gray now and thin as dead leaves.
+
+Mother went across the gallery and lay down in the hollow with a long breath. Her left foreleg went out stiff in front of her. The old seam on her shoulder was black with dried blood.
+
+Wisp turned once and lay down against Mother.
+
+Kesh walked the gallery from end to end, smelling it. Then she came and lay down against Mother's side on the warm stone.
+
+The mountain made its sounds round them. Water dripping into pools far off. A tick in the rock overhead. Once, very deep, a low sound that came up through the floor and went away again.
+
+Mother slept.
+
+---
+
+She heard them in a crack high in the gallery wall, a dry rustle and then their thin quick cries, too high to be anything but a prickle in her ears.
+
+Wisp was on a shelf below, crouched flat. A bat came close past her and she struck it down with her good forefoot and caught it before it hit the floor.
+
+They carried them to Mother.
+
+Mother opened one eye and took Kesh's bat, and ate it, and took Wisp's. Then she settled again.
+
+---
+
+The black water was colder than Kesh remembered.
+
+She went down to it on the next waking, by the ledge path that sloped to the water, where the rock was always wet. Wisp came behind her, close to the wall.
+
+Something moved in it. A pale shape, long and narrow, with no color in it at all, turning slowly under the water a little below her nose. It had no eyes she could see.
+
+Water burst up over the ledge. Her jaws closed on nothing. The pale thing was gone.
+
+She waited. Another came, slow, along the rock where it went down under the water. She did not strike this time. She waited until it had come all the way to her, and then she put her muzzle in fast and closed her teeth, and came up with it twisting.
+
+It was cold and soft and tasted of the deep.
+
+Wisp lay flat on the rock beside her and watched. When the next one came along, she let it pass under her and then reached down with her crooked forefoot and hooked it out onto the ledge.
+
+They hunted until the water went still. They carried what they had up to the gallery.
+
+Mother ate. Then she got up, and walked once round the gallery on all four feet, slowly, and lay down again.
+
+---
+
+Kesh learned the deep again. She learned it differently now. She went where she had never been allowed to go when she was small, up the cracks and along the high ledges and out over the black water on her wings, low, in the cold air that rose off it.
+
+She found more bat cracks. She found the shallow pockets at the water where the pale things gathered thickest.
+
+Wisp came with her where the way was wide, and went ahead where it was narrow, and twice found holes that Kesh could not get into and came with something held in her forefeet.
+
+Mother's wound stopped bleeding. The black seam dried, and then the edges of it began to pull together.
+
+---
+
+Kesh followed the newest cut on a waking when Mother slept and Wisp was curled against her.
+
+Kesh knew it. Stone points came down from the roof in rows, pale and wet, some short, some so long they nearly touched the floor. Pools lay between them, flat and still. When she was small she had come here with Mother and Rook and Wisp and lain in the pools in the hottest bright times, when even the deep was warm.
+
+She turned and went to the warm gallery.
+
+---
+
+Mother was standing when she came in.
+
+Her nostrils went wide. She looked past Kesh, at the gallery opening.
+
+---
+
+Wisp went still. Mother did not move, but her eyes were open.
+
+Kesh got up and went to the gallery opening.
+
+From there, the passage went down in its long turns toward the crossing. She could not see it. But the cold air came up from the black water, and it carried rope and wet timber, and under them, thin and fresh, the smell of burning oil.
+
+She went down the passage, quietly, keeping to the wall, to the last turn above the water. There was a crack in the rock there, low, that looked down on the crossing from above.
+
+She put her eye to it.
+
+Far below, a light was moving out along the timbers over the black water.

@@ -1,213 +1,197 @@
-# Chapter 44: Two Winters
+# Chapter 44: Breach
 
-*Cinderfall Wild Dungeon, from the deep gallery to the old pool bed. Longcold, CR 615, to Thaw, CR 617.*
+*Cinderfall Wild Dungeon, the deep gallery. Thaw, CR 616.*
 
-The timbers across the black water creaked under the humans' feet.
+The orange light trembled in the crack above the long passage.
 
-Kesh watched it from a crack above the black water in the first cold of Longcold. The humans had stretched thick ropes from bank to bank and laid new timber across them, and the wood smelled of sap and tar and iron, and every time a boot crossed it, it shifted and complained. Their lamps threw pale shaking shapes on the water below.
+Kesh crouched behind Mother with dust settling along her scales and the floor still shivering from the last blow. Through the crack came the smell of fresh-cut rock, oil, sweat, and human skin.
 
-There were more humans now. Their fire-cages burned in the room of hanging teeth every bright time, on the shelves and along the stream, and their light crawled over the stone points overhead. The bats had gone deeper. Their old roosts hung empty, marked only by droppings and the sour smell of wings.
+Mother turned from the passage opening and went across the gallery, slow and heavy, pushing the young ahead of her. Kesh went. Rook limped close behind. Wisp ran along the wall and dropped to the floor on the far side.
 
-The hammering had become part of the mountain. It came from the long passage now, from somewhere between the black water and the deep, where the humans were cutting into the stone toward them. A ring, a pause, a ring. Sometimes it went on through a whole sleep.
+The cold crack lay past the old hollow where they had slept when they were small. A thin stream of air came from the mountain. Mother pressed the three of them against the wall beside it.
 
-The grazers were gone from the upper dark. Mother hunted farther every time and came back with small things. A fish. The pale body of some blind creature from a far crack. The hunger stayed.
+*Stay.*
 
-Rook could run again, but his foreleg stayed stiff, and when he turned quickly his short hind leg tripped him. He had grown broad through the chest and neck, and his jaws broke bones that used to turn his teeth.
+Then she lay down on the stone in front of them.
 
-Wisp had grown long, and stayed narrow, and used the walls wherever she could. Kesh was heavier. When she beat her wings now, the dust went skidding across the floor. She still could not rise.
+Her belly went flat to the floor. Her legs folded under her, and her head sank low between her shoulders, and she went still.
 
-One night Mother came back with a smell Kesh had never tasted. Warm flesh. Thick hide. Old sweat and dry grass, and the stink of humans all through it. Her jaws were wet with blood, and she lay down by the wall and slept.
+Kesh knew that shape. Mother had held it beside the pool long ago, with the steam drifting over her and her muzzle on her forelimbs, before the plated swimmer came up for Rook. Nothing had moved on her then but her nostrils. Then she had been in the water.
 
-The next time she went up, Kesh followed.
+The gallery held that same stillness now.
 
----
+Kesh lay down beside Rook. His stiff foreleg stuck out along the stone, slower than the men would be. She stayed where Mother had put her. Wisp went up into a narrow crack above them until only her eyes showed.
 
-Mother had found the humans' big animals.
+Beyond the passage, the humans struck again.
 
-They were in the old pool bed, behind wooden rails, where the swimmer used to lie. Kesh heard them before she saw them, shifting in the dark, hooves knocking on stone, breath coming in wet snorts.
+A deep crack ran through the stone. A piece broke from above the opening and shattered on the floor. More blows followed. A hammer, a pause, a scrape, a hammer. The orange line widened, and a human shadow passed across it, and something scraped and fell.
 
-They smelled of hay and leather and dung, and they were the animals that had come up the beaten track on the slope, the ones Mother had dragged down the straight passage the night of the camp.
+The blows went on.
 
-A few lamps burned near the rails. One human sat on a stool beside a stack of feed with a horn at his belt. His head kept dipping toward his chest.
+Then one end of the crack split, and a slab shifted outward and hung, and dropped. The shock rolled through the floor under Kesh. Dust filled the air so thick that the opening was gone in it.
 
-Mother waited for the dimmest time.
+One more blow, and the stone gave.
 
-Kesh followed her up the long passage with her body pressed to the wall. Mother went low, her belly almost on the stone, from one shadow to the next between the lamps.
-
-At the black water she did not go onto the humans' wood. She went under it, into the stream, with only her head above the surface, and climbed out on the far bank without a sound. Kesh watched from a crack by the water.
-
-One of the animals stamped. The guard shifted on his stool.
-
-Mother went up the old channel to the pool bed and put her shoulders against the rails between two posts, and leaned. One rail cracked. Another lifted out of its socket.
-
-The animals crowded together. The guard's head came up.
-
-Mother went in.
-
-She reached the nearest one before it could turn and closed her jaws across its neck. It kicked once and hit the rails and went down under her weight. She bit harder, and the sound it was making ended in a wet crack.
-
-The others screamed and battered the rails. A lamp fell and rolled. The guard was on his feet, and the horn went to his mouth, and a harsh note split the chamber.
-
-Mother took the dead animal by the neck and backed out through the broken rails with it. Voices answered the horn from beyond the lamps. Feet came running. She did not turn.
-
-She dragged it down the old channel and across the black water and into the long passage, its body bumping and sliding on the stone, and Kesh went behind her in the dark, and the shouting grew loud and then thin behind them.
-
-She dragged it all the way to the deep gallery.
-
-There was more meat on it than they had eaten in many sleeps. Rook dragged a leg bone into a corner and cracked it. Wisp pulled off the soft parts and carried them up to her shelf. Kesh ate until her belly pressed the floor, and slept with the taste of it, and woke and ate again. Mother ate last.
-
-For many sleeps, nobody was hungry.
+A hole opened through the wall, and lamplight poured into the deep.
 
 ---
 
-The humans answered.
+Humans came through.
 
-By Highsun there were more lamps in the old pool bed, and higher rails, and the big animals were gone. Their tracks led away up a passage the family could not use.
+Four men with picks and short iron bars. A man behind them with a lamp hung high on a long pole, so that its light swung out across the floor and up the walls. Last came a boy, carrying a box hugged close. He smelled of ink, stone dust, and the bitter oil of the humans' scratched stones.
 
-A second line of the humming stones had been laid across the pool bed, low along the ground. Mother tested it once with the edge of her jaw, and the sting threw her back, and the air filled with the smell of burned scale. She did not try it again.
+They stopped just inside the hole.
 
-She went up less often after that, and brought back less. She rested longer between hunts.
+Their voices went quick and high. One pointed at the ridged black floor. Another lifted his lamp toward the orange seams running through the walls, some thin as a claw, some as wide as a pick-head. The man with the pole raised it higher, and the light reached the roof, and the seams glowed all over the dark.
 
-So the young learned to hunt closer to the humans.
+Kesh watched their faces from the shadow. They had never seen it before, any of them.
 
-Kesh found the humans' food by following a smell up a side passage off the long one. It was a small chamber shut behind a wall of planks, with cloth bundles stacked against one wall and a round wooden thing under a shelf. Nobody was there, though a lamp had burned not long before. She pushed the planks with her shoulder, and they swung inward.
+They came onto the floor. Their boots scraped on the ridges.
 
-The bundles smelled of dry seed and old cloth. She bit one open, and pale hard pieces spilled across the floor. She swallowed some, and they stuck in her throat.
+One of them crouched at the old hollow and moved his lamp over the place where the family used to sleep. Bones lay scattered in it, dry and old. Grazers. Small things Mother had brought.
 
-Then she smelled the round wooden thing.
+A few with the marks of small teeth. He picked one up and turned it and called to the others, and another came and bent over it with him, and their voices got louder.
 
-The lid sat loose. She pushed it off. Inside was a bundle wrapped in cloth, and under the cloth, flat dark rounds that smelled sweet.
+The boy set his box down near the hole. He opened it and took out small scratched stones, and knelt, and began laying them in a curve across the floor. One touched another. A low hum went between them, into Kesh's teeth.
 
-The taste came back before she had it in her mouth. The crumb at the foot of the gallery wall. The round brown thing on the rim of the empty bowl. The small one, sitting against the rock in the green dark, holding it out.
+The humans spread out. One walked toward the far wall, where the stone rose in ridges. One went toward the side passage that led deeper still. The man with the lamp stood in the middle of the floor with his face turned up to the seams.
 
-Kesh tore the cloth apart and ate.
+Mother did not move.
 
-She ate in great mouthfuls. It went soft against her teeth and filled her mouth with the old sweetness. She pulled out another round, and another. She licked the cloth and pushed her head into the wooden thing for the crumbs.
+The boy laid another stone, and another. The curve reached only a little way across the floor. The hum grew with each one.
 
-Her belly went tight. She kept eating.
+The nearest man had turned from the hole now. His lamp was low, and he was bent over the old hollow.
 
-When she stopped, she could hardly move. She lay beside the wooden thing with her head on the floor, breathing through her mouth, and the sweetness turned heavy inside her. She tried to stand, and her belly heaved, and it all came back up onto the stone in a thick mass.
+The humans were well out on the open floor. The four with picks were far apart. The boy was bent over his stones.
 
-Wisp found her there, and smelled the mess, and took one small piece from the floor.
+Mother's crest rose.
 
-Kesh snapped at her. Wisp went up the wall.
-
-Kesh lay by the wooden thing until the cramps eased. All the way back down to the deep gallery the taste stayed under the sourness in her mouth.
+Her claws found the floor.
 
 ---
 
-In Fall, the goat was in the room of hanging teeth, in a cage.
+She came low and fast from the shadow.
 
-Its smell came down the passage alive. Short quick breaths. Hooves scraping. A thin bleat, over and over.
+The nearest man heard her claws too late. He was still turning when her jaws reached him. She took him across the middle at a run and carried him off his feet, and his pick flew free and rang on the stone, and she came down on top of him and drove on.
 
-The cage was iron bars on every side and over the top, set on the floor among the stone teeth. One side of it had been lifted and propped open with a stick of wood. The goat stood inside, tied by the neck to a ring in the floor, close enough to reach from the opening.
+Her tail swept across the floor.
 
-Kesh smelled the human before she saw the iron.
+It caught a second man at the hip and threw him sideways into the gallery wall. He hit the stone with a dull crack and slid down it. His lamp rolled away, spinning orange light across the ridges.
 
-Grease. Smoke. Iron. The smell from the high slope, the net, the broken pole. It was all over the bars and the rope and the stones around them.
+A crossbow snapped.
 
-Wisp went for the goat. Her head was low and her claws were quick on the stone, and she was over a fallen rock and at the open side before Kesh reached her.
+The bolt struck Mother's shoulder and skipped off her scales and hit the floor beyond her, leaving a small bright scar on the stone.
 
-Kesh hit her with her shoulder and knocked her into the wall.
+The humans were shouting. One ran for the hole. Another tripped over the scattered tools and went down. The man with the pole swung it at Mother's face, and then dropped it and ran.
+
+The boy stood frozen beside his box.
+
+Mother bit down once more on the man under her, and he stopped moving. She rose off him.
+
+They were all running now. One reached the hole and squeezed through. Another followed and struck the broken stone as he went. The boy stumbled away, and his box tipped, and the scratched stones spilled across the floor.
+
+They rolled everywhere. Each one hummed as it went, the sound breaking into separate notes and joining again wherever two of them touched. One rolled under Mother's foreleg. One spun across a ridge toward Kesh and stopped, humming, a body length from her nose.
+
+Two men had the one from the wall by his arms. He hung between them, boots trailing over the ridges, and they hauled him into the hole ahead of them. A third man grabbed the boy by the coat and dragged him after, and the boy's head struck the broken rim of the hole as he went through.
+
+Mother turned.
+
+*Stay.*
+
+Kesh stayed.
+
+Rook did not.
+
+He went past her in heavy strides, his stiff foreleg landing hard, and he did not slow. A man was crawling into the hole. Rook caught the coat in his jaws and pulled, and the man came onto the stone and kicked and struck Rook's muzzle, and the cloth tore.
+
+Mother made a hard sound.
 
 *Back.*
 
-Wisp twisted round with her jaws open. Kesh stood between her and the cage. She looked at the bars, and the stick holding up the open side, and the goat just past it.
+Rook let go.
 
-Rook came up behind them. He smelled the goat and went past Kesh with his stiff foreleg knocking the stone.
-
-*Back.*
-
-His jaws parted. He stepped over the threshold.
-
-The open side dropped.
-
-Iron hit stone with a crash that rang off every hanging tooth in the room. The stick split under it. Rook threw himself sideways into the bars, and the goat screamed and slammed against the far side. He hit the bars again, and the whole cage slid across the floor, one corner grinding over the stone. He bit the iron. He drove his head into the fallen side. It held.
-
-Kesh struck the bars with her foreclaws. They did not move.
-
-Mother came up from the passage.
-
-Far off, toward the humans' side, a voice shouted. Another answered it. Lamplight began to swing along the walls of the passage beyond the room.
-
-Mother smelled the grease on the iron and put her head down and bit the nearest bar and pulled. It rang. Rook shoved from inside, and the cage rocked. Mother changed her grip and took two bars together in her jaws.
-
-The muscles rose along her neck and shoulders. The iron bent a little, and stopped. She pulled harder. The bars scraped against each other, and a thin line of blood ran from the corner of her mouth.
-
-She let go and took a new hold and pulled again.
-
-The iron groaned. A gap opened between two bars. Mother set one forefoot against the cage and wrenched, and the gap widened, and blood ran over her teeth.
-
-Rook forced his head through. His shoulders caught. He twisted and scraped the scales off his side, and Mother pulled again, and he shoved with his hind legs and dragged himself out and rolled onto the floor.
-
-The goat stayed inside, shaking against the far bars.
-
-Mother stood over Rook with her blood dripping onto his back. Then she turned and pushed him toward the dark passage, away from the swinging light, and they went, and left the goat in its cage with the side shut and two bars bent outward.
-
-When Kesh went back at the next dim time, the cage was gone. Drag marks ran across the floor of the room of hanging teeth toward the humans' side, and the goat smell went with them and stopped at a line of scratched stones she would not cross.
+The man scrambled into the hole and was gone, and left a strip of cloth hanging in Rook's jaws. Rook stood with the cloth still hanging and his stiff foreleg shaking under him.
 
 ---
 
-The second Longcold came into the mountain.
+The last of them went through. The boy's feet scraped on the rock as he was dragged out. The lamplight in the hole narrowed as something moved across it, and the humans began shouting on the other side.
 
-The cold air from the chimney grew thin. The grate above still hummed. The humans' lamps burned through the bright time now, and the hammering went on into the dim time and the dark.
+Then the hole filled with wood.
 
-Kesh grew. When she stood beside Mother now, her crest came up to Mother's shoulder. Her body had stretched longer, and her wings had thickened along the bones, and when she beat them in the gallery the dust went up off the far wall.
+A timber struck the rim of it. Another was shoved in from beyond. Their voices ran over each other, and the wood scraped and jammed against the broken stone, a third length, a fourth.
 
-The heat in her throat changed.
+Mother went to it.
 
-At first it had come only after she ran. Now it stayed. Her breath warmed the stone where she slept. Sometimes she woke with her jaws open and a bitter taste at the back of her mouth.
+She lowered her muzzle and smelled the new-cut timber, and the sweat and grease of the humans on it, and beyond it, sweat and blood. She took the nearest timber in her jaws and pulled. It shifted. Something struck it from the far side and drove it in.
 
-One sleep, she coughed, and a thin stream of smoke came out of her nostrils.
+She braced her forefeet and pulled again, and it came free with a crack, and she flung it across the floor.
 
-It curled in front of her muzzle and faded into the dark. She lifted her head and breathed in after it, and it smelled like the passage full of burning hounds.
+Then the hum rose.
 
-Rook backed away.
+A new line of stones had been set beyond the opening. Its sound came through the broken rock and up out of the floor and climbed Kesh's legs, stronger than the scattered stones near the box, far stronger.
 
-He put Wisp between them and watched Kesh's mouth. When she moved toward him, he lowered his head and gave a rough warning sound, and she stopped.
+Mother put her muzzle into the gap.
 
-The heat stayed in her throat. She swallowed and tasted bitterness.
+The sting hit her full in the face.
 
-They hunted differently that winter. In the warm runnels, Rook learned to wade in at the shallow end and stamp, and the blind fish fled downstream into the narrow place where Kesh lay waiting with her jaws in the water.
+She snapped away. A sharp cry broke out of her, and she staggered from the hole. Smoke curled from her muzzle. The scales there had gone dark, and the skin under them shone wet. She shook, and her eyes streamed, and the smell of burned flesh spread through the gallery.
 
-Wisp no longer hunted bats alone. She climbed above a roost and dropped stones into it, and when the bats poured out along the ceiling, Kesh and Rook stood under the only crack they could escape through and snapped them out of the air.
+Kesh went toward her.
 
-When the catch was small, Rook still ate first. When it was large, Kesh ate beside him, and he let her.
+Mother turned aside and kept herself between the young and the hole. Her breath came in rough bursts. She rubbed her muzzle on the stone, and stopped when the raw skin touched it.
 
-Mother's jaw had healed into a second rough ridge along the lower edge of her mouth, under the old gray one. Her hips stood up sharp under her scales when she lay down.
+The hum went on beyond the timbers.
 
-The second Longcold went by in hunger and in the sound of iron on stone. Then the air began to soften, and the cold coming down the chimney smelled of wet earth.
+The way was shut.
 
 ---
 
-In Thaw, the hammering came out of the long passage itself.
+Mother dragged the dead man off the open floor.
 
-Kesh was lying by the old wall when the first blow struck. The floor jumped under her chest. Dust came down from a seam overhead and settled on her scales.
+He lay where she had brought him down, near the old hollow, in the spreading dark of his own blood. His clothes smelled of sweat and lamp oil and the bitter leather the humans wore.
 
-The next blow was closer.
+She took him by the shoulder and pulled, and he scraped over the ridges, and she brought him behind a raised shelf near the cold crack where the light from the hole could not reach.
 
-Mother lifted her head. Rook got up beside her with his stiff foreleg held off the ground. Wisp came down off her shelf and pressed herself against the wall.
+She ate.
 
-The mouth of the long passage lay at the far end of the gallery, where the way to the black water bent up out of sight. The humans' smell had been growing in the air that came down it for many sleeps. Now it came with fresh stone dust.
+She had grown thin through the sealed winter. The humans had taken the grazers, and moved the mules, and pushed their lamps deeper and deeper into the mountain, and she had brought less from every hunt.
 
-Another blow. The roof shook. Grit poured from the seam above the passage mouth, and a small stone broke free and hit the floor between Kesh's foreclaws.
+Now she ate.
 
-Mother stood. She pushed the young back with her shoulder. Kesh stepped away, but her head stayed turned toward the passage.
+The young came close. Rook went to the body first and smelled along the torn coat and took a piece. Wisp waited until Mother moved aside.
 
-The hammering paused.
+Kesh stepped in.
 
-The mountain held still.
+The taste reached her before her teeth closed. Salt and iron. The leather was the bitter leather of the human on the high slope, and the taste was his again, the grease on him, the smoke in his clothes, the blood she had left on him. She took a bite and swallowed. Warmth spread through her.
 
-Then the next blow landed, and a crack opened in the rock above the passage mouth. A thin dark line, running sideways along the seam. Dust spilled out of it. The rock shifted, and a small piece fell, and the line widened.
+Mother ate until she slowed. Then she lay down by the cold crack with her burned muzzle turned from the hole. Rook lay near her. Wisp went up to her ledge.
 
-Kesh crouched.
+Kesh stayed awake.
 
-The next blow filled her skull. Something scraped against the stone on the other side, close, and struck again.
+The new stones hummed beyond the timbers, low and steady through the floor. The orange seams glowed around the gallery. The humans' lamps were hidden now, but she could smell their oil through the wood.
 
-Mother spread her forelegs and held them behind her.
+The mountain had grown smaller.
 
-A thin line of orange lamplight showed through the crack.
+---
 
-Kesh lowered her muzzle toward it. Fresh stone. Oil. Sweat. The iron of their tools. The light trembled as something moved beyond the rock.
+Much later, the hum changed.
 
-Then, on the other side, a human voice.
+The stones beyond the hole fell still for a while. Kesh lay listening. Mother slept. Rook's sides worked in rough pulls. Wisp was a curled shape on her ledge.
+
+A voice came through the plugged hole.
+
+It was low and steady. The same small sounds came again and again, spaced out with care. A pause. The same sounds once more. It did not rise the way the others had risen when Mother struck. It had nothing of the hammer in it.
+
+Kesh rose.
+
+She knew it. The high slope. The net falling. The fire-cage rolling over the stones. The rope loop tightening on Rook. That voice going on and on over every moment of it, slow, like a tongue on a hurt.
+
+She got up and turned toward the timbers. Her claws pressed into the ridged floor. Beyond the wood and the humming stones there was a faint thread of grease and smoke.
+
+Mother opened one eye.
+
+The voice came again.
+
+It was the same slow voice from the high slope, the one that had gone on over the net and the fire-cage, close enough now that the grease of him still hung in the air beyond the wood.
+
+He was there.

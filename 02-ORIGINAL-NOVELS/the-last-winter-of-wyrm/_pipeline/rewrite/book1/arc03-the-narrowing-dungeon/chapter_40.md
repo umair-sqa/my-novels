@@ -1,195 +1,193 @@
-# Chapter 40: The High Country
+# Chapter 40: The Net at the Door
 
-*The high slopes and crags above the Cinderfall rift. Highsun, CR 615, a year after the smoke.*
+*Cinderfall Wild Dungeon, the deep gallery and the wind chimney, then the hole under the crag. Highsun, CR 615, the days after the stick.*
 
-Warmth lingered in the stone under the crag. The last light lay across the high slopes and turned the old snowfields gold where they showed between the broken shelves. At the foot of the crag the wind chimney opened in its narrow black seam, and cool air breathed out of it, carrying the deep smell of the mountain.
+The cold air came down the crack carrying the human.
 
-Kesh stood beside the hole and stretched.
+It came in thin breaths, sometimes so faint it was lost under the smells of hot stone and the bitter vents. Sometimes it brought smoke and grease and iron so sharp that Kesh rose off the floor and tasted the air again. It was weaker each time, spread thin by the wind and the cold. But it kept coming, every time the mountain breathed.
 
-Her claws scraped the stone. Her shoulders had grown thick, and her body hung lower over the ledge than it had a year ago. The dark scales along her back had deepened until they swallowed the evening light. Her crest had hardened into a row of sharp solid points, and when she turned her head the old notch in it caught the sun.
+Mother smelled it too.
 
-She spread her wings.
+She had found it on Kesh's muzzle when the young came down, and on Rook's scales where the wire had dragged. She had followed their tracks to the foot of the chimney. Then she had lain down across it.
 
-The skin pulled tight between the long bones. She beat them once, twice, and dust rolled off the ledge and grit went skittering down the slope. Her claws stayed where they were. She leaned forward and struck the air again, and the wind caught under her wings and tugged at her shoulders and slid away. She rocked on her feet. She did not rise.
+Her body filled the space. Her scarred jaw rested on the stone, and one great foreleg lay across the way up. When Kesh came near, Mother opened one eye.
 
-Rook watched from a higher shelf. His chest had widened, and his neck had thickened until his head looked small on the end of it. He was heavier than Kesh now, and his short hind leg still came down stiff when he ran.
+*Down.*
 
-Wisp went along the crag wall above them. Her right forefoot had healed crooked, the claws turned out, and she set it down carefully before she trusted it. She had learned to do most of her climbing with the other three. She reached the shelf and looked down at Kesh.
+Kesh stopped. Above Mother the crack breathed its cold, and in it were the open sky and the old snow and the grass of the high country, and the human, faint, always there.
 
-*Up.*
-
-Kesh looked at the open sky. The air smelled of warm stone, old snow, and the sharp green things that grew in the cracks of the high country. She folded her wings.
-
-Rook scraped a claw across the ledge. He wanted to go.
-
-They waited until the light thinned and the shadows filled the gullies.
+Kesh turned away.
 
 ---
 
-Mother stayed deep.
+The deep had little in it.
 
-She hunted the dark places where the humans did not go at night: the old galleries around the black water, where the blind grazers still fed, and the banks of the black water itself, where the pale fish came close. Sometimes Kesh heard her far below, a heavy scrape, the low grind of stone under her weight.
+Blind fish moved in the warm runnels that came from the far rock, pale shapes that slid under the stones when a claw touched the water. Bats hung in the high cracks, but they tasted bitter and were all bones.
 
-She had grown leaner. When she turned, the hard lines of her ribs showed under her scales, and the scar along her jaw had faded to the gray of old ash. She still filled the passage when she came through it.
+The grazers had gone farther into the old galleries since the hammers came. Mother still went up to hunt them along the black water, and every time she came down with less.
 
-The three young went out by the chimney when the heat of the bright time faded. They hunted along the high shelves and over the ridges, and came back down before the sun cleared the far peaks.
+Hunger stayed in Kesh's belly through one sleep, and another.
 
-The high country was full of small sounds. Marmots whistled from their holes and dropped out of sight when a shadow crossed the stones. Rock birds scratched in the scree and burst up with a snap of wings when a claw came too close. Goats left their smell on every narrow path, warm and sharp under the dust.
+Rook spent those sleeps against a warm wall. Mother had bitten through the wire where the stake hung from it, and he had chewed the loop off his leg himself, a strand at a time, until it lay in a bent coil by the wall.
 
-Kesh had learned the paths. She knew which ledges held loose stone, which gullies trapped the wind, and where the snow stayed deep enough to swallow a foot.
+The wire had cut his foreleg above the foot, and the swelling pushed the scales up and turned the skin under them dark. He licked it until his tongue shone. When he stood, the leg trembled and folded.
 
----
+Kesh smelled it once. The blood smell was old now, gone sour, with iron still in it. She touched the swollen place with her nose, and Rook pulled away and growled and snapped at Wisp when she came close too.
 
-The goats were above a steep fall, moving along a narrow shelf where the cliff broke into steps. Their hooves clicked on the stone. Their smell came down in a thick trail of dung and crushed leaves.
+Wisp kept climbing. She went over the gallery walls looking for bats and the small things under loose stones, slower on the smooth stretches with her crooked foot, but she had learned where to put it. Whenever Mother lay across the chimney, Wisp climbed as high as she could on the wall beside it and watched the cold air come from the dark.
 
-There were six. Two big ones in front, with horns sweeping back from their heads. Three smaller ones behind. The smallest stumbled where the ledge narrowed and pressed close to its mother.
+Kesh watched it too.
 
-Rook saw them first. He crouched with his tail stiff behind him and crept along the shelf. Loose stones rolled under his claws, and the goats kept their heads down, picking their way.
-
-Kesh watched from above. Wisp had gone out of sight along the cliff face, through cracks and shelves too narrow for Rook.
-
-One goat lifted its muzzle. Then all of them scattered along the ledge, hooves striking sparks, and Rook charged.
-
-His first strides ate the shelf. The goats leaped away from him across a break in the cliff where the rock fell into open air, one after another, their bodies stretched over nothing. Rook went two steps after them, and the edge crumbled under his front claws.
-
-He hit the stone with his chest. His hindquarters swung out over the drop. One foreclaw caught a crack and the other scraped at the cliff face, and gravel went rattling away under him.
-
-Kesh sprang down to the shelf beside him and caught the thick scales at the back of his neck in her jaws and pulled. Rook heaved. His chest dragged up over the edge and his hind legs slammed back onto the shelf, and he rolled onto his side, breathing hard through his open mouth.
-
-Above them, a goat cried out.
-
-Wisp stood on a narrow spine of rock high on the cliff. She had climbed above the herd while the others fled, and a young goat had turned back toward the upper shelf, looking for the rest. It saw her and leaped down to a lower ledge, and she went after it along the cliff, by cracks and jutting stone, where the goat could go and Rook never could.
-
-The young goat came along a narrow shelf with its head low, looking for a way down. The cliff above it rose in broken steps. Kesh was on one of those steps, higher than the goat, behind a shoulder of stone.
-
-She lowered her belly and waited until its hooves were on the shelf below her.
-
-Then she pushed off.
+On the third sleep she dreamed of the goat's warm blood and woke with her jaws closing on nothing. Mother was still there, across the crack.
 
 ---
 
-She hit the goat across the back. Its legs folded, and both of them went over the edge.
+On the fourth sleep, Mother tasted the air from the long passage, and got up and went away up it toward the black water. Her claws scraped away, and her smell faded.
 
-The stone dropped away.
+Rook rose.
 
-Kesh's wings opened without her opening them.
+His hurt foot touched the ground. He flinched, and set it down again. He turned toward the chimney.
 
-The skin caught the air with a hard pull that dragged at her shoulders and twisted her sideways. The goat kicked against her belly. A hoof struck her ribs, and another scraped along her neck. The cliff went rushing past. Her wings shook at their tips. She could not turn them to climb. She could only hold them wide and let the air drag at the fall.
+Kesh stood between him and it.
 
-For a few breaths, the air held.
+Rook hissed.
 
-Then the ground came up in a steep fan of loose stone, and they hit it together. Kesh landed on her shoulder and rolled, claws tearing furrows down the scree. The goat bounced once and slid away from her. Stones broke loose above and poured down around them both.
+*Down,* said Kesh.
 
-She stopped against a big rock.
+He shoved past her.
 
-Her wings lay half open, one of them scraped along the scree. She pulled them in and lifted her head. There was blood in her mouth from the hoof on her neck. Her ribs hurt when she breathed deep. Her legs held.
+She went after him. Wisp came after her, her claws quick and light on the stone.
 
-She had come down a long way. Further than she had ever fallen. She had come down it slower than a falling stone.
+The climb was short now. Kesh knew every turn, every narrow shelf, every place the rock pinched her shoulders. She climbed close behind Rook, close enough to smell the wound.
 
-The goat was trying to rise. Its hindquarters dragged. One leg was bent under it, and a thin broken sound came out of its mouth.
+He stopped twice to rest, breathing hard through his nose, and both times pushed on. Wisp went past them up the cracks along the side, swung once under a shelf when the crooked foot slipped, caught herself, and was gone above.
 
-Kesh crossed the stones and took it by the throat. The kicking slowed. Its smell changed as the life went out of it.
+The cold strengthened as they neared the top. Snow and dry grass. The human, faint, scattered by the wind.
 
----
+Rook reached the squeeze first. He pushed his head through and wriggled his shoulders after, and the hurt foreleg scraped the edge and he snarled and dragged it clear.
 
-Rook came down the scree, slipping twice and catching himself. He smelled the dead goat, and then Kesh's scraped shoulder, and pressed too close, and she snapped at his muzzle. He pulled back and began to eat.
-
-Wisp reached them by the cliff cracks and touched her nose to the cut on Kesh's neck. Then she took the soft meat by the belly, with her crooked foot resting on a flat stone while she fed.
-
-They dragged what was left up to a shelf and ate on the crag after dark.
-
-The wind went over the ridge in long cool breaths. Kesh lay with her belly on the stone and her wings folded tight, and her shoulder throbbed whenever she shifted. Below them the basin was black, except where the human lights marked the mountain.
-
-The human place at the rift had grown. More fires burned around its hides of cloth, and their light reached farther over the broken ground. Where the water ran out of the mountain, a cluster of steady lamps burned near the foot of the slope. And beyond it a new line of lights ran along the mountain's flank, bending around a ridge and gone, where the ground had been beaten flat. The mules' smell came up off it when the wind turned.
-
-There was another light, too.
-
-It burned high on the slope, far from the others, a small yellow point under a jutting rock where nothing had burned before. It did not move with the other lights. It was alone.
-
-Kesh lifted her head. It was too far to smell. The wind brought her goat from the upper ridge and the mineral stink of the old snow, and nothing else.
-
-Rook looked where she was looking and made a low sound in his throat, and went back to the meat.
-
-Wisp kept watching it with her. They watched it until it went dark.
+Kesh waited until he was through. Then she followed.
 
 ---
 
-The next night they crossed the high slope, and the smell reached Kesh before the path turned.
+The peeled stick was gone. Where it had stood, there was only a small hollow in the old snow, its edges softened by the wind.
 
-She stopped on a shelf above a narrow goat track. The wind came uphill, carrying a trail that did not belong to the camps below. Bear grease, thick and rancid. Old cold smoke. A tangle of animal smells, some she knew and some she did not. And under all of it, hard and thin, iron.
+The human smell was still there, but old now. It was older than the goat that had crossed the slope since, and the goat was not fresh either. Grease, smoke, iron, the tangle of animals. It lay along the rocks and in the grass below the crag.
 
-The trail crossed the goat path between two rocks and followed it through every place where the stone narrowed and the scrub grew thick.
+Rook put his nose to the snow. The goat's trail crossed the human's and went on down the slope, and he limped after it with his nose low.
 
-Rook pushed past her with his nose on the ground, following the goats that had crossed earlier. Wisp kept above them along the wall.
+Kesh came out behind him and turned to the open slope, searching the wind.
 
-Something thin stretched across the path ahead. It caught a little starlight and was gone against the dark stone. A loop, hung between two rocks at the height of a goat's head, with its end running down to a short peg in the ground.
+Something clicked above the hole.
 
-The iron smell came off it.
+Then the humans' ropes fell.
 
-Rook's head was down, and he went straight for it along the goat smell.
+They had been hidden in the rocks and the old snow above the opening, held up on a bent prop. The net came down over Rook's back and shoulders and folded round him and pulled him to the ground.
 
-Kesh lunged and struck his shoulder. He stumbled sideways and snapped at her, and the loop trembled between the rocks.
+A thin line snapped tight between two rocks. On its far end, a little bell rang once, bright and hard.
 
-*Back.*
+Rook roared and threw himself sideways, and the net closed tighter. He rolled, dragging the weights through the snow, and his claws caught in the cords, and every move pulled another loop round him.
 
-He looked at her, and at the loop. His nostrils flared. The goat smell was stronger on the other side of it. He stepped around the loop, wide, toward the rocks, and put his foreleg down.
+Kesh sprang in and took a thick strand in her jaws.
 
-The ground bit him.
+It was bitter. Tar coated it, black and sticky, and the fibers were twisted so hard that her teeth barely marked them. She pulled until she shook. The net shifted and caught on Rook's shoulder. Rook thrashed, and one of the weights swung and hit Kesh across the muzzle, and she let go and jumped away shaking.
 
-A second loop, buried, snapped up out of the dirt with a hard jerk of iron and closed on his foreleg above the foot. Rook reared and dragged the wire with him, and it tightened. Somewhere under the dirt, its stake held.
-
-Rook roared.
-
-He threw himself backward. The wire bit deeper. He kicked at it with his other foreleg and lurched sideways, and the loop pulled tight again.
-
-Kesh took the wire in her jaws. The iron scraped her teeth. She pulled until the line shuddered, and the stake stayed in the ground, and Rook twisted and hit the slope and sent stones rattling.
-
-Wisp came down off the wall to the stake and clawed at the dirt around it. Kesh let go of the wire and dug beside her. The earth was hard and dry on top and full of roots underneath. Rook thrashed again and the wire sang and his claws tore a long groove through the dirt.
-
-They dug faster. Kesh drove her foreclaws in and flung the dirt back between her legs. Wisp worked from the other side, her crooked foot turned out, scraping with the good claws. The stake shifted. Kesh felt it move through the wire.
-
-She seized the line and pulled.
-
-The stake came out of the ground all at once, and Rook went over backward.
-
-He got up on three legs. The wire was still wrapped tight around his foreleg, and the stake hung off it. The skin under the wire had split, and a dark line ran down toward his foot. When Kesh put her nose to it he snapped at her. She bit at the loop, and the iron would not give, and every pull made him jerk his foot away.
-
-They could not free it there. The hanging loop was still open between the rocks behind them, waiting.
-
-Kesh turned toward the chimney.
-
-Rook came after her on three legs with the stake bumping and scratching on the stones. Wisp stayed on his hurt side and went ahead at the bad places to find a way round. Kesh came last, with her head low, watching the dark between the rocks.
-
-The iron smell followed them all the way.
+A light came down the slope.
 
 ---
 
-The sky had begun to pale when they reached the crag.
+It came fast, swinging between the rocks. A fire-cage in a human grip, its flame shining through glass. Behind it a lean figure in greased leather, with a beard and a narrow face, and a long pole across his body with a rope loop hanging from its end.
 
-The chimney was breathing its cold air. The old snow beside the hole still held their own tracks from the night before, softened by the day's warmth. Kesh climbed up onto the shelf and stopped.
+He came alone.
 
-A new smell lay across the snow.
+He stopped beyond the net and lifted the fire-cage. Its light went over Rook, and then over Kesh.
 
-Human. Fresh enough that the cold had not dulled it. Smoke and bear grease, pressed into the stone. Leather. Sweat. Iron. The tangle of many animals.
+He began to make sounds. Low, steady, the same small sounds over and over. They meant nothing to Kesh, but they had the slow rise and fall of a tongue licking a hurt, of Mother's rumble in the bowl.
 
-The human had stood beside the hole.
+Rook beat the ground with his tail.
 
-Boot marks crossed the snow. Two deep prints faced the opening with their edges still sharp. Another pair led away toward the high slope. He had come close enough to look down into the dark.
+The human kept making his sounds. He moved the pole forward with the loop hanging open, and watched Rook, and waited. When Rook rose, the human slid the loop over him. The rope tightened.
 
-Kesh went around the marks with her claws off the snow.
+Kesh smelled the human. Grease, old smoke, sweat, iron. The smell of the trail across the high slope. The smell on the stick.
 
-Something stood at the edge of the hole.
+She did not go at the light. The lamp sat on Rook, and the human's eyes sat with it. The dark side of him was open. She had learned that on the burned slope, when the torches all turned one way.
 
-A short stick, peeled clean of its bark, its pale wood bright against the gray stone. One end had been pushed upright into the snow, firm enough to stand in the wind.
+Kesh moved.
 
-It had not been there when they went out.
+She went low and wide, round to the side where the fire-cage threw no light. The human's eyes were on Rook. His pole was pulling against the loop, holding Rook turned away from him. Kesh crossed the snow behind him without a sound.
 
-Kesh lowered her head until her nostrils almost touched it. His smell was on it. Under that, fainter, the smell of his hands, the grease and smoke worked into the skin.
+Her jaws closed on his leg above the boot.
 
-The boot marks pointed at the hole. The stick stood beside the place where the mountain breathed out.
+She pulled, as she had pulled the hound down in the domed room.
 
-Kesh looked down into the dark. The cold air touched her muzzle and brought up the smells of home: Mother, the black water, the old stone. Down there the passage narrowed to a place only their bodies could pass.
+His foot went out from under him, and he hit the snow, and the pole jerked sideways. The loop slid off Rook and down. The fire-cage fell out of the human's grip and rolled across the stones.
 
-The human's smell lay over the mouth of it, fresh and strong.
+Its flame went small behind the glass, then flared, and oil ran out of a broken seam and caught the dry grass under the rocks. A thin line of fire ran along the ground.
 
-He had found the way out.
+The human hit her across the crest with the pole.
+
+Light burst behind Kesh's eyes. Her hold broke and she staggered sideways. The pole cracked against the stone and swung again at her face.
+
+His sounds changed.
+
+The low steady noise broke into a harsh high cry. He dragged himself away with one arm pressed to his leg. There was blood in his beard where his face had hit the rock. He swung the pole again and the loop on its end whipped across the snow.
+
+Kesh shook. Everything rang. She tasted blood, and his grease on her tongue.
+
+She went at him again.
+
+He shoved the pole at her face. She turned past it and took his arm above the wrist, and her teeth went through the leather. He cried out and hit her shoulder with his free fist, again, again, trying to push her off.
+
+The pole fell into the snow.
+
+---
+
+Behind them, Wisp had reached the net.
+
+She was crouched at its rim, where a cord had stretched away from the weights. She could not break the thick ropes. But one thinner cord had caught over a sharp stone, and she chewed at it there, with the stone holding it for her, until the fibers began to part.
+
+Rook felt the net give.
+
+He threw his weight forward. One hind foot found a stone, and his shoulder tore through the gap Wisp had made. The net caught on him, held, and slid down. The loop was still round him, and the pole dragged behind him, scraping.
+
+The human twisted under Kesh and struck at her again. She let go. He rolled away, leaving a dark wet smear across the snow, and reached for something with his good arm.
+
+Rook was already at the hole. Wisp went after him, limping fast over the stones. The fire had caught a patch of dry grass under the rocks, and smoke went up the face of the crag, and the human was shouting.
+
+Kesh ran.
+
+She reached the opening as Rook forced his shoulders into the squeeze. The pole came after him and jammed across the stone, and the loop pulled tight, and the long shaft caught against both sides of the hole and held him.
+
+Rook thrashed. The pole scraped and stuck and bent under his weight. He shoved once and forward again, and there was a sharp crack.
+
+The pole snapped.
+
+Rook went down through the squeeze dragging the broken end, and it scraped along his scales. Kesh shoved at his hindquarters to help him past the narrowest place. Wisp slid past the broken wood and was gone below.
+
+Kesh followed them down.
+
+The cold faded behind her as the chimney bent. Her crest rang where the pole had struck it, and blood ran warm from a cut above her eye. Below her Rook's breathing filled the narrow stone. The broken pole caught on a jut of rock, and he twisted and pulled, and the rope parted, and the wood fell away behind them.
+
+---
+
+Mother was there.
+
+She stood in the deep gallery at the foot of the crack, with a pale fish lying under one foreclaw and the water of the black stream still running off her belly. She rose when the young came down.
+
+She smelled the blood first. Her muzzle came close to Kesh's face, and her breath went over the cut above Kesh's eye. Then she smelled Kesh.
+
+Human blood.
+
+She drew away. Her nostrils went wide, taking in the grease and the iron on Kesh's muzzle. Then she went past Kesh to Rook, whose hurt leg dragged under him. The wire cut had opened again and was bleeding into the old swelling. Mother smelled the rope burn, and a low sound rolled through her.
+
+Wisp crouched by the wall and spat a black strand of tar onto the stone.
+
+A thin smoke had followed them down the chimney. It hung over the floor, burnt grass and spilled oil, and clung to their scales.
+
+Mother stepped between them and the crack. Then she turned to Kesh and smelled her once more, the human's blood and grease, the bitter tar. Her tongue touched Kesh's muzzle, once, and drew away.
+
+Kesh stood in her shadow. The cut on her crest throbbed. Her shoulder ached where the fist had hit it. Rook lay on his side breathing through his teeth, and Wisp pressed against his good flank.
+
+Kesh could still taste the human.
+
+Salt and iron, and under it the bitter grease of his leather.

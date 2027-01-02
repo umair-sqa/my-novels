@@ -1,142 +1,125 @@
-# Chapter 22: Wisp's Chimney
+# Chapter 22: Snow on the Slope
 
-*Cinderfall Wild Dungeon and the cliffs above the rift. Highsun, CR 613.*
+*The cliff ledge above the rift. Highsun, CR 613, late afternoon.*
 
-Kesh got her head into the crack, and her neck, and then her shoulders stopped her, exactly the way the rock had stopped Rook on the day of the pale long-snout.
+Kesh pulled, and Wisp came down off the wind onto the ledge in a tangle of wings and legs, and the two of them slid backward across the hot rock until Kesh's tail hit the wall.
 
-She pulled back out. She stood at the foot of the wall in the dim green of the gallery and breathed at the crack, and Wisp's smell came out of it, faint and fresh and going up. With it came the wind. It was a thin cold thread of air, falling, and it smelled of sun on stone.
+They lay there in a heap. Wisp's wings were still half open, crumpled under her. Her sides were heaving. Her eyes were huge and her crest was all the way up and she was making a sound Kesh had never heard her make, a quick high chittering, over and over, like the small quick things in the hanging-stone cave.
 
-Rook came over and smelled the crack too. Then he smelled Kesh. Then he lay down in the moss with his chin on his forelimbs, the way Mother did, as if to say that Wisp was a thing that would come back or not come back and was no business of his.
+Below, on the slope, the human was still crying out. The thin wavering sound went on and on. Kesh could see it now, the human, running down the slope toward the trees with its stick held high, and the pale animals scattering ahead of it, and the low quick thing running beside it.
 
-Kesh did not lie down.
+Kesh got up. She took Wisp by the scruff and pulled her toward the chimney.
 
-She went to the bottom of the stair.
-
----
-
-The stair was the forbidden way. Mother had marked it with her scent so many times that the bottom step reeked of her, and she had looked at Kesh, every time Kesh went near it, with her crest half up. But Mother was not here. Mother was in the nest, asleep, with her belly full of the grazer Kesh and Rook had killed.
-
-Kesh climbed.
-
-It was easier than the first time. She was bigger. Her claws had thickened and her legs had lengthened, and she went up the broken rock in long pulls, her tail swinging for balance, her wings tight. The gray light grew. The wind grew. Halfway up, she smelled Wisp again, faint, coming in from the side.
-
-She stopped and looked.
-
-There was a gap in the side of the stair, where the quake had cracked the wall. It was narrow, too narrow for Mother, wide enough for Kesh if she turned sideways. Through it, a slanting chimney of rock went up toward a patch of light.
-
-Wisp's smell was all over it.
-
-Kesh went in sideways. The rock scraped her on both sides. She went up the chimney with her back pressed to one wall and her feet against the other, inch by inch.
-
-It was harder than it looked. The rock was smooth in places, worn by water, and her claws found nothing on it.
-
-Twice she slid back down a body length before she caught herself, and the second time a stone came loose under her hindfoot and went rattling down past her tail and out into the stair, and she heard it bounce, and bounce, and bounce, all the way down into the dark.
-
-She hung there with her heart going and her legs shaking.
-
-Then she saw the marks.
-
-They were on the wall in front of her nose. Small, fresh, pale scratches in the dark rock, in pairs, one above another, going up. Each pair was in a place where there was a crack, or a knob, or a little lip of stone that a claw could hook.
-
-Wisp had found every one of them. She had not slid. She had looked at the wall, the way she looked at everything, and found the places where it could be held.
-
-Kesh put her claws where Wisp's had been, and climbed, until the light was so close that she could feel it on her face.
-
-Then she put her head out into the sky.
+Wisp went. She went into the gap first, the way she always went into gaps, and Kesh pushed her down after, and followed, and the sky closed over them.
 
 ---
 
-She was on the cliff.
+They did not return to the ledge for the rest of that Highsun.
 
-It was a ledge, a shelf of rock sticking out of the cliff face like a jaw, with the sky open over it and the whole basin spread out below. Behind her, the chimney went back into the mountain.
+Mother knew where they had been. Kesh could tell by the way she smelled them when they came into the nest, long and slow, all over, from the notch in Kesh's crest to the tip of Wisp's tail. She smelled the sun on them. She smelled the wind. She smelled the sheep, faint, carried up the cliff on the warm air and caught in the folds of their wings.
 
-In front of her, the ledge ran out for two of her body lengths and then simply stopped, and past the stop there was nothing. Air. The tops of trees, very far down, small as moss. A river, shining, crooked as a crack. And the sun, hot and white, high overhead.
+She made no sound at all. She only lay down, and watched them for a long while, and then closed her eyes.
 
-Wisp was lying at the very end of the ledge.
-
-She lay on her side on the sun-warmed rock with her wings half spread out along it, like something drying, and her narrow head resting on the stone at the edge of the drop. Her eyes were closed. Her sides moved slowly. The sun lay on her dark scales and made them shine.
-
-Kesh came out of the chimney onto the ledge.
-
-The rock was hot under her feet. Hotter than the nest at the brightest time. It soaked up into her pads and her belly as she crept along it, and by the time she reached Wisp her whole body had gone slow and loose with it.
-
-Wisp opened one eye. She looked at Kesh. Then she closed it again.
-
-Kesh lay down beside her.
-
-She lay on her side, the way Wisp lay, and the sun came down on her flank and her half-spread wing, and the warmth went in through the thin skin of the wing membrane like water into sand. She had never felt anything like it. The nest was warm from underneath. This was warm from above, from everywhere, from the whole open sky.
-
-She closed her eyes.
+That was worse than any sound.
 
 ---
 
-When she opened them again, the sun had moved.
+*The north slope of the Cinderfall Basin. Deep Longcold, CR 613.*
 
-It was lower, and yellower, and the shadow of the cliff was creeping out across the trees below. Wisp was awake. She was lying on her belly at the very edge of the ledge with her chin over the drop and her eyes on something far below.
+The first snow came early that year, and the herd in the gallery thinned, and by the bottom of Longcold, Mother was hunting outside.
 
-Kesh crept up beside her and looked.
+She went at night. She went up the long stair after the seams dimmed, when the sky at the top was black and full of small cold lights, and she returned before the gray, and what she brought smelled of snow and wind and the wide places outside.
 
-The ledge was high on the cliff, east of the rift, and from it she could see the long scar of the rockfall running down from the hole in the mountain to the trees. She found the place where Mother had stood. She knew it by the shape of the slope, the line of the scrub at the bottom, the flat gray rocks.
+Sometimes it was a goat from the cliffs. Sometimes a hare, white as the snow, hardly a scrap. Twice it was nothing.
 
-The body was gone.
+The young stayed below. They were nearly two now, by the reckoning of the seams, and they were big. Rook stood past Mother's elbow when they stood side by side. Kesh came nearly as high. Wisp was still the smallest, still narrow, but she had grown long, and her claws were the sharpest of the three.
 
-In its place there was a pile of stones. They were stacked, one on another, into a low rounded heap that was nothing like the way stones lay anywhere else on the slope. A stick stood up out of the top of the heap, and from the stick a strip of something pale hung down and moved a little in the wind.
+They hunted the gallery while Mother hunted the slopes. They took what strays the herd gave them, and the small quick things in the hanging-stone cave, and fish from the pool, where they lay on the rock and snapped at what came up and never went in. Some sleeps they ate. Some they did not.
 
-Kesh looked at it. She could not smell it from here, and she could not have said what it was. Only that the humans had come back up the slope, after, to the place where Mother had left the thin one. They had come back, and done this, and gone away again.
+They were hungry often. Mother was hungrier. She came down the stair in the gray of each morning with snow caked on her wings and the plates along her sides sitting loose, and she lay down around the nest and slept like a stone, and the young pressed against her and felt how cold her body had become, out there, in the place where the sky was.
 
-She thought of Mother wetting the iron pin at the bottom of the stair.
+One morning she returned with a long red gash along her flank that had not been there when she went out. It was straight and clean, like a cut from a stone edge. It smelled of iron.
 
-
-At first she saw only the trees and the river and the long tilted slopes of the basin. Then she saw what Wisp was looking at.
-
-There were animals on the lower slopes. Many of them. They were small and pale and round, and they moved together, slowly, cropping the grass, like the grazers in the gallery but smaller and fuzzier. Their smell came up on the warm air rising off the slope: wool and dung and green.
-
-Among them walked a human.
-
-It was small with distance, smaller than Kesh's claw. It walked slowly behind the pale animals with a long stick in its hand, and beside it ran something low and quick and dark that circled the pale animals and pushed them along, the way Rook pushed the herd.
-
-Wisp watched them until they were out of sight.
-
-Kesh watched them too. Her belly had gone tight. She had eaten well, and still it went tight, watching the pale animals move slowly over the slope with their heads down. They had no horns that she could see.
-
-They did not stand in a knot with their biggest on the outside. They did not run when the low quick thing came near. They only bunched a little, and moved where it pushed them, and went on eating.
-
-Something in her measured the distance down the cliff to the slope. It was very far. It was much too far. She measured it anyway.
-
-The low quick thing stopped circling. It lifted its head and turned toward the cliff, and its nose went up into the wind. Kesh could not smell it from here. She did not need to. She saw it go stiff, the way the grazers went stiff, and stand with one forefoot raised, pointed at the cliff like a stick.
-
-Then it ran back to the human and stood against its legs.
-
-Then she lifted her head and looked at the sky instead.
-
-There were birds up there, small ones, a cloud of them, wheeling over the slope where the warm air rose. They went up without beating their wings. They went up in circles, round and round, higher and higher, carried, and at the top they tipped and slid down across the sky in long straight lines and then went round again.
-
-Wisp's eyes followed them. Her head turned with them, round and round.
-
-Then she stood up.
+Kesh licked it until the smell of iron was gone. It did not go far. It was in the wound, deep.
 
 ---
 
-Wisp walked to the very edge of the ledge, where the rock stopped and the air began, and stood there with her forefeet on the lip and the wind coming up the cliff face into her face. The wind was strong here. It came up from the slope below, hot from the rock, and it pushed. Kesh could feel it on her own face from a body length back.
+On the night of the deep cold, she let Kesh follow.
 
-Wisp opened her wings.
+She did not make the *Come* sound. She did not make any sound. But when Kesh came up the stair behind her, Mother stopped at the top and turned, and did not make the *Back* sound either, and Kesh understood.
 
-They were a yearling's wings, thin and narrow, longer than they had been at the pool but still small for her body. She held them out, both of them, all the way, until the thin membranes were stretched tight between the long fingers and the wind was pushing on them.
+Kesh stepped onto the slope behind her into a world she had never seen.
 
-The wind lifted her.
+Everything was white. The slope, the scrub at the bottom, the trees beyond, the far ridges under the sky. The snow lay smooth and deep over all of it, and the moon was out, round and very bright, and the light of it lay on the snow so that the whole basin glowed with a cold blue light brighter than the moss.
 
-It lifted her a little way. Her forefeet came up off the lip of the ledge, and her hindfeet scrabbled and held, and for a breath she hung there, tilted up, with her wings full of air and her body leaning out over nothing.
+The cold took Kesh's breath away. It was in her nose and her throat. Her feet went into the snow to the elbow and burned. Her breath smoked in a long white cloud.
 
-Kesh lunged forward and got Wisp's tail in her jaws.
+The ache under her jaw flared warm. She felt it go, all at once, a hot pulse low in her throat, and the warmth ran down into her chest. Her breath came out whiter.
 
-Wisp jerked. Her head came around. She looked back at Kesh along her own body with her narrow eyes very wide, and the wind tore at her wings, and her hindfeet slipped on the rock.
+Mother was already going down the slope. She went without turning, and the moon threw her shadow on the snow beside her, long and black and sharp. Kesh went after her in the trench her body made.
 
-Kesh held on.
+---
 
-And from somewhere below them, from the slope with the pale animals and the human and the quick dark thing, came a sound. It was high and thin and sharp, a long wavering cry that rose and fell.
+The elk were in the trees.
 
-It came from the human. The human had stopped walking. It was standing among the pale animals with its stick raised in the air and its small flat face tilted up toward the cliff.
+Kesh smelled them before the trees. A warm, rich, musky smell, heavy and strong, nothing like the grazers, drifting from under the branches on a breath of colder air. Mother stopped at the scrub and stood still, and Kesh stood still behind her, and they waited.
 
-It was pointing.
+The elk stepped into the moonlight.
 
-It was pointing at them.
+There were five of them. They were tall, taller than the grazers, tall as Mother at the withers, with long thin legs and long heads and great branching crowns of bone on the biggest one's skull. They walked from the trees in a line, slowly, breaking the snow crust with their front hooves and putting their heads down into the holes to eat what was under.
+
+Mother lay down in the snow.
+
+She did it the way she lay down in the moss, belly first, stretched flat. The snow closed over her. In the moonlight, she was only a long low drift with a dark edge, and the elk did not look at her.
+
+Kesh lay down too.
+
+They waited a long time. The cold came up out of the snow into Kesh's belly and her legs until she could not feel her feet. She lay with her face in the snow and watched the elk.
+
+She watched the way the big one with the crown kept lifting its head. She watched the way the smallest one, a young one, kept drifting away from the others toward a patch of scrub where the snow was thinner.
+
+She watched Mother watching the young one.
+
+The wind turned. It came up the slope from the elk to them, cold and full of musk.
+
+Mother went.
+
+She went from the snow in a single rush, low, the snow bursting up off her in a white cloud, and the elk scattered. They went in five directions at once, crashing, their legs flinging up snow.
+
+The young one went the wrong way. It went uphill, toward the slope, and the snow up the slope was deep, and its long legs went into it to the knees and it floundered.
+
+Mother had it before it had gone ten lengths.
+
+She came down on it from the side and seized it, and it screamed, a high hoarse scream that echoed off the cliffs. It kicked. Its legs were long and its hooves were sharp, and one of them caught Mother across the jaw. She held. She bore it down into the snow with her weight, and held, and held, and its screaming stopped.
+
+Kesh was already running, with no idea what she would do when she got there. She got there when it was over, and stood panting beside Mother with her breath smoking in the moonlight, watching the long-legged thing in the red snow.
+
+Mother was bleeding from the jaw. A long cut, from the hoof. She did not seem to notice.
+
+She opened the elk's belly and stepped aside.
+
+Kesh ate. The meat was hot and rich and it steamed in the cold, and she ate faster than she had ever eaten, with her face buried in the elk to the eyes and the heat of it going down into her frozen belly. She ate until she could not.
+
+When she raised her crest, there were eyes in the trees.
+
+---
+
+They were low. They were many. They glowed green in the moonlight, in pairs, at the tree line on the far side of the open snow, and they were not moving.
+
+Mother had seen them. She was standing over the elk, head low and crest up, the blood dripping from her jaw into the snow, and her eyes were on the trees.
+
+The eyes came forward.
+
+They were animals, gray and lean, with long legs and narrow heads and thick fur standing up along their hides. Kesh counted nothing, but there were more of them than the elk had been, far more. They walked from the trees one by one and spread out across the snow in a wide half-ring, slowly, low, with their heads down and their eyes on the carcass.
+
+On Mother. On Kesh.
+
+The biggest one stopped closest. It was pale, almost white, with a dark mask across its eyes. It lifted its head and watched Mother. It watched Kesh.
+
+It watched Kesh for longer.
+
+Then it tipped its head and a sound rose from it, long and rising and wavering, like the cry the human had made on the slope below the ledge but deeper, wilder, and it went up into the cold sky. One by one, the others lifted their heads and joined it.
+
+The sound filled the whole white basin.
+
+The cry went on until the snow itself seemed to hold it. Kesh stood in the red snow beside the elk. Then the cry stopped, and a second howl answered it from closer in.

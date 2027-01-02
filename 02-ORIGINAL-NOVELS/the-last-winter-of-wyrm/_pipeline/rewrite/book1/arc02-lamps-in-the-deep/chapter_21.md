@@ -1,139 +1,144 @@
-# Chapter 21: Two Against the Herd
+# Chapter 21: Wisp's Chimney
 
-*Cinderfall Wild Dungeon, the grazing gallery. Highsun, CR 613.*
+*Cinderfall Wild Dungeon and the cliffs above the rift. Highsun, CR 613.*
 
-The young grazer was three lengths away and chewing, and Rook was going to ruin it.
+Kesh got her head into the crack, and her neck, and then her shoulders stopped her, exactly the way the rock had stopped Rook on the day of the pale long-snout.
 
-Kesh could feel him going to ruin it. He was lying in the lampmoss on the far side of the herd's edge, she on the near side, both of them flat, and the young grazer stood between them with its head down.
+She pulled free. She stood at the foot of the wall in the dim green of the gallery and breathed at the crack, and Wisp's smell drifted from it, faint and fresh and going up. With it came the wind. It was a thin cold thread of air, falling, and it smelled of sun on stone.
 
-It was the one with the torn ear. It had been born that spring, after the quake, and it was half grown now and slow and stupid with eating, and it had drifted away from the herd toward the warm wall where the moss grew thickest.
+Rook came over and smelled the crack too. Then he smelled Kesh. Then he lay down in the moss with his head on his forelimbs, the way Mother did, as if to say that Wisp was a thing that would return or not return and was no business of his.
 
-It was perfect. Kesh had been creeping toward it since the seams went bright.
+Kesh did not lie down.
 
-And Rook was gathering his legs.
-
-She could see it from here. The muscles in his hindquarters were bunching under the scales. His tail had gone stiff. His head was up, too high, above the moss, and his eyes were fixed on the grazer's flank with a look she knew from the brown animal, from the fish, from every meal he had ever lunged at too soon.
-
-She made the sound.
-
-It was Mother's sound, the two low notes close together, but small, pressed flat, so quiet it was more a shiver in her throat than a noise. *Down.*
-
-Rook's head turned. He looked at her across the moss and the grazer's legs. His crest twitched up.
-
-Kesh made it again.
-
-He did not go down. But he did not go either. He stayed where he was, gathered, staring at her, and the young grazer cropped another mouthful and shuffled a step closer to the wall.
-
-Closer to Kesh.
+She went to the bottom of the stair.
 
 ---
 
-They had been hunting together since the beginning of Highsun, though neither of them had decided it.
+The stair was the forbidden way. Mother had marked it with her scent so many times that the bottom step reeked of her, and she had watched Kesh, every time Kesh went near it, with her crest half up. But Mother was not here. Mother was in the nest, asleep, with her belly full of the grazer Kesh and Rook had killed.
 
-It had started with the herd. After the slope, after the humans, Mother had stopped going to the gallery in the bright times. She went in the dim times only, quickly, and when she came back she went to the mouth of the far passage first and smelled it, breath after breath, before she lay down.
+Kesh climbed.
 
-The young went with her. They saw her stand over the place where she had left the iron pin, and wet it again, and scrape the stone, and they saw her look up the stair into the dark for a long time.
+It was easier than the first time. She was bigger. Her claws had thickened and her legs had lengthened, and she went up the broken rock in long pulls, her tail swinging for balance, her wings tight. The gray light grew. The wind grew. Halfway up, she smelled Wisp again, faint, coming in from the side.
 
-The herd was bigger again. The nine had become fourteen, with the new calves. But the herd had learned too. It fed now in a tight knot near the near end of the gallery, close to the opening, where it could run, and it put its biggest ones on the edges.
+She stopped and looked.
 
-Mother could still take them. She was big enough to go through an edge and pull out whatever she wanted. The young could not.
+There was a gap in the side of the stair, where the quake had cracked the wall. It was narrow, too narrow for Mother, wide enough for Kesh if she turned sideways. Through it, a slanting chimney of rock went up toward a patch of light.
 
-So they had started taking the strays.
+Wisp's smell was all over it.
 
-A stray was a young one that drifted. An old one that limped. A sick one that stood apart. Rook had found the first one, an old grazer with a lame foreleg, standing alone at the far end where the rubble met the wall.
+Kesh went in sideways. The rock scraped her on both sides. She went up the chimney with her scales pressed to one wall and her feet against the other, inch by inch.
 
-He had charged it the way he charged everything, straight in, and it had swung its heavy head and knocked him flat, and then it had limped away, and Rook had lain in the moss with his crest down and his breath knocked out of him.
+It was harder than it looked. The rock was smooth in places, worn by water, and her claws found nothing on it.
 
-Kesh had watched it go. She had watched where it went: along the wall, into a narrow bay between two fallen rocks, where it stood with its head down, breathing hard.
+Twice she slid down a body length before she caught herself, and the second time a stone came loose under her hindfoot and went rattling down past her tail and out into the stair, and she heard it bounce, and bounce, and bounce, all the way down.
 
-She had gone around the rocks the other way. When she came out behind it, it was still facing the gallery, still watching for Rook.
+She hung there with her heart going and her legs shaking.
 
-It had not been watching for her.
+Then she saw the marks.
 
-She had come down on its back, the way she had come down on the burrower, and found the throat under the heavy jaw, and held. It was much bigger than the burrower. It nearly threw her.
+They were on the wall in front of her nose. Small, fresh, pale scratches in the black rock, in pairs, one above another, going up. Each pair was in a place where there was a crack, or a knob, or a little ledge of stone that a claw could hook.
 
-It would have, if Rook had not come in from the front at that moment, roaring his small roar, and the grazer had swung its head at him, and that swing had pulled its throat tight into Kesh's teeth.
+Wisp had found every one of them. She had not slid. She had studied the wall, the way she studied everything, and found the places where it could be held.
 
-They had held it together, Rook on its foreleg and Kesh on its throat, until it went down.
+Kesh put her claws where Wisp's had been, and climbed, until the light was so close that she could feel it on her face.
 
-That was the first one. Since then, there had been three more. Rook drove. Kesh waited. It worked better than either of them alone.
-
-It did not always work.
-
-The third time, Rook drove too hard. The stray was a yearling, and it ran the wrong way, straight back into the middle of the herd, and Kesh came out of hiding into the middle of fourteen grazers all turning at once.
-
-She did not remember much of it after. Legs. The thick gray hides closing around her like walls. A hoof the size of her head coming down beside her, and another, and the floor shaking so hard that she could not tell up from down.
-
-Something hit her in the side, and she heard a crack inside her own chest, and the breath went out of her and did not come back.
-
-Then the herd was gone, and she was lying in the trampled moss on her side, and Rook was standing over her making a high thin noise she had never heard from him.
-
-It was four sleeps before she could breathe deep without the crack in her side stabbing. Mother licked the place where the hoof had hit, every bright time and every dim one, until the bruise went from black to yellow. Rook brought her a fish from the pool.
-
-He had never brought anyone anything. He dropped it in front of her nose and then stood there looking at it as if he did not understand why he had done it, and when she ate it, he went and lay down at the far side of the bowl with his back to her.
-
-After that, Rook drove a little more carefully.
+Then she put her head out into the sky.
 
 ---
 
-The young grazer with the torn ear lifted its head.
+She was on the cliff.
 
-Kesh froze. She had moved too fast. She had let her shoulder come up out of the moss, and the moss had glowed where she pressed it, and the grazer had seen something. Its ears turned. Its nostrils worked. It looked straight at the place where she lay.
+It was a ledge, a shelf of rock sticking out of the cliff face, with the sky open over it and the whole basin spread out below. Behind her, the chimney went into the mountain.
 
-It snorted.
+In front of her, the ledge ran out for two of her body lengths and then simply stopped, and past the stop there was nothing. Air. The tops of trees, very far down, small as moss. A river, shining, crooked as a crack. And the sun, hot and white, high overhead.
 
-Across the gallery, a big grazer at the edge of the herd lifted its head too. Then another.
+Wisp was lying at the very end of the ledge.
 
-Kesh did not breathe. The young grazer stood with its head up and its ears pointed at her. She could see the white of its eye. She could see its nostrils flare and close, flare and close, the way her own did. It was smelling for her. It knew something was there. It did not know what.
+She lay on her side on the sun-warmed rock with her wings half spread out along it, like something drying, and her narrow head resting on the stone at the drop. Her eyes were closed. Her sides moved slowly. The sun lay on her dark scales and made them shine.
 
-It took a step back toward the herd.
+Kesh stepped from the chimney onto the ledge.
 
-Rook went.
+The rock was hot under her feet. Hotter than the nest at the brightest time. It soaked up into her pads and her belly as she crept along it, and by the time she reached Wisp her whole body had gone slow and loose with it.
 
-He went the way he always went, all at once, out of the moss in one great scrabbling bound with his wings half open and his small roar coming out of him. But this time he did not go at the grazer. He went at the herd.
+Wisp opened one eye. She watched Kesh. Then she closed it again.
 
-He went straight at the big ones on the edge, roaring, and they swung around to face him with their heavy heads down, and the whole herd bunched and turned, and for one breath every eye in the gallery was on Rook.
+Kesh lay down beside her.
 
-The young grazer with the torn ear turned to look too.
+She lay on her side, the way Wisp lay, and the sun came down on her flank and her half-spread wing, and the warmth went in through the thin skin of the wing membrane like water into sand. She had never felt anything like it. The nest was warm from underneath. This was warm from above, from everywhere, from the whole open sky.
 
-Kesh came out of the moss.
-
-She hit it from the side, low, with her shoulder in its ribs, and it went over. It was smaller than the old lame one. It went down easily, kicking, bawling, and she was on its neck before it could get its feet under it. She found the throat. She held.
-
-Behind her, the herd broke. It went the way the herd always went when it broke, all together, toward the opening at the near end, and the ground shook with it.
-
-Rook came running back through the moss with his short leg skipping, and he did not go to the grazer's foreleg this time. He went to its hind legs, where they were kicking, and threw his weight across them, and pinned them.
-
-The young grazer stopped kicking.
-
-They lay on it together in the trampled glowing moss, panting, until its heart stopped under Kesh's teeth. Then Kesh let go and lifted her head, and Rook lifted his, and they looked at each other across the dead thing between them.
-
-Rook's crest came up. He made a sound. It was his small roar, but short, and it went up at the end in a way it never had before.
-
-Kesh had no meaning for it. She made it back to him anyway.
+She closed her eyes.
 
 ---
 
-They ate on the spot, side by side, with their faces in the grazer's opened belly, and for once they did not fight over it. There was too much. When they were full, they lay down against it and slept, and when they woke the seams were dimming and Mother was standing over them.
+When she opened them again, the sun had moved.
 
-She had come in from the near end. She stood with her head lowered over the half-eaten grazer, smelling it, and then smelling them. She smelled the blood on Kesh's jaw and the moss crushed into Rook's scales and the bruise on Rook's flank where a big grazer's head had caught him.
+It was lower, and yellower, and the shadow of the cliff was creeping out across the trees below. Wisp was awake. She was lying on her belly at the very end of the ledge, head over the drop, eyes on something far below.
 
-Then she ate the rest of the grazer.
+Kesh crept up beside her and looked.
 
-She did it in her usual few great bites, bones and all, while the two of them watched from the moss. When she was done, she licked her jaws, and looked at them, and made the *Come* sound, and turned toward the opening.
+The ledge was high on the cliff, east of the rift, and from it she could see the long scar of the rockfall running down from the hole in the mountain to the trees. She found the place where Mother had stood. She knew it by the shape of the slope, the line of the scrub at the bottom, the flat gray rocks.
 
-Kesh got up to follow. So did Rook.
+The body was gone.
 
-At the opening, Kesh stopped and looked back. The gallery was dim and green and empty. The herd was gone. At the far end, in the dark of the far passage, the stair went up toward the sky, and at the bottom of it, faint and sharp, was the smell of Mother's mark on the iron pin.
+In its place there was a pile of stones. They were stacked, one on another, into a low rounded heap that was nothing like the way stones lay anywhere else on the slope. A stick stood up out of the top of the heap, and from the stick a strip of something pale hung down and moved a little in the wind.
 
-There was another smell there too. It was faint, fainter than the mark. It was narrow and light and dry, and it went past the bottom of the stair and along the foot of the wall, and into a crack in the rock so thin that Kesh would never have seen it.
+Kesh watched it. She could not smell it from here, and she could not have said what it was. Only that the humans had climbed the slope again, after, to the place where Mother had left the thin one. They had come, and done this, and gone away.
 
-It was Wisp's smell.
+She remembered Mother wetting the iron pin at the bottom of the stair.
 
-Kesh turned her head. Wisp was not with them. Wisp had not been with them all through the bright time. Kesh had been so busy with the grazer that she had not noticed.
 
-She went back across the gallery to the crack and put her nose against it.
+At first she saw only the trees and the river and the long tilted slopes of the basin. Then she saw what Wisp was watching.
 
-The smell went in, and up. It was fresh. Wisp had gone into the rock, into a space no wider than Kesh's head, and she had not come out.
+There were animals on the lower slopes. Many of them. They were small and pale and round, and they moved together, slowly, cropping the grass, like the grazers in the gallery but smaller and fuzzier. Their smell came up on the warm air rising off the slope: wool and dung and green.
 
-From far above, out of the crack, very faint, came the sound of wind.
+Among them walked a human.
+
+It was small with distance, smaller than Kesh's claw. It walked slowly behind the pale animals with a long stick, and beside it ran something low and quick and dark that circled the pale animals and pushed them along, the way Rook pushed the herd.
+
+Wisp watched them until they were out of sight.
+
+Kesh watched them too. Her belly had gone tight. She had eaten well, and still it went tight, watching the pale animals move slowly over the slope with their heads down. They had no horns that she could see.
+
+They did not stand in a knot with their biggest on the outside. They did not run when the low quick thing came near. They only bunched a little, and moved where it pushed them, and went on eating.
+
+Something in her measured the distance down the cliff to the slope. It was very far. It was much too far. She measured it anyway.
+
+The low quick thing stopped circling. It lifted its head and turned toward the cliff, and its nose went up into the wind. Kesh could not smell it from here. She did not need to. She saw it go stiff, the way the grazers went stiff, and stand with one forefoot raised, pointed at the cliff like a stick.
+
+Then it ran to the human and stood against its legs.
+
+Then Kesh turned her face to the sky instead.
+
+There were birds up there, small ones, a cloud of them, wheeling over the slope where the warm air rose. They went up without beating their wings. They went up in circles, round and round, higher and higher, carried, and at the top they tipped and slid down across the sky in long straight lines and then went round again.
+
+Wisp's eyes followed them. Her head turned with them, round and round.
+
+Then she stood up.
+
+---
+
+Wisp walked to the very end of the ledge, where the rock stopped and the air began, and stood there with her forefeet on the stone and the wind coming up the cliff face into her face. The wind was strong here. It came up from the slope below, hot from the rock, and it pushed. Kesh could feel it on her own face from a body length away.
+
+Wisp opened her wings.
+
+They were a yearling's wings, thin and narrow, longer than they had been at the pool but still small for her body. She held them out, both of them, all the way, until the thin membranes were stretched tight between the long wing-bones and the wind was pushing on them.
+
+The wind lifted her.
+
+It lifted her a little way. Her forefeet came up off the ledge, and her hindfeet scrabbled and held, and for a breath she hung there, tilted up, with her wings full of air and her body leaning out over nothing.
+
+Kesh lunged forward and got Wisp's tail in her jaws.
+
+Wisp jerked. Her head came around. She stared at Kesh along her own body with her narrow eyes very wide, and the wind tore at her wings, and her hindfeet slipped on the rock.
+
+Kesh held on.
+
+And from somewhere below them, from the slope with the pale animals and the human and the quick dark thing, came a sound. It was high and thin and sharp, a long wavering cry that rose and fell.
+
+It came from the human. The human had stopped walking. It was standing among the pale animals with its stick raised in the air and its small flat face tilted up toward the cliff.
+
+It was pointing.
+
+The stick stayed up, aimed at the ledge, and the pale animals bunched around the human's legs while the cry went on across the basin.
+
+Kesh opened her jaws to hiss. The ache under her jaw flared, hotter than it had ever been, and a single spark jumped from her tongue and died on the wet rock. It was small. It was hers. Wisp stared at the black fleck it left, and Kesh shut her jaws and pulled her sister back from the drop.

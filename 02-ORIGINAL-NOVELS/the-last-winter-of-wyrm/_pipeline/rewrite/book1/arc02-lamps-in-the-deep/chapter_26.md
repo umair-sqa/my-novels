@@ -1,152 +1,149 @@
-# Chapter 26: The Humming Line
+# Chapter 26: The Hounds
 
-*Cinderfall Wild Dungeon, the high crack over the grazing gallery. Early Thaw, CR 614.*
+*Cinderfall Wild Dungeon, the grazing gallery and the middle passage. Early Thaw, CR 614, the same night.*
 
-The humans came down out of the sky in a cage, and the whole mountain groaned with it.
+Wisp went up the wall above the humming line before the cage had reached the bottom of the stair, and Kesh went after her along the crack, the prickle of the stones singing in her teeth.
 
-Kesh watched them from a crack in the gallery wall, high up near the ceiling, where she lay flat with Wisp pressed against her side. Wisp had found the crack.
+It was a hard climb. The holds Wisp found were small, and Kesh was heavier than her, and twice her hindfeet slipped and she hung by her foreclaws over the opening with the sting of the line rising up at her belly like heat off a fire.
 
-She had found it on the first day of the hammering, ten sleeps ago, when the noise came down the stair from the top and rang through the gallery like the mountain was being struck by a great stone, again and again.
+Wisp did not turn. She went sideways along the crack above the opening, flat to the rock, her tail out stiff behind her for balance, and dropped down on the far side, past the last of the pale stones, onto the floor of the passage.
 
-She had climbed up the gallery wall to it in the dark, finding the holds the way she found them, and Kesh had followed her claw marks. From up here, they could see the whole length of the gallery and the bottom of the stair, and nothing below could see them.
+Kesh dropped after her. She landed hard and rolled and came up with her crest flat and her heart going.
 
-Rook was not with them. Rook was with Mother.
+Behind them, in the gallery, the cage clanked against the bottom of the stair.
 
-The cage came down the stair slowly. It was a box of iron, hanging from a chain that went up and up into the gray light at the top, and it creaked and swung and knocked against the rock as it came.
+This time there was no light. The fire-cages stayed above. Only the clank, and the creak of the side of the cage swinging open, and then a sound Kesh had never heard.
 
-There were humans inside it. Five, six, packed together. The cage stopped at the bottom of the stair with a clank, and the side of it swung open, and they came out with their fire-cages held high.
+It was a voice. The creaking voice of the bent human. It said one short sharp word, low.
 
-Then the cage went up again, empty. And came down again, full.
-
-It did that many times.
+Then the claws spilled from the cage. Many claws, on stone, all at once.
 
 ---
 
-By the time the seams were bright, the gallery was full of them.
+Kesh and Wisp ran.
 
-Kesh had never seen so many of anything that was not grazers. There were more of them than she could hold in her head at once. They moved everywhere, all the time, in twos and threes, with their lights and their iron sticks and their packs.
+They ran down the passage toward the fork, toward the nest, toward the low gap where the domed room was, and behind them in the gallery the claws spread out. Kesh could hear them. They were fast and light and they did not stop and start the way the gray animals of the snow had. They ran in a steady long-legged lope, all together, across the gallery floor.
 
-They spread out across the moss. They went along the walls. They stood at the near opening, where the passage went back toward the fork and the nest, in a tight group, with long iron-tipped sticks held out in front of them.
+To the near opening. To the humming line.
 
-The noise of them was everywhere. The chattering. The clank of iron. The scrape of boots.
+They kept running.
 
-The herd had gone. It had gone at the first clank of the cage, all fourteen, out through the near opening and down toward the room of hanging teeth, bawling. Kesh had heard them go. She had not heard them come back.
+Kesh heard them go over it. There was a faint crackle, like fat dropped on coals, and a yelp, one, high and short, and then the claws were in the passage behind her and coming fast.
 
-And there were the other animals.
+The line had not stopped them. It stopped things bigger than they were. It had stung one, and the others had gone through.
 
-They had come down in the cage after the first humans. There were many of them, tall and gray and rough-coated, on chains. They were like the gray animals of the snow, the ones that had made the ring around Mother and the elk, but bigger.
+And they had her smell. Hers and Wisp's. Fresh, on the floor of the passage, where she had dropped from the wall.
 
-Longer in the leg. Their heads were long and narrow and their chests were deep. They made none of the wavering sound. They made no sound at all.
+Ahead, around the bend, the sound came again. *Come.* Closer. Mother.
 
-They walked on their chains beside a bent small human with a creaking voice, and every one of them had its nose to the ground.
-
-Kesh watched one of them stop at the bottom of the stair, at the place where Mother had wet the iron pin a year ago. It put its nose down. It stood there while the line hummed. Its tail, which had been held high and still, slowly lowered.
-
-Then it lifted its head and looked across the gallery, straight up at the crack where Kesh lay.
-
-She did not breathe.
-
-The tall gray animal looked and looked. Then the bent human jerked its chain and said something in his creaking voice, and it looked away.
+Kesh ran harder.
 
 ---
 
-In the bright time, a human with rings on his hands made the line.
+She came around the last bend before the fork and Mother was there, filling the passage, with Rook pressed against her side.
 
-At first it looked like nothing. He went along the gallery with two small humans behind him carrying boxes, and he stopped at the near opening, and knelt, and took things out of the boxes and set them in the floor.
+Mother's crest was up. Her wings were half open. She faced past Kesh, down the passage, at the dark and the coming claws. She did not look at Kesh at all. She made a short hard sound, the one from the top of the stair, the one that meant flat, down, still, and swung once toward the low gap of the domed room.
 
-They were small. They were stones, or something like stones, pale and smooth, each the size of Kesh's claw. He set them in the rock in a row across the opening, a pace apart. He touched each one with his ringed hand.
+Kesh went into the gap. Wisp went in ahead of her. Rook went in after, shoved by Mother's snout.
 
-Then he stood up and stepped back. The humans around him stepped back too.
+Then Mother turned around in the passage, slowly, until her tail was to the gap and her face was to the bend, and she lay down across the opening like a stone rolled across a door.
 
-The air across the opening changed.
+Kesh crawled up beside her, inside the gap, where she could see past.
 
-Kesh felt it from the crack, all that distance away. It came up through the rock into her belly and her teeth. A prickle. A faint, fine, high hum, too high to hear, that she felt in the roots of her teeth and the plates of her crest. Beside her, Wisp's crest went up flat against her skull and stayed there.
-
-There was a smell, too. Sharp and clean and strange, like the smell the seams in the nest gave off on the hottest days, when they flared bright, but colder. A smell like the air in the instant before something breaks.
-
-The human with the rings went to the far end of the gallery and did it again. Then to the bottom of the stair.
-
-Three lines. Three humming lines across the three ways out of the gallery.
+The claws came around the bend.
 
 ---
 
-The humans worked in the gallery through the whole of the bright time.
+There were twelve of them. She saw them come, gray and long and low, around the bend in a single rush, and the passage was full of them, the way the gallery had been full of humans.
 
-Kesh watched them. She could not stop watching. There were so many things they did that she had no shape for.
+They saw Mother. They did not stop.
 
-They hit the walls with iron and broke pieces off and put the pieces in bags. They pulled up handfuls of the moss and pressed it flat in books.
+The first two went for her face. They came in from either side, low, and leaped, and they were fast, faster than the gray animals of the snow. Mother came around and took one of them out of the air. Her jaws closed on it and she threw it. Kesh heard bone go.
 
-They stood in groups with their lights and their chattering and pointed at the ceiling, at the walls, at the long bare patch under the stair. Some of them held long poles with marks on them against the walls. Some of them walked in straight lines across the floor, slowly, counting under their breath.
+The second one got her by the side of the jaw. It hung there, its teeth sunk in, its long body swinging, its legs scrabbling.
 
-The small one was there.
+Mother slammed against the wall of the passage. The barking animal let go. It fell. It did not get up.
 
-Kesh knew her as soon as she came out of the cage. She was taller than she had been. Her smell had changed a little, the way all their smells had changed over the year, but under the sweat and the smoke the dry dust smell was the same.
+The rest held off at first.
 
-She came out with a fire-cage and a book, and she stood at the bottom of the stair and looked around the gallery for a long time, the way she had looked a year ago.
+Four of them stopped just out of reach and stood there in a row across the passage, barking, a deep hammering bark that filled the stone and never stopped. Every time Mother swung toward them they jumped away. Every time she swung aside they came in again, barking, a little closer.
 
-She looked at the gap in the rubble where Kesh had lain.
+And while she was on them, the others came in low along the walls.
 
-She walked to it. She crouched in front of it and looked into it, with her light held up. It was empty. She stayed there a long time anyway.
+They hit her all at once, everywhere. On her forelegs. High on her sides. Two of them hanging. On her wing where it lay along her side, and Kesh heard the membrane tear. They were biting and letting go and biting again, the way the gray animals had bitten Kesh, but faster, harder, and there were so many that Mother could not turn to all of them.
 
-Then she stood up and looked up the gallery walls, slowly, one after another, the way Wisp looked at walls.
+There was no room to turn in the passage. She lay where she was across the gap and fought with her forefeet and her weight. She came down on a barking animal and threw it. Her forefoot came down on another. She swung into the wall again and crushed one against the rock.
 
-Kesh pressed herself flatter in the crack.
+They kept coming.
 
-The small one's eyes went along the wall below them. Past it. Back.
+One got past.
 
-Then the big one with the gray face called out, and the small one turned and went to him.
+It came low along the wall, under Mother's forelimb, through the narrow space between her and the gap, and it was inside.
 
 ---
 
-When the seams went dim, the humans left.
+It was bigger than Kesh. Taller and longer in the leg. It came into the domed room low and went straight for Wisp, because Wisp was the smallest.
 
-They went up in the cage, a few at a time, with their bags and their boxes, and the clank and the groan went up the stair into the dark, over and over, until the gallery was empty. They left the three humming lines behind them. They left their smell on everything.
+Wisp went up. She went up the side of the domed room like a lizard up a tree, finding holds in the old dark seams that nobody else could see, and the barking animal leaped after her and its jaws closed on her hindleg and pulled her down.
 
-The tall gray animals went up last.
+Kesh hit it in the side.
 
-Kesh and Wisp lay in the crack until the gallery was silent. Then they climbed down, slowly, by Wisp's holds, to the floor.
+She hit it the way she had hit the young grazer, low, with her shoulder in its ribs, and it went over, and Wisp's leg came free. It rolled. It came up at once, faster than anything Kesh had fought, and turned on her.
 
-The gallery stank. It stank of humans, and of the tall gray animals, and of smoke and iron and burned oil, and under all of it the strange sharp smell of the humming lines. The moss was trampled flat and torn up in patches. There were holes in the walls where the humans had broken the rock. There were bits of things everywhere: crumbs, scraps of cloth, a broken strap.
+Rook hit it from the other side.
 
-Near the bottom of the stair, where the humans had sat to eat, Kesh found a piece of the brown lumpy thing.
+He came across the domed room in his straight blind charge with his short leg skipping, and he took it by the throat.
 
-She knew it before she reached it. The smell came across the gallery to her through all the other smells, warm and burned and sweet, the smell from a year ago that she had wanted and not known how to want. It was lying against the foot of the wall, half trodden into the moss, the size of her claw.
+It shook him hard from side to side. But he held. He held with his eyes shut and his whole body flapping off the barking animal like a rag.
 
-She stood over it.
+Kesh got its foreleg.
 
-Wisp came and stood beside her and smelled it too. Her narrow head went down close to it, and back, and down again.
+She bit down above the foot, as she had bitten the wolf, and felt the bones move, and held. The barking animal went down on that side. It went down with Rook on it and Kesh on its leg, and it fought, and they held it, and Wisp came down off the wall and bit it on the nose, and it screamed.
 
-Kesh picked it up in her teeth.
+It was a long time before it stopped.
 
-It was dry. It crumbled. It was nothing like meat, or fish, or the crunching things from the pool, and when she chewed it, it stuck to her teeth and the roof of her mouth in a soft paste.
+---
 
-And it was sweet. It was sweet in a way that nothing she had ever eaten was sweet, a deep warm sweetness that filled her whole mouth and made her jaw ache.
+When Kesh let go, the passage outside was full of light.
 
-She swallowed it. She stood with her mouth working, chasing the last of the taste with her tongue.
+It was orange. It was coming from the gap, from the place where Mother lay, and it was too bright to look at, and there was a sound with it like the roar of the mountain when the quake came, but short, a great hoarse cough of fire.
 
-Then she put her nose down to the moss and went along the foot of the wall, smelling, and found another crumb, and another, and ate them both, and Wisp came behind her and found one Kesh had missed and ate that.
+Then a stink, of burned hair and burned flesh, rolling in through the gap in a black cloud.
 
-There were only a few, nowhere near enough. When they were gone, Kesh stood at the bottom of the stair with her nose up, breathing in the place where the humans had sat, and the sweet warm smell was still there, faint, soaked into the stone.
+Then the screaming of the barking animals, and their claws, many of them, going away down the passage, fast. Yelping. Fading.
 
+Then nothing.
 
-Kesh went to the near opening. To the line.
+---
 
-She stopped a body length from it. The prickle was strong here, in her teeth and her crest and the skin of her wings. The small pale stones in the floor did not look like anything. They were only stones. But the air above them was wrong. It hummed. It pressed on her face like the heat of Mother's open throat, but cold.
+Mother came into the domed room a long while later, when the smoke had thinned to a gray haze along the roof and the passage outside had gone quiet.
 
-She took one step closer. The prickle became a sting, all along her snout, sharp, like the bite of the small quick things.
+She came in slowly. She had to turn her shoulders to fit through the gap, and when she did, Kesh saw the side of her jaw. The skin there hung open in a flap the size of Kesh's head, and under it was pale bone, and blood ran from it in a steady thin line.
 
-She stepped back.
+There were punctures along both forelegs, rows of them, small and deep. The wing that had lain along her side was torn from the trailing edge almost to the second finger, and she held it half open, away from her, so it would not drag.
 
-Wisp had come up beside her. She stood looking at the line with her head tilted, her narrow eyes moving from stone to stone. Then she looked at the wall beside the opening. Then up.
+She did not lie down at once. She stood over the three of them and smelled each one. Rook first, where the barking animal had shaken him. Then Wisp, longer, at the hindleg.
 
-Kesh followed her look. Above the opening, the wall went up, rough and cracked, to the ceiling. There were holds on it. Ledges. A crack that ran sideways above the opening and came down on the other side, past the end of the line.
+The barking animal had gone in above the hock and come out again, and the leg bled, but it held Wisp's weight. Mother licked it. She licked it slowly, until the bleeding slowed.
 
-The humans had put their stones across the floor. They had not put any on the walls.
+Then Kesh. Mother's nostrils went over her face, her crest, the old notch. She found nothing new, and a long low rumble went out of her, and she lay down.
 
-From the passage on the far side of the line, faint and far away, came a sound. It was the sound Mother made when she was looking for them: the short low note that climbed at the end.
+She lay down on her good side with the torn wing folded loose over the three of them, and the dead barking animal beside them, and she did not get up. The smoke still hung in the gap. None of them moved.
 
-*Come.*
+---
 
-Behind them, from the top of the stair, very faint, came another sound.
+They ate the barking animal before the bright time.
 
-The clank of the cage. Coming down again. In the dark.
+Mother opened it. She held it down with a forefoot and tore the belly with her teeth, one pull, and pushed it toward them with her snout, and they went in under her chin and fed.
+
+It was neither elk nor the gray animals of the snow, though it smelled close to them. It was lean and dark and tasted of the human places, of smoke and of the iron of the cage and of something salty and sour that Kesh had smelled on the small human.
+
+Kesh ate until she hurt, and then lay with her crest on Mother's foreleg and listened to Mother's heart. It was slow. Slower than it should have been. And between the beats, every so often, the blood from Mother's jaw dripped onto the stone with a small soft sound, and did not stop.
+
+Far off, down in the gallery, a horn blew. It blew three times, high and thin. Then a voice. The creaking voice of the bent human. It was calling. It called one sound, over and over, and then another, and another.
+
+Kesh listened. The sounds meant nothing to her. But she knew the shape of them. It was the shape Wisp's thin piping had made, when the mountain fell. It was the shape of the *Come* sound.
+
+He was calling them by name. And most of them were not coming.
+
+Down the passage the cracked voice called again, waiting on the stone: "Come on."

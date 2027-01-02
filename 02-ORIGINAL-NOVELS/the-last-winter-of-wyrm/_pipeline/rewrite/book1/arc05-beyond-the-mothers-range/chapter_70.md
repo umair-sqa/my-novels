@@ -1,201 +1,175 @@
-# Chapter 70: Thin Snow
+# Chapter 70: The Last Den
 
-*The Greywater valley and the old mountain. Longcold, CR 619.*
+*The old gallery and the high country. Longcold, CR 618 to CR 619.*
 
-The first bright time after the bird cliffs, Mother lay up under a slab of rock on the valley side and did not move until dark.
+Once, while Mother lay by the black water after the fight, fire-cages came into the gallery again. Kesh got up. But the humans did not come in.
 
-The slab leaned against the hill like a roof. Under it there was room for the three of them pressed together, and dry earth, and the smell of some old animal that had used it before. Mother lay along the back with her bad shoulder against the earth. Wisp lay in the curve of her neck. Kesh lay at the open side, where she could see out.
+They went quietly to the places where their dead lay and took them up and carried them away, and one of them stayed a long time at the wall where the iron had stuck, striking at the rock with something that rang, until the iron came away in its hands. Then they went. After that, nobody came.
 
-Below them the valley went down in long slopes of brown grass to the river. The river was wide and gray and loud, and beyond it the old mountain stood up dark into the clouds.
+After the first long sleep, Mother left the black water and dragged herself to the warm seam.
 
-Mother looked at it all through the bright time, without lifting her head.
+It took her most of a waking. She went a few lengths at a time, on three legs, with her left wing dragging behind her over the stone.
 
-At dusk she got up and they went on.
+It was torn through now from the edge almost to the shoulder, and in the tear Kesh could see the thin pale bones that should have held it open. The old seam in her shoulder had opened again too. Every time she stopped, a little dark blood ran down onto the floor.
 
----
+At the warm seam she lay down and did not get up.
 
-They went at night after that.
+Wisp lay against her. Kesh lay along her, where the heat from the wall came through.
 
-In the dim times they crossed the open slopes, slowly, at Mother's pace, with Wisp ahead finding the way between the rocks. In the bright times they lay up under ledges, in gullies, once in a thicket of thorn so thick that Kesh's scales were scraped raw getting in.
+Mother tried to rise once more, when the deep was quiet. Her right foreleg pushed. Her left folded under her, and she came down on the stone with a sound that went round the gallery. She breathed out roughly.
 
-And every bright time the barking animals came.
+She lowered her muzzle.
 
-They came along the valley sides in long lines, with humans walking behind them. They came slowly, with their noses on the ground, and when they lost the smell they went round in circles until they found it, and then they came on. Kesh lay flat at the mouth of each hiding place and watched them work.
+*Stay.*
 
-She knew some of the humans now by their smell.
+Kesh stayed.
 
-The human with the stick, always, at the front, looking at the ground more than the barking animals did. The one that had held the line at the bird cliffs. And a new one.
+No feet came into the galleries. No fire-cages. The deep made only its own sounds, water and stone and, far away, the creak of the timbers over the black water when the mountain shifted. And Mother, slow, with the catch in the sound of her.
 
-It walked out ahead of the others with a crook in its hand, and its own barking animals ran close round its legs, quiet ones, black and white, that went where it pointed. It smelled of sheep. It smelled of grass and wool and wet stone walls and old smoke.
-
-And under that, faint, it smelled of the small one with the limp, who had watched across the black water.
-
-Kesh breathed it in many times. It did not change.
+When Mother slept, Kesh got up and went to the chimney. Mother could not hunt. The meat had to come from somewhere.
 
 ---
 
-Mother could not hunt.
+The first climb took a long time.
 
-She tried once, on the third dim time. A tall grazer stood alone in a hollow below them, an old one, its coat gray. Mother went down at it from above the way she always had, low, with her belly near the ground.
+Her claws knew the chimney but she was bigger than the last time she had climbed it alone, and the squeeze where the slab had been pressed her on both sides. The cold came down to meet her, and then the smell of snow, and then light.
 
-But her left foreleg would not hold her on the slope. It folded under her, and she went down on her chest in the grass, and the grazer was gone up the far side before she had her feet under her again.
+She pushed out through the hole under the crag.
 
-She lay there a while.
+The world was white.
 
-When Kesh came down to her, Mother pushed her away with her head.
+Snow lay deep on the shelf and filled the cracks between the stones. It lay on the slope below, over the bent iron bars, so that they were only a long low shape under the white. The sky was pale and hard, and the sun was low over the eastern cliffs and gave no warmth.
 
-*Go.*
+Kesh opened her wings and went off the shelf.
 
-So Kesh hunted.
+The cold air dropped her, and then the wind coming up the face of the crag caught her and lifted her, and she went up over the crag and turned. The old mountain lay under her, all white, with the black slash of the rift. The valley below it. The gray river with ice at its edges.
 
-She hunted alone in the dark, along the valley sides and up into the side gullies, where the humans did not go. She caught whistling animals at their holes in the gray before the bright time came.
-
-She caught a long-eared animal once, in the open, by dropping on it from the air, and it screamed. She found a sheep that had strayed from some far flock and lay down in a ditch, and she killed it and dragged it a long way uphill in pieces.
-
-Each time she brought the meat back and laid it down by Mother's head.
-
-Mother ate first, a little, slowly. Then she pushed the rest to Wisp.
-
-Kesh ate what was left, if there was anything left.
+She went up into the moving air over the cliffs and let it carry her out over the high country.
 
 ---
 
-On the fifth dim time, the snow came.
+The tall grazers were in a hollow under the eastern ridge, where the wind had blown the snow thin over the grass.
 
-It came out of the dark without wind, small and dry, and lay on everything. On the grass. On the rocks. On Mother's back as she walked.
+There were five. They dug at the snow with their forefeet and pushed their noses down to the brown grass under it. Steam went up from them in clouds.
 
-When the gray came, Kesh looked back down the slope they had climbed.
+Kesh came at them along the ridge with the sun behind her.
 
-Their tracks went down it in a long dark line through the white. Mother's, big and dragging, with the drag mark of her torn wing beside them. Wisp's, small and crooked. Her own. The line ran all the way down the slope and across the valley floor and back toward the place they had lain up the bright time before.
+The nearest raised its head when her shadow crossed it. They ran. They ran badly in the snow, plunging, their legs going in to the knee, and one of them, a young male with short points on its head, went sideways off the hard ground into a drift and floundered.
 
-Anyone could follow it.
+Kesh came down on it.
 
-Mother looked at the tracks too.
+It kicked. A hoof struck her side and threw her off into the snow. She rolled and came up and went at it again, and got its neck in her jaws, and held on while it fought, and held on, until it stopped.
 
-Then she turned her head toward the river and the old mountain beyond it, and went down toward the water.
+It was too heavy to lift.
 
----
+She tore the meat off it in pieces, the shoulder, the haunch, and dragged them to bare rock where she could take off, and carried them to the crag one at a time. The light was going by the last one.
 
-The river ran fast and loud in the dark, and the snow fell into it and was gone.
-
-There was one place where the bed spread out wide and shallow under the ravine, and the water broke white over stones. Mother went to it as if she had always known where it was. She stood on the bank with the snow settling on her crest and put her nose down to the water and smelled it a long time.
-
-Then she smelled the far bank, across the noise.
-
-Kesh smelled it too. Wet reeds. Mud. Bare trees.
-
-Mother went in.
-
-The water came up her legs and pulled at them, and she leaned against it and went on. It came up to her chest, gray and loud. The current pushed against her bad side and turned her, and she set her feet and turned back.
-
-Wisp stood on the bank, at the edge, with her crooked forefoot lifted out of the cold.
-
-Mother stopped and looked back at her.
-
-Wisp jumped. She landed on the rocks at the edge of the water and went out along them and leaped again, short, and came down on Mother's back and dug her claws in behind the crest and flattened herself there.
-
-Mother went on with Wisp on her back.
-
-Kesh opened her wings and went up off the bank into the snow.
+She went down the chimney with it clamped tight, backward, slowly, a long way, into the cold below.
 
 ---
 
-From above, in the dark, the river was a pale line, and Mother was a dark shape low in it with the water piling white against her chest.
+Mother smelled it before Kesh came into the gallery. Her head was up.
 
-Kesh flew out over the far bank.
+Kesh laid the meat between her forefeet.
 
-The reeds. The trees behind them. The snow falling between the trunks.
+Mother ate slowly. She took a small piece and chewed it a long time and swallowed and rested. Then another. Wisp sat close and watched each mouthful go. When Mother pushed a piece toward her, Wisp took it and went a little way off and ate it facing away from them.
 
-And under the trees, so faint she almost lost it in the wet, the smell of hot iron.
+Kesh lay down and watched Mother's torn wing.
 
-Then light.
+It would not fold. It lay out along the floor beside her, open, the torn halves lying apart. The pale bones showed in the tear.
 
-A fire-cage opened behind the reeds, and another beside it, and another, a line of them coming open all at once along the bank. Barking burst out under the trees. Humans stood up out of the reeds where they had lain with the snow on their backs.
-
-Mother was in the middle of the river.
-
-She stopped. The water roared round her chest. On her back, Wisp lifted her head and opened her mouth.
-
-Kesh folded her wings.
+Mother ate four pieces. Then she lowered her muzzle to the stone.
 
 ---
 
-She came down along the bank, low, just above the reeds, and the fire-cages swung toward her and their light went over her wings.
+Sleeps went by.
 
-She hit the first human she came to with her hind feet and knocked it flat in the reeds. She did not stop. She went on along the line and up and turned and came back, and as she came she opened her jaws, and the heat came up out of her chest.
+Kesh learned the chimney until she could go up it without thinking where her feet went. She learned to stop at the top and smell before she pushed out, and to wait on the shelf until the wind came up the face of the crag, so that she could step off into it.
 
-She breathed it out over the reeds.
+Every waking she went out. Every waking she returned with something, or tried to.
 
-The reeds were wet and did not burn. But the fire went over them in a bright sheet, and the snow hissed, and the humans threw themselves down, and the barking animals broke away from them and ran in every direction with their lines dragging. A fire-cage fell into the water and went out.
+She learned the high country under snow.
 
-Her throat was on fire.
+Goats lived on the cliffs, on ledges so narrow they were only lines of white on the black rock. She could not take them by climbing. She took them from the air.
 
-She came round again over the river and looked down.
+She came along the face and they ran from her shadow, and when one jumped a gap she was there in the gap. Some she missed. Some went off the cliff with her and she caught them as they fell.
 
-Mother was moving. She came on through the deepest water, bent against the current, with the white water up to her neck and Wisp flat on her back above it. She came into the shallows on the far side, downstream of the humans, and got her forefeet on the stones and dragged herself up out of the river with water pouring off her.
+The whistling animals slept under the snow, in round holes in the drifts against rocks, frost whitening the holes. She dug them out and caught them as they came.
 
-A barking animal came at her along the bank. It came alone, running hard, its line gone.
-
-Kesh came down between them.
-
-She landed with her wings still open and struck it across the head with her forefoot, and it went over sideways into the water and was carried away kicking, and came up far downstream on a gravel bar, and shook itself, and did not come back.
-
-Then the human with the crook came along the bank.
-
-It came quickly, with its own quiet animals running ahead of it, black and white. It had a fire-cage in one hand and the crook in the other. It stopped where the snow was trampled, a few lengths from Kesh, and held the light up.
-
-The sheep smell. The small one's smell under it.
-
-It looked at her. It looked past her, at Mother going up the bank into the trees with Wisp sliding off her back.
-
-It did not come on.
-
-Behind it the others were shouting and getting up. One had found its feet with a long pole.
-
-Kesh turned and went after Mother.
+Once, on a bright waking, she found a tall grazer lying on its side under a leaning rock, snow up to its sides, unable to rise. She did not have to fight that one.
 
 ---
 
-They climbed the old mountain in the snow, in the last of the dark.
+The snow got deeper.
 
-The slope above the river was steep and broken and white. Mother went up it in short pulls, stopping, going on. Her left foreleg dragged now. She left blood on the snow where it came down. Wisp went ahead of her. Kesh came behind, looking back.
+Some wakings the hole under the crag was blocked, and she had to force a way out through a drift. Some wakings the wind was so hard that she stayed in the chimney and did not go. On those wakings Wisp hunted.
 
-Far below, the fire-cages moved along the riverbank, small and yellow.
+Wisp went up the cracks in the gallery roof and came down with bats. She went to the black water and lay flat on the cold rock and hooked out the pale things with her crooked foot. She brought them to Mother one at a time and laid them down by her.
 
-They stayed on the far side of the water.
-
-The gray came. The snow stopped. The mountain stood up over them, and there were the rocks Kesh knew, the long rift low down on the face, the great crag high above it.
-
-Under the crag, the black hole.
-
-Below it, on the slope, the iron bars lay where they had fallen when Kesh broke them, a long dark shape half sunk in the snow, bent and blackened, with snow on their crossbars.
-
-Mother passed them without looking at them.
-
-She went up the last of the slope to the hole and put her head into it, and the cold breath of the deep came out over her face.
-
-She went in.
-
-Wisp went in after her. Kesh stood a moment longer at the edge, looking back down the mountain.
-
-The valley lay white. Their tracks went down through it in a long dark line to the river.
-
-Kesh turned and went into the dark.
+And Wisp kept Mother warm. She lay curled under Mother through every sleep, against the side where the shoulder was opened, and Mother's warmth went over her.
 
 ---
 
-The chimney went down steep and narrow, the way it always had, and Kesh went down it the way she had first come up it, backward, claws finding the cracks.
+Once, coming home over the crag with a goat's leg clamped tight, Kesh smelled the human camp.
 
-Mother went ahead, slowly, with her body filling the crack. Twice she stopped, and Kesh heard her breathing below, loud and uneven against the stone. Twice she went on.
+It came up from far below on the cold air. Smoke, cooked food, mules.
 
-They came through the squeeze where the slab had once lain across Wisp's foot. The slab was gone. Kesh's flame had cracked the rock round it, and Mother had broken it out, the dim time they climbed out.
+She put the meat down on a shelf and went down the face of the mountain until she could see it, in the rift below, where the humans had always been.
 
-Then the chimney widened, and there was floor under her feet.
+It was smaller.
 
-The dark was complete.
+Many of its shelters were gone. Black squares lay in the snow where they had stood. Smoke came up from only a few fires. Two humans walked between the shelters that were left with their fire-cages, slowly, and went inside, and nothing else moved.
 
-The cold came up off the stone, cold that had never seen the sun. It came with the sound of water dripping, far off, and the faint wet breath of the black water, and under all of that the oldest smell Kesh knew.
+Kesh watched until the light went.
 
-Warm stone. Old scales. Bones. The black water, and the cracked shells in the dust where she had come out into the world.
+Nothing came up the slope toward the mountain.
 
-Home.
+She returned for the meat.
+
+---
+
+Through the deep cold, Mother got a little stronger.
+
+She could get up onto her forelegs now without falling. She could stand for a while, with her weight on her right side and the torn wing hanging open. The black seam on her shoulder closed again and stopped running. She drank from the stream that ran down the warm wall, by herself, and returned.
+
+She did not walk far. She went from the warm seam to the stream and returned.
+
+Kesh went far.
+
+She went out over the whole high country now, from the bird cliffs in the east to the long ridges in the west where the old male's slab stood. She knew where the wind would carry her and where it would drop her.
+
+She knew which slopes held tall grazers in the deep cold and which held nothing. She returned with snow frozen in the scales of her belly and meat clamped tight, and Mother raised her muzzle each time.
+
+Sometimes, on the long ridges, Kesh smelled Rook. Faint, old, on the wind from farther west.
+
+She did not follow it. Mother and Wisp were still in the den, and the meat still had to come down the chimney.
+
+---
+
+The last hard wind of the deep cold came down the chimney for three sleeps and kept her in.
+
+When it stopped, she climbed out into a world scoured clean, with the snow blown into long ridges and bare black rock between, and the sky a very pale blue.
+
+The air smelled different. Under the cold, very faint, something wet. Something like earth.
+
+She found goats on the eastern cliffs, under an overhang where the wind had not reached. She took one on the ledge and brought it home in pieces through the bright time.
+
+Mother was awake when she came in with the last piece.
+
+Wisp lay against her with one forefoot over Mother. Mother had her head up. She was watching the gallery, as she had through the whole waking.
+
+Kesh laid the meat down.
+
+Mother ate. Slowly, as always, but more than before, and she did not stop to rest between pieces.
+
+When there was only one piece left, Kesh picked it up and held it out in her jaws, close, the way Mother had held meat out to her when she was small, to take from her teeth.
+
+Mother looked at her.
+
+Then she took it.
+
+She took it from Kesh's jaws and ate it, while Kesh's muzzle stayed close to hers, close enough to feel the heat of her.
+
+When she had swallowed it, she put her muzzle against the side of Kesh's head.
+
+And pushed it away, slowly, until Kesh's crest had gone aside and the last of the space between them was Mother's.
