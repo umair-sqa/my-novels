@@ -149,3 +149,5 @@ They dimmed.
 They brightened again, and dimmed again, and the cold came in from the edges, and the drops fell from the ceiling and rang on the stone.
 
 The middle gap stayed empty. Mother did not return.
+
+From that gap, something breathed that was not her.

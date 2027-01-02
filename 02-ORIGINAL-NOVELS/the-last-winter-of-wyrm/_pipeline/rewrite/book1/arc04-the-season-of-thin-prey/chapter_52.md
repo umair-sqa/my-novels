@@ -2,9 +2,9 @@
 
 *The high slopes above Cinderfall, then the bird cliffs. Thaw into Late Thaw, CR 617.*
 
-Many sleeps after the iron, Mother walked out of the shelter.
+Mother put her weight on the torn side and the leg folded.
 
-The wound had closed under a thick dark scab, with a raw swollen rim around it. The scales there stood crooked. Her left foreleg came down carefully and took less of her weight than the other three.
+The wound had closed under a thick dark scab, with a raw swollen rim around it. The scales there stood crooked. She caught herself, and the left foreleg took less of her weight than the other three.
 
 She stopped under the pines.
 
@@ -58,7 +58,7 @@ When the family had eaten what they could, Mother turned uphill. The gray animal
 
 ---
 
-Wisp found the cliffs some sleeps later.
+When Mother could walk the ridge without stopping, Wisp found the cliffs.
 
 The family had moved along the upper ridges where the snow had thinned. Mother rested often. While she lay under the dwarf pines the young searched the rocks.
 
@@ -229,3 +229,5 @@ Big grazers.
 Mother's nostrils widened.
 
 Kesh stood beside her with her sore wing pressed against her ribs and breathed it in, the warm living smell of the herd, coming up the far side of the ridge.
+
+One of the big grazers lifted its head and looked toward them.

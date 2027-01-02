@@ -138,4 +138,4 @@ The smell went in, and up. It was fresh. Wisp had gone into the rock, into a spa
 
 Kesh pushed her nose farther in. The crack would not take her. The smell stayed, going up, and from far above, out of the crack, very faint, came the sound of wind.
 
-She stayed there with her nose in the crack, listening to that wind, while Rook waited at the opening and Mother's *Come* still hung in the gallery behind them.
+She stayed there with her nose in the crack. Wisp had gone up into the rock, and she had not come out.

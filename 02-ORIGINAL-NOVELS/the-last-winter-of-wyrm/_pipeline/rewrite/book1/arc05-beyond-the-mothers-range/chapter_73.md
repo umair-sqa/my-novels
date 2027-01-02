@@ -188,4 +188,4 @@ She went down the far side of the rise, and the ridge took her, and Kesh could n
 
 Kesh stood at the brink with the warm wind coming up behind her out of the dusk, pressing at her wings.
 
-She watched the place where Mother had gone, until the stars came out over it.
+She watched the place where Mother had gone. Mother did not come back over the ridge.

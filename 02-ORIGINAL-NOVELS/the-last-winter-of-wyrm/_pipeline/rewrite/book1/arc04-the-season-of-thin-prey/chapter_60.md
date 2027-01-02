@@ -94,11 +94,7 @@ Rook did not turn.
 
 He went over and down the scree in long sliding strides, and the stones poured after him.
 
----
-
-Rook was already halfway down the slope.
-
-*Back.* Mother's call came from the cave, deeper this time.
+Halfway down, Mother called again from the cave, deeper this time.
 
 Rook reached the first line of rocks and went out of sight behind them.
 
@@ -202,4 +198,4 @@ His warmth pressed along her side. She could smell the sheep and the iron and th
 
 She closed her eyes.
 
-When sleep took her, Rook was still awake.
+When sleep took her, Rook was still awake, and his burned side was turned toward the west.

@@ -2,7 +2,7 @@
 
 *The high grazing above Ashbarrow. Fall, CR 617.*
 
-The tall grazers had gone down out of the high valleys.
+The tall grazers were gone, and the high valleys smelled of sheep and a child.
 
 Kesh found their old tracks under a scatter of yellow leaves. Their droppings had dried hard, and the feeding places stood empty. The ground smelled of dry grass and cold stone and the last wetness of the warm season.
 
@@ -170,4 +170,4 @@ Mother called from the rocks on the far side, low.
 
 *Here.*
 
-Kesh stayed until the wind thinned the thread. Then she turned after the family, and the shared smell went with her over the crest.
+Kesh stayed until the wind thinned the thread. Then a dog barked below the crest, close enough that she dropped flat before she turned after the family.

@@ -150,4 +150,4 @@ Kesh crept closer. This time Mother let her. Kesh pushed her nose against the sh
 
 Kesh pressed her nose harder against the egg.
 
-Under the warmth, faint and far away, she felt something beat once.
+The beat came once. Then the shell stayed quiet long enough that she drew back. When she pressed again, something inside scraped, too weak to crack the shell.

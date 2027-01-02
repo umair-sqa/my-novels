@@ -140,4 +140,4 @@ The smell grew. It was old stone and wet skin and something sour.
 
 She knew it. She had smelled it on the first day of her life. The last time it had come, Mother had been on the nest and the pale thing had turned away. Mother was here now, but the blood-smell was stronger than it had been then, and Kesh stayed low on the grit with her nostrils working.
 
-From the left-hand gap, very softly, the tap of claws began again, and did not stop.
+From the left-hand gap, the tap of claws began again. This time it came closer, one click at a time, toward the blood.

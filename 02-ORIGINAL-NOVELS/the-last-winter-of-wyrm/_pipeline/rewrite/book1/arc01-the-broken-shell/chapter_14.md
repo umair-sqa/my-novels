@@ -2,7 +2,7 @@
 
 *Cinderfall Wild Dungeon. Early Thaw, CR 613.*
 
-The mountain went on settling all through the rest of Longcold, and when the cold air from the far passage stopped smelling of snow and began to smell of wet earth, Kesh was a year old and the dungeon was a different place.
+Kesh was a year old, and the dungeon no longer held still under her feet.
 
 She knew the new shape of it with her feet before she knew it any other way.
 

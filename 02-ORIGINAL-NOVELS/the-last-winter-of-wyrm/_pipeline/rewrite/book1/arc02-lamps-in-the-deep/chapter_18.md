@@ -132,4 +132,4 @@ And the shape of Mother's foot coming down.
 
 Far away, through the stone, from the direction of the gallery and the far passage and the long stair up to the sky, came a sound so faint that Kesh was not sure she heard it.
 
-A bird. Only a bird. Singing, high up, in the sunlight, where the body lay on the slope.
+A bird sang, high up, in the sunlight. Kesh kept the shape of the small one's eyes. The small one had looked at her, and lived.

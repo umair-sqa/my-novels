@@ -2,7 +2,7 @@
 
 *Brackenford, at the western edge of the Cinderfall Basin. Late Thaw, CR 613, nine days after the slope.*
 
-They buried what the birds had left of Jory in the churchyard above the ford, on a gray morning with rain coming down the valley, and nobody from the Company came but the four who had been there.
+They buried what the birds had left of Jory in the churchyard above the ford, and nobody from the Company came but the four who had been there.
 
 Edda stood at the rear. Her boots were wet through. Tobin stood beside her with his right arm strapped in a sling, and every time the priest said Jory's name, Tobin reached for the copper charm and rubbed it.
 

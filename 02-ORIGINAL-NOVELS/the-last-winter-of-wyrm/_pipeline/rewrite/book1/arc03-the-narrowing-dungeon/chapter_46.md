@@ -32,19 +32,7 @@ After that, Mother lay down in front of the breach, and she kept away from the w
 
 ---
 
-The dead man lasted many sleeps. Then the bones. Kesh cracked the small ones in her jaws and licked the marrow out of the big ones. Rook carried a thick bone to his sleeping place and worried it until the ends split. The bones went clean and white.
-
-The hunger returned.
-
-The bats were the first thing they learned to catch.
-
-Wisp found the bats in a high crack above one of the hot vents. She scraped the wall, and a few came out. Kesh and Rook took what they could. The next time, the bats stayed in.
-
-The warm runnels gave less too. At first Kesh could take one or two fish each time she waited over them. Then their smell faded from the water. The last of them hid under stones too narrow for a claw. Rook searched the deeper pools, slipping on the wet floor with his stiff foreleg, and came up with nothing. Wisp searched the cracks in the walls.
-
-They were hungry all the time now.
-
----
+The hunger from the sealed winter had not left. The bats stayed in. The fish were nearly gone. Kesh's ribs showed when she stretched.
 
 There was one fish left in the runnel by the hollow.
 

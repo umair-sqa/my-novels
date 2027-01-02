@@ -2,7 +2,7 @@
 
 *The Cinderfall rift camp. Thaw, CR 617.*
 
-Ten days after the grate, the snow had drawn off the rift camp and left the ground soft enough to swallow a boot.
+Ten days after the grate, Corvin Ashe laid the burned iron on two trestles and would not let anyone else touch it.
 
 Meltwater ran under the tents. It cut narrow channels through the mud and carried ash from the cookfires down to the mule lines, where the animals stamped and pulled at their ropes and shed their winter coats in clumps.
 

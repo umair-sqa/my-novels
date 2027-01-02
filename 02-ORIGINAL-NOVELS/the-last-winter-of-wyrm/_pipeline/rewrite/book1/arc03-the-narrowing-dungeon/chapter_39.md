@@ -2,7 +2,7 @@
 
 *The high slopes and crags above the Cinderfall rift. Highsun, CR 615, a year after the smoke.*
 
-Warmth lingered in the stone under the crag. The last light lay across the high slopes and turned the old snowfields gold. At the foot of the crag the wind chimney opened in its narrow black seam, and cool air breathed out of it, carrying the deep smell of the mountain.
+Kesh beat her wings on the high ledge, and her claws stayed on the stone.
 
 Kesh stood beside the hole and stretched.
 

@@ -224,4 +224,6 @@ Mother bent to lick Kesh's scraped shoulder where it pressed against her side, a
 
 It was smoke, but not the smoke of the seams. It was sharp and bitter. Under it was something greasy, like the fat of an animal left too long near the heat, and under that, faint and cold, a smell like the taste of her own blood. Iron. A smell that did not come from anywhere in the mountain.
 
-Kesh stayed pressed to the scraped scales and drew the smell in again. It was still there, coming off Mother's claws.
+Kesh drew the smell in again. It was still there, coming off Mother's claws.
+
+The iron was fresh. Something outside had bled.

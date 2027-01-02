@@ -2,17 +2,15 @@
 
 *The Warden's hall at Hearthmere. Fall, CR 617.*
 
-The rain followed them all the way down the road into Hearthmere.
+"If Fenn refuses us," said Varro, "the dam stays alive and the young stay out of our hands."
 
-It ran off the horses' manes and darkened their coats, and it pooled in the ruts between the cobbles. In the square, carts stood under dripping awnings, piled with apples and wool bales and sacks of grain, and two merchants argued over a broken wheel while a boy dragged a handcart round them through the mud.
+Edda got down in the yard of the March hall with the Company book under her arm. Her ankle held. The old break ached in her boot. She was twenty-one that month.
 
-The town climbed up from the river in narrow streets. The March's hall stood above the water on a broad stone platform, gray and plain, with narrow windows and a square tower at one end. Rain poured off its roof into channels cut along the steps.
-
-Brisk got down first and helped Edda down without a word and led the horses off to the covered yard. Corrick swung out of his saddle and followed Varro up the steps, his stick knocking on the wet stone.
-
-Edda's ankle held on the stairs, though the damp had set the old break aching in her boot. She was twenty-one that month. She had the Company book under her arm and the brown one inside her coat.
+Brisk took the horses without a word. Corrick followed Varro up the steps, his stick knocking on the wet stone.
 
 "Keep the record straight," said Varro, without turning round.
+
+"I will," Edda said. "And I will write what he actually says."
 
 ---
 

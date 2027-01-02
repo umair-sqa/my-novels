@@ -2,9 +2,9 @@
 
 *The Cinderfall rift camp. Early Thaw, CR 618.*
 
-The thaw came into the rift camp as brown water.
+Varro put a widow's lease on the table and told Edda to record it.
 
-It ran under the tent ropes and gathered in the wheel ruts. Snow still lay on the high shelves above the mine, and meltwater dripped off the black rock.
+Meltwater ran under the tent ropes and gathered in the wheel ruts. Snow still lay on the high shelves above the mine, and meltwater dripped off the black rock.
 
 Edda stood by the store tent with the Company book open when the Stonewake wagon came up the mule road.
 

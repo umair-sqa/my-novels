@@ -2,7 +2,7 @@
 
 *The high grazing above Ashbarrow, then a cave under the crag. Late Fall into Longcold, CR 617 to 618.*
 
-The first snow came while the sheep were still on the high slope.
+The sheep were still on the high slope when the first snow found them, and the family was hungry enough to take one.
 
 Kesh smelled them before she saw them. Wool, dung, old grass crushed under many hooves. The smell lay over the whole hillside and rose through the cold to the ridge where the family lay.
 
@@ -130,7 +130,7 @@ Mother watched him too. She never called him close.
 
 The family left the cave and crossed a high gully where the drifts had settled between steep stone walls. The wind had scoured the top of the snow away, and something large lay under what was left.
 
-Mother dug. Kesh dug beside her. Wisp pulled chunks of snow away.
+Mother dug. Kesh dug beside her. Wisp pulled chunks of snow away. The carcass lay half out of the snowbank, hide glazed in ice, one broken antler against the gully wall.
 
 Mother took one step toward the carcass.
 
@@ -138,9 +138,7 @@ Kesh went still in the snow. Wisp pressed against the gully wall. The wind had d
 
 ---
 
-The snowbound gully below the crag held the carcass.
-
-The carcass lay half out of the snowbank, hide glazed in ice, one broken antler resting against the gully wall. Dark meat showed where Mother and Kesh had dug through the crust.
+Dark meat showed where Mother and Kesh had dug through the crust.
 
 He stretched low over the carcass, muzzle turned toward Mother, teeth showing. The burns showed, pale crooked scales round his nostrils. His stiff foreleg was planted beside the grazer.
 

@@ -247,3 +247,5 @@ The grazer under the rubble stopped groaning.
 Kesh lay against the rocks and listened to the silence where it had been. Her belly was full. It would not stay full.
 
 Wisp tucked the split foot against her belly and pressed closer to the stones. Kesh lay with her nose to the fallen wall, breathing the faint smell of Mother through the rock.
+
+Then a stone shifted in the wall, and cold air came through the gap.

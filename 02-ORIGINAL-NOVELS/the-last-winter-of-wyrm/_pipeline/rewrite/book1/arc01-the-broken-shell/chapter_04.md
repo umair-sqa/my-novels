@@ -134,4 +134,6 @@ It was an animal the size of all three of them together. It had a broad, low bod
 
 Its eye was open. It was looking at Kesh.
 
-Its side heaved. One unbroken foreleg scraped the grit, slow, and the hoof dragged a pale line through the blood. Mother stood over it. Then she turned from the three of them and lay down beside the bowl, and the animal's eye stayed open, following Kesh, while the hoof kept scraping.
+Its side heaved. One unbroken foreleg scraped the grit, slow, and the hoof dragged a pale line through the blood. Mother stood over it.
+
+Then the leg kicked toward Kesh. The hoof struck the grit a claw's length from her feet, and the open eye stayed on her.

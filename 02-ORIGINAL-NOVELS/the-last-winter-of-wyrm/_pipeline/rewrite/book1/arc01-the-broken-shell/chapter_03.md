@@ -144,4 +144,4 @@ Until now, the warmth had been a thing that was simply there, like the stone and
 
 She went to the middle of the bowl, where the grit was still warm, and lay down. Rook lay down beside her, pressed tight, his fast heart knocking. Neither of them bit the other.
 
-Behind Kesh, on the cooling grit at the rim of the nest, Wisp began to shake.
+Behind Kesh, on the cooling grit at the rim of the nest, Wisp began to shake. Her sides jumped. The warmth was leaving her.

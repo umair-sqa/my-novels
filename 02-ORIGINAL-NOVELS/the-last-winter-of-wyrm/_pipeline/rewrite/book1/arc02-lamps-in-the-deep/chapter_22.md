@@ -122,4 +122,4 @@ Then it tipped its head and a sound rose from it, long and rising and wavering, 
 
 The sound filled the whole white basin.
 
-It went on, and on, until the snow itself seemed to hold it, and Kesh stood in the red snow beside the elk with the heat of the meat still in her and the cold coming up through her feet.
+The cry went on until the snow itself seemed to hold it. Kesh stood in the red snow beside the elk. Then the cry stopped, and a second howl answered it from closer in.

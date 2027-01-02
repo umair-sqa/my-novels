@@ -228,4 +228,4 @@ She opened her jaws and breathed out, short, into the dark, just to see it.
 
 The flame went out from her in a small bright tongue, and for that breath it lit the rock, and the old grooves, and her three new scratches under them, and the bare ridge going away on both sides into the night.
 
-Then it was gone, and there were only the stars.
+Then the flame went out. The old grooves were deeper than hers, and the scent on them went west.

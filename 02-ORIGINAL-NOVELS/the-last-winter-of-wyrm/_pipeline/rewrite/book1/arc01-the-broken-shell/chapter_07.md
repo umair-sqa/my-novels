@@ -2,21 +2,23 @@
 
 *The south wet crawls of the Cinderfall Basin, above Reedwater. Highsun, CR 612.*
 
-The marsh steamed in the morning, and Edda Marr wrote the temperature of the first crawl with her boots in the warm mud.
+"Brannick says the mountain breathes," said Pell. "Write it down, and then tell me he is wrong."
 
-She was sixteen, eleven weeks an apprentice, and Captain Pell had given her the book because her figures were neat and because nobody else wanted the wet work. The water left the rock hot enough to sting. It ran down through the reeds toward Reedwater, and the reeds stayed green while the rest of the basin went brown.
+Edda Marr was sixteen, eleven weeks an apprentice, and the book was already open on her knee. The water at the first crawl stung her wrists. She wrote the hour anyway.
 
 "Again," said Pell.
 
-Edda dipped the glass and waited. "Same as yesterday. Hot as a bath. The air still comes out warm, on and off."
+She dipped the glass. "Same as yesterday. Hot as a bath. The air still comes out warm, on and off."
 
-Pell stood with his map on a flat stone. He was a broad man with a gray beard cut square, and he did not look at the crawl. He looked at the cliff above it.
+Pell stood with his map on a flat stone. He did not look at the crawl. He looked at the cliff above it.
 
-"Brannick's on the third crawl," he said. "Eleven days. He says the mountain breathes."
+"Eleven days on the third crawl. If he is right, we are standing on a dungeon with five people and a mule."
 
-"Does it?"
+"And if he is wrong?"
 
-"Mountains don't breathe, Marr. Dungeons do. Write the wind."
+"Then we finish the measures and go home. Write the wind."
+
+Edda wrote it. Her pencil left a dark line, and her wet sleeve stuck to the page.
 
 Jory came up the sheep track with a pike on his shoulder and mud to the knee. "Tobin says the mule won't drink. Keeps looking at the reeds."
 
@@ -175,3 +177,5 @@ In the morning she would learn what that meant. She did not know it yet.
 "Still counting?" Pell asked from the dark.
 
 "Still counting," Edda said.
+
+Below them, the crawl breathed again. This time the reeds did not lean back.
