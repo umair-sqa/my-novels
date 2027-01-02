@@ -2,9 +2,19 @@
 
 *The Crownspine, above the Cinderfall Basin. Longcold, CR 3712.*
 
-Ilse Marr had come up the Crownspine to put a spear into a dragon that had already outlived her family.
+The dragon lay dead.
 
-The Guild wanted the beast dead. The book inside her coat said the beast had let Marrs go for three thousand years. She had brought six people, because forty would wake it.
+Or so it looked. In her last winter the Wyrm had stopped hunting. She was an ancient dragon, about three thousand one hundred years old, and she lived under the mountain. Her ribs showed. She did not come out.
+
+The Crownspine was the mountain wall above the Cinderfall Basin. Dragons lived in that high country, and people lived in the valleys below it. The Guild was the company that hired hunters when a dragon became a danger to those valleys.
+
+Ilse Marr was one of those hunters. She had come up the Crownspine to kill the Wyrm.
+
+She carried the Marr Ledger inside her coat. Edda Marr started that book three thousand years ago, after she met this same dragon and was spared. Since then the Marr line had recorded the Wyrm and hunted her. The Ledger was how they knew her breath and her hunts.
+
+The Guild had offered forty hunters. Ilse brought six. Forty would wake the dragon. Six might get close enough to finish her while she was weak.
+
+If they failed, the Wyrm would live, and the valleys would still have a dragon under the mountain. If they woke her, six people would not be enough.
 
 Her legs had stopped hurting an hour ago. She took that as a bad sign and kept climbing.
 
@@ -21,8 +31,6 @@ Above her, Bram Holt broke trail. He was sixty-one and moved like a man of forty
 "Then we climbed a long way to look at bones." Three of his teeth were gold. "I've done stupider things for money."
 
 Behind them the rest of the line came on: Sefa with her ward-lamps, the two Haskel brothers under the winch and the chain, and old Corran with the medicine box. Corran already looked like a man choosing a grave.
-
-The Guild had offered forty. Ilse had said six. The Guild argued for a month. Then the Ledger argued for her.
 
 ---
 
@@ -56,9 +64,9 @@ That evening they camped in the lee of a boulder, a stone's throw back from the 
 
 Ilse sat with her back against the rock and unwrapped the book on her knees. The Haskels were checking the winch by feel. Sefa was hanging her lamps on the frame one by one, a dull blue glow in each, and the snow hissed where it touched them. Bram was asleep sitting up, his chin on his chest, his hands inside his coat.
 
-The book was the first volume. There were forty-one now, in the vault under the Marr house in Hearthmere, and they took up a whole wall.
+This was the first volume. There were forty-one now, in the vault under the Marr house in Hearthmere.
 
-Ilse had read every one. She had copied the maps out of nineteen of them by hand when she was eleven years old, because her grandmother said a Marr who could not draw the Cinderfall galleries from memory was a Marr who would die in them.
+Ilse had copied the maps out of nineteen of them by hand when she was eleven. Her grandmother said a Marr who could not draw the Cinderfall galleries from memory was a Marr who would die in them.
 
 This one was different. Its leather had gone soft and brown as a glove. Its pages were rag paper that had been wet and dried and wet again, and the ink on them had faded to the color of tea.
 
@@ -168,4 +176,4 @@ One eye opened.
 
 Heat held her. A beat moved inside it, slow and deep.
 
-Under the same mountain, three thousand years before the snow, the egg began to stir.
+Under the same mountain, three thousand one hundred years before the snow, the egg began to stir.

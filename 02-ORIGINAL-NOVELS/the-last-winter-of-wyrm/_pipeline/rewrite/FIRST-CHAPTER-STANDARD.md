@@ -24,6 +24,7 @@ Jan 1, 2027. Drawn from the approved first chapter of the new wolf book, `chapte
 - Keep paragraphs to one to four sentences.
 - End on a sharp turn, a physical threat, or a revelation.
 - Do not stop the scene to explain the world.
+- Chapter 1 must orient a new reader in the opening: who the person is, where this is, what the threat is, and why now. Model it on the wolf chapter's plain intro. Weave the facts into short paragraphs, then hand off to the scene. Do not add a wall of lore.
 
 ## Check
 
